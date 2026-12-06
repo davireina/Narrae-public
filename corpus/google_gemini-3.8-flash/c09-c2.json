@@ -1,0 +1,851 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c09-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na aldeia de Carvalhal, a assembleia vota em três dias se vai queimar o bosque, que culpam pela peste no gado. O pacto antigo com os espíritos proíbe cortar o carvalho grande; o caçador Lourenço o cortou no inverno, e a anciã Hermínia o acobertou. O moleiro Custódio sabe que a peste começou no moinho dele, com o grão estragado que deu ao gado. Aurélia sabe que o carvalho foi cortado, mas não por quem. Seu noivo, Gervásio, conduz a votação e precisa decidir com o que souber até lá.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+   "name": "Gervásio",
+   "entity_type": "character"
+  },
+  {
+   "id": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+   "name": "Aurélia",
+   "entity_type": "character"
+  },
+  {
+   "id": "3b636747-561c-4ad3-8061-4410f4cc0126",
+   "name": "Lourenço",
+   "entity_type": "character"
+  },
+  {
+   "id": "10f88608-d737-40d7-a20f-f74fe0943256",
+   "name": "Hermínia",
+   "entity_type": "character"
+  },
+  {
+   "id": "1ae413c7-515d-4a31-9f65-f77c0d92e949",
+   "name": "Custódio",
+   "entity_type": "character"
+  },
+  {
+   "id": "fef6e8bc-9b8f-4361-aad1-da172d929600",
+   "name": "Carvalhal",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "b0aa00b1-e8d5-464e-bca5-fd2869da4ebf",
+   "name": "Bosque",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "bad12f0c-fc59-4507-9d99-6d2c2bfbcca6",
+   "name": "Carvalho Grande",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "b35a70c1-ffd5-4482-bd30-5f759102cbb3",
+   "name": "Assembleia de Carvalhal",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "76a088e0-a15b-4084-945f-422db8e8ec4c",
+   "name": "Moinho de Custódio",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "b71ae844-fd87-40f2-b019-a3cff595c828",
+   "name": "Espíritos do Bosque",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "73aaf2ec-b543-45de-9423-73ff2ae32036",
+ "events": [
+  {
+   "event_id": "8fd91548-a900-40cb-b865-b497d085e119",
+   "prose": "Aurélia procurou Gervásio em Carvalhal, buscando o noivo assim que alcançou o assentamento. Ao encontrá-lo, ela não conteve a urgência da notícia que trazia sobre o que testemunhara.\n— O Carvalho Grande foi cortado — revelou ela, fitando-o com seriedade. — Não autorize a queima do Bosque antes de investigar a quebra do pacto.\nDiante da gravidade da situação e da postura dele ao ouvi-la, Aurélia passou a confiar em Gervásio para lidar com o perigo iminente."
+  },
+  {
+   "event_id": "c259fdd3-9f75-4a0a-95b2-129454007f7b",
+   "prose": "Gervásio dirigiu-se à Assembleia de Carvalhal a passos firmes, determinado a tirar a limpo as palavras que acabara de ouvir. Ao avistar Hermínia no recinto, ele se aproximou com o semblante endurecido para confrontá-la diante dos fatos.\n— O Carvalho Grande foi profanado, e você não pode insistir na queima do Bosque sob esse risco — declarou ele, encarando-a com firmeza.\nA reação e a postura dela diante da denúncia bastaram para que as certezas do homem ruíssem naquele instante. A partir daquela troca tensa, Gervásio passou a desconfiar de Hermínia."
+  },
+  {
+   "event_id": "fa7db80d-23db-4404-ba01-5927975c5604",
+   "prose": "Abalada pelo confronto na Assembleia, Hermínia procurou Lourenço em segredo por Carvalhal para conter os danos imediatos. Ao encontrar o aliado, que lhe devia obrigações, ela não hesitou em impor sua autoridade diante do perigo que se avizinhava.\n— Fique de boca fechada sobre a derrubada do Carvalho Grande e não ouse dizer uma única palavra a ninguém — ordenou ela, com a voz cortante e o olhar severo.\nLourenço recebeu a exigência sem contestar, consciente dos laços e das dívidas que mantinha com a mulher. Com aquela imposição categórica, Hermínia passou a comandá-lo diretamente na condução do ocorrido."
+  },
+  {
+   "event_id": "1cc1917d-3887-4e4e-a889-29b3c2757acb",
+   "prose": "Custódio procurou Gervásio pelas ruas de Carvalhal, ansioso para intervir nos ânimos que tomavam o assentamento. Ao interceptar o homem, ele tratou de afastar qualquer atenção sobre a peste no gado que havia começado em seu próprio moinho, buscando direcionar os esforços alheios.\n— Devemos seguir em frente e queimar o Bosque de uma vez por todas, pois essa é a única medida segura agora — declarou Custódio, sustentando o tom resoluto.\nGervásio escutou a manifestação com atenção, pesando a firmeza daquela posição em meio à crise que se alastrava. A partir daquela proposta e da concordância entre ambos diante do impasse, Custódio passou a ser aliado de Gervásio."
+  },
+  {
+   "event_id": "f0cb9c3f-7830-482f-824f-933eb28aa8c2",
+   "prose": "Aurélia avançou pela vegetação do Bosque até alcançar a clareira onde repousavam os restos do Carvalho Grande. Ao se aproximar da árvore abatida, ela flagrou Lourenço inclinado sobre a madeira, examinando detidamente as marcas deixadas no tronco. Tomada pela gravidade daquela cena, a mulher não conteve o impulso de confrontá-lo de imediato.\n— O que você está fazendo junto a esse tronco e o que sabe sobre esse corte proibido? — questionou ela em tom incisivo, exigindo explicações diante da profanação evidente.\nLourenço ergueu os olhos sobressaltado com a interrupção repentina, incapaz de disfarçar o incômodo com a presença dela naquele ponto crítico. Diante daquela atitude suspeita junto aos vestígios da quebra do pacto, Aurélia passou a desconfiar de Lourenço."
+  },
+  {
+   "event_id": "029d1eed-c8d4-4a8e-a01b-31b611590846",
+   "prose": "Pressionado pelo olhar vigilante de Aurélia junto ao Carvalho Grande abatido, Lourenço cedeu sob o peso da culpa acumulada no Bosque.\n— Fui eu quem cortou o Carvalho Grande por causa da minha necessidade no inverno, e Hermínia encobriu tudo o que fiz — confessou ele com a voz embargada, apontando para o tronco mutilado.\nAo romper a ordem de silêncio que lhe fora imposta, Lourenço desfez a aliança que mantinha com Hermínia e se desvencilhou das dívidas que tinha para com ela. A revelação atingiu Aurélia em cheio no meio da clareira, fazendo ruir qualquer certeza que pudesse guardar sobre a outra mulher. Diante da cumplicidade exposta naquela farsa, Aurélia passou a desconfiar de Hermínia."
+  },
+  {
+   "event_id": "3e35cc13-3b08-43a4-93b6-0de668a009d6",
+   "prose": "Ao retornar a Carvalhal, Aurélia procurou Gervásio para expor a verdade que acabara de descobrir, dirigindo-se com firmeza a ele na presença de Lourenço e Hermínia.\n— Lourenço confessou que cortou o Carvalho Grande e que Hermínia encobriu o que ele fez — relatou ela sem rodeios, sustentando a voz diante dos três.\nGervásio ouviu a revelação atônito, encarando o homem à sua frente enquanto a desconfiança em relação a Lourenço se instalava de vez em seu peito. A partilha daquele segredo crucial uniu Aurélia e Gervásio, que já eram noivos e confiavam um no outro, tornando-os aliados diante da gravidade da situação."
+  },
+  {
+   "event_id": "1730f37f-b608-4404-94c8-05bca89e6598",
+   "prose": "Diante da Assembleia de Carvalhal reunida, Gervásio assumiu a palavra com autoridade incontestável para confrontar os dois acusados.\n— Hermínia e Lourenço, intimo ambos perante este conselho para que respondam publicamente pelo corte do Carvalho Grande e por toda a farsa cometida — determinou ele com firmeza, projetando sua voz pelo recinto.\nCom a convocação solene, Gervásio assumiu o comando sobre Lourenço e também passou a comandar Hermínia, impondo sua liderança diante de todos. Aquela atitude pública consolidou a oposição definitiva entre ele e a mulher, tornando Gervásio rival de Hermínia enquanto a desconfiança que ele nutria por ela e por Lourenço pesava no ar. Encurralados diante da comunidade, os dois intimados sentiram o rigor da nova autoridade que se estabelecia sobre eles."
+  },
+  {
+   "event_id": "467dcc8e-b170-415b-a67e-4dcf025ca936",
+   "prose": "Erguendo-se diante dos olhares atentos na Assembleia de Carvalhal, Hermínia rejeitou veementemente qualquer envolvimento com o ocorrido e apontou o dedo na direção do cúmplice para afastar de si a condenação.\n— Não tenho culpa alguma nessa afronta, pois foi Lourenço quem agiu inteiramente por conta própria ao abater a árvore — declarou ela em tom firme para Lourenço, Gervásio e toda a assembleia.\nA acusação pública desfez de vez os laços entre eles, transformando Hermínia em rival de Lourenço diante de todos os presentes. Ao ouvir a traição declarada abertamente no recinto, Lourenço passou a se ressentir de Hermínia por ter sido jogado sozinho à própria sorte."
+  },
+  {
+   "event_id": "7008a03f-fde2-433b-ac4f-ec77de748e91",
+   "prose": "Atingido pela acusação, Lourenço deu um passo à frente no recinto da Assembleia de Carvalhal para desmentir Hermínia diante de Gervásio e de todos os presentes.\n— Isso é mentira, pois foi Hermínia quem me prometeu total proteção para que eu derrubasse o Carvalho Grande — bradou ele, expondo o conluio a plenos pulmões.\nCom a revelação aberta diante do conselho reunido, Hermínia perdeu em definitivo o comando que exercia sobre Lourenço. O confronto direto selou o rompimento irremediável entre os dois cúmplices, tornando Lourenço rival de Hermínia diante do olhar severo da comunidade."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "1ae413c7-515d-4a31-9f65-f77c0d92e949",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "fef6e8bc-9b8f-4361-aad1-da172d929600",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "b0aa00b1-e8d5-464e-bca5-fd2869da4ebf",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "bad12f0c-fc59-4507-9d99-6d2c2bfbcca6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "b35a70c1-ffd5-4482-bd30-5f759102cbb3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "76a088e0-a15b-4084-945f-422db8e8ec4c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "b71ae844-fd87-40f2-b019-a3cff595c828",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "73aaf2ec-b543-45de-9423-73ff2ae32036",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "8fd91548-a900-40cb-b865-b497d085e119",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Aurélia procura Gervásio em Carvalhal e revela que o Carvalho Grande foi cortado, alertando-o para não autorizar a queima do Bosque antes de investigar a quebra do pacto."
+   },
+   {
+    "id": "c259fdd3-9f75-4a0a-95b2-129454007f7b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Gervásio confronta Hermínia na Assembleia de Carvalhal sobre a profanação do Carvalho Grande e o risco de queimar o Bosque."
+   },
+   {
+    "id": "fa7db80d-23db-4404-ba01-5927975c5604",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Hermínia procura Lourenço em segredo e exige que ele mantenha silêncio sobre a derrubada do Carvalho Grande após ter sido confrontada por Gervásio."
+   },
+   {
+    "id": "1cc1917d-3887-4e4e-a889-29b3c2757acb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Custódio procura Gervásio em Carvalhal para apoiar a queima do Bosque, tentando desviar as suspeitas sobre a peste no gado que começou em seu próprio moinho."
+   },
+   {
+    "id": "f0cb9c3f-7830-482f-824f-933eb28aa8c2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Aurélia flagra Lourenço examinando o tronco do Carvalho Grande no Bosque e o questiona sobre o corte proibido."
+   },
+   {
+    "id": "029d1eed-c8d4-4a8e-a01b-31b611590846",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Lourenço confessa a Aurélia que cortou o Carvalho Grande a mando de sua necessidade no inverno e que Hermínia encobriu o ato."
+   },
+   {
+    "id": "3e35cc13-3b08-43a4-93b6-0de668a009d6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Aurélia relata a Gervásio em Carvalhal que Lourenço confessou ter cortado o Carvalho Grande com a cumplicidade de Hermínia."
+   },
+   {
+    "id": "1730f37f-b608-4404-94c8-05bca89e6598",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Gervásio intima Hermínia e Lourenço perante a Assembleia de Carvalhal para responderem publicamente pelo corte do Carvalho Grande."
+   },
+   {
+    "id": "467dcc8e-b170-415b-a67e-4dcf025ca936",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Hermínia nega a culpa perante a Assembleia de Carvalhal e acusa publicamente Lourenço de agir por conta própria para desviar a condenação."
+   },
+   {
+    "id": "7008a03f-fde2-433b-ac4f-ec77de748e91",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Lourenço desmente Hermínia perante a Assembleia de Carvalhal e revela que ela lhe prometeu proteção para derrubar o Carvalho Grande."
+   }
+  ],
+  "edges": [
+   {
+    "source": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "target": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "betrothed_to",
+    "axis": "bond",
+    "reason_event": "73aaf2ec-b543-45de-9423-73ff2ae32036",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "target": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3e35cc13-3b08-43a4-93b6-0de668a009d6",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "target": "b35a70c1-ffd5-4482-bd30-5f759102cbb3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "leads",
+    "axis": "hierarchy",
+    "reason_event": "73aaf2ec-b543-45de-9423-73ff2ae32036",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "c259fdd3-9f75-4a0a-95b2-129454007f7b",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "1730f37f-b608-4404-94c8-05bca89e6598",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "1730f37f-b608-4404-94c8-05bca89e6598",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "3e35cc13-3b08-43a4-93b6-0de668a009d6",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "1730f37f-b608-4404-94c8-05bca89e6598",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+    "target": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "betrothed_to",
+    "axis": "bond",
+    "reason_event": "73aaf2ec-b543-45de-9423-73ff2ae32036",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+    "target": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "8fd91548-a900-40cb-b865-b497d085e119",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+    "target": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3e35cc13-3b08-43a4-93b6-0de668a009d6",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "f0cb9c3f-7830-482f-824f-933eb28aa8c2",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "029d1eed-c8d4-4a8e-a01b-31b611590846",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "73aaf2ec-b543-45de-9423-73ff2ae32036",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "73aaf2ec-b543-45de-9423-73ff2ae32036",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "029d1eed-c8d4-4a8e-a01b-31b611590846",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "029d1eed-c8d4-4a8e-a01b-31b611590846",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "467dcc8e-b170-415b-a67e-4dcf025ca936",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 5,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "7008a03f-fde2-433b-ac4f-ec77de748e91",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "73aaf2ec-b543-45de-9423-73ff2ae32036",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "fa7db80d-23db-4404-ba01-5927975c5604",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "467dcc8e-b170-415b-a67e-4dcf025ca936",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "7008a03f-fde2-433b-ac4f-ec77de748e91",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "1ae413c7-515d-4a31-9f65-f77c0d92e949",
+    "target": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "1cc1917d-3887-4e4e-a889-29b3c2757acb",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "73aaf2ec-b543-45de-9423-73ff2ae32036",
+    "target": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8fd91548-a900-40cb-b865-b497d085e119",
+    "target": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8fd91548-a900-40cb-b865-b497d085e119",
+    "target": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8fd91548-a900-40cb-b865-b497d085e119",
+    "target": "bad12f0c-fc59-4507-9d99-6d2c2bfbcca6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8fd91548-a900-40cb-b865-b497d085e119",
+    "target": "b0aa00b1-e8d5-464e-bca5-fd2869da4ebf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8fd91548-a900-40cb-b865-b497d085e119",
+    "target": "c259fdd3-9f75-4a0a-95b2-129454007f7b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O aviso de Aurélia sobre a queda da árvore sagrada compele Gervásio a questionar os anciãos antes da votação."
+   },
+   {
+    "source": "8fd91548-a900-40cb-b865-b497d085e119",
+    "target": "f0cb9c3f-7830-482f-824f-933eb28aa8c2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Aurélia já monitorava o Carvalho Grande desde que descobriu a profanação."
+   },
+   {
+    "source": "c259fdd3-9f75-4a0a-95b2-129454007f7b",
+    "target": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c259fdd3-9f75-4a0a-95b2-129454007f7b",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c259fdd3-9f75-4a0a-95b2-129454007f7b",
+    "target": "fa7db80d-23db-4404-ba01-5927975c5604",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Gervásio com Hermínia faz com que ela pressione Lourenço a manter segredo."
+   },
+   {
+    "source": "c259fdd3-9f75-4a0a-95b2-129454007f7b",
+    "target": "1cc1917d-3887-4e4e-a889-29b3c2757acb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O conflito na assembleia sobre a queima do bosque incentiva Custódio a influenciar Gervásio antes da votação."
+   },
+   {
+    "source": "fa7db80d-23db-4404-ba01-5927975c5604",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fa7db80d-23db-4404-ba01-5927975c5604",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fa7db80d-23db-4404-ba01-5927975c5604",
+    "target": "f0cb9c3f-7830-482f-824f-933eb28aa8c2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A pressão de Hermínia faz Lourenço retornar apreensivo ao local do crime para verificar os vestígios."
+   },
+   {
+    "source": "fa7db80d-23db-4404-ba01-5927975c5604",
+    "target": "029d1eed-c8d4-4a8e-a01b-31b611590846",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A pressão anterior de Hermínia para manter silêncio pesava sobre Lourenço."
+   },
+   {
+    "source": "1cc1917d-3887-4e4e-a889-29b3c2757acb",
+    "target": "1ae413c7-515d-4a31-9f65-f77c0d92e949",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1cc1917d-3887-4e4e-a889-29b3c2757acb",
+    "target": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1cc1917d-3887-4e4e-a889-29b3c2757acb",
+    "target": "b0aa00b1-e8d5-464e-bca5-fd2869da4ebf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f0cb9c3f-7830-482f-824f-933eb28aa8c2",
+    "target": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f0cb9c3f-7830-482f-824f-933eb28aa8c2",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f0cb9c3f-7830-482f-824f-933eb28aa8c2",
+    "target": "bad12f0c-fc59-4507-9d99-6d2c2bfbcca6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f0cb9c3f-7830-482f-824f-933eb28aa8c2",
+    "target": "029d1eed-c8d4-4a8e-a01b-31b611590846",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Aurélia flagrou Lourenço junto ao tronco e o pressionou a falar."
+   },
+   {
+    "source": "029d1eed-c8d4-4a8e-a01b-31b611590846",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "029d1eed-c8d4-4a8e-a01b-31b611590846",
+    "target": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "029d1eed-c8d4-4a8e-a01b-31b611590846",
+    "target": "bad12f0c-fc59-4507-9d99-6d2c2bfbcca6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "029d1eed-c8d4-4a8e-a01b-31b611590846",
+    "target": "3e35cc13-3b08-43a4-93b6-0de668a009d6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Lourenço dá a Aurélia a prova de quem violou o pacto do bosque."
+   },
+   {
+    "source": "3e35cc13-3b08-43a4-93b6-0de668a009d6",
+    "target": "e2a3ed6e-c24f-4d06-92d3-4ece61286659",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3e35cc13-3b08-43a4-93b6-0de668a009d6",
+    "target": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3e35cc13-3b08-43a4-93b6-0de668a009d6",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3e35cc13-3b08-43a4-93b6-0de668a009d6",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3e35cc13-3b08-43a4-93b6-0de668a009d6",
+    "target": "1730f37f-b608-4404-94c8-05bca89e6598",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Aurélia delatou a Gervásio a confissão de Lourenço e a cumplicidade de Hermínia."
+   },
+   {
+    "source": "1730f37f-b608-4404-94c8-05bca89e6598",
+    "target": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1730f37f-b608-4404-94c8-05bca89e6598",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1730f37f-b608-4404-94c8-05bca89e6598",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1730f37f-b608-4404-94c8-05bca89e6598",
+    "target": "bad12f0c-fc59-4507-9d99-6d2c2bfbcca6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1730f37f-b608-4404-94c8-05bca89e6598",
+    "target": "467dcc8e-b170-415b-a67e-4dcf025ca936",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Gervásio intimou Hermínia e Lourenço a responderem publicamente pelo corte do Carvalho Grande."
+   },
+   {
+    "source": "467dcc8e-b170-415b-a67e-4dcf025ca936",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "467dcc8e-b170-415b-a67e-4dcf025ca936",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "467dcc8e-b170-415b-a67e-4dcf025ca936",
+    "target": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "467dcc8e-b170-415b-a67e-4dcf025ca936",
+    "target": "b35a70c1-ffd5-4482-bd30-5f759102cbb3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "467dcc8e-b170-415b-a67e-4dcf025ca936",
+    "target": "7008a03f-fde2-433b-ac4f-ec77de748e91",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A traição pública de Hermínia faz Lourenço retaliar expondo a cumplicidade dela."
+   },
+   {
+    "source": "7008a03f-fde2-433b-ac4f-ec77de748e91",
+    "target": "3b636747-561c-4ad3-8061-4410f4cc0126",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7008a03f-fde2-433b-ac4f-ec77de748e91",
+    "target": "10f88608-d737-40d7-a20f-f74fe0943256",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7008a03f-fde2-433b-ac4f-ec77de748e91",
+    "target": "fb24cb0a-a242-4999-9ed6-6b5b095a6e7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7008a03f-fde2-433b-ac4f-ec77de748e91",
+    "target": "b35a70c1-ffd5-4482-bd30-5f759102cbb3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

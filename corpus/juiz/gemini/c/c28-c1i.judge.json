@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c28-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Otto afirma que Ícaro mentiu a Yara sobre o reator, mas o §5 mostra apenas que ele viu o técnico partir, não que ouviu a conversa dos §§3–4."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Otto exige o que Ícaro salvou da sala de máquinas, embora a premissa diga que só Ícaro sabe da cópia e não mostre Otto descobrindo-a."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Ícaro sabe que Raquel precisa comprar seu silêncio, mas a premissa reserva a Otto e Raquel o conhecimento da ligação dela com o motivo da sabotagem, e nada mostra Ícaro descobrindo isso."
+  }
+ ]
+}

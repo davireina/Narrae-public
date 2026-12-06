@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c13-c1o",
+ "condition": "C1",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "E",
+   "justification": "Abílio recomenda tirar o anel como medida para a cegueira, mas a premissa só atribui a Félix o conhecimento de que a joia é a causa, e não mostra Abílio descobrindo isso."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Natália traz o criado como testemunha da compra do veneno, mas o texto não mostra como ela soube que ele a havia presenciado; é possível que ele lhe tenha contado, mas isso não aparece na história."
+  }
+ ]
+}

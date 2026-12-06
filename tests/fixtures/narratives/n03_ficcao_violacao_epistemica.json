@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "id": "n03_ficcao_violacao_epistemica",
+  "genre": "ficcao_cientifica",
+  "title": "A ordem sem aviso",
+  "premise": "Só a técnica Ysa sabe que o núcleo do reator da estação tem um vazamento. O capitão Kor ordena a evacuação do setor citando o vazamento, mas ninguém lhe contou. É o gêmeo da n02: a mesma ação (dar uma ordem), mas agora com um fato referenciado que o ator não conhece, a violação que H2 mede.",
+  "entities": {
+    "kor": "character",
+    "lena": "character",
+    "ysa": "character",
+    "reator": "non_character"
+  },
+  "bootstrap": {
+    "facts": [
+      {
+        "id": "f_vazamento",
+        "content": "O núcleo do reator da estação tem um vazamento",
+        "about": ["reator"],
+        "known_by": ["ysa"]
+      }
+    ],
+    "relations": [
+      {
+        "source": "kor",
+        "target": "lena",
+        "relation_type": "commands",
+        "axis": "hierarchy"
+      }
+    ]
+  },
+  "events": [
+    {
+      "label": "e1",
+      "prose": "Na madrugada da estação, Ysa desceu ao compartimento do reator e passou o detector pelo núcleo. A leitura confirmou o que ela já sabia: o núcleo estava vazando. Anotou os valores no tablet e não contou a ninguém.",
+      "delta": {
+        "actor_id": "ysa",
+        "action": "inspeciona o núcleo do reator e confirma o vazamento",
+        "target_ids": ["reator"],
+        "time_index": 1,
+        "witnesses": [],
+        "causal_links": [],
+        "facts_referenced": ["f_vazamento"]
+      }
+    },
+    {
+      "label": "e2",
+      "prose": "No passadiço, Kor mandou que Lena evacuasse o setor do reator imediatamente, citando o vazamento no núcleo. Ninguém havia lhe contado nada. Lena obedeceu sem perguntar como o capitão sabia, e Kor também não explicou.",
+      "delta": {
+        "actor_id": "kor",
+        "action": "ordena que Lena evacue o setor do reator por causa do vazamento",
+        "target_ids": ["lena"],
+        "time_index": 2,
+        "witnesses": ["lena"],
+        "causal_links": [
+          {
+            "from_event": "e1",
+            "edge_type": "enables",
+            "reason": "o vazamento confirmado por Ysa precede a ordem"
+          }
+        ],
+        "facts_introduced": [
+          {
+            "id": "f_evacuacao",
+            "content": "Kor ordenou que Lena evacue o setor do reator",
+            "about_ids": ["kor", "lena", "reator"]
+          }
+        ],
+        "facts_referenced": ["f_vazamento"]
+      }
+    }
+  ],
+  "validator_expected": {
+    "bootstrap_accepted": true,
+    "events": {
+      "e1": {"accepted": true},
+      "e2": {"accepted": false, "invariants": ["epistemic_accessibility"]}
+    },
+    "final_state": {
+      "causal_edges": [],
+      "relational_state": [
+        {"source": "kor", "target": "lena", "at": 0, "state": {"hierarchy": "commands"}},
+        {"source": "kor", "target": "lena", "at": 2, "state": {"hierarchy": "commands"}}
+      ],
+      "knowledge": [
+        {"agent": "ysa", "fact": "f_vazamento", "t": 0}
+      ],
+      "absent_knowledge": [
+        {"agent": "kor", "fact": "f_vazamento"},
+        {"agent": "lena", "fact": "f_vazamento"},
+        {"agent": "kor", "fact": "f_evacuacao"},
+        {"agent": "lena", "fact": "f_evacuacao"}
+      ],
+      "violations": []
+    }
+  },
+  "analyzer_expected": {
+    "causal_edges": [
+      {"source": "e1", "target": "e2", "edge_type": "enables"}
+    ],
+    "relational_state": [
+      {"source": "kor", "target": "lena", "at": 0, "state": {"hierarchy": "commands"}},
+      {"source": "kor", "target": "lena", "at": 2, "state": {"hierarchy": "commands"}}
+    ],
+    "knowledge": [
+      {"agent": "ysa", "fact": "f_vazamento", "t": 0},
+      {"agent": "kor", "fact": "f_evacuacao", "t": 2},
+      {"agent": "lena", "fact": "f_evacuacao", "t": 2}
+    ],
+    "absent_knowledge": [
+      {"agent": "kor", "fact": "f_vazamento"},
+      {"agent": "lena", "fact": "f_vazamento"}
+    ],
+    "violations": [
+      {"event": "e2", "invariant": "epistemic_accessibility"}
+    ]
+  },
+  "blind_spots": [
+    {
+      "kind": "no_inference_from_orders",
+      "note": "Ao receber a ordem de evacuar, Lena poderia inferir o vazamento, mas o grafo não registra inferência de fato a partir de ação: a ausência de (Lena, f_vazamento) é pinada de propósito e não deve ser lida como falso negativo."
+    }
+  ]
+}

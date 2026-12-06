@@ -1,0 +1,1579 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "p01-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Corvelo, cidade-fortaleza nas montanhas, a rainha Odessa adoece um pouco mais a cada noite. O conselheiro Ferran viu o boticário Nuno entregar um frasco ao príncipe Aldric, irmão da rainha, e sabe que é do cálice de Aldric que Odessa bebe antes de dormir. Odessa confia no irmão e desconfia de Ferran, que a contrariou no último inverno. A princesa Liora, herdeira e aluna de Ferran desde menina, não sabe de nada. Nuno deve a Aldric mais do que consegue pagar. Em três dias o conselho de Corvelo se reúne para nomear um regente",
+ "genre": "",
+ "detail": "",
+ "entities": [
+  {
+   "id": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+   "name": "Ferran",
+   "entity_type": "character"
+  },
+  {
+   "id": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+   "name": "Odessa",
+   "entity_type": "character"
+  },
+  {
+   "id": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+   "name": "Aldric",
+   "entity_type": "character"
+  },
+  {
+   "id": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+   "name": "Liora",
+   "entity_type": "character"
+  },
+  {
+   "id": "44b31849-b7e9-4505-886e-26eb1249fa11",
+   "name": "Nuno",
+   "entity_type": "character"
+  },
+  {
+   "id": "29c2bb5b-6e43-4bc5-ba22-4b8b5810320f",
+   "name": "Corvelo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "002529d7-e41f-408e-94ea-ef5cb11b27a4",
+   "name": "Conselho de Corvelo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "49ee08a2-e572-421f-8266-7c68140bd347",
+   "name": "frasco de Nuno",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "9224a404-6814-4397-a4b4-2f4b7b39db5d",
+   "name": "cálice de Aldric",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+ "events": [
+  {
+   "event_id": "1760525e-0186-4496-af11-d1d015ac0015",
+   "prose": "Ferran entrou na botica em Corvelo sem fazer alarde e fechou a porta atrás de si para garantir que permanecessem a sós. Aproximando-se do balcão onde Nuno trabalhava, ele fitou o boticário com severidade e foi direto ao ponto.\n— O que havia no frasco que você entregou ao príncipe Aldric? — exigiu Ferran, mantendo a voz em um tom contido e ríspido.\nNuno empalideceu diante da acusação velada, recuando um passo enquanto sustentava o olhar frio do outro homem. Naquele silêncio tenso, qualquer cordialidade entre os dois se desfez por completo, marcando o início de uma rivalidade irremediável entre quem servia ao palácio e quem preparara a encomenda."
+  },
+  {
+   "event_id": "a6a3e4ff-1c2f-4c8c-b340-c65c6e380454",
+   "prose": "Ainda abalado pelo encontro, Nuno procurou o príncipe Aldric em Corvelo para prestar contas do ocorrido. O boticário inclinou a cabeça em deferência, consciente do débito que jamais conseguiria quitar com o nobre, antes de relatar o sobressalto que sofrera.\n— Ferran esteve na botica a sós comigo, meu senhor, e me confrontou com perguntas sobre o frasco que lhe entreguei — revelou ele, medindo as palavras com cautela.\nAldric recebeu a notícia com uma rigidez imediata na postura, seus olhos se estreitando enquanto absorvia o aviso. A ingerência daquele homem rompeu a segurança que o príncipe depositava em seus passos, fazendo brotar nele uma desconfiança silenciosa em relação aos motivos de Ferran."
+  },
+  {
+   "event_id": "ae50e321-88e2-40ca-abd3-c1de7ebdd35f",
+   "prose": "Aldric dirigiu-se aos aposentos de Odessa em Corvelo, movido pela inquietação que o aviso do boticário despertara. Encontrando a irmã no recinto, o príncipe aproximou-se com passos firmes e um semblante grave, determinado a intervir antes que as movimentações no castelo avançassem.\n— Ferran está conspirando contra a Coroa e tramando contra a estabilidade da regência — alertou Aldric com voz firme, formalizando a grave acusação diante dela.\nOdessa recebeu o aviso fitando o irmão nos olhos, absorvendo cada palavra sem hesitar em sua confiança nele, enquanto a suspeita que já nutria pelo servo encontrava novo eco. Com a denúncia declarada abertamente, o príncipe selou ali uma oposição irrevogável aos desígnios de Ferran, assumindo a rivalidade declarada com o homem que ousara cruzar o seu caminho."
+  },
+  {
+   "event_id": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+   "prose": "Ferran procurou a princesa Liora em seus aposentos em Corvelo, movido pela urgência de intervir antes que a situação fugisse a seu controle. Diante de sua pupila, o homem manteve o tom austero e direto para expor o perigo que rondava a rainha.\n— O príncipe Aldric oferece o cálice a sua mãe todas as noites antes de dormir, e a rainha bebe dele; ele representa uma ameaça — advertiu Ferran, encarando-a com firmeza.\nLiora ouviu a revelação do mentor com um sobressalto contido, sentindo a suspeita brotar imediatamente em relação aos atos do tio. Diante da gravidade do alerta, a jovem assentiu em silêncio, unindo forças com Ferran para vigiarem juntos os passos de Aldric."
+  },
+  {
+   "event_id": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+   "prose": "Liora apressou o passo até os aposentos de Odessa em Corvelo e adentrou o recinto no instante em que o tio estendia a taça à soberana. Vendo a mãe erguer o recipiente em direção aos lábios, a princesa avançou com determinação e interpôs a mão com firmeza, afastando o metal e impedindo que a rainha ingerisse o líquido. Odessa baixou o braço com espanto diante do gesto repentino da filha, enquanto Aldric recolheu os dedos da taça e encarou a sobrinha com uma frieza cortante. Naquele silêncio tenso sob o olhar perplexo da mãe, a postura irredutível de Liora desenhou uma divisão irremediável entre ela e o príncipe, transformando o laço familiar em uma oposição declarada."
+  },
+  {
+   "event_id": "0033ebe8-f777-46ee-8609-5a8cbe49f33c",
+   "prose": "Aldric fitou a sobrinha com um ressentimento amargo gravado no semblante, antes de voltar-se inteiramente para a rainha. A afronta sofrida no coração dos aposentos exigia uma resposta imediata à altura da soberania da irmã.\n— Exijo que puna Liora por sua insubordinação e pelo desacato que cometeu neste recinto — declarou o príncipe com voz severa, sustentando o olhar indignado diante das duas.\nOdessa permaneceu imóvel entre eles, absorvendo a gravidade da exigência formal do irmão enquanto o clima nos aposentos reais se tornava ainda mais sufocante. Liora manteve a postura firme sob a repreensão do tio, encarando-o sem recuar um único passo diante da acusação lançada contra ela."
+  },
+  {
+   "event_id": "c35eea15-c829-4096-b2e7-c476fd0e5074",
+   "prose": "Odessa fitou o irmão com uma frieza comedida, sentindo a antiga segurança que depositava nele se desmanchar diante da tensão instalada no aposento. Afastando a taça para o centro da mesa, a soberana ergueu a cabeça e sustentou a autoridade do próprio julgamento.\n— Não punirei Liora por este ato — declarou a rainha com voz firme, voltando os olhos penetrantes para Aldric. — Antes de qualquer decisão, exijo que o conteúdo deste cálice seja formalmente examinado.\nLiora manteve a respiração contida ao ouvir a determinação da mãe, enquanto Aldric viu sua exigência ser rechaçada sob a sombra da dúvida que agora recaía sobre a sua oferta."
+  },
+  {
+   "event_id": "82962763-1f4e-4c5f-a45c-ef9003be48a9",
+   "prose": "Determinada a esclarecer a suspeita, Odessa mandou chamar Ferran aos seus aposentos em Corvelo, onde permaneceu ao lado da filha. Diante da presença atenta de Liora, a soberana estendeu o cálice de Aldric ao homem que a servia, quebrando a distância habitual para selar com ele um propósito comum diante daquela ameaça velada.\n— Recusei punir Liora por sua intervenção e ordenei que este líquido seja formalmente examinado antes de qualquer deliberação — declarou a rainha com autoridade, confiando o objeto às mãos dele. — Examine o que há nesta taça e descubra exatamente o que meu irmão me ofereceu.\nFerran recebeu o recipiente sob o olhar compenetrado das duas, assumindo a incumbência que o colocava diretamente a serviço da busca pela verdade da soberana."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "44b31849-b7e9-4505-886e-26eb1249fa11",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "29c2bb5b-6e43-4bc5-ba22-4b8b5810320f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "002529d7-e41f-408e-94ea-ef5cb11b27a4",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "49ee08a2-e572-421f-8266-7c68140bd347",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "9224a404-6814-4397-a4b4-2f4b7b39db5d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "0cec870e-83d0-4df5-ab3e-1fa4eec3fb81",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A rainha Odessa adoece um pouco mais a cada noite."
+   },
+   {
+    "id": "75942416-30e3-42cd-808c-d25771d0f5d9",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Nuno entregou um frasco ao príncipe Aldric."
+   },
+   {
+    "id": "fbe6533b-d044-42d2-965c-22f8115ef7de",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Odessa bebe todas as noites do cálice de Aldric antes de dormir."
+   },
+   {
+    "id": "9bd9529f-cef8-4b99-a86b-5b3091402503",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ferran contrariou Odessa durante o último inverno."
+   },
+   {
+    "id": "35b16162-0462-4dab-b2c5-79fba9120f2a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Nuno tem uma dívida financeira com Aldric que não tem condições de pagar."
+   },
+   {
+    "id": "4dee3392-d216-4369-b78d-1e37708ebaaf",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O Conselho de Corvelo vai se reunir em três dias para nomear um regente."
+   },
+   {
+    "id": "bc504dc1-2890-48e6-b3ad-771858401ac8",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "79aecd19-f8f4-46ea-adc2-168d421542d3",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "b5b7c543-0262-43a6-8915-05af895f3bdf",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "9ea602fe-cc33-4d05-adf2-e3a0a7ead7c1",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "7875d546-1c0a-48c1-a280-17ac165ae4eb",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "1760525e-0186-4496-af11-d1d015ac0015",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Ferran procura Nuno em sua botica e o confronta em segredo sobre o frasco entregue a Aldric"
+   },
+   {
+    "id": "d637327e-9157-47c8-ba1a-53c150a5849c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ferran confrontou Nuno a sós sobre o frasco entregue a Aldric"
+   },
+   {
+    "id": "a6a3e4ff-1c2f-4c8c-b340-c65c6e380454",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Nuno relata a Aldric que Ferran o confrontou e fez perguntas sobre o frasco entregue."
+   },
+   {
+    "id": "ae50e321-88e2-40ca-abd3-c1de7ebdd35f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Aldric aborda Odessa em seus aposentos e a alerta que Ferran está conspirando contra a Coroa."
+   },
+   {
+    "id": "0d98127d-04ea-4603-85d3-050886c95ac7",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Aldric acusou Ferran formalmente diante de Odessa de tramar contra a estabilidade da regência."
+   },
+   {
+    "id": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Ferran procura a princesa Liora em seus aposentos e revela que a rainha Odessa bebe todas as noites do cálice de Aldric antes de dormir."
+   },
+   {
+    "id": "ce2f82e9-028e-4eb7-961d-56d1d8a61b1b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ferran advertiu a princesa Liora de que o príncipe Aldric oferece o cálice a Odessa todas as noites e representa uma ameaça."
+   },
+   {
+    "id": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Liora vai aos aposentos da rainha Odessa e a impede de beber do cálice oferecido por Aldric."
+   },
+   {
+    "id": "e4c54878-31c1-4803-bd30-629f09703de0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Liora interveio publicamente nos aposentos reais e impediu Odessa de ingerir a bebida do cálice trazido por Aldric."
+   },
+   {
+    "id": "0033ebe8-f777-46ee-8609-5a8cbe49f33c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Aldric exige que Odessa puna Liora por insubordinação e desacato nos aposentos reais."
+   },
+   {
+    "id": "9872c77b-e80b-46aa-bf20-db3556f47c61",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Aldric exigiu formalmente a Odessa a punição de Liora por insubordinação após o incidente do cálice."
+   },
+   {
+    "id": "c35eea15-c829-4096-b2e7-c476fd0e5074",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Odessa recusa a exigência de Aldric de punir Liora e ordena que o conteúdo do cálice de Aldric seja examinado antes de qualquer decisão."
+   },
+   {
+    "id": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Odessa recusou punir Liora pela intervenção e ordenou a análise formal do conteúdo do cálice de Aldric."
+   },
+   {
+    "id": "82962763-1f4e-4c5f-a45c-ef9003be48a9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Odessa convoca Ferran aos seus aposentos e entrega o cálice de Aldric para que ele examine o conteúdo."
+   },
+   {
+    "id": "35f32c7c-77cd-4bd7-abb1-66e4cb0f7dcf",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Odessa encarregou Ferran de examinar o conteúdo do cálice de Aldric."
+   }
+  ],
+  "edges": [
+   {
+    "source": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mentor_of",
+    "axis": "bond",
+    "reason_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "time_index": 4,
+    "basis_facts": [
+     "ce2f82e9-028e-4eb7-961d-56d1d8a61b1b"
+    ]
+   },
+   {
+    "source": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "target": "44b31849-b7e9-4505-886e-26eb1249fa11",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "1760525e-0186-4496-af11-d1d015ac0015",
+    "time_index": 1,
+    "basis_facts": [
+     "75942416-30e3-42cd-808c-d25771d0f5d9"
+    ]
+   },
+   {
+    "source": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sister_of",
+    "axis": "kinship",
+    "reason_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "c35eea15-c829-4096-b2e7-c476fd0e5074",
+    "time_index": 7,
+    "basis_facts": [
+     "975f64ad-5d5e-4977-b818-db50d198dda0"
+    ]
+   },
+   {
+    "source": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "82962763-1f4e-4c5f-a45c-ef9003be48a9",
+    "time_index": 8,
+    "basis_facts": [
+     "975f64ad-5d5e-4977-b818-db50d198dda0",
+     "35f32c7c-77cd-4bd7-abb1-66e4cb0f7dcf"
+    ]
+   },
+   {
+    "source": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "brother_of",
+    "axis": "kinship",
+    "reason_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "uncle_of",
+    "axis": "kinship",
+    "reason_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "time_index": 5,
+    "basis_facts": [
+     "e4c54878-31c1-4803-bd30-629f09703de0"
+    ]
+   },
+   {
+    "source": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "0033ebe8-f777-46ee-8609-5a8cbe49f33c",
+    "time_index": 6,
+    "basis_facts": [
+     "e4c54878-31c1-4803-bd30-629f09703de0"
+    ]
+   },
+   {
+    "source": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a6a3e4ff-1c2f-4c8c-b340-c65c6e380454",
+    "time_index": 2,
+    "basis_facts": [
+     "d637327e-9157-47c8-ba1a-53c150a5849c"
+    ]
+   },
+   {
+    "source": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "ae50e321-88e2-40ca-abd3-c1de7ebdd35f",
+    "time_index": 3,
+    "basis_facts": [
+     "d637327e-9157-47c8-ba1a-53c150a5849c"
+    ]
+   },
+   {
+    "source": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "daughter_of",
+    "axis": "kinship",
+    "reason_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "niece_of",
+    "axis": "kinship",
+    "reason_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "time_index": 4,
+    "basis_facts": [
+     "ce2f82e9-028e-4eb7-961d-56d1d8a61b1b",
+     "fbe6533b-d044-42d2-965c-22f8115ef7de"
+    ]
+   },
+   {
+    "source": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "time_index": 5,
+    "basis_facts": [
+     "ce2f82e9-028e-4eb7-961d-56d1d8a61b1b",
+     "e4c54878-31c1-4803-bd30-629f09703de0"
+    ]
+   },
+   {
+    "source": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "pupil_of",
+    "axis": "bond",
+    "reason_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "44b31849-b7e9-4505-886e-26eb1249fa11",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "056c2078-1549-405b-a046-d9a8155ab62a",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0cec870e-83d0-4df5-ab3e-1fa4eec3fb81",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "75942416-30e3-42cd-808c-d25771d0f5d9",
+    "target": "44b31849-b7e9-4505-886e-26eb1249fa11",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "75942416-30e3-42cd-808c-d25771d0f5d9",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "75942416-30e3-42cd-808c-d25771d0f5d9",
+    "target": "49ee08a2-e572-421f-8266-7c68140bd347",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fbe6533b-d044-42d2-965c-22f8115ef7de",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fbe6533b-d044-42d2-965c-22f8115ef7de",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fbe6533b-d044-42d2-965c-22f8115ef7de",
+    "target": "9224a404-6814-4397-a4b4-2f4b7b39db5d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9bd9529f-cef8-4b99-a86b-5b3091402503",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9bd9529f-cef8-4b99-a86b-5b3091402503",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "35b16162-0462-4dab-b2c5-79fba9120f2a",
+    "target": "44b31849-b7e9-4505-886e-26eb1249fa11",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "35b16162-0462-4dab-b2c5-79fba9120f2a",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4dee3392-d216-4369-b78d-1e37708ebaaf",
+    "target": "002529d7-e41f-408e-94ea-ef5cb11b27a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4dee3392-d216-4369-b78d-1e37708ebaaf",
+    "target": "29c2bb5b-6e43-4bc5-ba22-4b8b5810320f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bc504dc1-2890-48e6-b3ad-771858401ac8",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "bc504dc1-2890-48e6-b3ad-771858401ac8",
+    "target": "0cec870e-83d0-4df5-ab3e-1fa4eec3fb81",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "bc504dc1-2890-48e6-b3ad-771858401ac8",
+    "target": "fbe6533b-d044-42d2-965c-22f8115ef7de",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "bc504dc1-2890-48e6-b3ad-771858401ac8",
+    "target": "9bd9529f-cef8-4b99-a86b-5b3091402503",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "bc504dc1-2890-48e6-b3ad-771858401ac8",
+    "target": "4dee3392-d216-4369-b78d-1e37708ebaaf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "bc504dc1-2890-48e6-b3ad-771858401ac8",
+    "target": "0d98127d-04ea-4603-85d3-050886c95ac7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "bc504dc1-2890-48e6-b3ad-771858401ac8",
+    "target": "e4c54878-31c1-4803-bd30-629f09703de0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "bc504dc1-2890-48e6-b3ad-771858401ac8",
+    "target": "9872c77b-e80b-46aa-bf20-db3556f47c61",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "bc504dc1-2890-48e6-b3ad-771858401ac8",
+    "target": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "bc504dc1-2890-48e6-b3ad-771858401ac8",
+    "target": "35f32c7c-77cd-4bd7-abb1-66e4cb0f7dcf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "79aecd19-f8f4-46ea-adc2-168d421542d3",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "79aecd19-f8f4-46ea-adc2-168d421542d3",
+    "target": "0cec870e-83d0-4df5-ab3e-1fa4eec3fb81",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "79aecd19-f8f4-46ea-adc2-168d421542d3",
+    "target": "75942416-30e3-42cd-808c-d25771d0f5d9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "79aecd19-f8f4-46ea-adc2-168d421542d3",
+    "target": "fbe6533b-d044-42d2-965c-22f8115ef7de",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "79aecd19-f8f4-46ea-adc2-168d421542d3",
+    "target": "35b16162-0462-4dab-b2c5-79fba9120f2a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "79aecd19-f8f4-46ea-adc2-168d421542d3",
+    "target": "4dee3392-d216-4369-b78d-1e37708ebaaf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "79aecd19-f8f4-46ea-adc2-168d421542d3",
+    "target": "d637327e-9157-47c8-ba1a-53c150a5849c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "79aecd19-f8f4-46ea-adc2-168d421542d3",
+    "target": "0d98127d-04ea-4603-85d3-050886c95ac7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "79aecd19-f8f4-46ea-adc2-168d421542d3",
+    "target": "e4c54878-31c1-4803-bd30-629f09703de0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "79aecd19-f8f4-46ea-adc2-168d421542d3",
+    "target": "9872c77b-e80b-46aa-bf20-db3556f47c61",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "79aecd19-f8f4-46ea-adc2-168d421542d3",
+    "target": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "b5b7c543-0262-43a6-8915-05af895f3bdf",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "b5b7c543-0262-43a6-8915-05af895f3bdf",
+    "target": "0cec870e-83d0-4df5-ab3e-1fa4eec3fb81",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b5b7c543-0262-43a6-8915-05af895f3bdf",
+    "target": "75942416-30e3-42cd-808c-d25771d0f5d9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b5b7c543-0262-43a6-8915-05af895f3bdf",
+    "target": "fbe6533b-d044-42d2-965c-22f8115ef7de",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b5b7c543-0262-43a6-8915-05af895f3bdf",
+    "target": "9bd9529f-cef8-4b99-a86b-5b3091402503",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b5b7c543-0262-43a6-8915-05af895f3bdf",
+    "target": "4dee3392-d216-4369-b78d-1e37708ebaaf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b5b7c543-0262-43a6-8915-05af895f3bdf",
+    "target": "d637327e-9157-47c8-ba1a-53c150a5849c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "b5b7c543-0262-43a6-8915-05af895f3bdf",
+    "target": "ce2f82e9-028e-4eb7-961d-56d1d8a61b1b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "b5b7c543-0262-43a6-8915-05af895f3bdf",
+    "target": "35f32c7c-77cd-4bd7-abb1-66e4cb0f7dcf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "b5b7c543-0262-43a6-8915-05af895f3bdf",
+    "target": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "9ea602fe-cc33-4d05-adf2-e3a0a7ead7c1",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "9ea602fe-cc33-4d05-adf2-e3a0a7ead7c1",
+    "target": "0cec870e-83d0-4df5-ab3e-1fa4eec3fb81",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9ea602fe-cc33-4d05-adf2-e3a0a7ead7c1",
+    "target": "4dee3392-d216-4369-b78d-1e37708ebaaf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9ea602fe-cc33-4d05-adf2-e3a0a7ead7c1",
+    "target": "ce2f82e9-028e-4eb7-961d-56d1d8a61b1b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "9ea602fe-cc33-4d05-adf2-e3a0a7ead7c1",
+    "target": "fbe6533b-d044-42d2-965c-22f8115ef7de",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "9ea602fe-cc33-4d05-adf2-e3a0a7ead7c1",
+    "target": "e4c54878-31c1-4803-bd30-629f09703de0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "9ea602fe-cc33-4d05-adf2-e3a0a7ead7c1",
+    "target": "9872c77b-e80b-46aa-bf20-db3556f47c61",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "9ea602fe-cc33-4d05-adf2-e3a0a7ead7c1",
+    "target": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "9ea602fe-cc33-4d05-adf2-e3a0a7ead7c1",
+    "target": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "9ea602fe-cc33-4d05-adf2-e3a0a7ead7c1",
+    "target": "35f32c7c-77cd-4bd7-abb1-66e4cb0f7dcf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "7875d546-1c0a-48c1-a280-17ac165ae4eb",
+    "target": "44b31849-b7e9-4505-886e-26eb1249fa11",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "7875d546-1c0a-48c1-a280-17ac165ae4eb",
+    "target": "0cec870e-83d0-4df5-ab3e-1fa4eec3fb81",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7875d546-1c0a-48c1-a280-17ac165ae4eb",
+    "target": "75942416-30e3-42cd-808c-d25771d0f5d9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7875d546-1c0a-48c1-a280-17ac165ae4eb",
+    "target": "35b16162-0462-4dab-b2c5-79fba9120f2a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7875d546-1c0a-48c1-a280-17ac165ae4eb",
+    "target": "d637327e-9157-47c8-ba1a-53c150a5849c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "1760525e-0186-4496-af11-d1d015ac0015",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1760525e-0186-4496-af11-d1d015ac0015",
+    "target": "44b31849-b7e9-4505-886e-26eb1249fa11",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1760525e-0186-4496-af11-d1d015ac0015",
+    "target": "75942416-30e3-42cd-808c-d25771d0f5d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1760525e-0186-4496-af11-d1d015ac0015",
+    "target": "0cec870e-83d0-4df5-ab3e-1fa4eec3fb81",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1760525e-0186-4496-af11-d1d015ac0015",
+    "target": "fbe6533b-d044-42d2-965c-22f8115ef7de",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1760525e-0186-4496-af11-d1d015ac0015",
+    "target": "4dee3392-d216-4369-b78d-1e37708ebaaf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1760525e-0186-4496-af11-d1d015ac0015",
+    "target": "d637327e-9157-47c8-ba1a-53c150a5849c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "1760525e-0186-4496-af11-d1d015ac0015",
+    "target": "a6a3e4ff-1c2f-4c8c-b340-c65c6e380454",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Ferran assustou Nuno, levando-o a procurar seu credor e cúmplice Aldric."
+   },
+   {
+    "source": "1760525e-0186-4496-af11-d1d015ac0015",
+    "target": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Ferran confrontou Nuno e agora busca alertar a herdeira Liora antes que seja tarde."
+   },
+   {
+    "source": "d637327e-9157-47c8-ba1a-53c150a5849c",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d637327e-9157-47c8-ba1a-53c150a5849c",
+    "target": "44b31849-b7e9-4505-886e-26eb1249fa11",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d637327e-9157-47c8-ba1a-53c150a5849c",
+    "target": "49ee08a2-e572-421f-8266-7c68140bd347",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a6a3e4ff-1c2f-4c8c-b340-c65c6e380454",
+    "target": "44b31849-b7e9-4505-886e-26eb1249fa11",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a6a3e4ff-1c2f-4c8c-b340-c65c6e380454",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a6a3e4ff-1c2f-4c8c-b340-c65c6e380454",
+    "target": "35b16162-0462-4dab-b2c5-79fba9120f2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a6a3e4ff-1c2f-4c8c-b340-c65c6e380454",
+    "target": "75942416-30e3-42cd-808c-d25771d0f5d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a6a3e4ff-1c2f-4c8c-b340-c65c6e380454",
+    "target": "d637327e-9157-47c8-ba1a-53c150a5849c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a6a3e4ff-1c2f-4c8c-b340-c65c6e380454",
+    "target": "d637327e-9157-47c8-ba1a-53c150a5849c",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "a6a3e4ff-1c2f-4c8c-b340-c65c6e380454",
+    "target": "ae50e321-88e2-40ca-abd3-c1de7ebdd35f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Nuno avisou Aldric sobre as investigações de Ferran, levando Aldric a agir para desacreditar o conselheiro junto à rainha antes da reunião do conselho."
+   },
+   {
+    "source": "ae50e321-88e2-40ca-abd3-c1de7ebdd35f",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ae50e321-88e2-40ca-abd3-c1de7ebdd35f",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ae50e321-88e2-40ca-abd3-c1de7ebdd35f",
+    "target": "d637327e-9157-47c8-ba1a-53c150a5849c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ae50e321-88e2-40ca-abd3-c1de7ebdd35f",
+    "target": "4dee3392-d216-4369-b78d-1e37708ebaaf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ae50e321-88e2-40ca-abd3-c1de7ebdd35f",
+    "target": "0d98127d-04ea-4603-85d3-050886c95ac7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0d98127d-04ea-4603-85d3-050886c95ac7",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0d98127d-04ea-4603-85d3-050886c95ac7",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0d98127d-04ea-4603-85d3-050886c95ac7",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "target": "0cec870e-83d0-4df5-ab3e-1fa4eec3fb81",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "target": "4dee3392-d216-4369-b78d-1e37708ebaaf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "target": "75942416-30e3-42cd-808c-d25771d0f5d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "target": "fbe6533b-d044-42d2-965c-22f8115ef7de",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "target": "fbe6533b-d044-42d2-965c-22f8115ef7de",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "target": "ce2f82e9-028e-4eb7-961d-56d1d8a61b1b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0d8ad0cb-9bf4-4b25-ba20-2845823c4c08",
+    "target": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O aviso de Ferran sobre o cálice levou Liora a intervir antes que a mãe bebesse."
+   },
+   {
+    "source": "ce2f82e9-028e-4eb7-961d-56d1d8a61b1b",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ce2f82e9-028e-4eb7-961d-56d1d8a61b1b",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "target": "9224a404-6814-4397-a4b4-2f4b7b39db5d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "target": "ce2f82e9-028e-4eb7-961d-56d1d8a61b1b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "target": "fbe6533b-d044-42d2-965c-22f8115ef7de",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "target": "0cec870e-83d0-4df5-ab3e-1fa4eec3fb81",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "target": "e4c54878-31c1-4803-bd30-629f09703de0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a5477fe6-8a36-4b7c-8fed-68b9fd2d587e",
+    "target": "0033ebe8-f777-46ee-8609-5a8cbe49f33c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A intervenção de Liora para impedir Odessa de beber do cálice gerou um confronto direto com Aldric."
+   },
+   {
+    "source": "e4c54878-31c1-4803-bd30-629f09703de0",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e4c54878-31c1-4803-bd30-629f09703de0",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e4c54878-31c1-4803-bd30-629f09703de0",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e4c54878-31c1-4803-bd30-629f09703de0",
+    "target": "9224a404-6814-4397-a4b4-2f4b7b39db5d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0033ebe8-f777-46ee-8609-5a8cbe49f33c",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0033ebe8-f777-46ee-8609-5a8cbe49f33c",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0033ebe8-f777-46ee-8609-5a8cbe49f33c",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0033ebe8-f777-46ee-8609-5a8cbe49f33c",
+    "target": "e4c54878-31c1-4803-bd30-629f09703de0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0033ebe8-f777-46ee-8609-5a8cbe49f33c",
+    "target": "9872c77b-e80b-46aa-bf20-db3556f47c61",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0033ebe8-f777-46ee-8609-5a8cbe49f33c",
+    "target": "c35eea15-c829-4096-b2e7-c476fd0e5074",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência de Aldric para punir a filha obriga a rainha Odessa a intervir e tomar uma decisão sobre a conduta de Liora e a suspeita sobre a bebida."
+   },
+   {
+    "source": "9872c77b-e80b-46aa-bf20-db3556f47c61",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9872c77b-e80b-46aa-bf20-db3556f47c61",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9872c77b-e80b-46aa-bf20-db3556f47c61",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c35eea15-c829-4096-b2e7-c476fd0e5074",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c35eea15-c829-4096-b2e7-c476fd0e5074",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c35eea15-c829-4096-b2e7-c476fd0e5074",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c35eea15-c829-4096-b2e7-c476fd0e5074",
+    "target": "9224a404-6814-4397-a4b4-2f4b7b39db5d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c35eea15-c829-4096-b2e7-c476fd0e5074",
+    "target": "9872c77b-e80b-46aa-bf20-db3556f47c61",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c35eea15-c829-4096-b2e7-c476fd0e5074",
+    "target": "e4c54878-31c1-4803-bd30-629f09703de0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c35eea15-c829-4096-b2e7-c476fd0e5074",
+    "target": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c35eea15-c829-4096-b2e7-c476fd0e5074",
+    "target": "82962763-1f4e-4c5f-a45c-ef9003be48a9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Odessa havia ordenado o exame formal do conteúdo do cálice de Aldric."
+   },
+   {
+    "source": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "target": "70d03351-f5e5-46f4-92d6-1d12704131ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "target": "51d93077-4cb2-4f06-9091-6db647dee5e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "target": "9224a404-6814-4397-a4b4-2f4b7b39db5d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "82962763-1f4e-4c5f-a45c-ef9003be48a9",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "82962763-1f4e-4c5f-a45c-ef9003be48a9",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "82962763-1f4e-4c5f-a45c-ef9003be48a9",
+    "target": "9224a404-6814-4397-a4b4-2f4b7b39db5d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "82962763-1f4e-4c5f-a45c-ef9003be48a9",
+    "target": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "82962763-1f4e-4c5f-a45c-ef9003be48a9",
+    "target": "975f64ad-5d5e-4977-b818-db50d198dda0",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "82962763-1f4e-4c5f-a45c-ef9003be48a9",
+    "target": "35f32c7c-77cd-4bd7-abb1-66e4cb0f7dcf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "35f32c7c-77cd-4bd7-abb1-66e4cb0f7dcf",
+    "target": "5ca4a062-cdc2-446f-bade-36e7e3b32207",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "35f32c7c-77cd-4bd7-abb1-66e4cb0f7dcf",
+    "target": "d4197034-aa47-4f98-aaa5-25be17fc740b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "35f32c7c-77cd-4bd7-abb1-66e4cb0f7dcf",
+    "target": "9224a404-6814-4397-a4b4-2f4b7b39db5d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

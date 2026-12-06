@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c12-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Raimundo quer avisar Constança antes de Jacinto chegar ao cais, mas a decisão de Jacinto de procurar Marília nas docas, no §5, não foi comunicada a ele."
+  }
+ ]
+}

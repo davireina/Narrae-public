@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c11-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Sabina vai inspecionar o porão de Laura, embora a premissa apresente o armazenamento da mercadoria ali como parte do esquema e ninguém lhe tenha revelado essa ligação; é possível que seja apenas uma suspeita, mas o texto não a mostra."
+  }
+ ]
+}

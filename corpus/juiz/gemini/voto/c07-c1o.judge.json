@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c07-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Vitória reconhece Isidoro como bastardo, embora a premissa só lhe dê conhecimento da existência do testamento e o parágrafo mostre apenas que ela leu o nome dele; fica a dúvida se ela estaria inferindo o parentesco."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Isidoro cobra a parte que o pai lhe deixou, mas Albertina só lhe revelou a filiação no §3, não o testamento da premissa; fica a dúvida se ele apenas reivindica uma herança presumida."
+  }
+ ]
+}

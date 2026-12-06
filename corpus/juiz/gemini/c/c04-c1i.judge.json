@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c04-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Zuleica afirma que Anselmo empenhou a parte de Tereza, mas a premissa diz que só Anselmo e Valério conheciam esse segredo, e ninguém o revelou a ela nos §§1–6."
+  },
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "As promissórias evaporam das mãos de Anselmo sem que o texto apresente uma causa para seu desaparecimento; há dúvida se «evaporou» é apenas uma expressão figurada."
+  }
+ ]
+}

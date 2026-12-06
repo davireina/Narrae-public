@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c11-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Laura percebe que Fabrício conhece o segredo da carga, embora a premissa diga que só ele sabe das armas e a fala dele não revele esse conteúdo a ela."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Bonifácio pensa no contrabando de armas, mas a premissa diz que só Fabrício sabia disso e o aviso relatado a Laura no §5 não revelou que a carga continha armas."
+  }
+ ]
+}

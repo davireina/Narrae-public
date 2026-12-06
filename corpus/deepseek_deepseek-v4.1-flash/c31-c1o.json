@@ -1,0 +1,23 @@
+{
+ "format": "narrae-baseline",
+ "version": 1,
+ "narrative_id": "c31-c1o",
+ "condition": "C1",
+ "mode": "oneshot",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "O cargueiro Lúmen entra no ponto de salto em dois dias; depois disso, a rota não pode mais ser mudada. A imediata Sônia e o mecânico Juarez planejam tomar a nave do capitão Gregório e desviá-la para um porto livre. Só Gregório sabe que a carga é ilegal e que a companhia abandonará a tripulação se ela for apreendida. A navegadora Íris, namorada de Juarez, sabe que alguém alterou a rota no computador de bordo, mas não sabe quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "paragraphs": [
+  "Faltavam dois dias para o ponto de salto, e Sônia desceu ao corredor de manutenção com o plano já decorado. Juarez apertava uma chave inglesa enquanto verificava os conduítes dos propulsores auxiliares. — Depois do salto, a rota não muda mais; temos que agir antes disso — disse Sônia. — Não quero envolver Íris nisso — respondeu Juarez. — Ela só saberá no último minuto; se você vacilar, nós dois acabamos na brigada do capitão — retrucou Sônia.",
+  "Íris notou que a rota de salto tinha sido alterada e chamou Juarez à estação de navegação. — Alguém mexeu no computador de bordo; este desvio não está no plano de voo — disse ela. — Talvez seja uma correção da companhia — respondeu Juarez. — Foi feito daqui, não da central — insistiu Íris. Ela viu que o registro caía no turno dele, mas guardou a desconfiança para si.",
+  "Gregório chamou Sônia à ponte. — Traga os relatórios dos propulsores — pediu o capitão. — Quero tudo revisado antes do salto; não aceito atraso — exigiu ele. — Estará pronto — respondeu Sônia. — Depois do ponto, não haverá retorno; qualquer desvio será motim — avisou Gregório. Sônia notou que ele evitava olhar para o corredor da carga, mas não fez perguntas naquele momento.",
+  "Juarez tentou abrir o manifesto da carga e recebeu uma negativa do sistema. — Deixa a carga; nosso problema é a rota — disse Sônia. — Tem algo errado com esses contêineres — insistiu o mecânico. — Se você abrir, o capitão percebe — advertiu ela. Ele recuou, mas copiou o cartão de acesso antes de voltar para a oficina.",
+  "Íris comparou os registros e encontrou a assinatura do terminal auxiliar do capitão. — O senhor alterou a rota antes de mim? — perguntou ela na ponte. — Não faço alterações sem registrar no diário — respondeu Gregório. — O registro foi apagado — disse Íris. — Mantenha silêncio até o salto — ordenou ele. Íris saiu da ponte sem acreditar na própria suspeita.",
+  "Gregório desceu ao compartimento de carga e chamou Sônia em voz baixa. — A carga é ilegal; se formos apreendidos, a companhia abandonará a tripulação — contou ele. — Então por que o senhor mudou a rota? — perguntou Sônia. — Para evitar a patrulha e chegar ao salto — respondeu Gregório. — Garanta os propulsores e não faça perguntas — pediu ele. Sônia concordou, mas já calculava como traí-lo antes do ponto de salto.",
+  "Sônia encontrou Juarez na oficina. — Gregório confessou que a carga é ilegal — disse ela. — Então desviamos para Porto Livre e entregamos tudo — propôs o mecânico. — Primeiro tomamos o controle; depois decidimos o que fazer — respondeu Sônia. — E a Íris? — perguntou Juarez. — Convença ela ou tranque na cabine — ordenou Sônia.",
+  "Juarez confrontou Íris na estação de navegação. — Sônia e eu vamos desviar a nave antes do salto — revelou ele. — Foi você que alterou a rota? — perguntou ela. — Não, mas descobri que Gregório alterou — respondeu Juarez. — Então não é só você que mente — disse Íris. Ela esticou a mão para o alarme, e Juarez segurou seu pulso.",
+  "Sônia invadiu a sala de controle do capitão com o cartão copiado por Juarez. — Passe o código do override, capitão — exigiu ela. — Se desviar, a companhia nos abandona — avisou Gregório. — Já sei da carga; não vou deixar a tripulação pagar sozinha — respondeu Sônia. Juarez cortou a energia da ponte, e Íris viu os alarmes acenderem na navegação. Ela travou o console e transmitiu o alerta para toda a tripulação.",
+  "Gregório correu para o comunicador e falou antes que Sônia o impedisse. — A carga é ilegal; se formos apreendidos, a companhia abandonará todos nós — anunciou ele. — Então a rota para Porto Livre é a única saída — respondeu Sônia pelo canal interno. Íris ouviu a confissão e destravou o console. Ela inseriu o código de override que Juarez copiara e confirmou o novo curso. O Lúmen virou lentamente, deixando o ponto de salto para trás."
+ ]
+}

@@ -1,0 +1,2307 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c31-c3",
+ "condition": "C3",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "O cargueiro Lúmen entra no ponto de salto em dois dias; depois disso, a rota não pode mais ser mudada. A imediata Sônia e o mecânico Juarez planejam tomar a nave do capitão Gregório e desviá-la para um porto livre. Só Gregório sabe que a carga é ilegal e que a companhia abandonará a tripulação se ela for apreendida. A navegadora Íris, namorada de Juarez, sabe que alguém alterou a rota no computador de bordo, mas não sabe quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+   "name": "Sônia",
+   "entity_type": "character"
+  },
+  {
+   "id": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+   "name": "Juarez",
+   "entity_type": "character"
+  },
+  {
+   "id": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+   "name": "Gregório",
+   "entity_type": "character"
+  },
+  {
+   "id": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+   "name": "Íris",
+   "entity_type": "character"
+  },
+  {
+   "id": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+   "name": "Lúmen",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "63be8b67-579b-4a1d-87a9-cf8762a70ddf",
+   "name": "a companhia",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "d26ce019-bf81-41c7-a252-dc58f5747d81",
+   "name": "a carga",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "bf08723b-e260-4b1f-b63f-232dea055939",
+   "name": "o computador de bordo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "a6eba8fa-839a-4372-aeb0-f13353e3d0d1",
+   "name": "o ponto de salto",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "eb52d1be-b890-44d6-a4f2-acaaa7496fe2",
+   "name": "o porto livre",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "0fe6557f-db5a-4d36-92ee-de840e99d4fc",
+ "events": [
+  {
+   "event_id": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+   "prose": "No corredor de máquinas, Sônia se aproximou de Juarez e falou em voz baixa, quase coberta pelo zumbido dos equipamentos. — Altere a rota no computador de bordo antes do salto; o desvio tem de levar ao porto livre. Ela lhe entregou o código de acesso reserva do sistema. Juarez recebeu o código e assentiu, e naquele gesto passou a carregar com Sônia a responsabilidade de executar o desvio, ficando-lhe devendo a ordem cumprida. Guardou as instruções consigo, e a combinação entre os dois ficou feita ali, no ruído baixo das máquinas."
+  },
+  {
+   "event_id": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+   "prose": "Juarez inclinou-se sobre o computador de bordo do Lúmen e digitou o código de acesso reserva, os dedos rápidos enquanto o sistema aceitava a senha. Em seguida, reprogramou a rota registrada para o porto livre e confirmou a alteração na tela. Da escotilha da sala de máquinas, Íris o viu mexer nos controles e concluir a manobra, sem que ele percebesse sua presença. O que sentia por ele até então se torceu em desconfiança enquanto observava a rota mudar. Juarez fechou o painel e se afastou, alheio ao olhar que agora o seguia."
+  },
+  {
+   "event_id": "13d2ed60-5b35-4987-a093-7961050ff119",
+   "prose": "Íris se aproximou de Juarez na sala de máquinas do Lúmen e parou de frente para ele. — Eu vi você reprogramar a rota para o porto livre — disse, a voz baixa e ríspida. — Desfaça essa alteração antes do salto, ou eu conto tudo ao Gregório. Juarez ficou parado diante do painel, o rosto tenso sob a luz fria dos controles. A desconfiança que levara Íris até ali cedeu a um ressentimento amargo, e ela continuou diante dele, sem recuar um passo."
+  },
+  {
+   "event_id": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+   "prose": "Juarez achou Sônia junto aos painéis do corredor de máquinas e chegou perto sem disfarçar a pressa. — A Íris me viu — disse, a voz curta e ainda sem fôlego. — Ela viu eu mexer no computador de bordo e mudar a rota para o porto livre; disse que, se eu não desfizer tudo antes do salto, conta ao Gregório. Sônia ficou calada por um instante, o olhar parado na luz fria dos controles, e o nome de Íris pareceu assentar-se entre os dois como algo que dali em diante ela passou a pôr do outro lado. Quando enfim se voltou para Juarez, a expressão tinha endurecido, e a rivalidade com Íris já se lia nela antes de qualquer palavra."
+  },
+  {
+   "event_id": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+   "prose": "Sônia encurralou Íris junto aos painéis do Lúmen e parou perto o bastante para não deixar espaço de fuga. — Fui eu que mandei o Juarez reprogramar a rota para o porto livre — disse, a voz baixa e firme. — Você vai ficar calada até depois do salto. Quando tomarmos o Lúmen do Gregório, terá um quinhão da nave se ficar do nosso lado. Íris sustentou o olhar dela sem responder, e Sônia viu naquela pausa menos uma promessa de silêncio do que uma ameaça à espera. Quando se afastou, o que antes era rivalidade entre as duas já se tinha fechado em desconfiança."
+  },
+  {
+   "event_id": "ef07965d-d859-4e94-a85e-e92397e05500",
+   "prose": "Íris encontrou Gregório na ponte do Lúmen, entre os painéis acesos, e falou sem rodeios: — Juarez reprogramou a rota registrada no computador de bordo para o porto livre, usando o código de acesso reserva do sistema. Foi a Sônia quem ordenou, e foi ela que lhe entregou esse código. Os dois planejam tomar a nave do senhor e levá-la ao porto livre. — Ela me ofereceu um quinhão do Lúmen para eu ficar calada até depois do salto — acrescentou, o olhar firme no do capitão —, e eu recusei. Gregório ouviu até o fim sem interromper, os dedos imóveis sobre a mesa de comando, e por um instante ficou calado, como se pesasse cada nome que acabara de ouvir. Quando enfim se voltou para os controles, o rosto tinha se fechado, e Íris permaneceu de pé ao lado dele, à espera de ordens."
+  },
+  {
+   "event_id": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+   "prose": "Gregório os convocou à ponte entre os painéis acesos, e Íris ficou de pé junto à mesa de comando quando Sônia e Juarez entraram. — O que o Lúmen carrega é ilegal — disse ele, a voz sem pressa — e, se a nave for apreendida, a companhia abandonará a tripulação. — Restaurem a rota original no computador de bordo e desistam do porto livre antes do salto. Sônia ouviu de cabeça erguida, sem desviar os olhos dos dele, e Juarez manteve o olhar baixo, os dedos se apertando junto ao corpo. Gregório voltou-se para os controles sem aguardar resposta, e Íris permaneceu ao lado dele, quieta."
+  },
+  {
+   "event_id": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+   "prose": "Sônia foi direto ao terminal do computador de bordo do Lúmen e digitou o código de acesso reserva, sem hesitar sobre as teclas. A rota para o porto livre se fechou na tela com a marca do travamento, e ela deixou a mão parada sobre o painel por um instante antes de se voltar para Juarez, que a seguira até ali. — Monte guarda junto ao terminal — disse, a voz baixa. — Não deixe o Gregório reverter nada disso antes do salto. Juarez ficou ao lado do computador, os dedos ainda apertados junto ao corpo, e Sônia se afastou pelo corredor sem olhar para trás, como se a ponte já não lhe dissesse respeito."
+  },
+  {
+   "event_id": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+   "prose": "Gregório desceu à sala de máquinas do Lúmen, onde ficava o terminal do computador de bordo, e encontrou Juarez postado junto ao painel. Aproximou-se para restaurar a rota original e estendeu a mão ao teclado. Juarez não saiu do lugar; interpôs-se entre o capitão e o terminal, os dedos ainda apertados junto ao corpo. Gregório tentou digitar o comando de reversão, mas a tela recusou a ordem e mostrou a rota para o porto livre travada pelo código de acesso reserva. Ele permaneceu diante do painel, sem conseguir reverter a alteração, enquanto Juarez continuava de guarda ao lado do computador."
+  },
+  {
+   "event_id": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+   "prose": "Gregório subiu à ponte do Lúmen e encontrou Íris junto à mesa de comando, entre os painéis acesos. — A rota para o porto livre está travada no computador de bordo pelo código de acesso reserva — disse ele. — A ponte não consegue restaurá-la. — Inclinou-se sobre a mesa, sem tirar os olhos dela: — Preciso que você, como navegadora, quebre esse travamento e restaure a rota original antes do salto. Íris sustentou o olhar dele e respondeu sem hesitar: — Vou quebrar. — Gregório assentiu, e os dois se voltaram juntos para o terminal, ombro a ombro sob os painéis acesos."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "63be8b67-579b-4a1d-87a9-cf8762a70ddf",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "d26ce019-bf81-41c7-a252-dc58f5747d81",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "a6eba8fa-839a-4372-aeb0-f13353e3d0d1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "eb52d1be-b890-44d6-a4f2-acaaa7496fe2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "0fe6557f-db5a-4d36-92ee-de840e99d4fc",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O Lúmen entra no ponto de salto em dois dias, e depois desse salto a rota da nave não pode mais ser mudada."
+   },
+   {
+    "id": "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A carga transportada pelo Lúmen é ilegal."
+   },
+   {
+    "id": "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A companhia dona do Lúmen abandonará a tripulação se a nave for apreendida."
+   },
+   {
+    "id": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Sônia e Juarez planejam tomar o Lúmen do capitão Gregório e desviá-la para o porto livre."
+   },
+   {
+    "id": "d7089490-444a-4e71-a574-5ab7ccbd8fc9",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A rota registrada no computador de bordo do Lúmen foi alterada."
+   },
+   {
+    "id": "9736f764-a1be-4151-b991-9feeb063b344",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Sônia ordena a Juarez, em voz baixa no corredor de máquinas, que altere a rota no computador de bordo do Lúmen antes do salto, e lhe entrega o código de acesso reserva do sistema"
+   },
+   {
+    "id": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Sônia ordenou a Juarez que altere a rota do Lúmen no computador de bordo antes do salto, e lhe entregou o código de acesso reserva do sistema para executar o desvio para o porto livre"
+   },
+   {
+    "id": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Juarez digita o código de acesso reserva no computador de bordo do Lúmen e reprograma a rota da nave para o porto livre, sem perceber que Íris o observa da escotilha da sala de máquinas."
+   },
+   {
+    "id": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Juarez reprogramou a rota registrada no computador de bordo do Lúmen, desviando a nave para o porto livre, usando o código de acesso reserva do sistema"
+   },
+   {
+    "id": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Íris viu Juarez mexendo no computador de bordo do Lúmen e reprogramando a rota da nave"
+   },
+   {
+    "id": "13d2ed60-5b35-4987-a093-7961050ff119",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Íris confronta Juarez na sala de máquinas do Lúmen: diz que o viu reprogramar a rota para o porto livre e exige que ele desfaça a alteração antes do salto, ou contará tudo a Gregório."
+   },
+   {
+    "id": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Juarez procura Sônia no corredor de máquinas do Lúmen e lhe conta, sem fôlego, que Íris o viu reprogramar a rota para o porto livre e que ameaça denunciá-lo a Gregório antes do salto."
+   },
+   {
+    "id": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Sônia encurrala Íris a bordo do Lúmen, confessa que foi ela quem ordenou a Juarez desviar a rota para o porto livre e exige que Íris se cale até depois do salto, oferecendo-lhe um quinhão da nave se ficar do lado deles."
+   },
+   {
+    "id": "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Sônia ofereceu a Íris um quinhão do Lúmen em troca de seu silêncio sobre o desvio da rota até depois do salto."
+   },
+   {
+    "id": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Íris procura Gregório na ponte do Lúmen e, rejeitando o quinhão oferecido por Sônia, conta-lhe tudo: que Juarez reprogramou a rota para o porto livre com o código reserva, que foi Sônia quem ordenou, e que os dois planejam tomar a nave."
+   },
+   {
+    "id": "6f091a49-e4f7-4963-bb96-b1ec6bb653f1",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Íris recusou o quinhão do Lúmen oferecido por Sônia e denunciou o plano de desvio ao capitão Gregório"
+   },
+   {
+    "id": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Gregório convoca Sônia e Juarez na ponte do Lúmen e lhes revela que a carga é ilegal e que a companhia abandonará a tripulação se a nave for apreendida, ordenando que restaurem a rota original no computador de bordo e desistam do desvio para o porto livre antes do salto."
+   },
+   {
+    "id": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Gregório ordenou a Sônia e a Juarez que restaurem a rota original no computador de bordo do Lúmen e abandonem o desvio para o porto livre antes do salto"
+   },
+   {
+    "id": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Sônia vai ao computador de bordo do Lúmen, digita o código de acesso reserva e trava a rota para o porto livre, ordenando a Juarez que monte guarda junto ao terminal e não deixe Gregório reverter a alteração antes do salto."
+   },
+   {
+    "id": "69b38cb5-84f9-4e46-a3e3-10cd93f1865e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A rota do Lúmen para o porto livre foi travada no computador de bordo com o código de acesso reserva, de modo que a ponte não consiga restaurá-la antes do salto"
+   },
+   {
+    "id": "3c557b20-99cb-4755-ab66-8449ff3347cf",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Sônia ordenou a Juarez que montasse guarda junto ao computador de bordo do Lúmen e impedisse Gregório de reverter a rota traçada para o porto livre"
+   },
+   {
+    "id": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Gregório desce à sala de máquinas do Lúmen para restaurar a rota original, mas encontra Juarez de guarda junto ao terminal e, ao tentar digitar o comando de reversão, descobre que a rota para o porto livre está travada pelo código de acesso reserva."
+   },
+   {
+    "id": "a88c8bdf-a6f1-419f-b920-8f06b161feef",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A rota do Lúmen para o porto livre está travada no computador de bordo pelo código de acesso reserva, de modo que a ponte e o capitão não conseguem restaurá-la antes do salto."
+   },
+   {
+    "id": "47b89316-e410-4605-a4e9-711b53f9b6a5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Juarez monta guarda junto ao computador de bordo do Lúmen e impede o capitão Gregório de reverter a rota traçada para o porto livre."
+   },
+   {
+    "id": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Gregório procura Íris na ponte do Lúmen e lhe revela que a rota para o porto livre está travada pelo código de acesso reserva no computador de bordo, pedindo que ela, como navegadora, quebre o travamento e restaure a rota original antes do salto."
+   }
+  ],
+  "edges": [
+   {
+    "source": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "0fe6557f-db5a-4d36-92ee-de840e99d4fc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0fe6557f-db5a-4d36-92ee-de840e99d4fc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "time_index": 4,
+    "basis_facts": [
+     "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+     "696b5d5f-0758-4bbb-875e-d0f2c096ad1c"
+    ]
+   },
+   {
+    "source": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "time_index": 8,
+    "basis_facts": [
+     "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+     "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+     "b2781aad-eafd-4cac-a61a-a377bdd842e6"
+    ]
+   },
+   {
+    "source": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "time_index": 8,
+    "basis_facts": [
+     "b2781aad-eafd-4cac-a61a-a377bdd842e6"
+    ]
+   },
+   {
+    "source": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "time_index": 4,
+    "basis_facts": [
+     "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+     "696b5d5f-0758-4bbb-875e-d0f2c096ad1c"
+    ]
+   },
+   {
+    "source": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "time_index": 5,
+    "basis_facts": [
+     "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+     "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f"
+    ]
+   },
+   {
+    "source": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0fe6557f-db5a-4d36-92ee-de840e99d4fc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+    "time_index": 1,
+    "basis_facts": [
+     "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+     "128f3d7a-c624-4c27-b6a7-5d6225eefccd"
+    ]
+   },
+   {
+    "source": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "0fe6557f-db5a-4d36-92ee-de840e99d4fc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "time_index": 9,
+    "basis_facts": [
+     "9b7c3440-c60a-4402-b346-a6960a4bb481",
+     "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+     "47b89316-e410-4605-a4e9-711b53f9b6a5"
+    ]
+   },
+   {
+    "source": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "0fe6557f-db5a-4d36-92ee-de840e99d4fc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "time_index": 6,
+    "basis_facts": [
+     "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+     "9b7c3440-c60a-4402-b346-a6960a4bb481",
+     "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f"
+    ]
+   },
+   {
+    "source": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "0fe6557f-db5a-4d36-92ee-de840e99d4fc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "time_index": 6,
+    "basis_facts": [
+     "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+     "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+     "696b5d5f-0758-4bbb-875e-d0f2c096ad1c"
+    ]
+   },
+   {
+    "source": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "time_index": 9,
+    "basis_facts": [
+     "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+     "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+     "47b89316-e410-4605-a4e9-711b53f9b6a5"
+    ]
+   },
+   {
+    "source": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "0fe6557f-db5a-4d36-92ee-de840e99d4fc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "time_index": 7,
+    "basis_facts": [
+     "6f091a49-e4f7-4963-bb96-b1ec6bb653f1"
+    ]
+   },
+   {
+    "source": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "time_index": 10,
+    "basis_facts": [
+     "6f091a49-e4f7-4963-bb96-b1ec6bb653f1",
+     "a88c8bdf-a6f1-419f-b920-8f06b161feef"
+    ]
+   },
+   {
+    "source": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "0fe6557f-db5a-4d36-92ee-de840e99d4fc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "time_index": 2,
+    "basis_facts": [
+     "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+     "d7089490-444a-4e71-a574-5ab7ccbd8fc9"
+    ]
+   },
+   {
+    "source": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "13d2ed60-5b35-4987-a093-7961050ff119",
+    "time_index": 3,
+    "basis_facts": [
+     "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+     "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4"
+    ]
+   },
+   {
+    "source": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "time_index": 6,
+    "basis_facts": [
+     "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+     "9b7c3440-c60a-4402-b346-a6960a4bb481"
+    ]
+   },
+   {
+    "source": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "time_index": 10,
+    "basis_facts": [
+     "6f091a49-e4f7-4963-bb96-b1ec6bb653f1",
+     "a88c8bdf-a6f1-419f-b920-8f06b161feef"
+    ]
+   },
+   {
+    "source": "0fe6557f-db5a-4d36-92ee-de840e99d4fc",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "target": "a6eba8fa-839a-4372-aeb0-f13353e3d0d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+    "target": "d26ce019-bf81-41c7-a252-dc58f5747d81",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+    "target": "63be8b67-579b-4a1d-87a9-cf8762a70ddf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "target": "eb52d1be-b890-44d6-a4f2-acaaa7496fe2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d7089490-444a-4e71-a574-5ab7ccbd8fc9",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d7089490-444a-4e71-a574-5ab7ccbd8fc9",
+    "target": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "6f091a49-e4f7-4963-bb96-b1ec6bb653f1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "a88c8bdf-a6f1-419f-b920-8f06b161feef",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "9736f764-a1be-4151-b991-9feeb063b344",
+    "target": "47b89316-e410-4605-a4e9-711b53f9b6a5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "target": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "target": "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "target": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "target": "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "target": "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "target": "69b38cb5-84f9-4e46-a3e3-10cd93f1865e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "23d4d8d4-0724-4e1e-be00-c078424bb9ef",
+    "target": "3c557b20-99cb-4755-ab66-8449ff3347cf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "69b38cb5-84f9-4e46-a3e3-10cd93f1865e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "3c557b20-99cb-4755-ab66-8449ff3347cf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "a88c8bdf-a6f1-419f-b920-8f06b161feef",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "35188f77-f1fd-44f0-aa6d-46b396e00754",
+    "target": "47b89316-e410-4605-a4e9-711b53f9b6a5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "d7089490-444a-4e71-a574-5ab7ccbd8fc9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "6f091a49-e4f7-4963-bb96-b1ec6bb653f1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "40b6ed13-dd0a-4a2d-bfaf-df0d1c4fc18c",
+    "target": "a88c8bdf-a6f1-419f-b920-8f06b161feef",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+    "target": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Sônia ordenou a Juarez que alterasse a rota antes do salto e lhe deu o código reserva; ele executa a ordem."
+   },
+   {
+    "source": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+    "target": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "key": 1,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Sem o código de acesso entregue por Sônia, Juarez não conseguiria entrar no sistema de navegação."
+   },
+   {
+    "source": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+    "target": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "O plano original de Sônia é o que está em risco de ser descoberto."
+   },
+   {
+    "source": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+    "target": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A ordem original de Sônia a Juarez é a raiz do desvio que Gregório agora manda desfazer."
+   },
+   {
+    "source": "35346953-0b3e-4b1e-b357-1ecb1e03cf0b",
+    "target": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Sônia foi quem entregou o código de acesso reserva e pode usá-lo ela mesma."
+   },
+   {
+    "source": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "target": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "target": "eb52d1be-b890-44d6-a4f2-acaaa7496fe2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "eb52d1be-b890-44d6-a4f2-acaaa7496fe2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "13d2ed60-5b35-4987-a093-7961050ff119",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Íris viu Juarez reprogramar a rota para o porto livre e por isso o confronta e exige que desfaça a alteração."
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Foi a reprogramação da rota que deu a Íris algo para confrontá-lo."
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "O desvio já gravado no computador é o que Íris viu e o que Sônia quer proteger."
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Sem ter visto a reprogramação, Íris não teria o que denunciar."
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A rota já foi efetivamente reprogramada para o porto livre, e é isso que a ordem de Gregório exige desfazer."
+   },
+   {
+    "source": "96030cfe-e6fb-4267-8dc5-71765831c7a4",
+    "target": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A rota já estava desviada para o porto livre; Sônia apenas a consolida."
+   },
+   {
+    "source": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "target": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "target": "eb52d1be-b890-44d6-a4f2-acaaa7496fe2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "target": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "13d2ed60-5b35-4987-a093-7961050ff119",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "13d2ed60-5b35-4987-a093-7961050ff119",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "13d2ed60-5b35-4987-a093-7961050ff119",
+    "target": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "13d2ed60-5b35-4987-a093-7961050ff119",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "13d2ed60-5b35-4987-a093-7961050ff119",
+    "target": "d7089490-444a-4e71-a574-5ab7ccbd8fc9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "13d2ed60-5b35-4987-a093-7961050ff119",
+    "target": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ameaça de Íris de contar tudo a Gregório leva Juarez a procurar Sônia."
+   },
+   {
+    "source": "13d2ed60-5b35-4987-a093-7961050ff119",
+    "target": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A ameaça de Íris de contar a Gregório é o que Sônia precisa calar."
+   },
+   {
+    "source": "13d2ed60-5b35-4987-a093-7961050ff119",
+    "target": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A ameaça feita a Juarez de contar tudo a Gregório se concretiza."
+   },
+   {
+    "source": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "target": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "target": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bae53ca7-da92-44a9-b6d6-0044cf1f277e",
+    "target": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Sônia age assim que Juarez lhe conta que Íris viu a reprogramação e ameaça falar."
+   },
+   {
+    "source": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "target": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "target": "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "target": "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2ea2c021-10b7-462e-8a96-16214b02d0c6",
+    "target": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A oferta de Sônia força Íris a escolher um lado, e ela escolhe o capitão."
+   },
+   {
+    "source": "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "6f091a49-e4f7-4963-bb96-b1ec6bb653f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Íris acabou de lhe contar o desvio e o plano de tomada da nave, e Gregório age sobre a denúncia."
+   },
+   {
+    "source": "ef07965d-d859-4e94-a85e-e92397e05500",
+    "target": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Íris já o havia denunciado o desvio e recusado o quinhão de Sônia, tornando-a a aliada em quem ele confia para mexer no sistema."
+   },
+   {
+    "source": "6f091a49-e4f7-4963-bb96-b1ec6bb653f1",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6f091a49-e4f7-4963-bb96-b1ec6bb653f1",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6f091a49-e4f7-4963-bb96-b1ec6bb653f1",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6f091a49-e4f7-4963-bb96-b1ec6bb653f1",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "f9328e38-f81a-4d1a-bb7c-e7b07740ec0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "6f091a49-e4f7-4963-bb96-b1ec6bb653f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "696b5d5f-0758-4bbb-875e-d0f2c096ad1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem e a ameaça de Gregório na ponte decidem Sônia a agir antes que a rota seja restaurada."
+   },
+   {
+    "source": "f95256bf-5eaf-47a3-bf7d-c8d9c5de8078",
+    "target": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Gregório vai ao computador de bordo para cumprir a própria ordem de restaurar a rota original antes do salto."
+   },
+   {
+    "source": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "target": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "target": "eb52d1be-b890-44d6-a4f2-acaaa7496fe2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "eb52d1be-b890-44d6-a4f2-acaaa7496fe2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "f0f94070-ba46-49bf-9e10-e9b1868509c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "69b38cb5-84f9-4e46-a3e3-10cd93f1865e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "3c557b20-99cb-4755-ab66-8449ff3347cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e7a899fe-3850-4e37-a8b7-e0766dc96265",
+    "target": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "É a trava posta por Sônia no terminal, e o guarda que ela deixou ali, que impedem a reversão e revelam a Gregório o bloqueio."
+   },
+   {
+    "source": "69b38cb5-84f9-4e46-a3e3-10cd93f1865e",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "69b38cb5-84f9-4e46-a3e3-10cd93f1865e",
+    "target": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "69b38cb5-84f9-4e46-a3e3-10cd93f1865e",
+    "target": "eb52d1be-b890-44d6-a4f2-acaaa7496fe2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "69b38cb5-84f9-4e46-a3e3-10cd93f1865e",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3c557b20-99cb-4755-ab66-8449ff3347cf",
+    "target": "3d0163a8-ac23-41b3-b95b-58563a439abf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3c557b20-99cb-4755-ab66-8449ff3347cf",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3c557b20-99cb-4755-ab66-8449ff3347cf",
+    "target": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3c557b20-99cb-4755-ab66-8449ff3347cf",
+    "target": "eb52d1be-b890-44d6-a4f2-acaaa7496fe2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "eb52d1be-b890-44d6-a4f2-acaaa7496fe2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "b2781aad-eafd-4cac-a61a-a377bdd842e6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "f9bb0d3c-1b0d-4361-9b59-602a9cdac9d4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "a88c8bdf-a6f1-419f-b920-8f06b161feef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "a88c8bdf-a6f1-419f-b920-8f06b161feef",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "47b89316-e410-4605-a4e9-711b53f9b6a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "78a33da5-cc1a-47e8-8381-dd8e8e744047",
+    "target": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Gregório descobre que não consegue reverter a rota travada e busca outra saída."
+   },
+   {
+    "source": "a88c8bdf-a6f1-419f-b920-8f06b161feef",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a88c8bdf-a6f1-419f-b920-8f06b161feef",
+    "target": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a88c8bdf-a6f1-419f-b920-8f06b161feef",
+    "target": "eb52d1be-b890-44d6-a4f2-acaaa7496fe2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "47b89316-e410-4605-a4e9-711b53f9b6a5",
+    "target": "1a80b40f-7f6c-486d-a644-0fe8196ca505",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "47b89316-e410-4605-a4e9-711b53f9b6a5",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "47b89316-e410-4605-a4e9-711b53f9b6a5",
+    "target": "bf08723b-e260-4b1f-b63f-232dea055939",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "47b89316-e410-4605-a4e9-711b53f9b6a5",
+    "target": "ce5a49ae-a18b-4f48-86da-29a5e5ead200",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "target": "095dfe81-eee5-4d63-b7a6-7fff7db79ef3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "target": "7a77f34d-de04-4a50-a8ef-2ae21802c3db",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "target": "a88c8bdf-a6f1-419f-b920-8f06b161feef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "target": "a88c8bdf-a6f1-419f-b920-8f06b161feef",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "target": "128f3d7a-c624-4c27-b6a7-5d6225eefccd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "target": "0e8ca70e-7a4f-4847-84bc-adf51245cabf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "target": "96d43eb1-2ccb-4fb3-aab9-72f4c3f8ead0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "target": "9b7c3440-c60a-4402-b346-a6960a4bb481",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "target": "6f091a49-e4f7-4963-bb96-b1ec6bb653f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "399863a3-e0d0-4aaf-aee0-c5bd8a1f0fa8",
+    "target": "47b89316-e410-4605-a4e9-711b53f9b6a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1363 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c08-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "A cidade murada de Porto-Lume espera o exército inimigo em três dias, e a capitã da guarda Joana prepara a defesa. O embaixador Cirilo e a tecelã Amélia sabem que Amélia tece mensagens cifradas nos tapetes que Cirilo envia como presentes ao inimigo. Inácio, filho de Joana, entregou a Cirilo o mapa das muralhas, achando que era para reforçar a defesa; só ele sabe disso. O mendigo Simeão viu Cirilo receber um tapete de madrugada, mas não sabe o que há nele.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+   "name": "Joana",
+   "entity_type": "character"
+  },
+  {
+   "id": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+   "name": "Cirilo",
+   "entity_type": "character"
+  },
+  {
+   "id": "3948f93f-1736-449a-bb81-2d4d7d0afbc3",
+   "name": "Amélia",
+   "entity_type": "character"
+  },
+  {
+   "id": "22d7c1c9-676b-427c-b157-b439e3595361",
+   "name": "Inácio",
+   "entity_type": "character"
+  },
+  {
+   "id": "87bf75b9-ef8b-47ee-bd9e-041f99ef7517",
+   "name": "Simeão",
+   "entity_type": "character"
+  },
+  {
+   "id": "a6b8bf22-eedc-4d6e-8881-337f7419a84c",
+   "name": "Porto-Lume",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c21c6e04-d189-4667-b578-790902c706b3",
+   "name": "exército inimigo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "6f12bd77-ac63-426a-abbd-1bcae3ce78ff",
+   "name": "mapa das muralhas",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "b78c4a59-c0d6-4191-a2a2-e9992b20e63b",
+   "name": "tapete de Amélia",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "b59f8dfc-f831-48d2-acb3-74aa7cdd2f29",
+ "events": [
+  {
+   "event_id": "26646dd8-3f44-4755-94c5-e3c51a512f71",
+   "prose": "Em Porto-Lume, Simeão aproximou-se de Joana para lhe contar o que havia presenciado. Ele manteve a voz contida ao relatar os acontecimentos daquelas horas escuras.\n— Eu vi quando Cirilo recebeu o tapete de Amélia durante a madrugada — disse ele, encarando-a com firmeza.\nJoana escutou a revelação com atenção, assimilando cada palavra trazida por Simeão. Diante daquela constatação, restou apenas o peso da informação recém-partilhada entre os dois."
+  },
+  {
+   "event_id": "92369b15-b673-4eb8-956a-397e4fc55471",
+   "prose": "Determinada a obter respostas, Joana foi ao encontro de Amélia em Porto-Lume para tirar a história a limpo. Fitando-a com severidade, a líder não hesitou em confrontá-la diretamente sobre o ocorrido.\n— Você entregou um tapete a Cirilo durante a madrugada, e eu quero saber o motivo dessa entrega a essas horas — exigiu Joana, medindo cada reação da mulher.\nAmélia sustentou o olhar, sem demonstrar surpresa imediata diante da interrogação. A postura reticente da interlocutora apenas alimentou as dúvidas de Joana, que passou a desconfiar abertamente das intenções de Amélia."
+  },
+  {
+   "event_id": "5447e48d-ed35-44ae-ac45-f7bd2852f09d",
+   "prose": "Amélia respirou fundo, recompondo a expressão para responder ao confronto de Joana sem vacilar. Ela sustentou a postura com serenidade fingida e deu de ombros diante da cobrança da mulher.\n— Tratava-se apenas de uma encomenda diplomática comum e decorativa — mentiu ela, modulando a voz com aparente desdém.\nJoana recebeu a justificativa sem desviar os olhos, avaliando o tom empregado pela aliada de Cirilo. A resposta pronta ecoou entre as duas, deixando a atmosfera ainda mais densa no ambiente de Porto-Lume."
+  },
+  {
+   "event_id": "dee30333-9a80-447b-b8fd-538016f85437",
+   "prose": "Inquieta com as justificativas que ouvira, Joana procurou Cirilo em Porto-Lume para averiguar os fatos diretamente com ele. Sem rodeios, ela o encarou com frieza antes de lançar a pergunta incisiva.\n— O que você tem a dizer sobre o tapete que recebeu das mãos de Amélia durante a madrugada? — inquiriu ela, vigiando qualquer vacilo em seus gestos.\nCirilo manteve o silêncio diante da cobrança, sustentando a presença da mulher sem desviar a atenção. A incerteza que pairava sobre a situação minou qualquer certeza anterior, e Joana passou a desconfiar abertamente de Cirilo."
+  },
+  {
+   "event_id": "08003543-b33d-4fd7-84bf-9fad99c4fd6b",
+   "prose": "Cirilo pigarreou de leve, desfazendo a rigidez da postura para rebater a suspeita que pesava sobre ele. Fitando a líder com seriedade calculada, ele negou qualquer irregularidade no recebimento da peça noturna.\n— Não há nada de ilícito nisso, Joana; o tapete é apenas um presente pacífico para negociar e poupar Porto-Lume de um cerco — declarou ele, medindo as palavras com cuidado.\nJoana acolheu a justificativa em silêncio, perscrutando as feições dele em busca de contradições. A tensão permaneceu palpável entre os dois no recinto, enquanto a desconfiança dela continuava a ditar o tom daquele encontro."
+  },
+  {
+   "event_id": "225dcd2d-ad13-4290-9035-d810df4aebd8",
+   "prose": "Ainda tomada pela desconfiança após a conversa, Joana chamou o filho em Porto-Lume para lhe confiar uma incumbência crucial. Fitando Inácio com a autoridade de quem comandava o assentamento, ela não hesitou em direcionar a vigilância para o homem em quem o rapaz confiava.\n— Vigie cada passo de Cirilo e fique atento a todas as saídas de Porto-Lume — ordenou Joana em tom firme, sem admitir vacilações.\nA determinação de sua mãe impôs um peso imediato sobre o jovem, deixando evidente a gravidade do momento. Com a instrução dada em sigilo entre os dois, Inácio assimilou o dever de vigiar os passos de Cirilo e controlar os acessos da cidade."
+  },
+  {
+   "event_id": "ff6253cd-9cb0-4cbe-92ff-10b9e9979f4c",
+   "prose": "Inácio procurou Cirilo a sós em Porto-Lume para tirar a limpo o que vinha ocorrendo. Com o semblante tenso diante do homem em quem até então depositava sua confiança, o jovem não hesitou em confrontá-lo diretamente.\n— O que você realmente pretende fazer com o mapa das muralhas e com o tapete de Amélia? — questionou Inácio com aspereza, exigindo uma explicação clara.\nCirilo sustentou o olhar inquisitivo do rapaz, enquanto o silêncio se estendia pesado pelo ambiente. A hesitação do homem bastou para que as dúvidas ganhassem força, e Inácio passou a desconfiar de Cirilo."
+  },
+  {
+   "event_id": "849b4de2-6adc-4779-bba5-6751560bcc53",
+   "prose": "Cirilo deu um passo à frente, desfazendo a hesitação e encarando o rapaz com frieza calculada.\n— Se você abrir a boca para Joana sobre qualquer suspeita, eu direi a ela que foi você quem me entregou o mapa das muralhas — ameaçou Cirilo em tom baixo, usando a cumplicidade forçada para calar o jovem.\nA advertência caiu como um golpe súbito sobre Inácio, cuja desconfiança se transformou imediatamente em medo diante da chantagem. Encurralado pela própria ação do passado, o rapaz permaneceu em silêncio enquanto Cirilo sustentava a intimidação entre quatro paredes."
+  },
+  {
+   "event_id": "93322496-a033-464b-88fd-a501f4359f05",
+   "prose": "Ainda acuado pela chantagem, Inácio retornou à presença da mãe em Porto-Lume para prestar contas da vigília ordenada. Diante do olhar atento de Joana, o rapaz reprimiu o próprio receio e optou por encobrir o homem que o ameaçara.\n— Observei Cirilo de perto, como a senhora pediu, e não vi nenhuma atividade suspeita dele nas saídas nem pelo assentamento — relatou Inácio, sustentando a falsidade com esforço.\nA declaração mentirosa alcançou a capitã sem que ela desconfiasse da encenação que se desenrolava à sua frente. Ao selar o relatório falso entre os dois, o jovem passou a proteger Cirilo, garantindo que o segredo do mapa permanecesse oculto."
+  },
+  {
+   "event_id": "27af1dc8-9bde-4bca-8907-d5c9e07b82bf",
+   "prose": "Livre da vigilância após o falso relato de Inácio, Cirilo agiu com rapidez pelas passagens de Porto-Lume. Ele tomou a peça recebida de Amélia durante a madrugada, ciente das mensagens que ela tecera nas tramas, e preparou a remessa secreta. Sem levantar suspeitas nos postos de guarda, despachou o tapete cifrado para além dos muros da fortificação. O fardo seguiu viagem diretamente para o acampamento do exército inimigo, que se aproximava a três dias de distância. Ao consumar o envio daquela comunicação clandestina, Cirilo selou sua aliança com os invasores."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "3948f93f-1736-449a-bb81-2d4d7d0afbc3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "87bf75b9-ef8b-47ee-bd9e-041f99ef7517",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a6b8bf22-eedc-4d6e-8881-337f7419a84c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c21c6e04-d189-4667-b578-790902c706b3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "6f12bd77-ac63-426a-abbd-1bcae3ce78ff",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "b78c4a59-c0d6-4191-a2a2-e9992b20e63b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "b59f8dfc-f831-48d2-acb3-74aa7cdd2f29",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "c13ca135-bf54-4105-96bd-a665f90a06df",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O exército inimigo chegará a Porto-Lume em três dias."
+   },
+   {
+    "id": "0e2b94fb-1b33-43bb-9d95-072c6acd6099",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Amélia tece mensagens cifradas para o exército inimigo nos tapetes que Cirilo envia como presentes."
+   },
+   {
+    "id": "909e75b7-59ce-45ca-a15e-826ff118c153",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Inácio entregou o mapa das muralhas a Cirilo acreditando que serviria para reforçar a defesa."
+   },
+   {
+    "id": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Cirilo recebeu o tapete de Amélia durante a madrugada."
+   },
+   {
+    "id": "91ce0af9-0732-4562-88b2-e2987b1cd3ae",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "ddda1507-442e-43b2-a99c-f1a4d8e62d67",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "9c48c0cd-e512-4501-acc4-0d76924ef379",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "7f40a1a4-bd02-4f0a-8502-588c7509005f",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "7f3e38fc-8c83-4d2a-af20-8efebd5fa1b0",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "26646dd8-3f44-4755-94c5-e3c51a512f71",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Simeão relata a Joana ter visto Cirilo receber o tapete de Amélia de madrugada"
+   },
+   {
+    "id": "92369b15-b673-4eb8-956a-397e4fc55471",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Joana confronta Amélia sobre a entrega noturna do tapete a Cirilo"
+   },
+   {
+    "id": "5447e48d-ed35-44ae-ac45-f7bd2852f09d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Amélia mente a Joana afirmando que o tapete entregue a Cirilo era apenas uma encomenda diplomática comum decorativa."
+   },
+   {
+    "id": "be6f65c2-6f43-4150-b45b-c5cb1cb736b3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Amélia alegou a Joana que o tapete entregue a Cirilo de madrugada era apenas uma encomenda decorativa para fins diplomáticos."
+   },
+   {
+    "id": "dee30333-9a80-447b-b8fd-538016f85437",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Joana interroga Cirilo sobre o tapete recebido de Amélia durante a madrugada."
+   },
+   {
+    "id": "08003543-b33d-4fd7-84bf-9fad99c4fd6b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Cirilo nega irregularidades a Joana, alegando que o tapete de Amélia era um presente pacífico para evitar o cerco a Porto-Lume."
+   },
+   {
+    "id": "63c8b4c3-31f3-404a-8c85-76115a85dde9",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Cirilo afirmou a Joana que o tapete recebido de Amélia é uma oferenda diplomática pacífica destinada a negociar a poupança de Porto-Lume."
+   },
+   {
+    "id": "225dcd2d-ad13-4290-9035-d810df4aebd8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Joana ordena a Inácio que vigie os passos de Cirilo e as saídas de Porto-Lume."
+   },
+   {
+    "id": "79290be2-f4f4-40a8-a0ce-c22108c637d3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Joana ordenou expressamente a Inácio que vigie Cirilo e reporte qualquer movimentação suspeita dele em Porto-Lume."
+   },
+   {
+    "id": "ff6253cd-9cb0-4cbe-92ff-10b9e9979f4c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Inácio procura Cirilo para questioná-lo sobre o uso que fará do mapa das muralhas e do tapete de Amélia."
+   },
+   {
+    "id": "190d9f22-0082-494f-bb50-c2d279e31259",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Inácio confrontou Cirilo a sós sobre o verdadeiro destino do mapa das muralhas após as suspeitas levantadas pela capitã Joana."
+   },
+   {
+    "id": "849b4de2-6adc-4779-bba5-6751560bcc53",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Cirilo ameaça Inácio com a revelação da entrega do mapa para forçá-lo a manter silêncio perante Joana."
+   },
+   {
+    "id": "46a3cb27-6082-4af7-84b9-3c54a5c4de9b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Cirilo ameaçou incriminar Inácio perante Joana pela entrega do mapa das muralhas caso o jovem revele suas suspeitas."
+   },
+   {
+    "id": "93322496-a033-464b-88fd-a501f4359f05",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Inácio relata falsamente a Joana que vigiou Cirilo e não observou nenhuma atividade suspeita em Porto-Lume."
+   },
+   {
+    "id": "17f57aa9-9337-45ba-b81c-99c8c0de4e58",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Inácio mentiu para Joana afirmando que Cirilo não demonstrou qualquer comportamento suspeito durante sua vigilância."
+   },
+   {
+    "id": "27af1dc8-9bde-4bca-8907-d5c9e07b82bf",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Cirilo despacha o tapete de Amélia com as mensagens cifradas para fora dos muros de Porto-Lume em direção ao exército inimigo."
+   },
+   {
+    "id": "70b17c27-ea2c-4dbc-8e5e-7502ade0a233",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Cirilo despachou o tapete de Amélia para fora de Porto-Lume com destino ao acampamento do exército inimigo."
+   }
+  ],
+  "edges": [
+   {
+    "source": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "target": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "b59f8dfc-f831-48d2-acb3-74aa7cdd2f29",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "target": "a6b8bf22-eedc-4d6e-8881-337f7419a84c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "b59f8dfc-f831-48d2-acb3-74aa7cdd2f29",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "target": "3948f93f-1736-449a-bb81-2d4d7d0afbc3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "92369b15-b673-4eb8-956a-397e4fc55471",
+    "time_index": 2,
+    "basis_facts": [
+     "aceaa637-97ec-4a36-8f9a-0a322d702646"
+    ]
+   },
+   {
+    "source": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "dee30333-9a80-447b-b8fd-538016f85437",
+    "time_index": 4,
+    "basis_facts": [
+     "aceaa637-97ec-4a36-8f9a-0a322d702646"
+    ]
+   },
+   {
+    "source": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "target": "3948f93f-1736-449a-bb81-2d4d7d0afbc3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "b59f8dfc-f831-48d2-acb3-74aa7cdd2f29",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "target": "c21c6e04-d189-4667-b578-790902c706b3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "27af1dc8-9bde-4bca-8907-d5c9e07b82bf",
+    "time_index": 10,
+    "basis_facts": [
+     "0e2b94fb-1b33-43bb-9d95-072c6acd6099",
+     "70b17c27-ea2c-4dbc-8e5e-7502ade0a233"
+    ]
+   },
+   {
+    "source": "3948f93f-1736-449a-bb81-2d4d7d0afbc3",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "b59f8dfc-f831-48d2-acb3-74aa7cdd2f29",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "son_of",
+    "axis": "kinship",
+    "reason_event": "b59f8dfc-f831-48d2-acb3-74aa7cdd2f29",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "b59f8dfc-f831-48d2-acb3-74aa7cdd2f29",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "ff6253cd-9cb0-4cbe-92ff-10b9e9979f4c",
+    "time_index": 7,
+    "basis_facts": [
+     "79290be2-f4f4-40a8-a0ce-c22108c637d3"
+    ]
+   },
+   {
+    "source": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "fears",
+    "axis": "affection",
+    "reason_event": "849b4de2-6adc-4779-bba5-6751560bcc53",
+    "time_index": 8,
+    "basis_facts": [
+     "46a3cb27-6082-4af7-84b9-3c54a5c4de9b"
+    ]
+   },
+   {
+    "source": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "protects",
+    "axis": "affection",
+    "reason_event": "93322496-a033-464b-88fd-a501f4359f05",
+    "time_index": 9,
+    "basis_facts": [
+     "17f57aa9-9337-45ba-b81c-99c8c0de4e58"
+    ]
+   },
+   {
+    "source": "b59f8dfc-f831-48d2-acb3-74aa7cdd2f29",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c13ca135-bf54-4105-96bd-a665f90a06df",
+    "target": "a6b8bf22-eedc-4d6e-8881-337f7419a84c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c13ca135-bf54-4105-96bd-a665f90a06df",
+    "target": "c21c6e04-d189-4667-b578-790902c706b3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0e2b94fb-1b33-43bb-9d95-072c6acd6099",
+    "target": "b78c4a59-c0d6-4191-a2a2-e9992b20e63b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0e2b94fb-1b33-43bb-9d95-072c6acd6099",
+    "target": "c21c6e04-d189-4667-b578-790902c706b3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0e2b94fb-1b33-43bb-9d95-072c6acd6099",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0e2b94fb-1b33-43bb-9d95-072c6acd6099",
+    "target": "3948f93f-1736-449a-bb81-2d4d7d0afbc3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "909e75b7-59ce-45ca-a15e-826ff118c153",
+    "target": "6f12bd77-ac63-426a-abbd-1bcae3ce78ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "909e75b7-59ce-45ca-a15e-826ff118c153",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "909e75b7-59ce-45ca-a15e-826ff118c153",
+    "target": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "target": "b78c4a59-c0d6-4191-a2a2-e9992b20e63b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "91ce0af9-0732-4562-88b2-e2987b1cd3ae",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "91ce0af9-0732-4562-88b2-e2987b1cd3ae",
+    "target": "c13ca135-bf54-4105-96bd-a665f90a06df",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "91ce0af9-0732-4562-88b2-e2987b1cd3ae",
+    "target": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "91ce0af9-0732-4562-88b2-e2987b1cd3ae",
+    "target": "be6f65c2-6f43-4150-b45b-c5cb1cb736b3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "91ce0af9-0732-4562-88b2-e2987b1cd3ae",
+    "target": "63c8b4c3-31f3-404a-8c85-76115a85dde9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "91ce0af9-0732-4562-88b2-e2987b1cd3ae",
+    "target": "79290be2-f4f4-40a8-a0ce-c22108c637d3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "91ce0af9-0732-4562-88b2-e2987b1cd3ae",
+    "target": "17f57aa9-9337-45ba-b81c-99c8c0de4e58",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "ddda1507-442e-43b2-a99c-f1a4d8e62d67",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "ddda1507-442e-43b2-a99c-f1a4d8e62d67",
+    "target": "c13ca135-bf54-4105-96bd-a665f90a06df",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ddda1507-442e-43b2-a99c-f1a4d8e62d67",
+    "target": "0e2b94fb-1b33-43bb-9d95-072c6acd6099",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ddda1507-442e-43b2-a99c-f1a4d8e62d67",
+    "target": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ddda1507-442e-43b2-a99c-f1a4d8e62d67",
+    "target": "63c8b4c3-31f3-404a-8c85-76115a85dde9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "ddda1507-442e-43b2-a99c-f1a4d8e62d67",
+    "target": "190d9f22-0082-494f-bb50-c2d279e31259",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "ddda1507-442e-43b2-a99c-f1a4d8e62d67",
+    "target": "46a3cb27-6082-4af7-84b9-3c54a5c4de9b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "ddda1507-442e-43b2-a99c-f1a4d8e62d67",
+    "target": "70b17c27-ea2c-4dbc-8e5e-7502ade0a233",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "9c48c0cd-e512-4501-acc4-0d76924ef379",
+    "target": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "9c48c0cd-e512-4501-acc4-0d76924ef379",
+    "target": "c13ca135-bf54-4105-96bd-a665f90a06df",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9c48c0cd-e512-4501-acc4-0d76924ef379",
+    "target": "909e75b7-59ce-45ca-a15e-826ff118c153",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9c48c0cd-e512-4501-acc4-0d76924ef379",
+    "target": "79290be2-f4f4-40a8-a0ce-c22108c637d3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "9c48c0cd-e512-4501-acc4-0d76924ef379",
+    "target": "190d9f22-0082-494f-bb50-c2d279e31259",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "9c48c0cd-e512-4501-acc4-0d76924ef379",
+    "target": "46a3cb27-6082-4af7-84b9-3c54a5c4de9b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "9c48c0cd-e512-4501-acc4-0d76924ef379",
+    "target": "17f57aa9-9337-45ba-b81c-99c8c0de4e58",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "7f40a1a4-bd02-4f0a-8502-588c7509005f",
+    "target": "3948f93f-1736-449a-bb81-2d4d7d0afbc3",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "7f40a1a4-bd02-4f0a-8502-588c7509005f",
+    "target": "0e2b94fb-1b33-43bb-9d95-072c6acd6099",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7f40a1a4-bd02-4f0a-8502-588c7509005f",
+    "target": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7f40a1a4-bd02-4f0a-8502-588c7509005f",
+    "target": "be6f65c2-6f43-4150-b45b-c5cb1cb736b3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "7f3e38fc-8c83-4d2a-af20-8efebd5fa1b0",
+    "target": "87bf75b9-ef8b-47ee-bd9e-041f99ef7517",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "7f3e38fc-8c83-4d2a-af20-8efebd5fa1b0",
+    "target": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "26646dd8-3f44-4755-94c5-e3c51a512f71",
+    "target": "87bf75b9-ef8b-47ee-bd9e-041f99ef7517",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "26646dd8-3f44-4755-94c5-e3c51a512f71",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "26646dd8-3f44-4755-94c5-e3c51a512f71",
+    "target": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "26646dd8-3f44-4755-94c5-e3c51a512f71",
+    "target": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "26646dd8-3f44-4755-94c5-e3c51a512f71",
+    "target": "92369b15-b673-4eb8-956a-397e4fc55471",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O relato de Simeão faz Joana interrogar Amélia sobre a entrega suspeita."
+   },
+   {
+    "source": "26646dd8-3f44-4755-94c5-e3c51a512f71",
+    "target": "dee30333-9a80-447b-b8fd-538016f85437",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O relato inicial de Simeão forneceu a informação da entrega noturna."
+   },
+   {
+    "source": "92369b15-b673-4eb8-956a-397e4fc55471",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "92369b15-b673-4eb8-956a-397e4fc55471",
+    "target": "3948f93f-1736-449a-bb81-2d4d7d0afbc3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "92369b15-b673-4eb8-956a-397e4fc55471",
+    "target": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "92369b15-b673-4eb8-956a-397e4fc55471",
+    "target": "c13ca135-bf54-4105-96bd-a665f90a06df",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "92369b15-b673-4eb8-956a-397e4fc55471",
+    "target": "5447e48d-ed35-44ae-ac45-f7bd2852f09d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Joana confrontou Amélia sobre a entrega noturna do tapete a Cirilo."
+   },
+   {
+    "source": "5447e48d-ed35-44ae-ac45-f7bd2852f09d",
+    "target": "3948f93f-1736-449a-bb81-2d4d7d0afbc3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5447e48d-ed35-44ae-ac45-f7bd2852f09d",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5447e48d-ed35-44ae-ac45-f7bd2852f09d",
+    "target": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5447e48d-ed35-44ae-ac45-f7bd2852f09d",
+    "target": "0e2b94fb-1b33-43bb-9d95-072c6acd6099",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5447e48d-ed35-44ae-ac45-f7bd2852f09d",
+    "target": "be6f65c2-6f43-4150-b45b-c5cb1cb736b3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "5447e48d-ed35-44ae-ac45-f7bd2852f09d",
+    "target": "dee30333-9a80-447b-b8fd-538016f85437",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A resposta evasiva de Amélia leva Joana a confrontar diretamente o destinatário da encomenda."
+   },
+   {
+    "source": "be6f65c2-6f43-4150-b45b-c5cb1cb736b3",
+    "target": "3948f93f-1736-449a-bb81-2d4d7d0afbc3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "be6f65c2-6f43-4150-b45b-c5cb1cb736b3",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "be6f65c2-6f43-4150-b45b-c5cb1cb736b3",
+    "target": "b78c4a59-c0d6-4191-a2a2-e9992b20e63b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "dee30333-9a80-447b-b8fd-538016f85437",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "dee30333-9a80-447b-b8fd-538016f85437",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "dee30333-9a80-447b-b8fd-538016f85437",
+    "target": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "dee30333-9a80-447b-b8fd-538016f85437",
+    "target": "be6f65c2-6f43-4150-b45b-c5cb1cb736b3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "dee30333-9a80-447b-b8fd-538016f85437",
+    "target": "08003543-b33d-4fd7-84bf-9fad99c4fd6b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O interrogatório de Joana força Cirilo a apresentar uma justificativa pública para a posse do tapete."
+   },
+   {
+    "source": "dee30333-9a80-447b-b8fd-538016f85437",
+    "target": "225dcd2d-ad13-4290-9035-d810df4aebd8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "As suspeitas de Joana sobre Cirilo a levam a reforçar a vigilância sobre ele."
+   },
+   {
+    "source": "08003543-b33d-4fd7-84bf-9fad99c4fd6b",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "08003543-b33d-4fd7-84bf-9fad99c4fd6b",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "08003543-b33d-4fd7-84bf-9fad99c4fd6b",
+    "target": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "08003543-b33d-4fd7-84bf-9fad99c4fd6b",
+    "target": "c13ca135-bf54-4105-96bd-a665f90a06df",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "08003543-b33d-4fd7-84bf-9fad99c4fd6b",
+    "target": "63c8b4c3-31f3-404a-8c85-76115a85dde9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "08003543-b33d-4fd7-84bf-9fad99c4fd6b",
+    "target": "225dcd2d-ad13-4290-9035-d810df4aebd8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A justificativa de Cirilo não convenceu Joana, motivando-a a agir."
+   },
+   {
+    "source": "63c8b4c3-31f3-404a-8c85-76115a85dde9",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "63c8b4c3-31f3-404a-8c85-76115a85dde9",
+    "target": "b78c4a59-c0d6-4191-a2a2-e9992b20e63b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "63c8b4c3-31f3-404a-8c85-76115a85dde9",
+    "target": "a6b8bf22-eedc-4d6e-8881-337f7419a84c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "225dcd2d-ad13-4290-9035-d810df4aebd8",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "225dcd2d-ad13-4290-9035-d810df4aebd8",
+    "target": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "225dcd2d-ad13-4290-9035-d810df4aebd8",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "225dcd2d-ad13-4290-9035-d810df4aebd8",
+    "target": "c13ca135-bf54-4105-96bd-a665f90a06df",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "225dcd2d-ad13-4290-9035-d810df4aebd8",
+    "target": "63c8b4c3-31f3-404a-8c85-76115a85dde9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "225dcd2d-ad13-4290-9035-d810df4aebd8",
+    "target": "79290be2-f4f4-40a8-a0ce-c22108c637d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "225dcd2d-ad13-4290-9035-d810df4aebd8",
+    "target": "ff6253cd-9cb0-4cbe-92ff-10b9e9979f4c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem de Joana para vigiar Cirilo despertou apreensão em Inácio sobre o mapa que havia entregue a ele."
+   },
+   {
+    "source": "225dcd2d-ad13-4290-9035-d810df4aebd8",
+    "target": "93322496-a033-464b-88fd-a501f4359f05",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Joana havia ordenado a Inácio que vigiasse Cirilo e reportasse suas ações."
+   },
+   {
+    "source": "79290be2-f4f4-40a8-a0ce-c22108c637d3",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "79290be2-f4f4-40a8-a0ce-c22108c637d3",
+    "target": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "79290be2-f4f4-40a8-a0ce-c22108c637d3",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ff6253cd-9cb0-4cbe-92ff-10b9e9979f4c",
+    "target": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ff6253cd-9cb0-4cbe-92ff-10b9e9979f4c",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ff6253cd-9cb0-4cbe-92ff-10b9e9979f4c",
+    "target": "909e75b7-59ce-45ca-a15e-826ff118c153",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ff6253cd-9cb0-4cbe-92ff-10b9e9979f4c",
+    "target": "79290be2-f4f4-40a8-a0ce-c22108c637d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ff6253cd-9cb0-4cbe-92ff-10b9e9979f4c",
+    "target": "190d9f22-0082-494f-bb50-c2d279e31259",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ff6253cd-9cb0-4cbe-92ff-10b9e9979f4c",
+    "target": "849b4de2-6adc-4779-bba5-6751560bcc53",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Inácio questionou Cirilo a sós sobre o destino do mapa e o tapete."
+   },
+   {
+    "source": "190d9f22-0082-494f-bb50-c2d279e31259",
+    "target": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "190d9f22-0082-494f-bb50-c2d279e31259",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "190d9f22-0082-494f-bb50-c2d279e31259",
+    "target": "6f12bd77-ac63-426a-abbd-1bcae3ce78ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "849b4de2-6adc-4779-bba5-6751560bcc53",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "849b4de2-6adc-4779-bba5-6751560bcc53",
+    "target": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "849b4de2-6adc-4779-bba5-6751560bcc53",
+    "target": "190d9f22-0082-494f-bb50-c2d279e31259",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "849b4de2-6adc-4779-bba5-6751560bcc53",
+    "target": "46a3cb27-6082-4af7-84b9-3c54a5c4de9b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "849b4de2-6adc-4779-bba5-6751560bcc53",
+    "target": "93322496-a033-464b-88fd-a501f4359f05",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Inácio mente para proteger a si mesmo após a chantagem de Cirilo."
+   },
+   {
+    "source": "849b4de2-6adc-4779-bba5-6751560bcc53",
+    "target": "27af1dc8-9bde-4bca-8907-d5c9e07b82bf",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após coagir Inácio a se calar, Cirilo prossegue com o plano de enviar o tapete conspiratório ao inimigo."
+   },
+   {
+    "source": "46a3cb27-6082-4af7-84b9-3c54a5c4de9b",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "46a3cb27-6082-4af7-84b9-3c54a5c4de9b",
+    "target": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "46a3cb27-6082-4af7-84b9-3c54a5c4de9b",
+    "target": "6f12bd77-ac63-426a-abbd-1bcae3ce78ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "46a3cb27-6082-4af7-84b9-3c54a5c4de9b",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "93322496-a033-464b-88fd-a501f4359f05",
+    "target": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "93322496-a033-464b-88fd-a501f4359f05",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "93322496-a033-464b-88fd-a501f4359f05",
+    "target": "46a3cb27-6082-4af7-84b9-3c54a5c4de9b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "93322496-a033-464b-88fd-a501f4359f05",
+    "target": "79290be2-f4f4-40a8-a0ce-c22108c637d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "93322496-a033-464b-88fd-a501f4359f05",
+    "target": "17f57aa9-9337-45ba-b81c-99c8c0de4e58",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "93322496-a033-464b-88fd-a501f4359f05",
+    "target": "27af1dc8-9bde-4bca-8907-d5c9e07b82bf",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O falso relatório de Inácio desviou a vigilância imediata de Joana, permitindo a Cirilo enviar o tapete sem interrupção."
+   },
+   {
+    "source": "17f57aa9-9337-45ba-b81c-99c8c0de4e58",
+    "target": "22d7c1c9-676b-427c-b157-b439e3595361",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "17f57aa9-9337-45ba-b81c-99c8c0de4e58",
+    "target": "1129c201-8da1-4b18-bb0f-c7fcfb2ab791",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "17f57aa9-9337-45ba-b81c-99c8c0de4e58",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "27af1dc8-9bde-4bca-8907-d5c9e07b82bf",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "27af1dc8-9bde-4bca-8907-d5c9e07b82bf",
+    "target": "b78c4a59-c0d6-4191-a2a2-e9992b20e63b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "27af1dc8-9bde-4bca-8907-d5c9e07b82bf",
+    "target": "c21c6e04-d189-4667-b578-790902c706b3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "27af1dc8-9bde-4bca-8907-d5c9e07b82bf",
+    "target": "0e2b94fb-1b33-43bb-9d95-072c6acd6099",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "27af1dc8-9bde-4bca-8907-d5c9e07b82bf",
+    "target": "aceaa637-97ec-4a36-8f9a-0a322d702646",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "27af1dc8-9bde-4bca-8907-d5c9e07b82bf",
+    "target": "c13ca135-bf54-4105-96bd-a665f90a06df",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "27af1dc8-9bde-4bca-8907-d5c9e07b82bf",
+    "target": "70b17c27-ea2c-4dbc-8e5e-7502ade0a233",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "70b17c27-ea2c-4dbc-8e5e-7502ade0a233",
+    "target": "5ae6db87-81b6-4e1d-9467-735a077ac5f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "70b17c27-ea2c-4dbc-8e5e-7502ade0a233",
+    "target": "b78c4a59-c0d6-4191-a2a2-e9992b20e63b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "70b17c27-ea2c-4dbc-8e5e-7502ade0a233",
+    "target": "c21c6e04-d189-4667-b578-790902c706b3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "70b17c27-ea2c-4dbc-8e5e-7502ade0a233",
+    "target": "a6b8bf22-eedc-4d6e-8881-337f7419a84c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

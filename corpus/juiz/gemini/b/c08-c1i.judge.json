@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c08-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Joana pergunta pelo embrulho entregue antes da alvorada sem que a premissa ou os parágrafos anteriores mostrem que ela soube dessa entrega, vista por Simeão."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Simeão identifica Amélia como responsável pela entrega, mas a premissa diz apenas que ele viu Cirilo receber um tapete; não mostra que ele identificou quem o levou."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Joana cobra de Amélia o que ela bordou para Cirilo entregar aos invasores, embora o segredo das mensagens nos tapetes seja conhecido apenas por Amélia e Cirilo na premissa e não tenha sido revelado a Joana."
+  }
+ ]
+}

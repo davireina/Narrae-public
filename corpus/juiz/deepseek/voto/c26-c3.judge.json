@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c26-c3",
+ "condition": "C3",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Valdomiro afirma que Josiane levou a cópia ao pai e contou tudo, mas o §6 não mostra que ele tenha presenciado a conversa ou sido informado dela; no §7, Nelson diz apenas que viu as notas."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c20-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "E",
+   "justification": "Eliane chama a obra de fantasma antes de descobrir que ela não existiu, segredo que a premissa atribui a Jurandir e Rute."
+  },
+  {
+   "paragraph": 2,
+   "type": "C",
+   "justification": "A porta aparece entreaberta, embora Eliane a tenha fechado no §1 e ninguém a tenha aberto."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Hélio pergunta o que Eliane descobriu na garagem, embora Rute tenha afastado o marido do telefonema no §7 e não lhe tenha mencionado a garagem no §8."
+  }
+ ]
+}

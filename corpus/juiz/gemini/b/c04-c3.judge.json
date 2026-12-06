@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c04-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "E",
+   "justification": "Zuleica afirma que o papel era o contrato de empenho, mas a premissa diz que ela não sabia o que Anselmo assinara, e não mostra que tenha descoberto isso."
+  }
+ ]
+}

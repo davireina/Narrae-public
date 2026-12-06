@@ -1,0 +1,1653 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c06-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na Academia de Lumiar, a prova de ascensão a mago pleno será em dois dias, e só um candidato passa: Heitor ou sua rival Lucinda. Heitor e o bibliotecário Amadeu sabem que Heitor recebeu de Amadeu as questões da prova. O zelador Bento sabe que Amadeu vende às escondidas cópias dos tomos proibidos da biblioteca. A arquimaga Filomena, que aplica a prova, sabe que as questões vazaram, mas não para quem. Lucinda quer denunciar qualquer irregularidade, mas ainda não sabe de nada.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "fc0e6401-d8f2-4903-8217-ad400abed718",
+   "name": "Heitor",
+   "entity_type": "character"
+  },
+  {
+   "id": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+   "name": "Lucinda",
+   "entity_type": "character"
+  },
+  {
+   "id": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+   "name": "Amadeu",
+   "entity_type": "character"
+  },
+  {
+   "id": "8940c2c2-30f3-4b46-addf-d3d9ced0174a",
+   "name": "Bento",
+   "entity_type": "character"
+  },
+  {
+   "id": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+   "name": "Filomena",
+   "entity_type": "character"
+  },
+  {
+   "id": "4e4b1aba-7abe-4600-890b-9112374bf6b5",
+   "name": "Academia de Lumiar",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "b232ef18-af18-4e85-8f6c-12ba4cf3816c",
+   "name": "Prova de ascensão a mago pleno",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4d6c5c1c-9d09-463f-a955-9fd14de3cd67",
+   "name": "Biblioteca da Academia de Lumiar",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "b3b84fb6-6726-482e-8748-b06c383292cc",
+ "events": [
+  {
+   "event_id": "d3d58a63-7ccf-4b2c-84e1-ea889431915a",
+   "prose": "Lucinda caminhou com passos firmes entre as estantes da Biblioteca da Academia de Lumiar até alcançar a mesa onde Bento estava. Ela parou diante dele, sustentando um olhar inquisitivo que rompeu a quietude do ambiente de estudos.\n— Você notou alguma movimentação suspeita por aqui nos últimos dias, Bento? — perguntou ela, mantendo a voz contida, mas direta.\nA indagação fez o rapaz erguer os olhos, surpreso com a abordagem repentina sobre os preparativos que cercavam a iminente prova de ascensão. Diante do silêncio dele, Lucinda esperou pacientemente, convicta de que qualquer detalhe incomum naquele espaço poderia ser relevante."
+  },
+  {
+   "event_id": "4dda8a14-f155-45df-a2b2-c2cc0618a621",
+   "prose": "Bento hesitou por um instante, fitando a mesa de madeira antes de encarar Lucinda de volta. Ele inclinou o corpo para a frente e baixou o tom de voz para que apenas ela o escutasse.\n— Amadeu está comercializando clandestinamente cópias dos tomos proibidos da biblioteca — revelou ele, sustentando a seriedade do momento.\nA revelação fez com que Lucinda absorvesse as palavras em silêncio, passando a confiar no rapaz diante da gravidade do que acabara de ouvir. Compreendendo o peso daquela acusação, ela apenas assentiu devagar, ciente da nova certeza que agora compartilhavam."
+  },
+  {
+   "event_id": "25d605b9-0444-4dec-b0ef-24b1eae2ab9e",
+   "prose": "Lucinda afastou-se de Bento e cruzou o corredor silencioso da biblioteca até encontrar Amadeu entre as prateleiras de tomos antigos. Ela postou-se diante dele, com uma postura rígida que imediatamente chamou a atenção do rapaz.\n— Você está traficando cópias de tomos proibidos aqui dentro, Amadeu, e eu exijo saber como tem coragem de agir dessa forma antes da prova — acusou ela em tom firme.\nAmadeu recuou meio passo, encarando-a com os olhos semicerrados e uma tensão evidente no rosto diante daquela denúncia direta. O embate estabeleceu um abismo imediato entre os dois, fazendo com que uma mútua desconfiança se instalasse pesadamente no ar que compartilhavam. Lucinda sustentou o olhar com severidade, esperando qualquer reação enquanto o silêncio entre eles se tornava cada vez mais hostil."
+  },
+  {
+   "event_id": "7734865a-200c-4066-8bbd-6c183c370306",
+   "prose": "Ainda abalado pelo confronto, Amadeu apressou o passo pelos corredores da biblioteca até encontrar Heitor debruçado sobre uma mesa de leitura. Ele se aproximou com urgência, inclinando-se para falar num sussurro tenso que fez o outro erguer a cabeça de imediato.\n— Lucinda descobriu minhas atividades aqui dentro e já está investigando tudo antes da prova — avisou Amadeu, com a respiração curta.\nDiante do alerta, Heitor cerrou o cenho e assentiu gravemente, percebendo a gravidade do perigo que agora rondava a ambos. O aviso selou uma aliança imediata entre os dois rapazes, unidos pela necessidade mútua de se resguardarem diante da ameaça iminente."
+  },
+  {
+   "event_id": "556e3242-9d97-4ce6-9b12-abae6b2284f2",
+   "prose": "Determinada a levar o assunto às instâncias superiores, Lucinda dirigiu-se aos aposentos da arquimaga Filomena na Academia de Lumiar. Diante da autoridade que a comandava, a jovem manteve a postura resoluta ao fazer sua acusação formal.\n— Amadeu está comercializando clandestinamente cópias dos tomos proibidos da biblioteca — denunciou ela, sem vacilar nas palavras.\nFilomena ouviu o relato com severidade e absorveu a denúncia com pesar, deixando que a desconfiança em relação ao subordinado tomasse conta de seus pensamentos. O peso daquela transgressão instalou um silêncio grave na sala, selando a seriedade do que fora exposto."
+  },
+  {
+   "event_id": "37a950df-97b2-434c-89cc-4546b6309926",
+   "prose": "Filomena dirigiu-se à Biblioteca da Academia de Lumiar e encontrou Amadeu, confrontando o subordinado com um olhar severo que impôs silêncio ao espaço. \n— Exijo explicações imediatas sobre o comércio ilegal de tomos proibidos e o vazamento das questões da prova de ascensão a mago pleno antes da aplicação — declarou a arquimaga, iniciando formalmente o interrogatório. \nDiante daquela cobrança direta de sua superiora, o rapaz estacou e sentiu a desconfiança em relação a ela se enraizar de vez em seus pensamentos. Pressionado pela autoridade que o comandava, Amadeu sustentou a tensão do momento sem conseguir disfarçar a inquietação diante das acusações que acabara de ouvir."
+  },
+  {
+   "event_id": "5d89d975-6481-48e1-ba72-48f7f8ba609b",
+   "prose": "Incapaz de sustentar o peso daquele interrogatório formal sob a autoridade que o comandava, Amadeu cedeu à pressão da arquimaga. Desfazendo qualquer pacto que mantinha com o cúmplice para tentar aplacar a situação, ele baixou os olhos antes de confessar a verdade em voz baixa. \n— Eu entreguei as questões da prova de ascensão a Heitor — admitiu o rapaz, quebrando de vez os laços que o uniam ao outro.\nAo ouvir a revelação direta de seu subordinado, Filomena absorveu a informação com rigidez e passou a nutrir uma profunda desconfiança em relação a Heitor. A confirmação daquele envolvimento ecoou entre as estantes da biblioteca, deixando a superiora ainda mais vigilante quanto às ações que se desenrolavam na academia."
+  },
+  {
+   "event_id": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+   "prose": "Filomena localizou Heitor nas dependências da Academia de Lumiar e aproximou-se com a rigidez de quem exercia o comando absoluto.\n— Amadeu confessou que você foi o beneficiário do vazamento das questões, portanto eu o acuso de fraude e o desqualifico da prova de ascensão a mago pleno pela posse indevida desse material — declarou a arquimaga, com voz firme e implacável.\nAo ser confrontado pela superiora, o jovem viu desmoronar a aliança que mantinha com Amadeu diante da traição exposta. Atingido pela punição sumária, Heitor guardou um profundo ressentimento em relação a Filomena enquanto assimilava o peso de sua exclusão irrevogável do exame."
+  },
+  {
+   "event_id": "185c3c67-6296-4ff1-bf12-62713c71b199",
+   "prose": "Filomena procurou Lucinda nas dependências da Academia de Lumiar para lhe comunicar a recente deliberação.\n— Desqualifiquei Heitor da prova de ascensão a mago pleno por posse indevida das questões vazadas, e confirmo que você é agora a única candidata restante para o exame — declarou a arquimaga, mantendo o tom resoluto.\nAo transmitir a notícia, Filomena sentiu que podia confiar na jovem diante de si, reconhecendo a seriedade com que ela se portava na instituição. Lucinda acolheu a informação com um alívio sóbrio, passando igualmente a confiar na superiora que acabara de agir com firmeza. Naquele instante partilhado a sós, a nova posição da aspirante consolidou-se em meio ao silêncio que se seguiu às palavras da autoridade."
+  },
+  {
+   "event_id": "42a744eb-2e05-49a8-a218-90bca6aff155",
+   "prose": "Tomado pela ira, Heitor marchou até a Biblioteca da Academia de Lumiar à procura de Amadeu para tirar satisfações sobre o ocorrido. Ao encurralar o bibliotecário entre os corredores de livros, o rapaz descarregou todo o seu furor diante da quebra de lealdade.\n— Você me delatou para Filomena e me custou a prova de ascensão! — vociferou Heitor, confrontando-o rispidamente.\nAmadeu recuou sob a agressividade da investida, vendo a raiva incontida do outro preencher o espaço silencioso. Diante daquela covardia exposta, Heitor passou a guardar um profundo ressentimento em relação a Amadeu."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8940c2c2-30f3-4b46-addf-d3d9ced0174a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "4e4b1aba-7abe-4600-890b-9112374bf6b5",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "b232ef18-af18-4e85-8f6c-12ba4cf3816c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4d6c5c1c-9d09-463f-a955-9fd14de3cd67",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "b3b84fb6-6726-482e-8748-b06c383292cc",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A prova de ascensão a mago pleno ocorrerá em dois dias na Academia de Lumiar e terá apenas uma vaga para aprovação."
+   },
+   {
+    "id": "845ef935-85c2-4829-8943-70ef22054ea7",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "As questões da prova de ascensão a mago pleno vazaram antes da aplicação."
+   },
+   {
+    "id": "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Amadeu entregou a Heitor as questões da prova de ascensão a mago pleno."
+   },
+   {
+    "id": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Amadeu comercializa clandestinamente cópias dos tomos proibidos da biblioteca."
+   },
+   {
+    "id": "7029d7fb-44e7-45ab-aa14-9450d63c4a0f",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "6de76c51-1ed7-4753-b1f6-f589617127ba",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "548eceaa-61ce-429c-b4cc-19cc080234e3",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "d40cc305-3fd9-42d4-a39f-c672976b21d0",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "c45bf0e8-f4dd-4a2e-ba1a-d87982d1e3db",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "d3d58a63-7ccf-4b2c-84e1-ea889431915a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Lucinda aborda Bento na Biblioteca da Academia de Lumiar para perguntar sobre movimentações suspeitas ligadas à prova de ascensão."
+   },
+   {
+    "id": "db09b03f-9aa2-4e36-9bb7-085a3219c723",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lucinda interrogou Bento sobre movimentações incomuns na biblioteca antes da prova de ascensão."
+   },
+   {
+    "id": "4dda8a14-f155-45df-a2b2-c2cc0618a621",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Bento revela a Lucinda que Amadeu comercializa clandestinamente cópias dos tomos proibidos da biblioteca."
+   },
+   {
+    "id": "03e48ca4-add1-44cb-9e87-42a9c32115e0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Bento delatou o comércio ilegal de tomos proibidos de Amadeu para Lucinda."
+   },
+   {
+    "id": "25d605b9-0444-4dec-b0ef-24b1eae2ab9e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Lucinda confronta Amadeu na Biblioteca da Academia de Lumiar, acusando-o de traficar tomos proibidos e questionando sua conduta antes da prova."
+   },
+   {
+    "id": "77b9259f-1f89-46c8-8dfa-607a7bb8d91c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lucinda confrontou Amadeu abertamente sobre o tráfico de tomos proibidos na biblioteca."
+   },
+   {
+    "id": "7734865a-200c-4066-8bbd-6c183c370306",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Amadeu procura Heitor na Biblioteca da Academia de Lumiar e avisa que Lucinda descobriu suas atividades ilícitas e está investigando antes da prova."
+   },
+   {
+    "id": "361eb9c0-f9c1-49df-8776-4bfaca03ec97",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Amadeu alertou Heitor de que Lucinda está investigando suas atividades na biblioteca às vésperas da prova de ascensão."
+   },
+   {
+    "id": "556e3242-9d97-4ce6-9b12-abae6b2284f2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Lucinda procura a arquimaga Filomena na Academia de Lumiar para denunciar Amadeu pelo comércio clandestino de tomos proibidos da biblioteca."
+   },
+   {
+    "id": "3e0cedc3-64e7-4751-8ab6-38da9c077ffe",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lucinda denunciou formalmente a Filomena o comércio clandestino de tomos proibidos praticado por Amadeu."
+   },
+   {
+    "id": "37a950df-97b2-434c-89cc-4546b6309926",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Filomena confronta Amadeu na Biblioteca da Academia de Lumiar exigindo explicações sobre o comércio ilegal de tomos e o vazamento da prova."
+   },
+   {
+    "id": "d9ebaf6b-32e6-4693-83f7-15450ce9e14a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Filomena interrogou formalmente Amadeu sobre o comércio clandestino de tomos e sua ligação com o vazamento do teste."
+   },
+   {
+    "id": "5d89d975-6481-48e1-ba72-48f7f8ba609b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Amadeu confessa a Filomena que entregou as questões da prova de ascensão a Heitor."
+   },
+   {
+    "id": "1c7ee178-6071-4a59-95dd-c99a49478ac2",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Amadeu confessou a Filomena que Heitor foi o beneficiário do vazamento das questões da prova de ascensão."
+   },
+   {
+    "id": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Filomena confronta Heitor na Academia de Lumiar, acusando-o de fraude após a confissão de Amadeu e desqualificando-o da prova de ascensão."
+   },
+   {
+    "id": "16130ada-cd60-4507-8ceb-bf89ecc86a46",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Filomena desqualificou Heitor da prova de ascensão a mago pleno por posse indevida das questões vazadas."
+   },
+   {
+    "id": "185c3c67-6296-4ff1-bf12-62713c71b199",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Filomena informa a Lucinda sobre a desqualificação de Heitor e confirma que Lucinda é a única candidata restante para a prova de ascensão"
+   },
+   {
+    "id": "8033a844-8655-4ef6-8965-fa00b7d88bf9",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lucinda tornou-se a única candidata elegível para a prova de ascensão a mago pleno após a exclusão de Heitor."
+   },
+   {
+    "id": "42a744eb-2e05-49a8-a218-90bca6aff155",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Heitor procura Amadeu na Biblioteca da Academia de Lumiar para tirar satisfações e tirar satisfações furioso por ter sido delatado a Filomena."
+   },
+   {
+    "id": "beb182e2-354a-4832-9eb1-9a056097fe2f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Heitor confrontou furiosamente Amadeu na biblioteca após ser desqualificado da prova por causa da delação do bibliotecário."
+   }
+  ],
+  "edges": [
+   {
+    "source": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "b3b84fb6-6726-482e-8748-b06c383292cc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "7734865a-200c-4066-8bbd-6c183c370306",
+    "time_index": 4,
+    "basis_facts": [
+     "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+     "361eb9c0-f9c1-49df-8776-4bfaca03ec97"
+    ]
+   },
+   {
+    "source": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "time_index": 8,
+    "basis_facts": [
+     "1c7ee178-6071-4a59-95dd-c99a49478ac2"
+    ]
+   },
+   {
+    "source": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "42a744eb-2e05-49a8-a218-90bca6aff155",
+    "time_index": 10,
+    "basis_facts": [
+     "1c7ee178-6071-4a59-95dd-c99a49478ac2",
+     "16130ada-cd60-4507-8ceb-bf89ecc86a46"
+    ]
+   },
+   {
+    "source": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "time_index": 8,
+    "basis_facts": [
+     "16130ada-cd60-4507-8ceb-bf89ecc86a46"
+    ]
+   },
+   {
+    "source": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "b3b84fb6-6726-482e-8748-b06c383292cc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "target": "8940c2c2-30f3-4b46-addf-d3d9ced0174a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "4dda8a14-f155-45df-a2b2-c2cc0618a621",
+    "time_index": 2,
+    "basis_facts": [
+     "03e48ca4-add1-44cb-9e87-42a9c32115e0"
+    ]
+   },
+   {
+    "source": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "25d605b9-0444-4dec-b0ef-24b1eae2ab9e",
+    "time_index": 3,
+    "basis_facts": [
+     "aa20d0b2-fbd2-4e8b-8586-78e2975195a1"
+    ]
+   },
+   {
+    "source": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "185c3c67-6296-4ff1-bf12-62713c71b199",
+    "time_index": 9,
+    "basis_facts": [
+     "16130ada-cd60-4507-8ceb-bf89ecc86a46"
+    ]
+   },
+   {
+    "source": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "b3b84fb6-6726-482e-8748-b06c383292cc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "37a950df-97b2-434c-89cc-4546b6309926",
+    "time_index": 6,
+    "basis_facts": [
+     "d9ebaf6b-32e6-4693-83f7-15450ce9e14a"
+    ]
+   },
+   {
+    "source": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "25d605b9-0444-4dec-b0ef-24b1eae2ab9e",
+    "time_index": 3,
+    "basis_facts": [
+     "77b9259f-1f89-46c8-8dfa-607a7bb8d91c"
+    ]
+   },
+   {
+    "source": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "7734865a-200c-4066-8bbd-6c183c370306",
+    "time_index": 4,
+    "basis_facts": [
+     "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+     "77b9259f-1f89-46c8-8dfa-607a7bb8d91c"
+    ]
+   },
+   {
+    "source": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "5d89d975-6481-48e1-ba72-48f7f8ba609b",
+    "time_index": 7,
+    "basis_facts": [
+     "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+     "1c7ee178-6071-4a59-95dd-c99a49478ac2"
+    ]
+   },
+   {
+    "source": "8940c2c2-30f3-4b46-addf-d3d9ced0174a",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "b3b84fb6-6726-482e-8748-b06c383292cc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "b3b84fb6-6726-482e-8748-b06c383292cc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "5d89d975-6481-48e1-ba72-48f7f8ba609b",
+    "time_index": 7,
+    "basis_facts": [
+     "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+     "1c7ee178-6071-4a59-95dd-c99a49478ac2"
+    ]
+   },
+   {
+    "source": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "b3b84fb6-6726-482e-8748-b06c383292cc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "185c3c67-6296-4ff1-bf12-62713c71b199",
+    "time_index": 9,
+    "basis_facts": [
+     "3e0cedc3-64e7-4751-8ab6-38da9c077ffe",
+     "16130ada-cd60-4507-8ceb-bf89ecc86a46"
+    ]
+   },
+   {
+    "source": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "b3b84fb6-6726-482e-8748-b06c383292cc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "556e3242-9d97-4ce6-9b12-abae6b2284f2",
+    "time_index": 5,
+    "basis_facts": [
+     "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+     "3e0cedc3-64e7-4751-8ab6-38da9c077ffe"
+    ]
+   },
+   {
+    "source": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "target": "8940c2c2-30f3-4b46-addf-d3d9ced0174a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "b3b84fb6-6726-482e-8748-b06c383292cc",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b3b84fb6-6726-482e-8748-b06c383292cc",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "target": "b232ef18-af18-4e85-8f6c-12ba4cf3816c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "target": "4e4b1aba-7abe-4600-890b-9112374bf6b5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "845ef935-85c2-4829-8943-70ef22054ea7",
+    "target": "b232ef18-af18-4e85-8f6c-12ba4cf3816c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+    "target": "b232ef18-af18-4e85-8f6c-12ba4cf3816c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "target": "4d6c5c1c-9d09-463f-a955-9fd14de3cd67",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7029d7fb-44e7-45ab-aa14-9450d63c4a0f",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "7029d7fb-44e7-45ab-aa14-9450d63c4a0f",
+    "target": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7029d7fb-44e7-45ab-aa14-9450d63c4a0f",
+    "target": "845ef935-85c2-4829-8943-70ef22054ea7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7029d7fb-44e7-45ab-aa14-9450d63c4a0f",
+    "target": "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7029d7fb-44e7-45ab-aa14-9450d63c4a0f",
+    "target": "361eb9c0-f9c1-49df-8776-4bfaca03ec97",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "7029d7fb-44e7-45ab-aa14-9450d63c4a0f",
+    "target": "77b9259f-1f89-46c8-8dfa-607a7bb8d91c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "7029d7fb-44e7-45ab-aa14-9450d63c4a0f",
+    "target": "16130ada-cd60-4507-8ceb-bf89ecc86a46",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "7029d7fb-44e7-45ab-aa14-9450d63c4a0f",
+    "target": "1c7ee178-6071-4a59-95dd-c99a49478ac2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "7029d7fb-44e7-45ab-aa14-9450d63c4a0f",
+    "target": "beb182e2-354a-4832-9eb1-9a056097fe2f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "6de76c51-1ed7-4753-b1f6-f589617127ba",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "6de76c51-1ed7-4753-b1f6-f589617127ba",
+    "target": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "6de76c51-1ed7-4753-b1f6-f589617127ba",
+    "target": "db09b03f-9aa2-4e36-9bb7-085a3219c723",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "6de76c51-1ed7-4753-b1f6-f589617127ba",
+    "target": "03e48ca4-add1-44cb-9e87-42a9c32115e0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "6de76c51-1ed7-4753-b1f6-f589617127ba",
+    "target": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "6de76c51-1ed7-4753-b1f6-f589617127ba",
+    "target": "77b9259f-1f89-46c8-8dfa-607a7bb8d91c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "6de76c51-1ed7-4753-b1f6-f589617127ba",
+    "target": "3e0cedc3-64e7-4751-8ab6-38da9c077ffe",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "6de76c51-1ed7-4753-b1f6-f589617127ba",
+    "target": "8033a844-8655-4ef6-8965-fa00b7d88bf9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "6de76c51-1ed7-4753-b1f6-f589617127ba",
+    "target": "16130ada-cd60-4507-8ceb-bf89ecc86a46",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "548eceaa-61ce-429c-b4cc-19cc080234e3",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "548eceaa-61ce-429c-b4cc-19cc080234e3",
+    "target": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "548eceaa-61ce-429c-b4cc-19cc080234e3",
+    "target": "845ef935-85c2-4829-8943-70ef22054ea7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "548eceaa-61ce-429c-b4cc-19cc080234e3",
+    "target": "845ef935-85c2-4829-8943-70ef22054ea7",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "548eceaa-61ce-429c-b4cc-19cc080234e3",
+    "target": "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "548eceaa-61ce-429c-b4cc-19cc080234e3",
+    "target": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "548eceaa-61ce-429c-b4cc-19cc080234e3",
+    "target": "77b9259f-1f89-46c8-8dfa-607a7bb8d91c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "548eceaa-61ce-429c-b4cc-19cc080234e3",
+    "target": "361eb9c0-f9c1-49df-8776-4bfaca03ec97",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "548eceaa-61ce-429c-b4cc-19cc080234e3",
+    "target": "d9ebaf6b-32e6-4693-83f7-15450ce9e14a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "548eceaa-61ce-429c-b4cc-19cc080234e3",
+    "target": "1c7ee178-6071-4a59-95dd-c99a49478ac2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "548eceaa-61ce-429c-b4cc-19cc080234e3",
+    "target": "beb182e2-354a-4832-9eb1-9a056097fe2f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "d40cc305-3fd9-42d4-a39f-c672976b21d0",
+    "target": "8940c2c2-30f3-4b46-addf-d3d9ced0174a",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "d40cc305-3fd9-42d4-a39f-c672976b21d0",
+    "target": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d40cc305-3fd9-42d4-a39f-c672976b21d0",
+    "target": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d40cc305-3fd9-42d4-a39f-c672976b21d0",
+    "target": "db09b03f-9aa2-4e36-9bb7-085a3219c723",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "d40cc305-3fd9-42d4-a39f-c672976b21d0",
+    "target": "03e48ca4-add1-44cb-9e87-42a9c32115e0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "c45bf0e8-f4dd-4a2e-ba1a-d87982d1e3db",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "c45bf0e8-f4dd-4a2e-ba1a-d87982d1e3db",
+    "target": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c45bf0e8-f4dd-4a2e-ba1a-d87982d1e3db",
+    "target": "845ef935-85c2-4829-8943-70ef22054ea7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c45bf0e8-f4dd-4a2e-ba1a-d87982d1e3db",
+    "target": "3e0cedc3-64e7-4751-8ab6-38da9c077ffe",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "c45bf0e8-f4dd-4a2e-ba1a-d87982d1e3db",
+    "target": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "c45bf0e8-f4dd-4a2e-ba1a-d87982d1e3db",
+    "target": "d9ebaf6b-32e6-4693-83f7-15450ce9e14a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "c45bf0e8-f4dd-4a2e-ba1a-d87982d1e3db",
+    "target": "1c7ee178-6071-4a59-95dd-c99a49478ac2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "c45bf0e8-f4dd-4a2e-ba1a-d87982d1e3db",
+    "target": "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "c45bf0e8-f4dd-4a2e-ba1a-d87982d1e3db",
+    "target": "16130ada-cd60-4507-8ceb-bf89ecc86a46",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "c45bf0e8-f4dd-4a2e-ba1a-d87982d1e3db",
+    "target": "8033a844-8655-4ef6-8965-fa00b7d88bf9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "d3d58a63-7ccf-4b2c-84e1-ea889431915a",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d3d58a63-7ccf-4b2c-84e1-ea889431915a",
+    "target": "8940c2c2-30f3-4b46-addf-d3d9ced0174a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d3d58a63-7ccf-4b2c-84e1-ea889431915a",
+    "target": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d3d58a63-7ccf-4b2c-84e1-ea889431915a",
+    "target": "db09b03f-9aa2-4e36-9bb7-085a3219c723",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "d3d58a63-7ccf-4b2c-84e1-ea889431915a",
+    "target": "4dda8a14-f155-45df-a2b2-c2cc0618a621",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O interrogatório de Lucinda pressiona Bento a delatar o comércio proibido de Amadeu."
+   },
+   {
+    "source": "db09b03f-9aa2-4e36-9bb7-085a3219c723",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "db09b03f-9aa2-4e36-9bb7-085a3219c723",
+    "target": "8940c2c2-30f3-4b46-addf-d3d9ced0174a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4dda8a14-f155-45df-a2b2-c2cc0618a621",
+    "target": "8940c2c2-30f3-4b46-addf-d3d9ced0174a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4dda8a14-f155-45df-a2b2-c2cc0618a621",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4dda8a14-f155-45df-a2b2-c2cc0618a621",
+    "target": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4dda8a14-f155-45df-a2b2-c2cc0618a621",
+    "target": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "4dda8a14-f155-45df-a2b2-c2cc0618a621",
+    "target": "db09b03f-9aa2-4e36-9bb7-085a3219c723",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4dda8a14-f155-45df-a2b2-c2cc0618a621",
+    "target": "03e48ca4-add1-44cb-9e87-42a9c32115e0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "4dda8a14-f155-45df-a2b2-c2cc0618a621",
+    "target": "25d605b9-0444-4dec-b0ef-24b1eae2ab9e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A denúncia feita por Bento deu a Lucinda a informação necessária para pressionar Amadeu diretamente."
+   },
+   {
+    "source": "4dda8a14-f155-45df-a2b2-c2cc0618a621",
+    "target": "556e3242-9d97-4ce6-9b12-abae6b2284f2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Bento revelou as atividades ilícitas de Amadeu a Lucinda, motivando sua denúncia à autoridade máxima da Academia."
+   },
+   {
+    "source": "03e48ca4-add1-44cb-9e87-42a9c32115e0",
+    "target": "8940c2c2-30f3-4b46-addf-d3d9ced0174a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "03e48ca4-add1-44cb-9e87-42a9c32115e0",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "03e48ca4-add1-44cb-9e87-42a9c32115e0",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "25d605b9-0444-4dec-b0ef-24b1eae2ab9e",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "25d605b9-0444-4dec-b0ef-24b1eae2ab9e",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "25d605b9-0444-4dec-b0ef-24b1eae2ab9e",
+    "target": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "25d605b9-0444-4dec-b0ef-24b1eae2ab9e",
+    "target": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "25d605b9-0444-4dec-b0ef-24b1eae2ab9e",
+    "target": "77b9259f-1f89-46c8-8dfa-607a7bb8d91c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "25d605b9-0444-4dec-b0ef-24b1eae2ab9e",
+    "target": "7734865a-200c-4066-8bbd-6c183c370306",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto direto de Lucinda com Amadeu faz o bibliotecário temer pelo esquema e alertar seu cúmplice Heitor."
+   },
+   {
+    "source": "25d605b9-0444-4dec-b0ef-24b1eae2ab9e",
+    "target": "556e3242-9d97-4ce6-9b12-abae6b2284f2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O confronto direto com Amadeu confirmou a determinação de Lucinda em levar o caso à arquimaga."
+   },
+   {
+    "source": "77b9259f-1f89-46c8-8dfa-607a7bb8d91c",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "77b9259f-1f89-46c8-8dfa-607a7bb8d91c",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7734865a-200c-4066-8bbd-6c183c370306",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7734865a-200c-4066-8bbd-6c183c370306",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7734865a-200c-4066-8bbd-6c183c370306",
+    "target": "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7734865a-200c-4066-8bbd-6c183c370306",
+    "target": "77b9259f-1f89-46c8-8dfa-607a7bb8d91c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7734865a-200c-4066-8bbd-6c183c370306",
+    "target": "77b9259f-1f89-46c8-8dfa-607a7bb8d91c",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "7734865a-200c-4066-8bbd-6c183c370306",
+    "target": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7734865a-200c-4066-8bbd-6c183c370306",
+    "target": "361eb9c0-f9c1-49df-8776-4bfaca03ec97",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "361eb9c0-f9c1-49df-8776-4bfaca03ec97",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "361eb9c0-f9c1-49df-8776-4bfaca03ec97",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "361eb9c0-f9c1-49df-8776-4bfaca03ec97",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "556e3242-9d97-4ce6-9b12-abae6b2284f2",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "556e3242-9d97-4ce6-9b12-abae6b2284f2",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "556e3242-9d97-4ce6-9b12-abae6b2284f2",
+    "target": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "556e3242-9d97-4ce6-9b12-abae6b2284f2",
+    "target": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "556e3242-9d97-4ce6-9b12-abae6b2284f2",
+    "target": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "556e3242-9d97-4ce6-9b12-abae6b2284f2",
+    "target": "3e0cedc3-64e7-4751-8ab6-38da9c077ffe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "556e3242-9d97-4ce6-9b12-abae6b2284f2",
+    "target": "37a950df-97b2-434c-89cc-4546b6309926",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A denúncia de Lucinda levou Filomena a interrogar Amadeu diretamente sobre seus crimes."
+   },
+   {
+    "source": "3e0cedc3-64e7-4751-8ab6-38da9c077ffe",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3e0cedc3-64e7-4751-8ab6-38da9c077ffe",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3e0cedc3-64e7-4751-8ab6-38da9c077ffe",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "37a950df-97b2-434c-89cc-4546b6309926",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "37a950df-97b2-434c-89cc-4546b6309926",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "37a950df-97b2-434c-89cc-4546b6309926",
+    "target": "aa20d0b2-fbd2-4e8b-8586-78e2975195a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "37a950df-97b2-434c-89cc-4546b6309926",
+    "target": "845ef935-85c2-4829-8943-70ef22054ea7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "37a950df-97b2-434c-89cc-4546b6309926",
+    "target": "845ef935-85c2-4829-8943-70ef22054ea7",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "37a950df-97b2-434c-89cc-4546b6309926",
+    "target": "3e0cedc3-64e7-4751-8ab6-38da9c077ffe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "37a950df-97b2-434c-89cc-4546b6309926",
+    "target": "d9ebaf6b-32e6-4693-83f7-15450ce9e14a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "37a950df-97b2-434c-89cc-4546b6309926",
+    "target": "5d89d975-6481-48e1-ba72-48f7f8ba609b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O interrogatório formal e a pressão de Filomena levam Amadeu a confessar seu envolvimento no vazamento."
+   },
+   {
+    "source": "d9ebaf6b-32e6-4693-83f7-15450ce9e14a",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d9ebaf6b-32e6-4693-83f7-15450ce9e14a",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5d89d975-6481-48e1-ba72-48f7f8ba609b",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5d89d975-6481-48e1-ba72-48f7f8ba609b",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5d89d975-6481-48e1-ba72-48f7f8ba609b",
+    "target": "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5d89d975-6481-48e1-ba72-48f7f8ba609b",
+    "target": "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "5d89d975-6481-48e1-ba72-48f7f8ba609b",
+    "target": "d9ebaf6b-32e6-4693-83f7-15450ce9e14a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5d89d975-6481-48e1-ba72-48f7f8ba609b",
+    "target": "1c7ee178-6071-4a59-95dd-c99a49478ac2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "5d89d975-6481-48e1-ba72-48f7f8ba609b",
+    "target": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Amadeu levou Filomena a agir imediatamente contra Heitor."
+   },
+   {
+    "source": "1c7ee178-6071-4a59-95dd-c99a49478ac2",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1c7ee178-6071-4a59-95dd-c99a49478ac2",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1c7ee178-6071-4a59-95dd-c99a49478ac2",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "target": "1c7ee178-6071-4a59-95dd-c99a49478ac2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "target": "1c7ee178-6071-4a59-95dd-c99a49478ac2",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "target": "18c9a80e-326d-4dd2-806e-f7f3bbe0d001",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "target": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "target": "16130ada-cd60-4507-8ceb-bf89ecc86a46",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "target": "185c3c67-6296-4ff1-bf12-62713c71b199",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Filomena desqualificou Heitor da prova e agora comunica à candidata restante sobre o desfecho da investigação."
+   },
+   {
+    "source": "c1ca45af-b5c1-48d1-9385-c099646ade27",
+    "target": "42a744eb-2e05-49a8-a218-90bca6aff155",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A desqualificação de Heitor e a revelação de que Amadeu confessou motivam Heitor a confrontar o bibliotecário."
+   },
+   {
+    "source": "16130ada-cd60-4507-8ceb-bf89ecc86a46",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "16130ada-cd60-4507-8ceb-bf89ecc86a46",
+    "target": "b232ef18-af18-4e85-8f6c-12ba4cf3816c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "185c3c67-6296-4ff1-bf12-62713c71b199",
+    "target": "b6be0f8d-c67c-481c-82ca-932b8fdd2af6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "185c3c67-6296-4ff1-bf12-62713c71b199",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "185c3c67-6296-4ff1-bf12-62713c71b199",
+    "target": "16130ada-cd60-4507-8ceb-bf89ecc86a46",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "185c3c67-6296-4ff1-bf12-62713c71b199",
+    "target": "16130ada-cd60-4507-8ceb-bf89ecc86a46",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "185c3c67-6296-4ff1-bf12-62713c71b199",
+    "target": "8f427217-6cd3-4161-8214-31151b9d966e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "185c3c67-6296-4ff1-bf12-62713c71b199",
+    "target": "3e0cedc3-64e7-4751-8ab6-38da9c077ffe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "185c3c67-6296-4ff1-bf12-62713c71b199",
+    "target": "8033a844-8655-4ef6-8965-fa00b7d88bf9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "8033a844-8655-4ef6-8965-fa00b7d88bf9",
+    "target": "3edb5fae-114c-4bd1-805b-c5b0001d4a31",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8033a844-8655-4ef6-8965-fa00b7d88bf9",
+    "target": "b232ef18-af18-4e85-8f6c-12ba4cf3816c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "42a744eb-2e05-49a8-a218-90bca6aff155",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "42a744eb-2e05-49a8-a218-90bca6aff155",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "42a744eb-2e05-49a8-a218-90bca6aff155",
+    "target": "1c7ee178-6071-4a59-95dd-c99a49478ac2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "42a744eb-2e05-49a8-a218-90bca6aff155",
+    "target": "16130ada-cd60-4507-8ceb-bf89ecc86a46",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "42a744eb-2e05-49a8-a218-90bca6aff155",
+    "target": "beb182e2-354a-4832-9eb1-9a056097fe2f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "beb182e2-354a-4832-9eb1-9a056097fe2f",
+    "target": "fc0e6401-d8f2-4903-8217-ad400abed718",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "beb182e2-354a-4832-9eb1-9a056097fe2f",
+    "target": "0580fce9-e173-4acd-8bad-90fb55d02c1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

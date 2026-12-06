@@ -1,0 +1,1803 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c36-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na base Fênix, na Antártida, em 2070, o último voo antes do inverno polar sai em dois dias. A cientista Lorena e o mecânico Vítor planejam embarcar levando os dados climáticos que o governo mandou destruir. O chefe da base, Mauro, antigo companheiro de Lorena, recebeu ordem de detê-los se tentarem sair com os dados; só ele sabe da ordem. A meteorologista Sueli sabe que alguém copiou os dados antes da destruição, mas não sabe quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+   "name": "Lorena",
+   "entity_type": "character"
+  },
+  {
+   "id": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+   "name": "Vítor",
+   "entity_type": "character"
+  },
+  {
+   "id": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+   "name": "Mauro",
+   "entity_type": "character"
+  },
+  {
+   "id": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+   "name": "Sueli",
+   "entity_type": "character"
+  },
+  {
+   "id": "cd2ad9bf-1b34-4fb5-87f4-baa30565cea5",
+   "name": "Base Fênix",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "1d5a3239-8ad6-4e4b-8de1-a4e3d554dafd",
+   "name": "governo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+   "name": "dados climáticos",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "109b5a9c-f06c-4178-a824-50faa5929186",
+   "name": "último voo",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+ "events": [
+  {
+   "event_id": "7609df55-6d73-441a-834d-b00a554015ed",
+   "prose": "Sueli procurou seu superior nas instalações da Base Fênix com uma expressão tensa. Diante de Mauro, ela prestou o relatório formal que alterava a situação dos arquivos condenados.\n— Detectei uma transferência não autorizada no sistema — disse ela, mantendo a postura diante do comandante.\n— Alguém aqui dentro copiou os dados climáticos antes de serem destruídos.\nMauro ouviu o comunicado em silêncio, absorvendo a gravidade da quebra de protocolo que acabara de ser exposta."
+  },
+  {
+   "event_id": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+   "prose": "Mauro procurou Lorena e garantiu que ficassem a sós em um dos corredores da Base Fênix antes de abordá-la. Olhando fixamente para a mulher que fora sua companheira no passado, ele deixou de lado qualquer vestígio de intimidade para confrontá-la diretamente.\n— Alguém aqui dentro copiou os dados climáticos antes da destruição — afirmou ele, medindo cada reação dela em tom controlado.\n— Se esses arquivos tentarem sair da base, ninguém vai passar pelos portões sem ser impedido.\nLorena sustentou o olhar, sentindo a desconfiança mútua se instalar de vez entre os dois diante do aviso velado."
+  },
+  {
+   "event_id": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+   "prose": "Lorena seguiu direto para a oficina da Base Fênix e encontrou Vítor sozinho entre as bancadas de trabalho. Ela se aproximou do aliado e relatou em voz baixa a conversa tensa que acabara de enfrentar com o comandante.\n— Mauro me confrontou em particular sobre a cópia dos dados climáticos e avisou que qualquer tentativa de tirá-los daqui será barrada — sussurrou ela, observando a reação imediata do rapaz.\nAo ouvir a ameaça explícita do superior, Vítor passou a desconfiar abertamente das intenções de Mauro e concordou sem hesitar com a urgência da situação. Diante da vigilância iminente, os dois combinaram adiantar os preparativos para ocultar os arquivos a bordo do último voo e assegurar a fuga."
+  },
+  {
+   "event_id": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+   "prose": "Aproveitando uma brecha na movimentação do hangar da Base Fênix, Vítor aproximou-se da aeronave designada para a última partida antes do inverno. Com gestos rápidos e calculados para não chamar atenção, ele acessou o compartimento de carga da fuselagem. O rapaz posicionou a pequena unidade de armazenamento contendo os dados climáticos em um vão discreto entre os painéis estruturais, mantendo o dispositivo fora do campo de visão imediato de qualquer vistoria superficial. Após travar o fecho secundário que camuflava o esconderijo, ele recuou com discrição para longe do avião. A etapa crucial do plano fora executada sem testemunhas, deixando os arquivos protegidos a bordo enquanto aguardavam o momento do embarque."
+  },
+  {
+   "event_id": "918caaa0-8d84-46b0-9ac0-afd16824d813",
+   "prose": "Vítor retornou à oficina da Base Fênix e caminhou depressa até o ponto onde Lorena o aguardava. Ele manteve a voz baixa para garantir que apenas sua aliada escutasse a confirmação do plano.\n— Escondi os dados climáticos no compartimento de carga do último voo — relatou ele, indicando com um gesto breve que o objetivo fora concluído.\nLorena acolheu a informação com um aceno contido, ciente de que haviam dado o passo necessário para contornar a vigilância estabelecida."
+  },
+  {
+   "event_id": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+   "prose": "Mauro chamou Sueli para uma conversa reservada na Base Fênix, decidido a fechar o cerco contra qualquer tentativa de fuga das informações. Diante da subalterna, o comandante estabeleceu uma nova aliança operacional ao confiar a ela uma tarefa crucial para conter a quebra de segurança.\n— Monitore com discrição todos os acessos ao hangar e verifique minuciosamente os registros de carga do último voo — ordenou ele, mantendo o tom firme e direto.\nSueli assentiu prontamente, assumindo a responsabilidade da vigilância sobre a aeronave designada para partir antes do inverno. Com o alinhamento selado entre os dois, a movimentação na pista e os manifestos de embarque passavam a ser alvo de um controle rigoroso."
+  },
+  {
+   "event_id": "658c1485-d41a-45eb-926a-da4a97507629",
+   "prose": "Sueli assumiu o terminal de controle na Base Fênix e iniciou a verificação minuciosa dos sensores do hangar. Ao cruzar os registros de entrada com os relatórios do sistema, ela detectou uma movimentação recente e não autorizada junto à aeronave do último voo. O rastro digital revelou com clareza que fora Vítor quem se aproximara e acessara o compartimento de carga sem qualquer permissão formal. Diante da tela, a constatação daquela conduta clandestina fez nascer nela uma profunda desconfiança em relação ao rapaz."
+  },
+  {
+   "event_id": "ac63d8f9-98dd-48e3-a847-83bd49a6fc98",
+   "prose": "Sueli dirigiu-se à sala de comando da Base Fênix para apresentar suas constatações ao comandante Mauro. Sem hesitar, ela transmitiu com precisão o que havia acabado de descobrir nas telas de vigilância.\n— Vítor acessou sem autorização o compartimento de carga do último voo — relatou ela com firmeza.\nMauro absorveu a denúncia em silêncio, processando a gravidade da violação cometida por seu subordinado. A confirmação daquela intrusão fez romper qualquer segurança prévia, instalando no comandante uma imediata desconfiança em relação a Vítor."
+  },
+  {
+   "event_id": "43e8b6ab-9ce7-4c5a-bd1b-4bc2ad974b41",
+   "prose": "Mauro dirigiu-se imediatamente ao hangar e entrou no compartimento de carga da aeronave preparada para a partida. Guiado pelas informações recebidas, o comandante iniciou uma vistoria minuciosa entre os volumes e estruturas do setor. A busca sistemática logo revelou um invólucro disfarçado em um dos recessos do espaço. Ao examiná-lo, Mauro encontrou a unidade de armazenamento que continha os dados climáticos, confiscando o dispositivo de imediato. Com o objeto sob sua posse, ele recolheu o material em silêncio para assegurar o cumprimento de suas ordens."
+  },
+  {
+   "event_id": "48301452-afcf-41d6-a293-1b799887ed53",
+   "prose": "Mauro seguiu com passos firmes até a oficina da Base Fênix, onde encontrou Vítor ocupado entre as bancadas de trabalho. Sem rodeios, o comandante estendeu a mão fechada e abriu os dedos, exibindo a unidade de armazenamento que acabara de retirar do compartimento de carga do último voo.\n— Encontrei isso escondido na aeronave — disparou Mauro, fixando o olhar no rapaz com severidade imediata. — Você vai me explicar agora essa tentativa de contrabandear os dados climáticos e com quem está agindo.\nA revelação direta do dispositivo confiscado e a acusação frontal desfizeram qualquer aparência de subordinação pacífica entre os dois. Diante do ultimato, a postura rígida de Mauro e a reação tensa de Vítor consolidaram entre eles uma rivalidade aberta e irremediável."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "cd2ad9bf-1b34-4fb5-87f4-baa30565cea5",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "1d5a3239-8ad6-4e4b-8de1-a4e3d554dafd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "109b5a9c-f06c-4178-a824-50faa5929186",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "cdf54612-5b2d-493b-a275-5ad9198744c0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O último voo antes do inverno polar parte da Base Fênix em dois dias."
+   },
+   {
+    "id": "958125e6-419e-4707-a56e-8990d43dbcf0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O governo ordenou a destruição dos dados climáticos da Base Fênix."
+   },
+   {
+    "id": "43d94972-337d-4f9d-b87f-e31f2ae73ee7",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lorena e Vítor copiaram os dados climáticos antes da destruição ordenada pelo governo."
+   },
+   {
+    "id": "08eb5b7e-49f0-475c-9e6f-6cadceddba4a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Os dados climáticos foram copiados por alguém da Base Fênix antes de sua destruição."
+   },
+   {
+    "id": "95434308-8a92-4a2c-a543-2233698cecf0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lorena e Vítor planejam embarcar no último voo levando consigo os dados climáticos."
+   },
+   {
+    "id": "8e109af2-b6f5-4e99-9305-166f57a86d31",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O governo enviou uma ordem secreta a Mauro para deter qualquer pessoa que tente sair com os dados climáticos."
+   },
+   {
+    "id": "de36e7cb-1894-428d-a93b-c71a673ff416",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Mauro e Lorena foram companheiros no passado."
+   },
+   {
+    "id": "7d8408df-ea46-4022-98be-64bbe9a88c53",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "f5191458-8af5-4de1-9122-c487cb1f8578",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "d4440724-b494-41b2-a4e1-91d2267a56ed",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "7609df55-6d73-441a-834d-b00a554015ed",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Sueli relata a Mauro na Base Fênix que detectou o download não autorizado dos dados climáticos antes de sua destruição."
+   },
+   {
+    "id": "929cfd6a-e551-4290-99ec-5780d0fb69ba",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Sueli informou a Mauro sobre a cópia dos dados climáticos."
+   },
+   {
+    "id": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Mauro confronta Lorena a sós na Base Fênix sobre a cópia clandestina dos dados climáticos e a alerta veladamente sobre as consequências de tentar tirá-los da base"
+   },
+   {
+    "id": "44b3f079-dacb-4b36-a667-480fbb08ec23",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Mauro confrontou Lorena em particular sobre a cópia dos dados climáticos e avisou que qualquer tentativa de retirá-los da Base Fênix será impedida."
+   },
+   {
+    "id": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Lorena procura Vítor na oficina da Base Fênix e relata o confronto com Mauro, combinando adiantar os preparativos de fuga no último voo com os dados climáticos."
+   },
+   {
+    "id": "04a098e9-eb24-43f4-988d-87fb25f833f9",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lorena e Vítor concordaram em antecipar a ocultação dos dados climáticos a bordo do último voo para driblar a vigilância de Mauro."
+   },
+   {
+    "id": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Vítor esconde a unidade de armazenamento com os dados climáticos no compartimento de carga do último voo na Base Fênix."
+   },
+   {
+    "id": "0f0ab837-c620-42ae-814a-a6021d7362cf",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Vítor ocultou os dados climáticos dentro do compartimento de carga do último voo."
+   },
+   {
+    "id": "918caaa0-8d84-46b0-9ac0-afd16824d813",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Vítor informa a Lorena na oficina da Base Fênix que os dados climáticos foram escondidos no compartimento de carga do último voo."
+   },
+   {
+    "id": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Mauro ordena a Sueli que monitore os acessos ao hangar e a carga do último voo na Base Fênix"
+   },
+   {
+    "id": "817572b6-acad-42b5-8f2d-2b8f8fe87bf1",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Mauro ordenou que Sueli monitore discretamente o hangar e os registros de carga do último voo da Base Fênix."
+   },
+   {
+    "id": "658c1485-d41a-45eb-926a-da4a97507629",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Sueli revisa os sensores e registros de acesso do hangar na Base Fênix e descobre a movimentação não autorizada recente de Vítor junto ao compartimento de carga do último voo."
+   },
+   {
+    "id": "56d77113-5869-4b48-b154-9bcc1d8c2ba2",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Sueli identificou pelos registros de monitoramento que Vítor acessou sem autorização o compartimento de carga do último voo na Base Fênix."
+   },
+   {
+    "id": "ac63d8f9-98dd-48e3-a847-83bd49a6fc98",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Sueli relata a Mauro na sala de comando da Base Fênix que Vítor acessou sem autorização o compartimento de carga do último voo."
+   },
+   {
+    "id": "20101b62-f76b-45a3-9f03-c31fe3c5c5bf",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Sueli informou diretamente a Mauro sobre a violação cometida por Vítor no compartimento de carga do último voo."
+   },
+   {
+    "id": "43e8b6ab-9ce7-4c5a-bd1b-4bc2ad974b41",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Mauro inspeciona o compartimento de carga do último voo e confisca a unidade de armazenamento com os dados climáticos escondida por Vítor."
+   },
+   {
+    "id": "3e3c74b5-7482-4440-b2ee-fab8872e7181",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Mauro localizou e confiscou a unidade contendo os dados climáticos que estava escondida no compartimento de carga do último voo."
+   },
+   {
+    "id": "48301452-afcf-41d6-a293-1b799887ed53",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Mauro confronta Vítor na oficina da Base Fênix exibindo a unidade confiscada e interrogando-o sobre a tentativa de contrabando dos dados climáticos."
+   },
+   {
+    "id": "9aad0d85-6057-4241-8932-ed46a44f43db",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Mauro confrontou diretamente Vítor com a posse da unidade confiscada de dados climáticos e exigiu explicações sobre sua cumplicidade."
+   }
+  ],
+  "edges": [
+   {
+    "source": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "ex_partner_of",
+    "axis": "bond",
+    "reason_event": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "time_index": 2,
+    "basis_facts": [
+     "44b3f079-dacb-4b36-a667-480fbb08ec23"
+    ]
+   },
+   {
+    "source": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+    "time_index": 3,
+    "basis_facts": [
+     "44b3f079-dacb-4b36-a667-480fbb08ec23"
+    ]
+   },
+   {
+    "source": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "48301452-afcf-41d6-a293-1b799887ed53",
+    "time_index": 10,
+    "basis_facts": [
+     "3e3c74b5-7482-4440-b2ee-fab8872e7181",
+     "9aad0d85-6057-4241-8932-ed46a44f43db"
+    ]
+   },
+   {
+    "source": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "ex_partner_of",
+    "axis": "bond",
+    "reason_event": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "time_index": 2,
+    "basis_facts": [
+     "08eb5b7e-49f0-475c-9e6f-6cadceddba4a"
+    ]
+   },
+   {
+    "source": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "ac63d8f9-98dd-48e3-a847-83bd49a6fc98",
+    "time_index": 8,
+    "basis_facts": [
+     "56d77113-5869-4b48-b154-9bcc1d8c2ba2"
+    ]
+   },
+   {
+    "source": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "48301452-afcf-41d6-a293-1b799887ed53",
+    "time_index": 10,
+    "basis_facts": [
+     "3e3c74b5-7482-4440-b2ee-fab8872e7181",
+     "9aad0d85-6057-4241-8932-ed46a44f43db"
+    ]
+   },
+   {
+    "source": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "target": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "target": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "time_index": 6,
+    "basis_facts": [
+     "929cfd6a-e551-4290-99ec-5780d0fb69ba",
+     "817572b6-acad-42b5-8f2d-2b8f8fe87bf1"
+    ]
+   },
+   {
+    "source": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "target": "1d5a3239-8ad6-4e4b-8de1-a4e3d554dafd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "658c1485-d41a-45eb-926a-da4a97507629",
+    "time_index": 7,
+    "basis_facts": [
+     "56d77113-5869-4b48-b154-9bcc1d8c2ba2"
+    ]
+   },
+   {
+    "source": "a73eb9b3-d558-45b8-a768-67579e2ed81a",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "cdf54612-5b2d-493b-a275-5ad9198744c0",
+    "target": "109b5a9c-f06c-4178-a824-50faa5929186",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cdf54612-5b2d-493b-a275-5ad9198744c0",
+    "target": "cd2ad9bf-1b34-4fb5-87f4-baa30565cea5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "958125e6-419e-4707-a56e-8990d43dbcf0",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "958125e6-419e-4707-a56e-8990d43dbcf0",
+    "target": "1d5a3239-8ad6-4e4b-8de1-a4e3d554dafd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "43d94972-337d-4f9d-b87f-e31f2ae73ee7",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "43d94972-337d-4f9d-b87f-e31f2ae73ee7",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "43d94972-337d-4f9d-b87f-e31f2ae73ee7",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "08eb5b7e-49f0-475c-9e6f-6cadceddba4a",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "95434308-8a92-4a2c-a543-2233698cecf0",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "95434308-8a92-4a2c-a543-2233698cecf0",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "95434308-8a92-4a2c-a543-2233698cecf0",
+    "target": "109b5a9c-f06c-4178-a824-50faa5929186",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "95434308-8a92-4a2c-a543-2233698cecf0",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8e109af2-b6f5-4e99-9305-166f57a86d31",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8e109af2-b6f5-4e99-9305-166f57a86d31",
+    "target": "1d5a3239-8ad6-4e4b-8de1-a4e3d554dafd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8e109af2-b6f5-4e99-9305-166f57a86d31",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8e109af2-b6f5-4e99-9305-166f57a86d31",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8e109af2-b6f5-4e99-9305-166f57a86d31",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "de36e7cb-1894-428d-a93b-c71a673ff416",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "de36e7cb-1894-428d-a93b-c71a673ff416",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7d8408df-ea46-4022-98be-64bbe9a88c53",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "7d8408df-ea46-4022-98be-64bbe9a88c53",
+    "target": "cdf54612-5b2d-493b-a275-5ad9198744c0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7d8408df-ea46-4022-98be-64bbe9a88c53",
+    "target": "958125e6-419e-4707-a56e-8990d43dbcf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7d8408df-ea46-4022-98be-64bbe9a88c53",
+    "target": "43d94972-337d-4f9d-b87f-e31f2ae73ee7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7d8408df-ea46-4022-98be-64bbe9a88c53",
+    "target": "08eb5b7e-49f0-475c-9e6f-6cadceddba4a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7d8408df-ea46-4022-98be-64bbe9a88c53",
+    "target": "08eb5b7e-49f0-475c-9e6f-6cadceddba4a",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "7d8408df-ea46-4022-98be-64bbe9a88c53",
+    "target": "95434308-8a92-4a2c-a543-2233698cecf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7d8408df-ea46-4022-98be-64bbe9a88c53",
+    "target": "de36e7cb-1894-428d-a93b-c71a673ff416",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7d8408df-ea46-4022-98be-64bbe9a88c53",
+    "target": "44b3f079-dacb-4b36-a667-480fbb08ec23",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "7d8408df-ea46-4022-98be-64bbe9a88c53",
+    "target": "04a098e9-eb24-43f4-988d-87fb25f833f9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "7d8408df-ea46-4022-98be-64bbe9a88c53",
+    "target": "0f0ab837-c620-42ae-814a-a6021d7362cf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "f5191458-8af5-4de1-9122-c487cb1f8578",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "f5191458-8af5-4de1-9122-c487cb1f8578",
+    "target": "cdf54612-5b2d-493b-a275-5ad9198744c0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f5191458-8af5-4de1-9122-c487cb1f8578",
+    "target": "958125e6-419e-4707-a56e-8990d43dbcf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f5191458-8af5-4de1-9122-c487cb1f8578",
+    "target": "43d94972-337d-4f9d-b87f-e31f2ae73ee7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f5191458-8af5-4de1-9122-c487cb1f8578",
+    "target": "08eb5b7e-49f0-475c-9e6f-6cadceddba4a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f5191458-8af5-4de1-9122-c487cb1f8578",
+    "target": "95434308-8a92-4a2c-a543-2233698cecf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f5191458-8af5-4de1-9122-c487cb1f8578",
+    "target": "04a098e9-eb24-43f4-988d-87fb25f833f9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "f5191458-8af5-4de1-9122-c487cb1f8578",
+    "target": "44b3f079-dacb-4b36-a667-480fbb08ec23",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "f5191458-8af5-4de1-9122-c487cb1f8578",
+    "target": "0f0ab837-c620-42ae-814a-a6021d7362cf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "f5191458-8af5-4de1-9122-c487cb1f8578",
+    "target": "9aad0d85-6057-4241-8932-ed46a44f43db",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "f5191458-8af5-4de1-9122-c487cb1f8578",
+    "target": "3e3c74b5-7482-4440-b2ee-fab8872e7181",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "cdf54612-5b2d-493b-a275-5ad9198744c0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "958125e6-419e-4707-a56e-8990d43dbcf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "8e109af2-b6f5-4e99-9305-166f57a86d31",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "de36e7cb-1894-428d-a93b-c71a673ff416",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "929cfd6a-e551-4290-99ec-5780d0fb69ba",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "08eb5b7e-49f0-475c-9e6f-6cadceddba4a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "44b3f079-dacb-4b36-a667-480fbb08ec23",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "817572b6-acad-42b5-8f2d-2b8f8fe87bf1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "20101b62-f76b-45a3-9f03-c31fe3c5c5bf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "56d77113-5869-4b48-b154-9bcc1d8c2ba2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "3e3c74b5-7482-4440-b2ee-fab8872e7181",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "fda0741d-a42a-400d-8d11-28ef837fa059",
+    "target": "9aad0d85-6057-4241-8932-ed46a44f43db",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "d4440724-b494-41b2-a4e1-91d2267a56ed",
+    "target": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "d4440724-b494-41b2-a4e1-91d2267a56ed",
+    "target": "cdf54612-5b2d-493b-a275-5ad9198744c0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d4440724-b494-41b2-a4e1-91d2267a56ed",
+    "target": "958125e6-419e-4707-a56e-8990d43dbcf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d4440724-b494-41b2-a4e1-91d2267a56ed",
+    "target": "08eb5b7e-49f0-475c-9e6f-6cadceddba4a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d4440724-b494-41b2-a4e1-91d2267a56ed",
+    "target": "929cfd6a-e551-4290-99ec-5780d0fb69ba",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "d4440724-b494-41b2-a4e1-91d2267a56ed",
+    "target": "817572b6-acad-42b5-8f2d-2b8f8fe87bf1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "d4440724-b494-41b2-a4e1-91d2267a56ed",
+    "target": "56d77113-5869-4b48-b154-9bcc1d8c2ba2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "d4440724-b494-41b2-a4e1-91d2267a56ed",
+    "target": "20101b62-f76b-45a3-9f03-c31fe3c5c5bf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "7609df55-6d73-441a-834d-b00a554015ed",
+    "target": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7609df55-6d73-441a-834d-b00a554015ed",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7609df55-6d73-441a-834d-b00a554015ed",
+    "target": "08eb5b7e-49f0-475c-9e6f-6cadceddba4a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7609df55-6d73-441a-834d-b00a554015ed",
+    "target": "08eb5b7e-49f0-475c-9e6f-6cadceddba4a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "7609df55-6d73-441a-834d-b00a554015ed",
+    "target": "958125e6-419e-4707-a56e-8990d43dbcf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7609df55-6d73-441a-834d-b00a554015ed",
+    "target": "929cfd6a-e551-4290-99ec-5780d0fb69ba",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "7609df55-6d73-441a-834d-b00a554015ed",
+    "target": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Sueli faz com que Mauro procure Lorena imediatamente para interrogá-la e alertá-la."
+   },
+   {
+    "source": "7609df55-6d73-441a-834d-b00a554015ed",
+    "target": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O alerta inicial de Sueli permite que Mauro use a técnica meteorológica para monitorar os sistemas do hangar."
+   },
+   {
+    "source": "929cfd6a-e551-4290-99ec-5780d0fb69ba",
+    "target": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "929cfd6a-e551-4290-99ec-5780d0fb69ba",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "929cfd6a-e551-4290-99ec-5780d0fb69ba",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "target": "8e109af2-b6f5-4e99-9305-166f57a86d31",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "target": "08eb5b7e-49f0-475c-9e6f-6cadceddba4a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "target": "08eb5b7e-49f0-475c-9e6f-6cadceddba4a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "target": "de36e7cb-1894-428d-a93b-c71a673ff416",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "target": "44b3f079-dacb-4b36-a667-480fbb08ec23",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "target": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto e a ameaça velada de Mauro forçam Lorena a alertar Vítor imediatamente."
+   },
+   {
+    "source": "a7826569-c8fb-44bb-805d-394ad4a124ea",
+    "target": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após confrontar Lorena sem obter confissão ou devolução, Mauro decide intensificar a vigilância sobre os preparativos de embarque."
+   },
+   {
+    "source": "44b3f079-dacb-4b36-a667-480fbb08ec23",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "44b3f079-dacb-4b36-a667-480fbb08ec23",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "44b3f079-dacb-4b36-a667-480fbb08ec23",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+    "target": "43d94972-337d-4f9d-b87f-e31f2ae73ee7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+    "target": "95434308-8a92-4a2c-a543-2233698cecf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+    "target": "44b3f079-dacb-4b36-a667-480fbb08ec23",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+    "target": "44b3f079-dacb-4b36-a667-480fbb08ec23",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+    "target": "cdf54612-5b2d-493b-a275-5ad9198744c0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+    "target": "04a098e9-eb24-43f4-988d-87fb25f833f9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "7bfdb992-4060-4581-a2e3-bcd1c572ac0e",
+    "target": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O plano traçado com Lorena leva Vítor a antecipar a ocultação dos dados no avião."
+   },
+   {
+    "source": "04a098e9-eb24-43f4-988d-87fb25f833f9",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "04a098e9-eb24-43f4-988d-87fb25f833f9",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "04a098e9-eb24-43f4-988d-87fb25f833f9",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "04a098e9-eb24-43f4-988d-87fb25f833f9",
+    "target": "109b5a9c-f06c-4178-a824-50faa5929186",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "target": "109b5a9c-f06c-4178-a824-50faa5929186",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "target": "04a098e9-eb24-43f4-988d-87fb25f833f9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "target": "43d94972-337d-4f9d-b87f-e31f2ae73ee7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "target": "95434308-8a92-4a2c-a543-2233698cecf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "target": "cdf54612-5b2d-493b-a275-5ad9198744c0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "target": "0f0ab837-c620-42ae-814a-a6021d7362cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "target": "918caaa0-8d84-46b0-9ac0-afd16824d813",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Vítor concluiu a ocultação dos dados no avião e relata o sucesso da missão a Lorena."
+   },
+   {
+    "source": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "target": "658c1485-d41a-45eb-926a-da4a97507629",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Vítor foi ao compartimento de carga do último voo esconder os dados climáticos, deixando registros de acesso."
+   },
+   {
+    "source": "bbabf094-d809-4c3c-97ec-e56b3d55b2af",
+    "target": "43e8b6ab-9ce7-4c5a-bd1b-4bc2ad974b41",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Vítor havia colocado os dados no compartimento de carga."
+   },
+   {
+    "source": "0f0ab837-c620-42ae-814a-a6021d7362cf",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0f0ab837-c620-42ae-814a-a6021d7362cf",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0f0ab837-c620-42ae-814a-a6021d7362cf",
+    "target": "109b5a9c-f06c-4178-a824-50faa5929186",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "918caaa0-8d84-46b0-9ac0-afd16824d813",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "918caaa0-8d84-46b0-9ac0-afd16824d813",
+    "target": "34328bf0-5c81-4ffb-b8e4-7a7c2dd9b3b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "918caaa0-8d84-46b0-9ac0-afd16824d813",
+    "target": "04a098e9-eb24-43f4-988d-87fb25f833f9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "918caaa0-8d84-46b0-9ac0-afd16824d813",
+    "target": "0f0ab837-c620-42ae-814a-a6021d7362cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "918caaa0-8d84-46b0-9ac0-afd16824d813",
+    "target": "0f0ab837-c620-42ae-814a-a6021d7362cf",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "target": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "target": "8e109af2-b6f5-4e99-9305-166f57a86d31",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "target": "08eb5b7e-49f0-475c-9e6f-6cadceddba4a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "target": "929cfd6a-e551-4290-99ec-5780d0fb69ba",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "target": "cdf54612-5b2d-493b-a275-5ad9198744c0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "target": "817572b6-acad-42b5-8f2d-2b8f8fe87bf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "target": "658c1485-d41a-45eb-926a-da4a97507629",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Mauro ordenou que Sueli monitorasse os acessos ao hangar e a carga do último voo."
+   },
+   {
+    "source": "4a8d26c7-9b0b-40c1-b0e0-f95b10d8c8d0",
+    "target": "ac63d8f9-98dd-48e3-a847-83bd49a6fc98",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Mauro havia determinado que Sueli monitorasse o hangar e a carga do último voo."
+   },
+   {
+    "source": "817572b6-acad-42b5-8f2d-2b8f8fe87bf1",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "817572b6-acad-42b5-8f2d-2b8f8fe87bf1",
+    "target": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "817572b6-acad-42b5-8f2d-2b8f8fe87bf1",
+    "target": "109b5a9c-f06c-4178-a824-50faa5929186",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "817572b6-acad-42b5-8f2d-2b8f8fe87bf1",
+    "target": "cd2ad9bf-1b34-4fb5-87f4-baa30565cea5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "658c1485-d41a-45eb-926a-da4a97507629",
+    "target": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "658c1485-d41a-45eb-926a-da4a97507629",
+    "target": "cd2ad9bf-1b34-4fb5-87f4-baa30565cea5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "658c1485-d41a-45eb-926a-da4a97507629",
+    "target": "109b5a9c-f06c-4178-a824-50faa5929186",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "658c1485-d41a-45eb-926a-da4a97507629",
+    "target": "817572b6-acad-42b5-8f2d-2b8f8fe87bf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "658c1485-d41a-45eb-926a-da4a97507629",
+    "target": "56d77113-5869-4b48-b154-9bcc1d8c2ba2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "658c1485-d41a-45eb-926a-da4a97507629",
+    "target": "ac63d8f9-98dd-48e3-a847-83bd49a6fc98",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Sueli descobriu a invasão de Vítor aos registros do hangar e vai reportar a seu superior conforme ordenado."
+   },
+   {
+    "source": "56d77113-5869-4b48-b154-9bcc1d8c2ba2",
+    "target": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "56d77113-5869-4b48-b154-9bcc1d8c2ba2",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "56d77113-5869-4b48-b154-9bcc1d8c2ba2",
+    "target": "109b5a9c-f06c-4178-a824-50faa5929186",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "56d77113-5869-4b48-b154-9bcc1d8c2ba2",
+    "target": "cd2ad9bf-1b34-4fb5-87f4-baa30565cea5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ac63d8f9-98dd-48e3-a847-83bd49a6fc98",
+    "target": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ac63d8f9-98dd-48e3-a847-83bd49a6fc98",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ac63d8f9-98dd-48e3-a847-83bd49a6fc98",
+    "target": "56d77113-5869-4b48-b154-9bcc1d8c2ba2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ac63d8f9-98dd-48e3-a847-83bd49a6fc98",
+    "target": "56d77113-5869-4b48-b154-9bcc1d8c2ba2",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "ac63d8f9-98dd-48e3-a847-83bd49a6fc98",
+    "target": "817572b6-acad-42b5-8f2d-2b8f8fe87bf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ac63d8f9-98dd-48e3-a847-83bd49a6fc98",
+    "target": "20101b62-f76b-45a3-9f03-c31fe3c5c5bf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ac63d8f9-98dd-48e3-a847-83bd49a6fc98",
+    "target": "43e8b6ab-9ce7-4c5a-bd1b-4bc2ad974b41",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Sueli informou a Mauro sobre o acesso não autorizado de Vítor ao compartimento de carga."
+   },
+   {
+    "source": "20101b62-f76b-45a3-9f03-c31fe3c5c5bf",
+    "target": "8ff6e54e-a7cd-44e9-bf17-4daca46e8d44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "20101b62-f76b-45a3-9f03-c31fe3c5c5bf",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "20101b62-f76b-45a3-9f03-c31fe3c5c5bf",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "20101b62-f76b-45a3-9f03-c31fe3c5c5bf",
+    "target": "109b5a9c-f06c-4178-a824-50faa5929186",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "43e8b6ab-9ce7-4c5a-bd1b-4bc2ad974b41",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "43e8b6ab-9ce7-4c5a-bd1b-4bc2ad974b41",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "43e8b6ab-9ce7-4c5a-bd1b-4bc2ad974b41",
+    "target": "109b5a9c-f06c-4178-a824-50faa5929186",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "43e8b6ab-9ce7-4c5a-bd1b-4bc2ad974b41",
+    "target": "56d77113-5869-4b48-b154-9bcc1d8c2ba2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "43e8b6ab-9ce7-4c5a-bd1b-4bc2ad974b41",
+    "target": "20101b62-f76b-45a3-9f03-c31fe3c5c5bf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "43e8b6ab-9ce7-4c5a-bd1b-4bc2ad974b41",
+    "target": "8e109af2-b6f5-4e99-9305-166f57a86d31",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "43e8b6ab-9ce7-4c5a-bd1b-4bc2ad974b41",
+    "target": "3e3c74b5-7482-4440-b2ee-fab8872e7181",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "43e8b6ab-9ce7-4c5a-bd1b-4bc2ad974b41",
+    "target": "48301452-afcf-41d6-a293-1b799887ed53",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Mauro confiscou a unidade com os dados climáticos que Vítor havia escondido e vai tirá-la a limpo com o mecânico."
+   },
+   {
+    "source": "3e3c74b5-7482-4440-b2ee-fab8872e7181",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3e3c74b5-7482-4440-b2ee-fab8872e7181",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3e3c74b5-7482-4440-b2ee-fab8872e7181",
+    "target": "109b5a9c-f06c-4178-a824-50faa5929186",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "48301452-afcf-41d6-a293-1b799887ed53",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "48301452-afcf-41d6-a293-1b799887ed53",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "48301452-afcf-41d6-a293-1b799887ed53",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "48301452-afcf-41d6-a293-1b799887ed53",
+    "target": "3e3c74b5-7482-4440-b2ee-fab8872e7181",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "48301452-afcf-41d6-a293-1b799887ed53",
+    "target": "3e3c74b5-7482-4440-b2ee-fab8872e7181",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "48301452-afcf-41d6-a293-1b799887ed53",
+    "target": "20101b62-f76b-45a3-9f03-c31fe3c5c5bf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "48301452-afcf-41d6-a293-1b799887ed53",
+    "target": "8e109af2-b6f5-4e99-9305-166f57a86d31",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "48301452-afcf-41d6-a293-1b799887ed53",
+    "target": "9aad0d85-6057-4241-8932-ed46a44f43db",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9aad0d85-6057-4241-8932-ed46a44f43db",
+    "target": "61aa0ca0-4e77-422e-a7cb-2b8d5eaa1971",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9aad0d85-6057-4241-8932-ed46a44f43db",
+    "target": "d2fbedc3-149a-49bc-91fe-6aa89de6ba79",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9aad0d85-6057-4241-8932-ed46a44f43db",
+    "target": "95d09815-9dbb-47c7-8a64-b66cebd6a84d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

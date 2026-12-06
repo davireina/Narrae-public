@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c40-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Flávia afirma que alguém está vendendo a defesa, mas a promessa de Hugo é um segredo que, segundo a premissa, só ele e Magda conhecem, e ninguém a revelou a ela."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Flávia afirma que há relatórios de prontidão adulterados, embora a premissa atribua esse segredo a Nestor e os parágrafos anteriores não mostrem que ela o descobriu."
+  }
+ ]
+}

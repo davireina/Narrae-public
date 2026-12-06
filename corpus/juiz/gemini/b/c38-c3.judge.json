@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c38-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Plínio fala do apagamento dos registros, embora Neusa lhe tenha dito no §5 que foram corrompidos e ele não tenha descoberto a exclusão mostrada no §4; é possível, porém, que esteja apenas inferindo o apagamento a partir da perda dos dados."
+  }
+ ]
+}

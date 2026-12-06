@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c33-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Daiane intercepta o envio das instruções confidenciais e o associa à peça falsificada, embora §3 não mostre como ela soube do conteúdo da lista; há dúvida sobre o que ela poderia ter inferido."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Moisés afirma que Daiane alertou Alan, mas, em §5, Alan só lhe contou que sabia da falsificação, sem identificar sua fonte."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Benício exige a denúncia da omissão deliberada de Paula, embora a premissa e os parágrafos anteriores não mostrem que ele soube que ela conhecia e ocultou a contaminação."
+  }
+ ]
+}

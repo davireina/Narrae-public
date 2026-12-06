@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c16-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Gilson esconde o restante da proposta do concorrente, embora a premissa diga que somente Pâmela sabe que ele a recebeu."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Marisa fica atordoada com a revelação dos três meses de dívida e do possível despejo, embora Luciano já lhe tenha contado isso no §2."
+  }
+ ]
+}

@@ -1,0 +1,1545 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c09-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na aldeia de Carvalhal, a assembleia vota em três dias se vai queimar o bosque, que culpam pela peste no gado. O pacto antigo com os espíritos proíbe cortar o carvalho grande; o caçador Lourenço o cortou no inverno, e a anciã Hermínia o acobertou. O moleiro Custódio sabe que a peste começou no moinho dele, com o grão estragado que deu ao gado. Aurélia sabe que o carvalho foi cortado, mas não por quem. Seu noivo, Gervásio, conduz a votação e precisa decidir com o que souber até lá.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "84511082-ee12-422c-96ae-0735735d1c52",
+   "name": "Gervásio",
+   "entity_type": "character"
+  },
+  {
+   "id": "71d96952-1713-402c-aaeb-bc324b4ad588",
+   "name": "Aurélia",
+   "entity_type": "character"
+  },
+  {
+   "id": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+   "name": "Lourenço",
+   "entity_type": "character"
+  },
+  {
+   "id": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+   "name": "Hermínia",
+   "entity_type": "character"
+  },
+  {
+   "id": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+   "name": "Custódio",
+   "entity_type": "character"
+  },
+  {
+   "id": "e15e983d-3ebf-4dc9-a8eb-ae75f6b642c2",
+   "name": "Carvalhal",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "0fcc872d-b417-4c56-8798-33f0ea8b7d3c",
+   "name": "bosque de Carvalhal",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "015492c3-7eab-47eb-8f9c-5283342ec11e",
+   "name": "carvalho grande",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "3881e133-827a-489f-a7b0-070fe307bd5b",
+   "name": "moinho de Custódio",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "fe6f59d0-50c8-4933-8060-ccde18b1d2a4",
+   "name": "assembleia de Carvalhal",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "faec8061-8233-44d0-b882-2fd09faf9983",
+ "events": [
+  {
+   "event_id": "690c9f9b-a8fc-492e-b1d5-fdc2f51cca0c",
+   "prose": "Aurélia procurou Gervásio em Carvalhal, buscando o noivo antes que as decisões do conselho avançassem sem remédio. Ela se aproximou com passos firmes, embora a gravidade da notícia pesasse em seus gestos diante do homem que liderava a assembleia local. Quando os dois ficaram a sós, ela não hesitou em expor a verdade que carregava consigo. — O carvalho grande foi cortado durante o inverno — revelou Aurélio a ele, sustentando o olhar diante do impacto inevitável daquela constatação. Gervásio recebeu a revelação em silêncio, compreendendo o peso do que acabara de ouvir."
+  },
+  {
+   "event_id": "7fa60678-f55a-4014-9e40-6ce714efd641",
+   "prose": "Ainda atordoado pela notícia, Gervásio caminhou pelas vielas de Carvalhal até encontrar a anciã Hermínia, decidido a tirar a limpo o que havia chegado aos seus ouvidos. Diante da mulher, o líder da assembleia fixou nela uma atenção carregada de suspeita, sentindo que a antiga segurança nas palavras da anciã se desfazia a cada instante de silêncio. Sem rodeios, ele confrontou Hermínia a respeito da profanação cometida no bosque. — O carvalho grande foi cortado durante o inverno, e eu exijo que me diga o que sabe sobre essa profanação — interrogou Gervásio, perscrutando as reações da mulher em busca de qualquer vacilo. Hermínia sustentou a presença dele enquanto a desconfiança do homem se consolidava em meio àquela cobrança direta."
+  },
+  {
+   "event_id": "2686172d-59aa-47fd-85ba-969cb963fc78",
+   "prose": "Hermínia procurou Lourenço em Carvalhal logo após a partida de Gervásio, decidida a agir antes que a situação fugisse ao controle dos dois. Encontrando o aliado a sós, a anciã aproximou-se para alertá-lo sobre o perigo iminente que rondava a aldeia. — Gervásio suspeita da quebra do pacto, portanto mantenha segredo absoluto sobre o corte do carvalho grande — avisou ela em tom firme e cauteloso. Lourenço recebeu o alerta com seriedade, sentindo a desconfiança em relação ao líder da assembleia se instalar de imediato em seus pensamentos. Ciente da gravidade do aviso, ele anuiu em silêncio à recomendação da mulher, guardando para si a cumplicidade que os unia diante da ameaça de uma investigação."
+  },
+  {
+   "event_id": "623a62a5-5f30-496e-b761-03fec122b88b",
+   "prose": "Custódio encontrou Gervásio em Carvalhal, aproximando-se com a urgência estampada em seus gestos diante do líder da assembleia. Sem dar espaço para delongas, ele buscou influenciar a postura do homem antes que a reunião decisiva tomasse outro rumo. — O bosque precisa ser queimado imediatamente na assembleia para salvar a aldeia — defendeu Custódio com veemência, insistindo na medida drástica como a única saída plausível. Gervásio ouviu a pressão direta do homem, sentindo o peso daquela exigência recair sobre suas deliberações. Com a postura firme, o interlocutor sustentou sua cobrança até o fim, determinado a não deixar margem para hesitações no conselho que se aproximava."
+  },
+  {
+   "event_id": "46901182-d8a3-4071-a143-e595523e5423",
+   "prose": "Movida pela aproximação da votação na assembleia e pela certeza de que o carvalho grande fora cortado durante o inverno, Aurélia foi até o moinho de Custódio disposta a investigar a peste. No interior da propriedade, a mulher avançou pelas sombras do depósito à procura de qualquer indício que explicasse o mal que afligia os animais. Ao inspecionar os mantimentos ali guardados, ela deparou-se com sacos de grãos estragados e tomados por mofo, os mesmos que eram fornecidos ao gado da aldeia. O cheiro acre do cereal podre confirmou o achado perturbador diante de seus olhos atentos. Diante daquela constatação silenciosa no moinho, uma desconfiança imediata em relação a Custódio fincou raízes profundas no ânimo de Aurélia."
+  },
+  {
+   "event_id": "b56cbf40-9824-40d3-8832-9386444aec8e",
+   "prose": "Logo após deixar o moinho, Aurélia procurou seu noivo em Carvalhal, decidida a compartilhar o que acabara de presenciar. Diante de Gervásio, a mulher não hesitou em expor a descoberta perturbadora que fizera na propriedade vizinha. — Encontrei sacos de grãos estragados e mofados armazenados no moinho de Custódio — relatou ela com firmeza ao líder da assembleia. O impacto da revelação recaiu de imediato sobre o homem, abalando as certezas que ele mantinha até então. A partir daquele instante, uma profunda desconfiança em relação a Custódio passou a tomar conta de Gervásio diante do relato de sua noiva."
+  },
+  {
+   "event_id": "d7c05dcd-7d59-4fde-a12e-80f1c0d3a5f3",
+   "prose": "Gervásio marchou até o moinho de Custódio e encontrou o homem em meio às suas dependências, disposto a tirar a limpo as suspeitas que carregava. Sem recuar, o líder da assembleia colocou-se diante dele em postura de confronto direto. — Aurélia encontrou sacos de grãos estragados e mofados armazenados aqui no seu moinho, e você fez uma falsa acusação contra o bosque para exigir a queima na votação — acusou Gervásio com severidade, tornando-se rival declarado do outro. Custódio encarou a investida com inquietação diante daquelas palavras taxativas. Sob a tensão que tomou o ar entre os dois, a desconfiança em relação a Gervásio fincou raízes definitivas no ânimo do moleiro."
+  },
+  {
+   "event_id": "71e85759-3f80-41db-baf3-2dc2d2ac828f",
+   "prose": "Perturbado pelo embate recente, Custódio deslocou-se até Carvalhal para encontrar Lourenço, decidido a articular uma reação contra o líder da assembleia. Aproximando-se do homem a sós, o moleiro expôs sua intenção de unir forças com ele para enfraquecer o poder do rival e assegurar o avanço de seus próprios interesses. — A assembleia de Carvalhal votará em três dias se o bosque será queimado para conter a peste atribuída a ele, e nós precisamos nos juntar contra Gervásio para aprovar o fogo e derrubar a autoridade dele — propôs Custódio com veemência. Lourenço ouviu o apelo e acolheu a oferta, selando entre os dois um pacto direto contra a liderança que ambos desaprovavam. Diante do plano acertado para a votação iminente, Custódio tornou-se oficialmente aliado de Lourenço."
+  },
+  {
+   "event_id": "08e56737-70e1-4d23-821c-29554aa6d066",
+   "prose": "Em Carvalhal, Lourenço procurou Hermínia para consultá-la a respeito do plano que acabara de ouvir. Diante de sua aliada, ele expôs com franqueza a investida do moleiro e os termos que estavam sobre a mesa. — Custódio me procurou propondo uma união para aprovarmos a queima do bosque na assembleia e destituirmos a autoridade de Gervásio — relatou ele à mulher. A conversa delineou os rumos que tomariam diante daquela investida contra a liderança do rival comum. Firme na decisão partilhada com Hermínia após o relato, Lourenço consolidou de vez sua aliança com Custódio."
+  },
+  {
+   "event_id": "83ccd3dc-ed59-4f09-9386-e44370f06d76",
+   "prose": "Hermínia reagiu com dureza imediata ao que acabara de escutar, fitando Lourenço sem qualquer hesitação. — Rejeite essa aliança com Custódio para queimar o bosque e proteja o pacto dos espíritos — advertiu ela em tom categórico. A ordem expressa da mulher colocou-a em rivalidade direta contra o moleiro e seus intentos. Diante da advertência severa, Lourenço desfez o compromisso recém-firmado com Custódio, renunciando ao plano de avançarem juntos na assembleia."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "84511082-ee12-422c-96ae-0735735d1c52",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "71d96952-1713-402c-aaeb-bc324b4ad588",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e15e983d-3ebf-4dc9-a8eb-ae75f6b642c2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "0fcc872d-b417-4c56-8798-33f0ea8b7d3c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "015492c3-7eab-47eb-8f9c-5283342ec11e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "3881e133-827a-489f-a7b0-070fe307bd5b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "fe6f59d0-50c8-4933-8060-ccde18b1d2a4",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "faec8061-8233-44d0-b882-2fd09faf9983",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "75bf4d50-140e-44f5-bba2-4b90a195b234",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O pacto antigo com os espíritos proíbe o corte do carvalho grande no bosque de Carvalhal sob risco de punição."
+   },
+   {
+    "id": "fc9eeb03-0719-45da-8ce7-097611c60b68",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O carvalho grande foi cortado durante o inverno."
+   },
+   {
+    "id": "eaf6c76b-1ab9-43b1-98a0-d4818ae09a73",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lourenço cortou o carvalho grande no inverno."
+   },
+   {
+    "id": "c3453760-75ce-486c-90fe-beca4df2781f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Hermínia acobertou o corte do carvalho grande feito por Lourenço."
+   },
+   {
+    "id": "d0557744-5b2d-4fe6-8018-f4923919aa82",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A peste no gado teve origem no moinho de Custódio através de grão estragado fornecido aos animais."
+   },
+   {
+    "id": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A assembleia de Carvalhal votará em três dias se o bosque será queimado para conter a peste atribuída a ele."
+   },
+   {
+    "id": "bbe6b420-6456-470a-a8b7-daf8ee79e5cf",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "0e16ccf7-976e-4d19-9e08-2e1810a9d1a5",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "b709c4d3-0030-4759-8d0d-39bd03f5d545",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "59080b31-c494-46fd-8bec-ef1fb7e01bd7",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "38461a97-85b0-4e90-bd2e-bbdfd6fe8e7d",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "690c9f9b-a8fc-492e-b1d5-fdc2f51cca0c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Aurélia procura Gervásio e revela a ele que o carvalho grande foi cortado durante o inverno."
+   },
+   {
+    "id": "7fa60678-f55a-4014-9e40-6ce714efd641",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Gervásio procura a anciã Hermínia para interrogá-la sobre a profanação e o corte do carvalho grande no bosque."
+   },
+   {
+    "id": "2686172d-59aa-47fd-85ba-969cb963fc78",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Hermínia avisa Lourenço de que Gervásio suspeita da quebra do pacto e o aconselha a manter segredo sobre o corte do carvalho grande."
+   },
+   {
+    "id": "9d05aa10-932c-4838-b872-c268d1d95316",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Hermínia avisou Lourenço de que Gervásio está investigando o corte do carvalho grande."
+   },
+   {
+    "id": "623a62a5-5f30-496e-b761-03fec122b88b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Custódio procura Gervásio e defende que o bosque seja queimado imediatamente na assembleia para salvar a aldeia."
+   },
+   {
+    "id": "435f664b-346b-4be1-bb8a-fd6d4b5b5bf5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Custódio pressionou Gervásio para que a queima do bosque de Carvalhal seja aprovada sem hesitação na assembleia."
+   },
+   {
+    "id": "46901182-d8a3-4071-a143-e595523e5423",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Aurélia vai ao moinho de Custódio investigar a peste e encontra sacos de grãos estragados e mofados fornecidos ao gado."
+   },
+   {
+    "id": "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Aurélia encontrou sacos de grãos estragados e mofados armazenados no moinho de Custódio."
+   },
+   {
+    "id": "b56cbf40-9824-40d3-8832-9386444aec8e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Aurélia relata a Gervásio que encontrou grãos estragados e mofados no moinho de Custódio."
+   },
+   {
+    "id": "d7c05dcd-7d59-4fde-a12e-80f1c0d3a5f3",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Gervásio confronta Custódio no moinho sobre os grãos estragados e a falsa acusação contra o bosque."
+   },
+   {
+    "id": "0cb626e7-8787-44b3-9331-8a2b503ab0ce",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Gervásio confrontou Custódio diretamente no moinho a respeito dos grãos estragados fornecidos ao gado."
+   },
+   {
+    "id": "71e85759-3f80-41db-baf3-2dc2d2ac828f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Custódio procura Lourenço para propor uma aliança contra Gervásio e incentivar a queima do bosque."
+   },
+   {
+    "id": "9f7de4fd-895e-4505-987f-590535c7b028",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Custódio procurou Lourenço propondo união para destituir a autoridade de Gervásio e aprovar a queima do bosque na assembleia."
+   },
+   {
+    "id": "08e56737-70e1-4d23-821c-29554aa6d066",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Lourenço procura Hermínia para relatar a proposta de Custódio de incendiar o bosque e derrubar a liderança de Gervásio."
+   },
+   {
+    "id": "d44be6cb-b0b3-4ccf-bb19-cca245978d62",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lourenço consultou Hermínia sobre a aliança proposta por Custódio para queimar o bosque e afastar Gervásio da liderança."
+   },
+   {
+    "id": "83ccd3dc-ed59-4f09-9386-e44370f06d76",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Hermínia adverte Lourenço a rejeitar a aliança de Custódio para queimar o bosque e exige que ele proteja o pacto dos espíritos."
+   },
+   {
+    "id": "e584bc72-ea99-4402-93a4-49c2dc4ea55e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Hermínia ordenou a Lourenço que recuse a conspiração de Custódio e impeça o incêndio do bosque de Carvalhal."
+   }
+  ],
+  "edges": [
+   {
+    "source": "84511082-ee12-422c-96ae-0735735d1c52",
+    "target": "71d96952-1713-402c-aaeb-bc324b4ad588",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "betrothed_to",
+    "axis": "bond",
+    "reason_event": "faec8061-8233-44d0-b882-2fd09faf9983",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "84511082-ee12-422c-96ae-0735735d1c52",
+    "target": "fe6f59d0-50c8-4933-8060-ccde18b1d2a4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "leads",
+    "axis": "hierarchy",
+    "reason_event": "faec8061-8233-44d0-b882-2fd09faf9983",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "84511082-ee12-422c-96ae-0735735d1c52",
+    "target": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "7fa60678-f55a-4014-9e40-6ce714efd641",
+    "time_index": 2,
+    "basis_facts": [
+     "fc9eeb03-0719-45da-8ce7-097611c60b68",
+     "75bf4d50-140e-44f5-bba2-4b90a195b234"
+    ]
+   },
+   {
+    "source": "84511082-ee12-422c-96ae-0735735d1c52",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b56cbf40-9824-40d3-8832-9386444aec8e",
+    "time_index": 6,
+    "basis_facts": [
+     "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b"
+    ]
+   },
+   {
+    "source": "84511082-ee12-422c-96ae-0735735d1c52",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d7c05dcd-7d59-4fde-a12e-80f1c0d3a5f3",
+    "time_index": 7,
+    "basis_facts": [
+     "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b",
+     "435f664b-346b-4be1-bb8a-fd6d4b5b5bf5"
+    ]
+   },
+   {
+    "source": "71d96952-1713-402c-aaeb-bc324b4ad588",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "betrothed_to",
+    "axis": "bond",
+    "reason_event": "faec8061-8233-44d0-b882-2fd09faf9983",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "71d96952-1713-402c-aaeb-bc324b4ad588",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "46901182-d8a3-4071-a143-e595523e5423",
+    "time_index": 5,
+    "basis_facts": [
+     "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b"
+    ]
+   },
+   {
+    "source": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "target": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "faec8061-8233-44d0-b882-2fd09faf9983",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "2686172d-59aa-47fd-85ba-969cb963fc78",
+    "time_index": 3,
+    "basis_facts": [
+     "9d05aa10-932c-4838-b872-c268d1d95316"
+    ]
+   },
+   {
+    "source": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "08e56737-70e1-4d23-821c-29554aa6d066",
+    "time_index": 9,
+    "basis_facts": [
+     "9f7de4fd-895e-4505-987f-590535c7b028"
+    ]
+   },
+   {
+    "source": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "83ccd3dc-ed59-4f09-9386-e44370f06d76",
+    "time_index": 10,
+    "basis_facts": [
+     "e584bc72-ea99-4402-93a4-49c2dc4ea55e"
+    ]
+   },
+   {
+    "source": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "faec8061-8233-44d0-b882-2fd09faf9983",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "83ccd3dc-ed59-4f09-9386-e44370f06d76",
+    "time_index": 10,
+    "basis_facts": [
+     "e584bc72-ea99-4402-93a4-49c2dc4ea55e",
+     "75bf4d50-140e-44f5-bba2-4b90a195b234"
+    ]
+   },
+   {
+    "source": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d7c05dcd-7d59-4fde-a12e-80f1c0d3a5f3",
+    "time_index": 7,
+    "basis_facts": [
+     "0cb626e7-8787-44b3-9331-8a2b503ab0ce"
+    ]
+   },
+   {
+    "source": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "71e85759-3f80-41db-baf3-2dc2d2ac828f",
+    "time_index": 8,
+    "basis_facts": [
+     "0cb626e7-8787-44b3-9331-8a2b503ab0ce"
+    ]
+   },
+   {
+    "source": "faec8061-8233-44d0-b882-2fd09faf9983",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "75bf4d50-140e-44f5-bba2-4b90a195b234",
+    "target": "0fcc872d-b417-4c56-8798-33f0ea8b7d3c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "75bf4d50-140e-44f5-bba2-4b90a195b234",
+    "target": "015492c3-7eab-47eb-8f9c-5283342ec11e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fc9eeb03-0719-45da-8ce7-097611c60b68",
+    "target": "015492c3-7eab-47eb-8f9c-5283342ec11e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "eaf6c76b-1ab9-43b1-98a0-d4818ae09a73",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "eaf6c76b-1ab9-43b1-98a0-d4818ae09a73",
+    "target": "015492c3-7eab-47eb-8f9c-5283342ec11e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c3453760-75ce-486c-90fe-beca4df2781f",
+    "target": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c3453760-75ce-486c-90fe-beca4df2781f",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d0557744-5b2d-4fe6-8018-f4923919aa82",
+    "target": "3881e133-827a-489f-a7b0-070fe307bd5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d0557744-5b2d-4fe6-8018-f4923919aa82",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "target": "fe6f59d0-50c8-4933-8060-ccde18b1d2a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "target": "0fcc872d-b417-4c56-8798-33f0ea8b7d3c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bbe6b420-6456-470a-a8b7-daf8ee79e5cf",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "bbe6b420-6456-470a-a8b7-daf8ee79e5cf",
+    "target": "75bf4d50-140e-44f5-bba2-4b90a195b234",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "bbe6b420-6456-470a-a8b7-daf8ee79e5cf",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "bbe6b420-6456-470a-a8b7-daf8ee79e5cf",
+    "target": "fc9eeb03-0719-45da-8ce7-097611c60b68",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "bbe6b420-6456-470a-a8b7-daf8ee79e5cf",
+    "target": "435f664b-346b-4be1-bb8a-fd6d4b5b5bf5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "bbe6b420-6456-470a-a8b7-daf8ee79e5cf",
+    "target": "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "bbe6b420-6456-470a-a8b7-daf8ee79e5cf",
+    "target": "0cb626e7-8787-44b3-9331-8a2b503ab0ce",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "0e16ccf7-976e-4d19-9e08-2e1810a9d1a5",
+    "target": "71d96952-1713-402c-aaeb-bc324b4ad588",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "0e16ccf7-976e-4d19-9e08-2e1810a9d1a5",
+    "target": "75bf4d50-140e-44f5-bba2-4b90a195b234",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "0e16ccf7-976e-4d19-9e08-2e1810a9d1a5",
+    "target": "fc9eeb03-0719-45da-8ce7-097611c60b68",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "0e16ccf7-976e-4d19-9e08-2e1810a9d1a5",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "0e16ccf7-976e-4d19-9e08-2e1810a9d1a5",
+    "target": "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "b709c4d3-0030-4759-8d0d-39bd03f5d545",
+    "target": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "b709c4d3-0030-4759-8d0d-39bd03f5d545",
+    "target": "75bf4d50-140e-44f5-bba2-4b90a195b234",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b709c4d3-0030-4759-8d0d-39bd03f5d545",
+    "target": "fc9eeb03-0719-45da-8ce7-097611c60b68",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b709c4d3-0030-4759-8d0d-39bd03f5d545",
+    "target": "eaf6c76b-1ab9-43b1-98a0-d4818ae09a73",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b709c4d3-0030-4759-8d0d-39bd03f5d545",
+    "target": "c3453760-75ce-486c-90fe-beca4df2781f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b709c4d3-0030-4759-8d0d-39bd03f5d545",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b709c4d3-0030-4759-8d0d-39bd03f5d545",
+    "target": "9d05aa10-932c-4838-b872-c268d1d95316",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "b709c4d3-0030-4759-8d0d-39bd03f5d545",
+    "target": "d44be6cb-b0b3-4ccf-bb19-cca245978d62",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "b709c4d3-0030-4759-8d0d-39bd03f5d545",
+    "target": "9f7de4fd-895e-4505-987f-590535c7b028",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "b709c4d3-0030-4759-8d0d-39bd03f5d545",
+    "target": "e584bc72-ea99-4402-93a4-49c2dc4ea55e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "59080b31-c494-46fd-8bec-ef1fb7e01bd7",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "59080b31-c494-46fd-8bec-ef1fb7e01bd7",
+    "target": "75bf4d50-140e-44f5-bba2-4b90a195b234",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "59080b31-c494-46fd-8bec-ef1fb7e01bd7",
+    "target": "fc9eeb03-0719-45da-8ce7-097611c60b68",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "59080b31-c494-46fd-8bec-ef1fb7e01bd7",
+    "target": "eaf6c76b-1ab9-43b1-98a0-d4818ae09a73",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "59080b31-c494-46fd-8bec-ef1fb7e01bd7",
+    "target": "c3453760-75ce-486c-90fe-beca4df2781f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "59080b31-c494-46fd-8bec-ef1fb7e01bd7",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "59080b31-c494-46fd-8bec-ef1fb7e01bd7",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "59080b31-c494-46fd-8bec-ef1fb7e01bd7",
+    "target": "9d05aa10-932c-4838-b872-c268d1d95316",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "59080b31-c494-46fd-8bec-ef1fb7e01bd7",
+    "target": "9f7de4fd-895e-4505-987f-590535c7b028",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "59080b31-c494-46fd-8bec-ef1fb7e01bd7",
+    "target": "d44be6cb-b0b3-4ccf-bb19-cca245978d62",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "59080b31-c494-46fd-8bec-ef1fb7e01bd7",
+    "target": "e584bc72-ea99-4402-93a4-49c2dc4ea55e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "38461a97-85b0-4e90-bd2e-bbdfd6fe8e7d",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "38461a97-85b0-4e90-bd2e-bbdfd6fe8e7d",
+    "target": "75bf4d50-140e-44f5-bba2-4b90a195b234",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "38461a97-85b0-4e90-bd2e-bbdfd6fe8e7d",
+    "target": "d0557744-5b2d-4fe6-8018-f4923919aa82",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "38461a97-85b0-4e90-bd2e-bbdfd6fe8e7d",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "38461a97-85b0-4e90-bd2e-bbdfd6fe8e7d",
+    "target": "435f664b-346b-4be1-bb8a-fd6d4b5b5bf5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "38461a97-85b0-4e90-bd2e-bbdfd6fe8e7d",
+    "target": "0cb626e7-8787-44b3-9331-8a2b503ab0ce",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "38461a97-85b0-4e90-bd2e-bbdfd6fe8e7d",
+    "target": "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "38461a97-85b0-4e90-bd2e-bbdfd6fe8e7d",
+    "target": "9f7de4fd-895e-4505-987f-590535c7b028",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "690c9f9b-a8fc-492e-b1d5-fdc2f51cca0c",
+    "target": "71d96952-1713-402c-aaeb-bc324b4ad588",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "690c9f9b-a8fc-492e-b1d5-fdc2f51cca0c",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "690c9f9b-a8fc-492e-b1d5-fdc2f51cca0c",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "690c9f9b-a8fc-492e-b1d5-fdc2f51cca0c",
+    "target": "75bf4d50-140e-44f5-bba2-4b90a195b234",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "690c9f9b-a8fc-492e-b1d5-fdc2f51cca0c",
+    "target": "fc9eeb03-0719-45da-8ce7-097611c60b68",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "690c9f9b-a8fc-492e-b1d5-fdc2f51cca0c",
+    "target": "fc9eeb03-0719-45da-8ce7-097611c60b68",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "690c9f9b-a8fc-492e-b1d5-fdc2f51cca0c",
+    "target": "7fa60678-f55a-4014-9e40-6ce714efd641",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Aurélia de que o carvalho foi cortado leva Gervásio a confrontar a anciã da aldeia sobre o ocorrido antes da votação."
+   },
+   {
+    "source": "690c9f9b-a8fc-492e-b1d5-fdc2f51cca0c",
+    "target": "623a62a5-5f30-496e-b761-03fec122b88b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A comoção sobre a queima do bosque e a urgência da decisão põem pressão sobre a liderança de Gervásio."
+   },
+   {
+    "source": "690c9f9b-a8fc-492e-b1d5-fdc2f51cca0c",
+    "target": "46901182-d8a3-4071-a143-e595523e5423",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Aurélia já desconfiava da narrativa em torno da punição mágica no bosque após descobrir o corte da árvore."
+   },
+   {
+    "source": "7fa60678-f55a-4014-9e40-6ce714efd641",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7fa60678-f55a-4014-9e40-6ce714efd641",
+    "target": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7fa60678-f55a-4014-9e40-6ce714efd641",
+    "target": "fc9eeb03-0719-45da-8ce7-097611c60b68",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7fa60678-f55a-4014-9e40-6ce714efd641",
+    "target": "75bf4d50-140e-44f5-bba2-4b90a195b234",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7fa60678-f55a-4014-9e40-6ce714efd641",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7fa60678-f55a-4014-9e40-6ce714efd641",
+    "target": "2686172d-59aa-47fd-85ba-969cb963fc78",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O interrogatório de Gervásio alertou Hermínia sobre a investigação em andamento."
+   },
+   {
+    "source": "2686172d-59aa-47fd-85ba-969cb963fc78",
+    "target": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2686172d-59aa-47fd-85ba-969cb963fc78",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2686172d-59aa-47fd-85ba-969cb963fc78",
+    "target": "c3453760-75ce-486c-90fe-beca4df2781f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2686172d-59aa-47fd-85ba-969cb963fc78",
+    "target": "eaf6c76b-1ab9-43b1-98a0-d4818ae09a73",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2686172d-59aa-47fd-85ba-969cb963fc78",
+    "target": "75bf4d50-140e-44f5-bba2-4b90a195b234",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2686172d-59aa-47fd-85ba-969cb963fc78",
+    "target": "9d05aa10-932c-4838-b872-c268d1d95316",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9d05aa10-932c-4838-b872-c268d1d95316",
+    "target": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9d05aa10-932c-4838-b872-c268d1d95316",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9d05aa10-932c-4838-b872-c268d1d95316",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "623a62a5-5f30-496e-b761-03fec122b88b",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "623a62a5-5f30-496e-b761-03fec122b88b",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "623a62a5-5f30-496e-b761-03fec122b88b",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "623a62a5-5f30-496e-b761-03fec122b88b",
+    "target": "d0557744-5b2d-4fe6-8018-f4923919aa82",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "623a62a5-5f30-496e-b761-03fec122b88b",
+    "target": "435f664b-346b-4be1-bb8a-fd6d4b5b5bf5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "623a62a5-5f30-496e-b761-03fec122b88b",
+    "target": "46901182-d8a3-4071-a143-e595523e5423",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A crescente pressão na aldeia para queimar o bosque motiva Aurélia a procurar pistas materiais sobre a peste."
+   },
+   {
+    "source": "435f664b-346b-4be1-bb8a-fd6d4b5b5bf5",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "435f664b-346b-4be1-bb8a-fd6d4b5b5bf5",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "435f664b-346b-4be1-bb8a-fd6d4b5b5bf5",
+    "target": "0fcc872d-b417-4c56-8798-33f0ea8b7d3c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "46901182-d8a3-4071-a143-e595523e5423",
+    "target": "71d96952-1713-402c-aaeb-bc324b4ad588",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "46901182-d8a3-4071-a143-e595523e5423",
+    "target": "3881e133-827a-489f-a7b0-070fe307bd5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "46901182-d8a3-4071-a143-e595523e5423",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "46901182-d8a3-4071-a143-e595523e5423",
+    "target": "fc9eeb03-0719-45da-8ce7-097611c60b68",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "46901182-d8a3-4071-a143-e595523e5423",
+    "target": "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "46901182-d8a3-4071-a143-e595523e5423",
+    "target": "b56cbf40-9824-40d3-8832-9386444aec8e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Aurélia descobriu os grãos podres no moinho de Custódio e foi imediatamente contar ao noivo, que lidera a votação da assembleia."
+   },
+   {
+    "source": "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b",
+    "target": "3881e133-827a-489f-a7b0-070fe307bd5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b56cbf40-9824-40d3-8832-9386444aec8e",
+    "target": "71d96952-1713-402c-aaeb-bc324b4ad588",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b56cbf40-9824-40d3-8832-9386444aec8e",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b56cbf40-9824-40d3-8832-9386444aec8e",
+    "target": "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b56cbf40-9824-40d3-8832-9386444aec8e",
+    "target": "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b56cbf40-9824-40d3-8832-9386444aec8e",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b56cbf40-9824-40d3-8832-9386444aec8e",
+    "target": "d7c05dcd-7d59-4fde-a12e-80f1c0d3a5f3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Aurélia contou a Gervásio que encontrou grãos estragados no moinho de Custódio."
+   },
+   {
+    "source": "d7c05dcd-7d59-4fde-a12e-80f1c0d3a5f3",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d7c05dcd-7d59-4fde-a12e-80f1c0d3a5f3",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d7c05dcd-7d59-4fde-a12e-80f1c0d3a5f3",
+    "target": "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d7c05dcd-7d59-4fde-a12e-80f1c0d3a5f3",
+    "target": "3bf548bf-a1b0-47f4-b5f8-627f9c8a0c2b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "d7c05dcd-7d59-4fde-a12e-80f1c0d3a5f3",
+    "target": "435f664b-346b-4be1-bb8a-fd6d4b5b5bf5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d7c05dcd-7d59-4fde-a12e-80f1c0d3a5f3",
+    "target": "0cb626e7-8787-44b3-9331-8a2b503ab0ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "d7c05dcd-7d59-4fde-a12e-80f1c0d3a5f3",
+    "target": "71e85759-3f80-41db-baf3-2dc2d2ac828f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto com Gervásio força Custódio a buscar apoio entre os aldeões descontentes para garantir a queima do bosque e ocultar sua culpa."
+   },
+   {
+    "source": "0cb626e7-8787-44b3-9331-8a2b503ab0ce",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0cb626e7-8787-44b3-9331-8a2b503ab0ce",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0cb626e7-8787-44b3-9331-8a2b503ab0ce",
+    "target": "3881e133-827a-489f-a7b0-070fe307bd5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "71e85759-3f80-41db-baf3-2dc2d2ac828f",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "71e85759-3f80-41db-baf3-2dc2d2ac828f",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "71e85759-3f80-41db-baf3-2dc2d2ac828f",
+    "target": "0cb626e7-8787-44b3-9331-8a2b503ab0ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "71e85759-3f80-41db-baf3-2dc2d2ac828f",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "71e85759-3f80-41db-baf3-2dc2d2ac828f",
+    "target": "b9189d9e-aa5e-4b7b-92c3-f5404e2c194d",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "71e85759-3f80-41db-baf3-2dc2d2ac828f",
+    "target": "9f7de4fd-895e-4505-987f-590535c7b028",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "71e85759-3f80-41db-baf3-2dc2d2ac828f",
+    "target": "08e56737-70e1-4d23-821c-29554aa6d066",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Custódio propôs a Lourenço que se aliassem para derrubar Gervásio e aprovar a queima do bosque, fazendo Lourenço recorrer à sua cúmplice Hermínia."
+   },
+   {
+    "source": "9f7de4fd-895e-4505-987f-590535c7b028",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9f7de4fd-895e-4505-987f-590535c7b028",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9f7de4fd-895e-4505-987f-590535c7b028",
+    "target": "84511082-ee12-422c-96ae-0735735d1c52",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "08e56737-70e1-4d23-821c-29554aa6d066",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "08e56737-70e1-4d23-821c-29554aa6d066",
+    "target": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "08e56737-70e1-4d23-821c-29554aa6d066",
+    "target": "9f7de4fd-895e-4505-987f-590535c7b028",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "08e56737-70e1-4d23-821c-29554aa6d066",
+    "target": "9f7de4fd-895e-4505-987f-590535c7b028",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "08e56737-70e1-4d23-821c-29554aa6d066",
+    "target": "c3453760-75ce-486c-90fe-beca4df2781f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "08e56737-70e1-4d23-821c-29554aa6d066",
+    "target": "eaf6c76b-1ab9-43b1-98a0-d4818ae09a73",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "08e56737-70e1-4d23-821c-29554aa6d066",
+    "target": "d44be6cb-b0b3-4ccf-bb19-cca245978d62",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "08e56737-70e1-4d23-821c-29554aa6d066",
+    "target": "83ccd3dc-ed59-4f09-9386-e44370f06d76",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Lourenço procurou Hermínia para relatar o plano de Custódio, levando-a a reagir com firmeza contra a aliança."
+   },
+   {
+    "source": "d44be6cb-b0b3-4ccf-bb19-cca245978d62",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d44be6cb-b0b3-4ccf-bb19-cca245978d62",
+    "target": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d44be6cb-b0b3-4ccf-bb19-cca245978d62",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "83ccd3dc-ed59-4f09-9386-e44370f06d76",
+    "target": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "83ccd3dc-ed59-4f09-9386-e44370f06d76",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "83ccd3dc-ed59-4f09-9386-e44370f06d76",
+    "target": "9f7de4fd-895e-4505-987f-590535c7b028",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "83ccd3dc-ed59-4f09-9386-e44370f06d76",
+    "target": "d44be6cb-b0b3-4ccf-bb19-cca245978d62",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "83ccd3dc-ed59-4f09-9386-e44370f06d76",
+    "target": "75bf4d50-140e-44f5-bba2-4b90a195b234",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "83ccd3dc-ed59-4f09-9386-e44370f06d76",
+    "target": "c3453760-75ce-486c-90fe-beca4df2781f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "83ccd3dc-ed59-4f09-9386-e44370f06d76",
+    "target": "e584bc72-ea99-4402-93a4-49c2dc4ea55e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e584bc72-ea99-4402-93a4-49c2dc4ea55e",
+    "target": "7f4cc3b1-467b-425d-9d43-a41dfd025f7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e584bc72-ea99-4402-93a4-49c2dc4ea55e",
+    "target": "bbf02401-2501-4423-94b7-a37d4a7ee6f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e584bc72-ea99-4402-93a4-49c2dc4ea55e",
+    "target": "0e4a38fd-97bf-47c7-bce7-e2b970c7b87b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e584bc72-ea99-4402-93a4-49c2dc4ea55e",
+    "target": "0fcc872d-b417-4c56-8798-33f0ea8b7d3c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

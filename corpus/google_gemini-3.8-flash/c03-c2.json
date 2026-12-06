@@ -1,0 +1,681 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c03-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No mosteiro de Pedra Alta, a profecia que aponta o capitão Teodoro como traidor será lida ao povo em dois dias, e ele será exilado. A oráculo Severina e o abade Leopoldo sabem que a profecia não foi revelada: Leopoldo a escreveu, e Severina aceitou anunciá-la. O noviço Abel, discípulo de Leopoldo, percebeu que a tinta do pergaminho ainda estava fresca, mas não sabe quem o escreveu. A peregrina Rosália, recém-chegada, é a filha que Leopoldo abandonou antes de entrar no mosteiro; só ela sabe disso, e veio cobrá-lo.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+   "name": "abade Leopoldo",
+   "entity_type": "character"
+  },
+  {
+   "id": "85e0ca59-8a5b-4ff0-a708-2a76772faeb4",
+   "name": "oráculo Severina",
+   "entity_type": "character"
+  },
+  {
+   "id": "e4b811f6-09df-4247-8933-82f1b17a9745",
+   "name": "capitão Teodoro",
+   "entity_type": "character"
+  },
+  {
+   "id": "961a8014-05ba-4b35-b89a-647128278b0d",
+   "name": "noviço Abel",
+   "entity_type": "character"
+  },
+  {
+   "id": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+   "name": "peregrina Rosália",
+   "entity_type": "character"
+  },
+  {
+   "id": "a8973b40-ffe5-4225-a56e-49c41fd34af9",
+   "name": "mosteiro de Pedra Alta",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "0e07ccdb-88d0-43e0-b819-2cb641f1da7e",
+   "name": "pergaminho da profecia",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "0f6da1b1-5068-4890-96e0-cca551ace666",
+ "events": [
+  {
+   "event_id": "deff3ceb-97bb-456e-bee9-f30cb4fb1ec9",
+   "prose": "No mosteiro de Pedra Alta, o noviço Abel aproximou-se da mesa e tocou de leve a superfície do pergaminho da profecia. Ao recolher os dedos, notou a mancha escura que lhe sujava a pele antes de erguer os olhos na direção da oráculo Severina.\n— A tinta deste texto sagrado ainda está fresca — confrontou-a Abel, com a voz firme.\nSeverina sustentou a acusação sem desviar o olhar, mas o silêncio que se seguiu apenas avivou as dúvidas do jovem. Diante daquela marca recente sobre as palavras supostamente ancestrais, Abel deixou de confiar na oráculo."
+  },
+  {
+   "event_id": "4debf101-e955-4027-b1ef-2a0d015ee141",
+   "prose": "Severina afastou-se do noviço com passos apressados e procurou seu aliado, o abade Leopoldo, em outra ala do mosteiro de Pedra Alta. Tomada por uma súbita desconfiança em relação a Abel, ela estacou diante do superior eclesiástico que comandava o rapaz. A oráculo não hesitou em expor o perigo iminente antes que a farsa ruísse por completo.\n— Abel desconfia de que forjamos a profecia — alertou ela a Leopoldo, com a respiração entrecortada."
+  },
+  {
+   "event_id": "0178421c-5426-4bce-b774-88a9c0d81a5a",
+   "prose": "Diante do aviso que acabara de receber, o abade Leopoldo passou a desconfiar do noviço que até então lhe servia. Valendo-se de sua autoridade sobre o rapaz, o superior eclesiástico mandou chamar Abel e encarou-o com severidade no mosteiro de Pedra Alta. A suspeita pesava em cada palavra quando o líder determinou o destino do subordinado.\n— Você permanecerá confinado na biblioteca e será vigiado dia e noite até o dia da proclamação — ordenou Leopoldo a Abel.\nO jovem noviço acatou a imposição daquele que o comandava, recolhendo-se sob a nova e rígida vigilância."
+  },
+  {
+   "event_id": "2f1f18c1-cd28-42a5-80a4-f3387cd3e9ce",
+   "prose": "Ainda no mosteiro de Pedra Alta, a peregrina Rosália aproveitou um momento para abordar o abade Leopoldo a sós. Carregando o peso do ressentimento que nutria pelo superior eclesiástico, ela deu um passo à frente para quebrar o segredo guardado entre eles.\n— Eu sou a filha que você abandonou — revelou Rosália a Leopoldo, encarando-o sem vacilar.\nA declaração caiu sobre o abade como uma ameaça inesperada, fazendo com que ele passasse a desconfiar da peregrina que acabara de descobrir ser sua própria prole. Diante daquela fria constatação e da rejeição do passado, Rosália passou a ver o pai como seu rival."
+  },
+  {
+   "event_id": "b491117c-4bcc-48fd-ae7d-a9a2ccc7736d",
+   "prose": "Abalado pela revelação e tomado pela desconfiança em relação à recém-descoberta filha, o abade Leopoldo apressou-se em conter o perigo que ela representava dentro do mosteiro de Pedra Alta. Ele buscou uma bolsa de moedas e pequenas relíquias valiosas sob o hábito, estendendo-as na direção da peregrina como uma oferta urgente. Sabendo da rivalidade e do ressentimento que agora os separavam, o superior eclesiástico tentou comprar o silêncio e o sumiço da rival.\n— Pegue tudo isso e parta de Pedra Alta em segredo, sem nunca mais voltar — sussurrou Leopoldo a Rosália, empurrando as riquezas em suas mãos.\nCom o gesto desesperado, o pai tentava afastar de vez a filha antes que sua presença arruinasse tudo o que ele construíra."
+  },
+  {
+   "event_id": "c544d327-8ebb-45fd-85fb-fce3195f239e",
+   "prose": "Rosália empurrou para longe as mãos do abade, recusando categoricamente as moedas e relíquias que ele lhe ofertava. Movida pelo ressentimento contra o pai, a peregrina fitou o superior eclesiástico com firmeza inabalável.\n— Não aceitarei nada disso e contarei toda a verdade sobre a sua falsa profecia ao capitão Teodoro — ameaçou Rosália, confrontando Leopoldo com a promessa de procurar o homem que era rival dele.\nDiante daquela recusa terminante e do perigo manifesto, Leopoldo passou a enxergar na própria filha uma rival declarada. A desconfiança que o abade já sentia por ela transformou-se em uma hostilidade mútua que selou o embate entre os dois dentro do mosteiro de Pedra Alta."
+  },
+  {
+   "event_id": "562d95e5-9150-4d62-ad82-b214af4e7f12",
+   "prose": "Determinada a cumprir sua palavra, Rosália procurou o capitão Teodoro pelas dependências do mosteiro de Pedra Alta. Ao encontrá-lo, a peregrina não hesitou em expor as maquinações do superior eclesiástico.\n— O abade Leopoldo forjou a profecia apenas para conseguir exilar você — revelou Rosália diretamente ao capitão.\nDiante da gravidade daquelas palavras e da sinceridade da mulher, Teodoro passou a confiar na peregrina. A partir daquela revelação compartilhada, os dois uniram forças e passaram a ser aliados contra o abade."
+  },
+  {
+   "event_id": "ee3b9cfa-c5f7-42bf-94fd-678e092c5716",
+   "prose": "Munido das revelações que acabara de ouvir, o capitão Teodoro marchou pelo mosteiro de Pedra Alta até encontrar o abade Leopoldo. O militar encarou o superior eclesiástico com severidade, exigindo explicações imediatas sobre a conspiração urdida contra ele.\n— Sei que o senhor me acusou de traição e falsificou a profecia unicamente para me exilar — confrontou Teodoro, fitando o clérigo com indignação.\nDiante daquela constatação irrefutável, a postura do religioso confirmou as suspeitas, fazendo com que o capitão passasse a desconfiar abertamente de Leopoldo. Com as mentiras expostas entre os dois homens, Teodoro também passou a considerá-lo seu rival, consolidando a rivalidade mútua que agora os colocava em lados opostos dentro do mosteiro."
+  },
+  {
+   "event_id": "91355bdd-7a4e-4807-8d6f-d6d6cad89c0a",
+   "prose": "A reação do abade Leopoldo foi imediata e implacável diante da afronta que acabara de ouvir no mosteiro de Pedra Alta. Fazendo valer o peso de seu cargo sobre o rival, o superior eclesiástico ergueu a voz para decretar a captura do militar.\n— Prendam imediatamente o capitão Teodoro por desacato e heresia — ordenou Leopoldo com autoridade incontestável.\nCom essa determinação categórica, o clérigo assumiu formalmente o comando sobre o destino de Teodoro. A rivalidade entre os dois atingiu um ponto sem retorno sob os tetos sagrados do mosteiro."
+  },
+  {
+   "event_id": "e751dfe9-7704-47f5-98d4-0b79c825330d",
+   "prose": "O capitão Teodoro recusou-se categoricamente a aceitar a voz de prisão que acabara de soar no mosteiro de Pedra Alta. Movendo-se com rapidez contra a determinação do clérigo, o militar levou a mão ao cinturão e desembainhou a espada, fazendo o aço reluzir ao apontá-lo na direção de Leopoldo. Com aquele gesto direto de insubmissão armada, o abade perdeu qualquer comando sobre o militar. Sustentando a lâmina erguida, o capitão confirmou a desconfiança que nutria pelo superior eclesiástico e demarcou o confronto físico definitivo. A rivalidade entre os dois homens intensificou-se ainda mais sob os arcos do mosteiro, onde nenhuma ordem de Leopoldo teria mais peso sobre Teodoro."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "85e0ca59-8a5b-4ff0-a708-2a76772faeb4",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "961a8014-05ba-4b35-b89a-647128278b0d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a8973b40-ffe5-4225-a56e-49c41fd34af9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "0e07ccdb-88d0-43e0-b819-2cb641f1da7e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "0f6da1b1-5068-4890-96e0-cca551ace666",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "deff3ceb-97bb-456e-bee9-f30cb4fb1ec9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "noviço Abel confronta oráculo Severina sobre a tinta fresca no pergaminho da profecia"
+   },
+   {
+    "id": "4debf101-e955-4027-b1ef-2a0d015ee141",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "oráculo Severina procura abade Leopoldo para alertá-lo de que noviço Abel desconfia da profecia forjada"
+   },
+   {
+    "id": "0178421c-5426-4bce-b774-88a9c0d81a5a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "abade Leopoldo ordena que noviço Abel seja confinado na biblioteca e vigiado até o dia da proclamação"
+   },
+   {
+    "id": "2f1f18c1-cd28-42a5-80a4-f3387cd3e9ce",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "peregrina Rosália aborda abade Leopoldo a sós e revela ser a filha que ele abandonou"
+   },
+   {
+    "id": "b491117c-4bcc-48fd-ae7d-a9a2ccc7736d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "abade Leopoldo tenta subornar peregrina Rosália com moedas e relíquias para que ela deixe o mosteiro de Pedra Alta em segredo."
+   },
+   {
+    "id": "c544d327-8ebb-45fd-85fb-fce3195f239e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "peregrina Rosália recusa o suborno de abade Leopoldo e ameaça denunciar a falsa profecia ao capitão Teodoro."
+   },
+   {
+    "id": "562d95e5-9150-4d62-ad82-b214af4e7f12",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "peregrina Rosália procura capitão Teodoro e revela que abade Leopoldo forjou a profecia para exilá-lo"
+   },
+   {
+    "id": "ee3b9cfa-c5f7-42bf-94fd-678e092c5716",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "capitão Teodoro confronta abade Leopoldo sobre a acusação de traição e a falsificação da profecia."
+   },
+   {
+    "id": "91355bdd-7a4e-4807-8d6f-d6d6cad89c0a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "abade Leopoldo ordena a prisão imediata do capitão Teodoro sob acusação de desacato e heresia."
+   },
+   {
+    "id": "e751dfe9-7704-47f5-98d4-0b79c825330d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "capitão Teodoro resiste à voz de prisão de abade Leopoldo e desembainha a espada contra ele no mosteiro de Pedra Alta."
+   }
+  ],
+  "edges": [
+   {
+    "source": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "target": "961a8014-05ba-4b35-b89a-647128278b0d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "0f6da1b1-5068-4890-96e0-cca551ace666",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "target": "961a8014-05ba-4b35-b89a-647128278b0d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0178421c-5426-4bce-b774-88a9c0d81a5a",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "target": "85e0ca59-8a5b-4ff0-a708-2a76772faeb4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0f6da1b1-5068-4890-96e0-cca551ace666",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "target": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "0f6da1b1-5068-4890-96e0-cca551ace666",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "target": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "91355bdd-7a4e-4807-8d6f-d6d6cad89c0a",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "target": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "e751dfe9-7704-47f5-98d4-0b79c825330d",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "target": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "0f6da1b1-5068-4890-96e0-cca551ace666",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "target": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "2f1f18c1-cd28-42a5-80a4-f3387cd3e9ce",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "target": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "c544d327-8ebb-45fd-85fb-fce3195f239e",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "85e0ca59-8a5b-4ff0-a708-2a76772faeb4",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0f6da1b1-5068-4890-96e0-cca551ace666",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "85e0ca59-8a5b-4ff0-a708-2a76772faeb4",
+    "target": "961a8014-05ba-4b35-b89a-647128278b0d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "4debf101-e955-4027-b1ef-2a0d015ee141",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "target": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "562d95e5-9150-4d62-ad82-b214af4e7f12",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "target": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "562d95e5-9150-4d62-ad82-b214af4e7f12",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "ee3b9cfa-c5f7-42bf-94fd-678e092c5716",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "ee3b9cfa-c5f7-42bf-94fd-678e092c5716",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "961a8014-05ba-4b35-b89a-647128278b0d",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "0f6da1b1-5068-4890-96e0-cca551ace666",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "961a8014-05ba-4b35-b89a-647128278b0d",
+    "target": "85e0ca59-8a5b-4ff0-a708-2a76772faeb4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "deff3ceb-97bb-456e-bee9-f30cb4fb1ec9",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "0f6da1b1-5068-4890-96e0-cca551ace666",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "0f6da1b1-5068-4890-96e0-cca551ace666",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "2f1f18c1-cd28-42a5-80a4-f3387cd3e9ce",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "target": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "562d95e5-9150-4d62-ad82-b214af4e7f12",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "0f6da1b1-5068-4890-96e0-cca551ace666",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "deff3ceb-97bb-456e-bee9-f30cb4fb1ec9",
+    "target": "961a8014-05ba-4b35-b89a-647128278b0d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "deff3ceb-97bb-456e-bee9-f30cb4fb1ec9",
+    "target": "85e0ca59-8a5b-4ff0-a708-2a76772faeb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "deff3ceb-97bb-456e-bee9-f30cb4fb1ec9",
+    "target": "0e07ccdb-88d0-43e0-b819-2cb641f1da7e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "deff3ceb-97bb-456e-bee9-f30cb4fb1ec9",
+    "target": "4debf101-e955-4027-b1ef-2a0d015ee141",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto com Abel sobre a tinta fresca força Severina a avisar seu cúmplice Leopoldo."
+   },
+   {
+    "source": "4debf101-e955-4027-b1ef-2a0d015ee141",
+    "target": "85e0ca59-8a5b-4ff0-a708-2a76772faeb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4debf101-e955-4027-b1ef-2a0d015ee141",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4debf101-e955-4027-b1ef-2a0d015ee141",
+    "target": "0178421c-5426-4bce-b774-88a9c0d81a5a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Severina faz com que Leopoldo tome medidas para silenciar as suspeitas de Abel sobre a tinta fresca."
+   },
+   {
+    "source": "0178421c-5426-4bce-b774-88a9c0d81a5a",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0178421c-5426-4bce-b774-88a9c0d81a5a",
+    "target": "961a8014-05ba-4b35-b89a-647128278b0d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0178421c-5426-4bce-b774-88a9c0d81a5a",
+    "target": "2f1f18c1-cd28-42a5-80a4-f3387cd3e9ce",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "Aproveitando a comoção com o confinamento de Abel, Rosália encontra o abade desacompanhado."
+   },
+   {
+    "source": "2f1f18c1-cd28-42a5-80a4-f3387cd3e9ce",
+    "target": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2f1f18c1-cd28-42a5-80a4-f3387cd3e9ce",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2f1f18c1-cd28-42a5-80a4-f3387cd3e9ce",
+    "target": "b491117c-4bcc-48fd-ae7d-a9a2ccc7736d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Rosália ameaça a posição de Leopoldo, levando-o a tentar silenciá-la e afastá-la do mosteiro."
+   },
+   {
+    "source": "b491117c-4bcc-48fd-ae7d-a9a2ccc7736d",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b491117c-4bcc-48fd-ae7d-a9a2ccc7736d",
+    "target": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b491117c-4bcc-48fd-ae7d-a9a2ccc7736d",
+    "target": "c544d327-8ebb-45fd-85fb-fce3195f239e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A tentativa de suborno de Leopoldo indigna Rosália e a impele a confrontá-lo ainda mais."
+   },
+   {
+    "source": "c544d327-8ebb-45fd-85fb-fce3195f239e",
+    "target": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c544d327-8ebb-45fd-85fb-fce3195f239e",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c544d327-8ebb-45fd-85fb-fce3195f239e",
+    "target": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c544d327-8ebb-45fd-85fb-fce3195f239e",
+    "target": "562d95e5-9150-4d62-ad82-b214af4e7f12",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Rosália cumpre a ameaça feita a Leopoldo após recusar o suborno"
+   },
+   {
+    "source": "562d95e5-9150-4d62-ad82-b214af4e7f12",
+    "target": "8e14fa25-7b53-4cf2-a4d4-80c306496aa9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "562d95e5-9150-4d62-ad82-b214af4e7f12",
+    "target": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "562d95e5-9150-4d62-ad82-b214af4e7f12",
+    "target": "ee3b9cfa-c5f7-42bf-94fd-678e092c5716",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Rosália impulsiona Teodoro a tirar satisfações diretamente com o abade."
+   },
+   {
+    "source": "ee3b9cfa-c5f7-42bf-94fd-678e092c5716",
+    "target": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ee3b9cfa-c5f7-42bf-94fd-678e092c5716",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ee3b9cfa-c5f7-42bf-94fd-678e092c5716",
+    "target": "91355bdd-7a4e-4807-8d6f-d6d6cad89c0a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto do capitão Teodoro força o abade Leopoldo a agir drasticamente antes da proclamação oficial."
+   },
+   {
+    "source": "91355bdd-7a4e-4807-8d6f-d6d6cad89c0a",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "91355bdd-7a4e-4807-8d6f-d6d6cad89c0a",
+    "target": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "91355bdd-7a4e-4807-8d6f-d6d6cad89c0a",
+    "target": "e751dfe9-7704-47f5-98d4-0b79c825330d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem de prisão imediata dada por abade Leopoldo leva o capitão Teodoro a se rebelar abertamente."
+   },
+   {
+    "source": "e751dfe9-7704-47f5-98d4-0b79c825330d",
+    "target": "e4b811f6-09df-4247-8933-82f1b17a9745",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e751dfe9-7704-47f5-98d4-0b79c825330d",
+    "target": "2e6aab30-241a-4dc1-803c-4082b62a37a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+Você inicializa o mundo de uma narrativa a partir de uma premissa. Descreva o ESTADO DE PARTIDA, o mundo antes do primeiro evento, preenchendo `entities` (elenco), `facts` (fatos iniciais) e `relations` (relações iniciais). Não conte a história nem escreva eventos: o primeiro movimento da trama fica para o primeiro evento.
+
+Premissa:
+{premise}
+
+Elenco (`entities`):
+- O elenco é FECHADO: depois desta etapa nenhuma entidade pode ser criada, e os eventos só conseguem citar quem estiver aqui. Declare todos os personagens e também os lugares, objetos e organizações que a premissa menciona ou que a história provavelmente vai envolver. Não acrescente figurantes sem papel na premissa.
+- `name` é como a entidade aparece na prosa: um nome próprio ou uma descrição curta e natural, nunca um rótulo como "Personagem 1". Os nomes são únicos, e toda citação em `facts` e `relations` repete o nome exatamente, com a mesma grafia. Liste primeiro o personagem central.
+- `entity_type`: `character` só para indivíduos que sentem, sabem e agem por conta própria (pessoas e criaturas). Lugares, objetos, documentos e grupos (uma colônia, uma empresa, uma tripulação, uma cidade) são `non_character`, mesmo quando a premissa diz que agem. Só um `character` pode saber algo.
+
+Fatos iniciais (`facts`):
+- Cada fato é algo VERDADEIRO no mundo antes do primeiro evento, escrito como afirmação completa, que se entende sozinha, com os nomes das entidades. Não é suspeita, boato nem opinião, e não é uma jogada da trama: o que acontece na história vem depois, nos eventos.
+- `content` diz o que é verdade no mundo, nunca o que alguém sabe ("a chave está no sótão", não "Ana sabe que a chave está no sótão"). Quem sabe vai em `known_by`.
+- `known_by`: os personagens que já sabem o fato desde o início. Todo fato inicial precisa de ao menos um conhecedor, porque um fato que ninguém sabe não pode ser descoberto depois (um segredo tem um só conhecedor). Só `character` entra aqui.
+- `about`: as entidades de que o fato trata, o assunto, e não quem o conhece. Só as que realmente importam para o fato.
+- `id`: um rótulo curto e único para o fato (por exemplo, "f_chave").
+- Poucos fatos: só o que a premissa estabelece ou implica. Premissa curta pede estado curto: segredos, passado, motivos e o modo como alguém chegou até ali são história, e ficam para os eventos.
+
+Relações iniciais (`relations`):
+- Uma relação vai de `source` para `target` e não é inferida na direção oposta: se vale nos dois sentidos, escreva as duas. Vínculo não correspondido (A confia em B, B não confia em A) é legítimo.
+- Declare só o que a premissa estabelece ou implica: um cargo implica hierarquia, "irmãos" implica parentesco. Afeto, desconfiança e hostilidade só entram se a premissa os diz; sem isso o par começa neutro, e os eventos decidem.
+
+Eixos de relação (`axis` é um destes cinco, e dentro de um eixo um par ordenado ocupa um só estado de cada vez):
+- kinship (parentesco): sem exemplos sugeridos
+- bond (vínculo formal): married_to, divorced_from
+- alliance (aliança prática): allied_with, rival_of
+- affection (afeto privado): trusts, distrusts, loves, resents
+- hierarchy (poder e dever): commands, serves, owes_to
+`relation_type` é texto livre, em inglês e snake_case. Os tipos acima são exemplos, não é uma lista fechada: se a história pedir outro tipo dentro do eixo, use outro. Quando um exemplo serve, prefira-o, porque sinônimos (allied_with e ally_of) contam como estados diferentes.

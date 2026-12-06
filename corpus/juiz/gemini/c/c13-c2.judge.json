@@ -1,0 +1,32 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c13-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Abílio chama o anel de envenenado, mas a premissa só atribui a Félix o conhecimento de que ele causa a cegueira, e não mostra Abílio descobrindo isso."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Félix e Ludmila tornam-se rivais declarados, embora ela esteja escondida e nada mostre que Félix saiba de sua presença ou de sua oposição a ele."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Ludmila exige a verdade sobre a cegueira do rei como fato, mas a premissa diz que ela não conhece a fraqueza e, no §6, ela só ouviu falar do anel envenenado."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Abílio afirma que o anel causou a cegueira, mas a premissa só atribui esse conhecimento a Félix e não mostra o físico descobrindo a ligação."
+  }
+ ]
+}

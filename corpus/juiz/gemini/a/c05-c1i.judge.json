@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c05-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "O anel é descrito como ouro nos §§7–8, mas o sinete exibido por Silvério passa a ser de ferro, sem explicação."
+  },
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Dolores afirma que o antigo dono do anel morreu por fraqueza na lama, mas o §9 só lhe revelou que ele morreu, não as circunstâncias da morte."
+  }
+ ]
+}

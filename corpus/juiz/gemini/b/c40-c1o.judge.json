@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c40-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Nestor afirma que Hugo e Magda negociaram a frota com os inimigos, mas a premissa reserva esse segredo aos dois e nenhum parágrafo mostra como o piloto o descobriu."
+  },
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "As naves quebradas superaquecem seus núcleos e geram sobrecargas, embora o §2 estabeleça que seus reatores são carcaças ocas."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Hugo aparece desacordado sem que o texto mostre o que causou isso; no §8, Lúcia apenas apontou a arma para ele."
+  }
+ ]
+}

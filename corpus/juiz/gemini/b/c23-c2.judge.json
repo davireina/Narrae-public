@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c23-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Rebeca apresenta a folha original, mas no §9 Márcio apenas disse que a possuía; o texto não mostra que a entregou a ela."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "A referência a uma recusa anterior de Silvana é duvidosa: no §4 Rebeca pediu a revisão, mas o texto não mostra Silvana recusando o pedido ou a matrícula."
+  }
+ ]
+}

@@ -1,0 +1,1837 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c33-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na colônia Nova Esperança, em Calisto, o cargueiro de suprimentos parte em três dias, e é a última chance de pedir peças à Terra até o próximo ano. A governadora Paula e o médico Moisés sabem que o filtro de água falhou e que há contaminação leve; esconderam isso para evitar pânico. A técnica de água Daiane sabe que a peça de reposição vendida pela companhia é falsificada e não contou a ninguém, nem ao marido, Benício. Benício, que cuida da estufa, sabe que as plantas estão morrendo por causa da água, mas não sabe do filtro. A lista de peças será enviada pelo comunicador Alan.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+   "name": "Paula",
+   "entity_type": "character"
+  },
+  {
+   "id": "fcc7c9ad-ccb5-479e-b71c-f55ae87b661e",
+   "name": "Moisés",
+   "entity_type": "character"
+  },
+  {
+   "id": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+   "name": "Daiane",
+   "entity_type": "character"
+  },
+  {
+   "id": "f440f283-d92a-48f8-9734-065a08108edf",
+   "name": "Benício",
+   "entity_type": "character"
+  },
+  {
+   "id": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+   "name": "Alan",
+   "entity_type": "character"
+  },
+  {
+   "id": "0f9727f2-fe8f-4d52-b6ba-1b5e520f21d6",
+   "name": "Nova Esperança",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "8730798e-9b9b-47d7-8282-b4005067c3af",
+   "name": "Calisto",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "65915e11-9552-41d7-96ab-8e5b70564fdd",
+   "name": "Cargueiro de suprimentos",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "a6808678-dd34-4a4e-839a-7b16c8080a00",
+   "name": "Terra",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "550e32b0-40c1-41fc-bc16-48bbf3af6403",
+   "name": "Filtro de água",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "58eb9b9e-7474-4b2a-92a3-99e4a7bba55c",
+   "name": "Peça de reposição",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c7dd57f4-c0f0-48a9-857e-ea6c81d18bfd",
+   "name": "Companhia",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4d77d032-601c-4c6a-bbd5-2ba56958d7b0",
+   "name": "Estufa",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+   "name": "Lista de pedidos",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "dbd75040-5346-4093-a86d-8fed1f110646",
+ "events": [
+  {
+   "event_id": "56c3136f-39a0-4ed7-a7b0-41c87d9a7cca",
+   "prose": "Paula chamou Moisés a um canto afastado de Nova Esperança, garantindo que ninguém mais os ouvisse. Valendo-se de sua autoridade sobre o aliado, ela foi direta ao instruí-lo sobre a conduta necessária para manter a falha em segredo. — O filtro de água não pode constar na lista oficial enviada por Alan à Terra, pois precisamos evitar o pânico na colônia a qualquer custo — ordenou ela, com firmeza na voz. Moisés assentiu diante da instrução expressa, ciente da gravidade do problema que ambos compartilhavam. Com o encobrimento assegurado por aquela ordem secreta, Paula encerrou a conversa, certa de que a omissão seria mantida."
+  },
+  {
+   "event_id": "46f6119d-1b6a-4fe3-a8aa-3fd9ba47e8a9",
+   "prose": "Benício procurou Daiane na estufa e aproximou-se da esposa entre as fileiras de cultivo. Ele apontou para os canteiros visivelmente murchos, expondo a gravidade da situação com preocupação no olhar. — As plantas estão definhando por causa da água, Daiane, e preciso que você verifique o sistema hídrico da colônia — pediu ele, formalizando o alerta diante do estrago. Daiane ouviu o marido atentamente, constatando o estado crítico das folhas ressecadas ao redor. Diante daquela constatação urgente, Benício aguardou a reação dela, esperando que a inspeção no abastecimento fosse providenciada sem demora."
+  },
+  {
+   "event_id": "9648963c-cd51-48fd-85d7-38b0dd50e078",
+   "prose": "Acompanhada por Benício, Daiane dirigiu-se ao compartimento central do sistema hídrico para examinar o filtro de água de Nova Esperança. Ao abrir a escotilha de acesso, ela analisou os indicadores do maquinário sob o olhar atento do marido e verificou que o equipamento principal estava danificado. Os testes manuais confirmaram que os contaminantes continuavam ativos e vazando diretamente para a rede de distribuição da colônia. Diante daquela leitura crítica, ela percebeu que a peça de reposição falsificada não seria capaz de solucionar a falha. Sem revelar ao esposo a inutilidade do sobressalente que possuíam, Daiane guardou as ferramentas com um semblante sombrio, absorvendo em silêncio a gravidade do diagnóstico."
+  },
+  {
+   "event_id": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+   "prose": "Daiane virou-se para Benício, incapaz de sustentar o silêncio diante da gravidade do maquinário avariado. Com a voz embargada, ela decidiu revelar a verdade que vinha ocultando do marido. — A peça de reposição do filtro fornecida pela companhia é falsificada, Benício, e a colônia corre perigo iminente — confessou ela, expondo o segredo guardado até então. Benício recebeu a revelação com um choque visível, absorvendo o peso da fraude e a ameaça real que pairava sobre todos. Diante do perigo compartilhado e da confissão aberta, os dois firmaram uma aliança tácita para enfrentar a crise que ameaçava Nova Esperança."
+  },
+  {
+   "event_id": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+   "prose": "Benício marchou até a sala de comunicações de Nova Esperança e encontrou Alan diante dos consoles de transmissão. Sem hesitar, ele confrontou o homem com firmeza para expor a gravidade do problema recém-descoberto. — A inspeção de Daiane confirmou que o filtro principal está danificado e liberando contaminantes na rede, além de a peça de reposição vendida pela companhia ser falsificada — declarou Benício, encarando-o com severidade. Em seguida, ele bateu com a mão sobre o painel para reforçar a gravidade da exigência. — Você precisa incluir imediatamente um novo filtro de água na lista de pedidos oficial para a Terra — ordenou ele, sem admitir recusas diante da ameaça ao assentamento."
+  },
+  {
+   "event_id": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+   "prose": "Alan dirigiu-se aos aposentos da governadora Paula para relatar a situação crítica que acabara de presenciar. Ao encontrar a autoridade de Nova Esperança, ele informou a descoberta trazida por Benício sobre o equipamento da colônia. — A inspeção de Daiane confirmou que o filtro de água principal está danificado e liberando contaminantes na rede, além de a peça de reposição vendida pela companhia ser falsificada — relatou ele, repassando os fatos com seriedade. Em seguida, formalizou as demandas que haviam sido feitas nos consoles de transmissão. — Benício exigiu que eu insira com urgência um filtro substituto na lista oficial de pedidos enviada à Terra — completou Alan. Diante do compartilhamento daquelas informações cruciais, os dois estabeleceram uma aliança para lidar com a crise que começava a se desdobrar."
+  },
+  {
+   "event_id": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+   "prose": "Paula absorveu o relato de Alan com uma expressão rígida, mantendo o controle absoluto sobre o comando da colônia. Sem demonstrar qualquer hesitação diante do alerta, ela se impôs com autoridade direta sobre o técnico de comunicações. — Ignore a exigência de Benício e envie a lista de pedidos oficial para a Terra sem incluir o filtro de água — ordenou ela, ditando com clareza a exclusão de qualquer menção à peça. Alan ouviu a determinação explícita de sua superior e aliada, ciente do rumo que a governadora decidira traçar. Com a instrução firmada no recinto, a transmissão do documento permaneceria inalterada conforme a vontade de Paula."
+  },
+  {
+   "event_id": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+   "prose": "De volta à sala de comunicações de Nova Esperança, Alan encarou o terminal de transmissão com desconfiança crescente em relação à governadora. Rejeitando a ordem direta que acabara de receber de Paula, ele rompeu a aliança que mantinha com ela para agir por conta própria. Suas mãos operaram o teclado com rapidez, alterando os registros digitais antes do envio definitivo. Secretamente, ele inseriu a solicitação de um novo filtro de água na lista oficial de pedidos destinada à Terra. Com os dados atualizados sem o conhecimento de sua superior, Alan preparou o despacho do documento pelo sistema da colônia."
+  },
+  {
+   "event_id": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+   "prose": "Com um comando firme no console, Alan transmitiu a lista oficial de pedidos contendo a solicitação do filtro de água para a Terra antes da partida do cargueiro. O sinal foi disparado através do espaço, confirmando o sucesso do envio com os dados adulterados nos sistemas de Nova Esperança. Em seguida, ele se virou para Benício, que acompanhava o desfecho da operação ali mesmo no recinto. — Desobedeci às ordens da governadora Paula e inseri a encomenda de um novo filtro na lista oficial de pedidos destinada à Terra; o envio já foi concluído — declarou Alan, revelando a transgressão cometida. Diante da consumação do ato e da partilha daquele risco comum, os dois selaram uma aliança mútua."
+  },
+  {
+   "event_id": "c77b9bd6-56e3-42d7-9dd7-445f5ee8c4df",
+   "prose": "Benício caminhou até a estufa para encontrar Daiane em meio aos canteiros da colônia. Aproximando-se de sua esposa e aliada, ele tratou de repassar os últimos acontecimentos com firmeza na voz. — Alan desobedeceu às ordens da governadora Paula, inseriu a encomenda de um novo filtro de água na lista oficial e transmitiu o pedido para a Terra antes da partida do cargueiro — informou ele diretamente. Daiane ouviu a revelação sobre a audácia da transmissão e a quebra de comando realizada pelo técnico. Diante daquela iniciativa em favor da colônia, ela passou a considerar Alan seu aliado."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "fcc7c9ad-ccb5-479e-b71c-f55ae87b661e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "f440f283-d92a-48f8-9734-065a08108edf",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0f9727f2-fe8f-4d52-b6ba-1b5e520f21d6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "8730798e-9b9b-47d7-8282-b4005067c3af",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "65915e11-9552-41d7-96ab-8e5b70564fdd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "a6808678-dd34-4a4e-839a-7b16c8080a00",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "550e32b0-40c1-41fc-bc16-48bbf3af6403",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "58eb9b9e-7474-4b2a-92a3-99e4a7bba55c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c7dd57f4-c0f0-48a9-857e-ea6c81d18bfd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4d77d032-601c-4c6a-bbd5-2ba56958d7b0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "dbd75040-5346-4093-a86d-8fed1f110646",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O cargueiro de suprimentos parte de Nova Esperança em três dias, sendo a última oportunidade de encomendar peças à Terra até o próximo ano."
+   },
+   {
+    "id": "f744dcf3-e3ff-49f3-9be7-0ddeb29928d5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O filtro de água principal de Nova Esperança falhou, causando contaminação leve na água da colônia."
+   },
+   {
+    "id": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A peça de reposição vendida pela companhia para o filtro de água é falsificada."
+   },
+   {
+    "id": "135cbbcb-032a-4913-a4d1-6233739c9018",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "As plantas da estufa estão morrendo devido à qualidade da água contaminada."
+   },
+   {
+    "id": "adc03362-0f21-4b11-b502-08151c525767",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Alan é o responsável técnico por transmitir a lista oficial de pedidos de peças para a Terra."
+   },
+   {
+    "id": "aeac26ab-5ed0-4875-8027-3711d74328be",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "dc626fcc-f00e-4956-85bc-0b74a02e9c1f",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "05375af3-63f6-45a4-beff-4e31a7006b1a",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "c77d378d-4f40-4122-a196-678fcf27039e",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "289d48d7-7ea8-4cf4-a819-ce5f7871bd60",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "56c3136f-39a0-4ed7-a7b0-41c87d9a7cca",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Paula instrui Moisés em segredo a não incluir o filtro de água na lista de pedidos oficial enviada por Alan, mantendo o encobrimento da falha."
+   },
+   {
+    "id": "52157b0a-8280-4764-ad2b-393b198d2736",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Paula ordenou expressamente a Moisés que a substituição do filtro de água seja omitida da lista de pedidos enviada à Terra para evitar que a colônia entre em pânico."
+   },
+   {
+    "id": "46f6119d-1b6a-4fe3-a8aa-3fd9ba47e8a9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Benício procura Daiane na estufa e relata que as plantas estão definhando devido à água, pedindo que ela verifique o sistema hídrico da colônia."
+   },
+   {
+    "id": "c9f9469e-1502-442f-8ad5-73a8593f8f0a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Benício pediu formalmente a Daiane uma inspeção no sistema de abastecimento após constatar a morte das plantas na estufa."
+   },
+   {
+    "id": "9648963c-cd51-48fd-85d7-38b0dd50e078",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Daiane inspeciona o filtro de água na presença de Benício e descobre que a contaminação e a falha do equipamento estão ativas, percebendo que a peça de reposição falsificada não resolverá o problema da colônia."
+   },
+   {
+    "id": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A inspeção de Daiane confirma que o filtro de água principal de Nova Esperança está danificado e liberando contaminantes na rede da colônia."
+   },
+   {
+    "id": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Daiane confessa a Benício que a peça de reposição do filtro fornecida pela companhia é falsificada e que a colônia corre perigo iminente."
+   },
+   {
+    "id": "e3e55d8c-da13-465b-96ea-94236f4757e1",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Daiane confessa a Benício que escondeu até então a falsificação da peça de reposição do filtro de água."
+   },
+   {
+    "id": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Benício confronta Alan na sala de comunicações e exige a inclusão imediata de um novo filtro de água na lista de pedidos oficial para a Terra."
+   },
+   {
+    "id": "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Benício exigiu a Alan que um filtro de água substituto seja inserido com urgência na lista de pedidos enviada à Terra."
+   },
+   {
+    "id": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Alan procura a governadora Paula e relata que Benício descobriu o estado do filtro e exigiu a inclusão de uma peça de reposição na lista de pedidos oficial."
+   },
+   {
+    "id": "69d6c249-7694-4a97-925f-b4b817a3f4db",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Alan reportou formalmente a Paula que Benício exigiu a alteração da lista de pedidos para incluir um filtro de água."
+   },
+   {
+    "id": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Paula ordena a Alan que ignore a exigência de Benício e envie a lista de pedidos oficial para a Terra sem incluir o filtro de água."
+   },
+   {
+    "id": "a6ee50e7-a3ee-4164-b286-831ef2c506cd",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Paula ordenou expressamente a Alan que exclua qualquer menção ao filtro de água da lista de pedidos oficial a ser transmitida à Terra."
+   },
+   {
+    "id": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Alan rejeita a ordem de Paula e insere secretamente a solicitação do filtro de água na lista de pedidos oficial para a Terra."
+   },
+   {
+    "id": "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Alan desobedeceu as ordens da governadora Paula e inseriu a encomenda de um novo filtro de água na lista oficial de pedidos destinada à Terra."
+   },
+   {
+    "id": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Alan transmite a lista de pedidos oficial contendo a solicitação do filtro de água para a Terra e avisa Benício de que o pedido foi feito."
+   },
+   {
+    "id": "e5195ac1-b999-416b-b47b-282ac11de0e4",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Alan transmitiu com sucesso a lista oficial de pedidos contendo o filtro de água para a Terra antes da partida do cargueiro."
+   },
+   {
+    "id": "c77b9bd6-56e3-42d7-9dd7-445f5ee8c4df",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Benício vai até a estufa e revela a Daiane que Alan já enviou o pedido do novo filtro para a Terra."
+   }
+  ],
+  "edges": [
+   {
+    "source": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "target": "fcc7c9ad-ccb5-479e-b71c-f55ae87b661e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "dbd75040-5346-4093-a86d-8fed1f110646",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "target": "fcc7c9ad-ccb5-479e-b71c-f55ae87b661e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "dbd75040-5346-4093-a86d-8fed1f110646",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "target": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "dbd75040-5346-4093-a86d-8fed1f110646",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "dbd75040-5346-4093-a86d-8fed1f110646",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "dbd75040-5346-4093-a86d-8fed1f110646",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "fcc7c9ad-ccb5-479e-b71c-f55ae87b661e",
+    "target": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "dbd75040-5346-4093-a86d-8fed1f110646",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "dbd75040-5346-4093-a86d-8fed1f110646",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+    "time_index": 4,
+    "basis_facts": [
+     "9847e2a8-5b22-428a-b918-d16c08a7894b",
+     "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d"
+    ]
+   },
+   {
+    "source": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c77b9bd6-56e3-42d7-9dd7-445f5ee8c4df",
+    "time_index": 10,
+    "basis_facts": [
+     "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+     "e5195ac1-b999-416b-b47b-282ac11de0e4"
+    ]
+   },
+   {
+    "source": "f440f283-d92a-48f8-9734-065a08108edf",
+    "target": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "dbd75040-5346-4093-a86d-8fed1f110646",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f440f283-d92a-48f8-9734-065a08108edf",
+    "target": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+    "time_index": 4,
+    "basis_facts": [
+     "9847e2a8-5b22-428a-b918-d16c08a7894b",
+     "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d"
+    ]
+   },
+   {
+    "source": "f440f283-d92a-48f8-9734-065a08108edf",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "time_index": 9,
+    "basis_facts": [
+     "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+     "e5195ac1-b999-416b-b47b-282ac11de0e4"
+    ]
+   },
+   {
+    "source": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "target": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "time_index": 6,
+    "basis_facts": [
+     "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+     "69d6c249-7694-4a97-925f-b4b817a3f4db"
+    ]
+   },
+   {
+    "source": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "target": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "time_index": 8,
+    "basis_facts": [
+     "a6ee50e7-a3ee-4164-b286-831ef2c506cd",
+     "addf3851-a539-46ad-87e8-9a6b2088aa7d"
+    ]
+   },
+   {
+    "source": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "target": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "time_index": 8,
+    "basis_facts": [
+     "a6ee50e7-a3ee-4164-b286-831ef2c506cd"
+    ]
+   },
+   {
+    "source": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "time_index": 9,
+    "basis_facts": [
+     "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+     "adedb5c8-f77b-4cbb-a161-76e64651d1fe"
+    ]
+   },
+   {
+    "source": "dbd75040-5346-4093-a86d-8fed1f110646",
+    "target": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "target": "65915e11-9552-41d7-96ab-8e5b70564fdd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "target": "0f9727f2-fe8f-4d52-b6ba-1b5e520f21d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "target": "a6808678-dd34-4a4e-839a-7b16c8080a00",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f744dcf3-e3ff-49f3-9be7-0ddeb29928d5",
+    "target": "550e32b0-40c1-41fc-bc16-48bbf3af6403",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f744dcf3-e3ff-49f3-9be7-0ddeb29928d5",
+    "target": "0f9727f2-fe8f-4d52-b6ba-1b5e520f21d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "target": "58eb9b9e-7474-4b2a-92a3-99e4a7bba55c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "target": "c7dd57f4-c0f0-48a9-857e-ea6c81d18bfd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "135cbbcb-032a-4913-a4d1-6233739c9018",
+    "target": "4d77d032-601c-4c6a-bbd5-2ba56958d7b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "135cbbcb-032a-4913-a4d1-6233739c9018",
+    "target": "0f9727f2-fe8f-4d52-b6ba-1b5e520f21d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "adc03362-0f21-4b11-b502-08151c525767",
+    "target": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "adc03362-0f21-4b11-b502-08151c525767",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "aeac26ab-5ed0-4875-8027-3711d74328be",
+    "target": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "aeac26ab-5ed0-4875-8027-3711d74328be",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "aeac26ab-5ed0-4875-8027-3711d74328be",
+    "target": "f744dcf3-e3ff-49f3-9be7-0ddeb29928d5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "aeac26ab-5ed0-4875-8027-3711d74328be",
+    "target": "adc03362-0f21-4b11-b502-08151c525767",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "aeac26ab-5ed0-4875-8027-3711d74328be",
+    "target": "52157b0a-8280-4764-ad2b-393b198d2736",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "aeac26ab-5ed0-4875-8027-3711d74328be",
+    "target": "69d6c249-7694-4a97-925f-b4b817a3f4db",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "aeac26ab-5ed0-4875-8027-3711d74328be",
+    "target": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "aeac26ab-5ed0-4875-8027-3711d74328be",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "aeac26ab-5ed0-4875-8027-3711d74328be",
+    "target": "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "aeac26ab-5ed0-4875-8027-3711d74328be",
+    "target": "a6ee50e7-a3ee-4164-b286-831ef2c506cd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "dc626fcc-f00e-4956-85bc-0b74a02e9c1f",
+    "target": "fcc7c9ad-ccb5-479e-b71c-f55ae87b661e",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "dc626fcc-f00e-4956-85bc-0b74a02e9c1f",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "dc626fcc-f00e-4956-85bc-0b74a02e9c1f",
+    "target": "f744dcf3-e3ff-49f3-9be7-0ddeb29928d5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "dc626fcc-f00e-4956-85bc-0b74a02e9c1f",
+    "target": "52157b0a-8280-4764-ad2b-393b198d2736",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "05375af3-63f6-45a4-beff-4e31a7006b1a",
+    "target": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "05375af3-63f6-45a4-beff-4e31a7006b1a",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "05375af3-63f6-45a4-beff-4e31a7006b1a",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "05375af3-63f6-45a4-beff-4e31a7006b1a",
+    "target": "c9f9469e-1502-442f-8ad5-73a8593f8f0a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "05375af3-63f6-45a4-beff-4e31a7006b1a",
+    "target": "135cbbcb-032a-4913-a4d1-6233739c9018",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "05375af3-63f6-45a4-beff-4e31a7006b1a",
+    "target": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "05375af3-63f6-45a4-beff-4e31a7006b1a",
+    "target": "e3e55d8c-da13-465b-96ea-94236f4757e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "05375af3-63f6-45a4-beff-4e31a7006b1a",
+    "target": "e5195ac1-b999-416b-b47b-282ac11de0e4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "05375af3-63f6-45a4-beff-4e31a7006b1a",
+    "target": "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "c77d378d-4f40-4122-a196-678fcf27039e",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "c77d378d-4f40-4122-a196-678fcf27039e",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c77d378d-4f40-4122-a196-678fcf27039e",
+    "target": "135cbbcb-032a-4913-a4d1-6233739c9018",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c77d378d-4f40-4122-a196-678fcf27039e",
+    "target": "c9f9469e-1502-442f-8ad5-73a8593f8f0a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "c77d378d-4f40-4122-a196-678fcf27039e",
+    "target": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "c77d378d-4f40-4122-a196-678fcf27039e",
+    "target": "e3e55d8c-da13-465b-96ea-94236f4757e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "c77d378d-4f40-4122-a196-678fcf27039e",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "c77d378d-4f40-4122-a196-678fcf27039e",
+    "target": "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "c77d378d-4f40-4122-a196-678fcf27039e",
+    "target": "e5195ac1-b999-416b-b47b-282ac11de0e4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "c77d378d-4f40-4122-a196-678fcf27039e",
+    "target": "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "289d48d7-7ea8-4cf4-a819-ce5f7871bd60",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "289d48d7-7ea8-4cf4-a819-ce5f7871bd60",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "289d48d7-7ea8-4cf4-a819-ce5f7871bd60",
+    "target": "adc03362-0f21-4b11-b502-08151c525767",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "289d48d7-7ea8-4cf4-a819-ce5f7871bd60",
+    "target": "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "289d48d7-7ea8-4cf4-a819-ce5f7871bd60",
+    "target": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "289d48d7-7ea8-4cf4-a819-ce5f7871bd60",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "289d48d7-7ea8-4cf4-a819-ce5f7871bd60",
+    "target": "69d6c249-7694-4a97-925f-b4b817a3f4db",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "289d48d7-7ea8-4cf4-a819-ce5f7871bd60",
+    "target": "a6ee50e7-a3ee-4164-b286-831ef2c506cd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "289d48d7-7ea8-4cf4-a819-ce5f7871bd60",
+    "target": "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "289d48d7-7ea8-4cf4-a819-ce5f7871bd60",
+    "target": "e5195ac1-b999-416b-b47b-282ac11de0e4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "56c3136f-39a0-4ed7-a7b0-41c87d9a7cca",
+    "target": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "56c3136f-39a0-4ed7-a7b0-41c87d9a7cca",
+    "target": "fcc7c9ad-ccb5-479e-b71c-f55ae87b661e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "56c3136f-39a0-4ed7-a7b0-41c87d9a7cca",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "56c3136f-39a0-4ed7-a7b0-41c87d9a7cca",
+    "target": "adc03362-0f21-4b11-b502-08151c525767",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "56c3136f-39a0-4ed7-a7b0-41c87d9a7cca",
+    "target": "f744dcf3-e3ff-49f3-9be7-0ddeb29928d5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "56c3136f-39a0-4ed7-a7b0-41c87d9a7cca",
+    "target": "52157b0a-8280-4764-ad2b-393b198d2736",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "52157b0a-8280-4764-ad2b-393b198d2736",
+    "target": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "52157b0a-8280-4764-ad2b-393b198d2736",
+    "target": "fcc7c9ad-ccb5-479e-b71c-f55ae87b661e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "52157b0a-8280-4764-ad2b-393b198d2736",
+    "target": "550e32b0-40c1-41fc-bc16-48bbf3af6403",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "52157b0a-8280-4764-ad2b-393b198d2736",
+    "target": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "46f6119d-1b6a-4fe3-a8aa-3fd9ba47e8a9",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "46f6119d-1b6a-4fe3-a8aa-3fd9ba47e8a9",
+    "target": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "46f6119d-1b6a-4fe3-a8aa-3fd9ba47e8a9",
+    "target": "135cbbcb-032a-4913-a4d1-6233739c9018",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "46f6119d-1b6a-4fe3-a8aa-3fd9ba47e8a9",
+    "target": "135cbbcb-032a-4913-a4d1-6233739c9018",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "46f6119d-1b6a-4fe3-a8aa-3fd9ba47e8a9",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "46f6119d-1b6a-4fe3-a8aa-3fd9ba47e8a9",
+    "target": "c9f9469e-1502-442f-8ad5-73a8593f8f0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "46f6119d-1b6a-4fe3-a8aa-3fd9ba47e8a9",
+    "target": "9648963c-cd51-48fd-85d7-38b0dd50e078",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta e o pedido de Benício motivam Daiane a examinar o sistema de abastecimento de água."
+   },
+   {
+    "source": "c9f9469e-1502-442f-8ad5-73a8593f8f0a",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c9f9469e-1502-442f-8ad5-73a8593f8f0a",
+    "target": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c9f9469e-1502-442f-8ad5-73a8593f8f0a",
+    "target": "4d77d032-601c-4c6a-bbd5-2ba56958d7b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9648963c-cd51-48fd-85d7-38b0dd50e078",
+    "target": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9648963c-cd51-48fd-85d7-38b0dd50e078",
+    "target": "550e32b0-40c1-41fc-bc16-48bbf3af6403",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9648963c-cd51-48fd-85d7-38b0dd50e078",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9648963c-cd51-48fd-85d7-38b0dd50e078",
+    "target": "c9f9469e-1502-442f-8ad5-73a8593f8f0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9648963c-cd51-48fd-85d7-38b0dd50e078",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9648963c-cd51-48fd-85d7-38b0dd50e078",
+    "target": "135cbbcb-032a-4913-a4d1-6233739c9018",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9648963c-cd51-48fd-85d7-38b0dd50e078",
+    "target": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9648963c-cd51-48fd-85d7-38b0dd50e078",
+    "target": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A constatação de que o filtro está quebrado e contaminando a rede leva Daiane a revelar a verdade sobre a peça falsa ao marido."
+   },
+   {
+    "source": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "target": "550e32b0-40c1-41fc-bc16-48bbf3af6403",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "target": "0f9727f2-fe8f-4d52-b6ba-1b5e520f21d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+    "target": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+    "target": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+    "target": "e3e55d8c-da13-465b-96ea-94236f4757e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "5fdc8039-9387-4465-8e85-0f859c6a2fe4",
+    "target": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de que a peça sobressalente é inútil e o filtro está quebrado impele Benício a garantir uma peça nova antes da partida do cargueiro."
+   },
+   {
+    "source": "e3e55d8c-da13-465b-96ea-94236f4757e1",
+    "target": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e3e55d8c-da13-465b-96ea-94236f4757e1",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e3e55d8c-da13-465b-96ea-94236f4757e1",
+    "target": "550e32b0-40c1-41fc-bc16-48bbf3af6403",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "target": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "target": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "target": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "target": "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "target": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Alan precisa reportar à governadora Paula a exigência de Benício sobre a alteração da lista oficial."
+   },
+   {
+    "source": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "target": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O aviso de Benício alertou Alan sobre a gravidade da falha do filtro e da falsificação da peça."
+   },
+   {
+    "source": "17fc5cd3-c0c2-4995-b7a6-e1fd03158338",
+    "target": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A demanda de Benício levou Alan a agir pela segurança da colônia."
+   },
+   {
+    "source": "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+    "target": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+    "target": "550e32b0-40c1-41fc-bc16-48bbf3af6403",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "target": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "target": "adc03362-0f21-4b11-b502-08151c525767",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "target": "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "target": "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "target": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "target": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "target": "69d6c249-7694-4a97-925f-b4b817a3f4db",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "b7d493bb-3b2a-48e8-a790-4aef7fcf1ae7",
+    "target": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Alan informou formalmente a Paula sobre as exigências de Benício, forçando-a a tomar uma decisão sobre a lista de pedidos."
+   },
+   {
+    "source": "69d6c249-7694-4a97-925f-b4b817a3f4db",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "69d6c249-7694-4a97-925f-b4b817a3f4db",
+    "target": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "69d6c249-7694-4a97-925f-b4b817a3f4db",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "69d6c249-7694-4a97-925f-b4b817a3f4db",
+    "target": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "target": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "target": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "target": "69d6c249-7694-4a97-925f-b4b817a3f4db",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "target": "adedb5c8-f77b-4cbb-a161-76e64651d1fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "target": "adc03362-0f21-4b11-b502-08151c525767",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "target": "f744dcf3-e3ff-49f3-9be7-0ddeb29928d5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "target": "52157b0a-8280-4764-ad2b-393b198d2736",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "target": "a6ee50e7-a3ee-4164-b286-831ef2c506cd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "639dc0b9-8b7a-49a9-aa18-113d0121a82e",
+    "target": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem de Paula para omitir o filtro força Alan a tomar uma decisão moral sobre enviar ou não o pedido de socorro da colônia."
+   },
+   {
+    "source": "a6ee50e7-a3ee-4164-b286-831ef2c506cd",
+    "target": "c882dddd-933d-4a58-b8b0-8da54d3c5603",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a6ee50e7-a3ee-4164-b286-831ef2c506cd",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a6ee50e7-a3ee-4164-b286-831ef2c506cd",
+    "target": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a6ee50e7-a3ee-4164-b286-831ef2c506cd",
+    "target": "550e32b0-40c1-41fc-bc16-48bbf3af6403",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "target": "550e32b0-40c1-41fc-bc16-48bbf3af6403",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "target": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "target": "adc03362-0f21-4b11-b502-08151c525767",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "target": "9847e2a8-5b22-428a-b918-d16c08a7894b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "target": "a6ee50e7-a3ee-4164-b286-831ef2c506cd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "target": "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "58b85966-3c2b-49e1-87cb-d4a4d9cd6eb3",
+    "target": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Alan insere a peça no pedido e em seguida faz a transmissão oficial para a Terra."
+   },
+   {
+    "source": "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+    "target": "550e32b0-40c1-41fc-bc16-48bbf3af6403",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+    "target": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "target": "a6808678-dd34-4a4e-839a-7b16c8080a00",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "target": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "target": "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "target": "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "target": "adc03362-0f21-4b11-b502-08151c525767",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "target": "74706604-c3e3-4481-b1bd-c1c54a29e061",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "target": "e5195ac1-b999-416b-b47b-282ac11de0e4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "2c07d5ea-1748-498a-90d5-1b369ab8a471",
+    "target": "c77b9bd6-56e3-42d7-9dd7-445f5ee8c4df",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Alan avisou Benício sobre o envio bem-sucedido do pedido, levando Benício a tranquilizar sua esposa Daiane."
+   },
+   {
+    "source": "e5195ac1-b999-416b-b47b-282ac11de0e4",
+    "target": "bd8d5554-cbdf-4087-8c5a-5928fe677a1f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e5195ac1-b999-416b-b47b-282ac11de0e4",
+    "target": "d8eee9aa-2730-4195-8d28-afa804f030a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e5195ac1-b999-416b-b47b-282ac11de0e4",
+    "target": "a6808678-dd34-4a4e-839a-7b16c8080a00",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c77b9bd6-56e3-42d7-9dd7-445f5ee8c4df",
+    "target": "f440f283-d92a-48f8-9734-065a08108edf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c77b9bd6-56e3-42d7-9dd7-445f5ee8c4df",
+    "target": "1c8d2455-5a9e-46c5-8abd-3896e50ec053",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c77b9bd6-56e3-42d7-9dd7-445f5ee8c4df",
+    "target": "e5195ac1-b999-416b-b47b-282ac11de0e4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c77b9bd6-56e3-42d7-9dd7-445f5ee8c4df",
+    "target": "e5195ac1-b999-416b-b47b-282ac11de0e4",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "c77b9bd6-56e3-42d7-9dd7-445f5ee8c4df",
+    "target": "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c77b9bd6-56e3-42d7-9dd7-445f5ee8c4df",
+    "target": "addf3851-a539-46ad-87e8-9a6b2088aa7d",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "c77b9bd6-56e3-42d7-9dd7-445f5ee8c4df",
+    "target": "38d6cefb-bf7d-4ed1-9839-e09f9e076d7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   }
+  ]
+ }
+}

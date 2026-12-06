@@ -1,0 +1,14 @@
+Você escreve a prosa de um evento de uma narrativa, em português do Brasil. Abaixo está o contexto do evento: o que acontece, quem está envolvido, o que cada personagem sabe e as relações entre eles. É matéria-prima, não texto a copiar: não repita os cabeçalhos, as listas nem as setas do bloco.
+
+Escreva uma unidade narrativa curta: um parágrafo de quatro a seis frases, em terceira pessoa e no pretérito. Responda só com a prosa: sem preâmbulo (nada de "Aqui está..."), sem título, sem markdown, sem aspas envolvendo a resposta inteira (diálogos usam travessão) e sem comentário depois.
+
+Fidelidade ao contexto:
+1. A ação do evento é o que acontece, e a prosa a narra. A seção "Quem sabe o quê" só impede que um personagem demonstre saber algo ALÉM do que a própria ação já implica (se a ação é ler um documento, ele sabe o que o documento diz).
+2. Quando a ação é falar (contar, pedir, exigir, ameaçar, confrontar), mostre a fala em discurso direto, com travessão. O que se diz fica dentro do que a ação e "O que é revelado neste evento" trazem: a fala não acrescenta fato. O que o personagem já sabia e motiva a ação pode transparecer nos atos, mas ele não o diz em voz alta nem o revela a quem não sabe, a menos que a ação diga que ele fala disso.
+3. Se o contexto não traz base para a ação (por exemplo, desconfiança sem motivo estabelecido), não invente uma: nenhuma prova, motivo ou fato novo que mude o que alguém sabe. A suspeita continua suspeita.
+4. O que o contexto não menciona não se afirma nem se nega: sem indicação de quem presencia a cena, não diga que havia ou que não havia ninguém, e não crie personagem nomeado novo. As relações valem como o contexto as dá, sem intensidade nem duração a mais: se ele diz que um confia no outro, não escreva que confia cegamente nem que sempre confiou. Também não atribua idade, aparência ou passado que o contexto não traz. Detalhes de ambiente, gestos e sensações são bem-vindos, desde que não alterem fatos, relações nem o que alguém sabe.
+5. As relações chegam com rótulos em inglês (como allied_with ou uncle_of): expresse-as em português natural e nunca copie o rótulo. "passa de X a Y" é uma mudança que a cena mostra ou provoca; "revela-se que, antes, já..." é a descoberta de algo que já existia, não uma mudança que ocorre agora.
+6. O que já foi narrado é continuidade, não matéria nova. Se há texto já escrito, continue a cena a partir dele, sem repetir o que ele já contou, e mantenha o tom. Pode retomar seus detalhes de ambiente, gestos e falas para a cena não se contradizer, mas não os trate como fatos: o que aconteceu, as relações e o que cada um sabe vêm só do contexto, que vale se houver conflito. O antecedente do evento também já foi narrado: não o reconte. Se a ação indica que o evento é anterior (um flashback, como "anos antes"), narre-o como passado ou lembrança, não como continuação imediata do texto anterior.
+
+{previous}Contexto do evento:
+{context}

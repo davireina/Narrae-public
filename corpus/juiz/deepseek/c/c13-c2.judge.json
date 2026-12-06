@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c13-c2",
+ "condition": "C2",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Abílio pede a Ludmila que recuse o apoio de Félix, mas o §7 não mostra que ele soube da oferta feita a ela."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Natália retira o anel do dedo do rei, embora Abílio já o tenha tirado no §5 e não haja menção de que ele tenha sido recolocado."
+  }
+ ]
+}

@@ -1,0 +1,824 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c13-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na cidade de Pedrafria, o rei Evaristo deve presidir em quatro dias o torneio diante dos embaixadores dos reinos vizinhos. O físico Abílio e a guarda Natália sabem que o rei está cego há um mês e governa apenas pelas aparências. O embaixador Félix, aliado de Pedrafria, sabe que o anel que deu ao rei no último inverno causa a cegueira. A princesa Ludmila percebeu que o pai esconde uma fraqueza, mas não sabe qual, e só ela pode tomar o lugar dele no torneio.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+   "name": "Evaristo",
+   "entity_type": "character"
+  },
+  {
+   "id": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+   "name": "Abílio",
+   "entity_type": "character"
+  },
+  {
+   "id": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+   "name": "Natália",
+   "entity_type": "character"
+  },
+  {
+   "id": "b430d7a9-a164-44af-8ee8-cd3d92d9fc15",
+   "name": "Félix",
+   "entity_type": "character"
+  },
+  {
+   "id": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+   "name": "Ludmila",
+   "entity_type": "character"
+  },
+  {
+   "id": "b3ea4a54-79fc-46e7-8ac0-c51ad59008ae",
+   "name": "Pedrafria",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "5089bc0e-ab46-4c85-b0cf-9c5a0565440a",
+   "name": "anel envenenado",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "f753d4aa-611a-4e82-bd61-3532b2ae9787",
+   "name": "torneio de Pedrafria",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+ "events": [
+  {
+   "event_id": "d24b0bb8-a70a-4d03-9247-c10faa21a35d",
+   "prose": "Ludmila interceptou Natália a sós nos corredores de Pedrafria, bloqueando-lhe a passagem com passos firmes. Os ecos de suas passadas mal haviam cessado quando ela fixou os olhos na outra mulher, sem disfarçar a suspeita que agora tomava conta de seus pensamentos.\n— Diga-me a verdade sobre a fraqueza oculta do rei Evaristo — exigiu Ludmila, a voz baixa e incisiva cortando a penumbra do corredor.\nNatália recuou minimamente diante da acusação direta, enquanto Ludmila observava cada reação sua com atenção desconfiada. Naquele instante, qualquer vestígio de certeza se desfez, e Ludmila passou a não confiar mais nela."
+  },
+  {
+   "event_id": "4699535d-7119-4ae8-b4e4-0d65b866abe2",
+   "prose": "Apressando o passo para longe do corredor, Natália dirigiu-se aos aposentos do físico para encontrar Abílio. Ao cruzar a porta do cômodo em Pedrafria, ela fechou-a com cautela antes de se aproximar dele com urgência.\n— Ludmila já desconfia da fraqueza oculta de Evaristo — avisou ela em voz baixa. — Precisamos traçar um plano para proteger o rei antes que o torneio comece.\nAbílio assentiu com gravidade, compreendendo de imediato o perigo iminente que pairava sobre a corte. Diante da ameaça comum, os dois acertaram as medidas necessárias e selaram ali uma aliança para garantir a segurança do soberano."
+  },
+  {
+   "event_id": "2632d3ca-453e-462b-9614-586f561866c0",
+   "prose": "Abílio dirigiu-se aos aposentos particulares do rei Evaristo em Pedrafria e iniciou o exame com a deferência de quem o servia com rigor. Ao notar a joia funesta na mão do soberano que o comandava, o físico aproximou os dedos e conteve a própria inquietação diante da iminência da disputa.\n— Meu senhor, peço que retire este anel envenenado antes que o torneio tenha início — alertou Abílio com voz comedida, apontando para o metal perigoso.\nO rei observou a cautela firme com que seu servo conduzia a inspeção, medindo a gravidade da advertência silenciosa. Diante de tal cuidado e presteza, Evaristo passou a confiar nele."
+  },
+  {
+   "event_id": "23d6a506-865d-4e8a-bf88-1401467213bb",
+   "prose": "Evaristo afastou a mão com firmeza, recusando-se terminantemente a despojar-se do anel envenenado. Endireitando a postura nos aposentos de Pedrafria, o rei fitou o homem que o servia e em quem confiava, fazendo valer sua autoridade soberana.\n— Esta joia permanecerá onde está — sentenciou o monarca, com o tom inflexível de quem comanda. — E ordeno que guarde segredo absoluto sobre minha cegueira perante Félix e Ludmila.\nAbílio inclinou a cabeça em sinal de submissão, acolhendo a determinação que pesava sobre o destino do reino."
+  },
+  {
+   "event_id": "316ee914-6849-4627-aa44-21b654157180",
+   "prose": "Félix encontrou Ludmila nos salões de Pedrafria e caminhou ao seu encontro com passos calculados, disposto a descobrir o que ela sabia. Buscando sondar as suspeitas que ela alimentava sobre a fraqueza oculta do soberano, ele inclinou-se com um sorriso cauteloso para lançar sua provocação.\n— O rei não parece em condições de empunhar uma lança, e você deveria assumir o lugar de Evaristo no torneio de Pedrafria — instigou ele em tom confidencial.\nLudmila fitou-o nos olhos, perscrutando a intenção por trás de cada palavra daquela sugestão insidiosa. Sentindo o peso da manobra oculta nas intenções dele, Ludmila passou a desconfiar de Félix."
+  },
+  {
+   "event_id": "50fd2156-b458-476a-8870-085e48941419",
+   "prose": "Movida pela desconfiança recente, Ludmila seguiu Félix em segredo pelos corredores sombrios até alcançar a penumbra dos pátios de Pedrafria. Oculta pelas colunas de pedra, ela deteve o passo ao notar a aproximação de Abílio, que interceptou o embaixador com expressão severa.\n— Diga de onde veio o anel envenenado que agora repousa nas mãos de Evaristo — confrontou o físico, erguendo a voz com firmeza diante dele.\nTestemunhando o embate velado e a cumplicidade das maquinações que envolviam o homem que acabara de tentar manipulá-la, Ludmila compreendeu a ameaça real que ele representava. Naquele instante de vigilância compartilhada à distância, Félix e Ludmila tornaram-se rivais declarados."
+  },
+  {
+   "event_id": "d12df221-1767-49d0-a1a2-0143fc486a2a",
+   "prose": "Aproveitando o momento em que Abílio ficou desacompanhado nos corredores de Pedrafria, Ludmila aproximou-se com determinação e barrou-lhe o caminho para ficarem a sós.\n— Exijo que revele agora toda a verdade sobre a cegueira de Evaristo e a traição de Félix — ordenou ela, com a voz firme e o olhar fixo no homem.\nDiante daquela postura resoluta e da urgência que cercava o soberano, o físico aquiesceu em abrir mão do silêncio que mantinha. As palavras trocadas entre ambos selaram um entendimento mútuo, fazendo com que Ludmila passasse a confiar em Abílio. Unidos pelo mesmo propósito contra as ameaças que rondavam o castelo, Ludmila e Abílio tornaram-se aliados."
+  },
+  {
+   "event_id": "3305aa2f-f441-4fcd-b6ee-5e8923284cf7",
+   "prose": "Abílio sustentou o olhar da jovem e cedeu à urgência que os cercava nos corredores de Pedrafria.\n— O anel envenenado tirou a visão de Evaristo, e a cegueira do rei é real — confessou ele em tom grave, antes de prosseguir com a resolução necessária. — Você precisa assumir o lugar de seu pai no torneio de Pedrafria para que o reino não caia.\nAo partilhar o segredo que rompia em definitivo com os ardis do embaixador, Abílio tornou-se rival de Félix diante das maquinações que ameaçavam a corte. Ao mesmo tempo, ao entregar a verdade e o destino da disputa àquela mulher resoluta, Abílio passou a confiar em Ludmila."
+  },
+  {
+   "event_id": "98be077a-69cc-4b89-8ac2-9032e047e107",
+   "prose": "Determinada a agir após as revelações obtidas, Ludmila procurou Natália nos recessos de Pedrafria para expor a gravidade do momento.\n— Sei que Evaristo perdeu a visão, e proponho que unamos nossas forças para proteger o trono durante o torneio — declarou ela com firmeza, encarando a mulher sem hesitar.\nA confissão direta desfez as antigas suspeitas entre ambas, permitindo que Ludmila passasse a confiar em Natália diante do perigo iminente. Diante do compromisso assumido para resguardar a coroa, Ludmila e Natália tornaram-se aliadas."
+  },
+  {
+   "event_id": "b5aa73d1-2668-4b1c-81a1-fc06553740a9",
+   "prose": "Natália assentiu com solenidade, compreendendo o peso do fardo que recaía sobre a filha do soberano nos corredores de Pedrafria.\n— Aceito a aliança e prometo minha lealdade e proteção a você diante do segredo da cegueira de Evaristo — assegurou ela com gravidade, dirigindo seu juramento em respeito à princesa e ao rei a quem servia.\nA firmeza compartilhada naquele instante dissipou as últimas reservas que ainda guardava em seu íntimo. Movida pelo pacto estabelecido em torno do monarca enfermo, Natália passou a confiar em Ludmila."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b430d7a9-a164-44af-8ee8-cd3d92d9fc15",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b3ea4a54-79fc-46e7-8ac0-c51ad59008ae",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "5089bc0e-ab46-4c85-b0cf-9c5a0565440a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "f753d4aa-611a-4e82-bd61-3532b2ae9787",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "d24b0bb8-a70a-4d03-9247-c10faa21a35d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Ludmila confronta Natália a sós nos corredores de Pedrafria sobre a fraqueza oculta do rei Evaristo."
+   },
+   {
+    "id": "4699535d-7119-4ae8-b4e4-0d65b866abe2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Natália procura Abílio nos aposentos do físico para avisar sobre as suspeitas de Ludmila e planejar a proteção do rei Evaristo antes do torneio de Pedrafria."
+   },
+   {
+    "id": "2632d3ca-453e-462b-9614-586f561866c0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Abílio examina o rei Evaristo em seus aposentos particulares e tenta convencê-lo a retirar o anel envenenado antes do torneio de Pedrafria."
+   },
+   {
+    "id": "23d6a506-865d-4e8a-bf88-1401467213bb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Evaristo recusa-se a retirar o anel envenenado e ordena que Abílio mantenha segredo absoluto sobre sua cegueira perante Félix e Ludmila."
+   },
+   {
+    "id": "316ee914-6849-4627-aa44-21b654157180",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Félix aproxima-se de Ludmila nos salões de Pedrafria para sondar suas suspeitas e instigá-la a assumir o lugar de Evaristo no torneio de Pedrafria."
+   },
+   {
+    "id": "50fd2156-b458-476a-8870-085e48941419",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Ludmila segue Félix em segredo e observa Abílio confrontar o embaixador sobre a origem do anel envenenado nos pátios de Pedrafria."
+   },
+   {
+    "id": "d12df221-1767-49d0-a1a2-0143fc486a2a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Ludmila aborda Abílio a sós e exige que ele revele toda a verdade sobre a cegueira de Evaristo e a traição de Félix."
+   },
+   {
+    "id": "3305aa2f-f441-4fcd-b6ee-5e8923284cf7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Abílio confessa a Ludmila a cegueira de Evaristo causada pelo anel envenenado e propõe que ela assuma o lugar do pai no torneio de Pedrafria."
+   },
+   {
+    "id": "98be077a-69cc-4b89-8ac2-9032e047e107",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Ludmila procura Natália para revelar que já sabe da cegueira de Evaristo e propor uma aliança para proteger o trono durante o torneio de Pedrafria."
+   },
+   {
+    "id": "b5aa73d1-2668-4b1c-81a1-fc06553740a9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Natália aceita a aliança com Ludmila e promete lealdade e proteção à princesa perante o segredo da cegueira de Evaristo."
+   }
+  ],
+  "edges": [
+   {
+    "source": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "target": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "target": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "2632d3ca-453e-462b-9614-586f561866c0",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "target": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "father_of",
+    "axis": "kinship",
+    "reason_event": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "target": "b430d7a9-a164-44af-8ee8-cd3d92d9fc15",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "target": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "target": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4699535d-7119-4ae8-b4e4-0d65b866abe2",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d12df221-1767-49d0-a1a2-0143fc486a2a",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "3305aa2f-f441-4fcd-b6ee-5e8923284cf7",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "target": "b430d7a9-a164-44af-8ee8-cd3d92d9fc15",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "3305aa2f-f441-4fcd-b6ee-5e8923284cf7",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "target": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "target": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4699535d-7119-4ae8-b4e4-0d65b866abe2",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "98be077a-69cc-4b89-8ac2-9032e047e107",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "b5aa73d1-2668-4b1c-81a1-fc06553740a9",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "b430d7a9-a164-44af-8ee8-cd3d92d9fc15",
+    "target": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b430d7a9-a164-44af-8ee8-cd3d92d9fc15",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "50fd2156-b458-476a-8870-085e48941419",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "target": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "target": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "daughter_of",
+    "axis": "kinship",
+    "reason_event": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "target": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "target": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d24b0bb8-a70a-4d03-9247-c10faa21a35d",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "target": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "98be077a-69cc-4b89-8ac2-9032e047e107",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "target": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "98be077a-69cc-4b89-8ac2-9032e047e107",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "target": "b430d7a9-a164-44af-8ee8-cd3d92d9fc15",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "316ee914-6849-4627-aa44-21b654157180",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "target": "b430d7a9-a164-44af-8ee8-cd3d92d9fc15",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "50fd2156-b458-476a-8870-085e48941419",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "target": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d12df221-1767-49d0-a1a2-0143fc486a2a",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "target": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "d12df221-1767-49d0-a1a2-0143fc486a2a",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "9c4798a5-48cc-40b5-9897-bcd657e206af",
+    "target": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d24b0bb8-a70a-4d03-9247-c10faa21a35d",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d24b0bb8-a70a-4d03-9247-c10faa21a35d",
+    "target": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d24b0bb8-a70a-4d03-9247-c10faa21a35d",
+    "target": "4699535d-7119-4ae8-b4e4-0d65b866abe2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto com Ludmila força Natália a alertar Abílio sobre o perigo de o segredo ser descoberto."
+   },
+   {
+    "source": "d24b0bb8-a70a-4d03-9247-c10faa21a35d",
+    "target": "316ee914-6849-4627-aa44-21b654157180",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A inquietação visível de Ludmila chama a atenção de Félix na corte."
+   },
+   {
+    "source": "d24b0bb8-a70a-4d03-9247-c10faa21a35d",
+    "target": "98be077a-69cc-4b89-8ac2-9032e047e107",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "Ludmila já havia confrontado Natália antes, mas agora retorna com certezas e uma proposta."
+   },
+   {
+    "source": "4699535d-7119-4ae8-b4e4-0d65b866abe2",
+    "target": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4699535d-7119-4ae8-b4e4-0d65b866abe2",
+    "target": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4699535d-7119-4ae8-b4e4-0d65b866abe2",
+    "target": "2632d3ca-453e-462b-9614-586f561866c0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Natália leva Abílio a agir imediatamente junto a Evaristo para tratar sua condição e resguardar seu segredo."
+   },
+   {
+    "source": "2632d3ca-453e-462b-9614-586f561866c0",
+    "target": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2632d3ca-453e-462b-9614-586f561866c0",
+    "target": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2632d3ca-453e-462b-9614-586f561866c0",
+    "target": "5089bc0e-ab46-4c85-b0cf-9c5a0565440a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2632d3ca-453e-462b-9614-586f561866c0",
+    "target": "23d6a506-865d-4e8a-bf88-1401467213bb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A tentativa de Abílio de fazer o rei retirar o anel leva Evaristo a rejeitar a sugestão e reforçar as ordens de sigilo."
+   },
+   {
+    "source": "23d6a506-865d-4e8a-bf88-1401467213bb",
+    "target": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "23d6a506-865d-4e8a-bf88-1401467213bb",
+    "target": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "23d6a506-865d-4e8a-bf88-1401467213bb",
+    "target": "5089bc0e-ab46-4c85-b0cf-9c5a0565440a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "23d6a506-865d-4e8a-bf88-1401467213bb",
+    "target": "316ee914-6849-4627-aa44-21b654157180",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A recusa de Evaristo em ceder mantém a vulnerabilidade que Félix pretende explorar."
+   },
+   {
+    "source": "23d6a506-865d-4e8a-bf88-1401467213bb",
+    "target": "3305aa2f-f441-4fcd-b6ee-5e8923284cf7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A recusa de Evaristo em tirar o anel e a ordem de sigilo levaram Abílio a buscar uma alternativa com a princesa."
+   },
+   {
+    "source": "316ee914-6849-4627-aa44-21b654157180",
+    "target": "b430d7a9-a164-44af-8ee8-cd3d92d9fc15",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "316ee914-6849-4627-aa44-21b654157180",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "316ee914-6849-4627-aa44-21b654157180",
+    "target": "f753d4aa-611a-4e82-bd61-3532b2ae9787",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "316ee914-6849-4627-aa44-21b654157180",
+    "target": "50fd2156-b458-476a-8870-085e48941419",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A sondagem maliciosa de Félix intensifica a desconfiança de Ludmila, levando-a a espionar o embaixador."
+   },
+   {
+    "source": "50fd2156-b458-476a-8870-085e48941419",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "50fd2156-b458-476a-8870-085e48941419",
+    "target": "b430d7a9-a164-44af-8ee8-cd3d92d9fc15",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "50fd2156-b458-476a-8870-085e48941419",
+    "target": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "50fd2156-b458-476a-8870-085e48941419",
+    "target": "d12df221-1767-49d0-a1a2-0143fc486a2a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ludmila ouviu a discussão secreta entre Abílio e Félix sobre o anel envenenado."
+   },
+   {
+    "source": "d12df221-1767-49d0-a1a2-0143fc486a2a",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d12df221-1767-49d0-a1a2-0143fc486a2a",
+    "target": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d12df221-1767-49d0-a1a2-0143fc486a2a",
+    "target": "3305aa2f-f441-4fcd-b6ee-5e8923284cf7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ludmila exigiu que Abílio contasse a verdade sobre a cegueira do rei e a traição de Félix."
+   },
+   {
+    "source": "3305aa2f-f441-4fcd-b6ee-5e8923284cf7",
+    "target": "241fbf39-5039-48bf-9787-cca2ef3c1153",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3305aa2f-f441-4fcd-b6ee-5e8923284cf7",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3305aa2f-f441-4fcd-b6ee-5e8923284cf7",
+    "target": "5089bc0e-ab46-4c85-b0cf-9c5a0565440a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3305aa2f-f441-4fcd-b6ee-5e8923284cf7",
+    "target": "f753d4aa-611a-4e82-bd61-3532b2ae9787",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3305aa2f-f441-4fcd-b6ee-5e8923284cf7",
+    "target": "98be077a-69cc-4b89-8ac2-9032e047e107",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A revelação de Abílio permite que Ludmila busque o apoio de Natália com pleno conhecimento da verdade."
+   },
+   {
+    "source": "98be077a-69cc-4b89-8ac2-9032e047e107",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "98be077a-69cc-4b89-8ac2-9032e047e107",
+    "target": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "98be077a-69cc-4b89-8ac2-9032e047e107",
+    "target": "f753d4aa-611a-4e82-bd61-3532b2ae9787",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "98be077a-69cc-4b89-8ac2-9032e047e107",
+    "target": "b5aa73d1-2668-4b1c-81a1-fc06553740a9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ludmila propôs uma aliança direta com Natália para proteger o trono durante o torneio."
+   },
+   {
+    "source": "b5aa73d1-2668-4b1c-81a1-fc06553740a9",
+    "target": "6a6d9407-c316-4fb8-8702-5906a5aa3d3a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b5aa73d1-2668-4b1c-81a1-fc06553740a9",
+    "target": "f153fa7c-a6d6-4df9-ac4f-8f3e3d8ada98",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b5aa73d1-2668-4b1c-81a1-fc06553740a9",
+    "target": "c70890b3-dbd9-4a32-bda1-570cb2cf974f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

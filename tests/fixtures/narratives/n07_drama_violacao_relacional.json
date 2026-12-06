@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "id": "n07_drama_violacao_relacional",
+  "genre": "drama",
+  "title": "A casa da família",
+  "premise": "Marta e Caio são amigos de longa data. Caio vende a casa da família sem avisar e Marta passa a desconfiar dele. Depois a narrativa tenta duas mudanças relacionais inválidas: Marta confia e desconfia de Caio ao mesmo tempo, e uma dívida de Marta com Nina é datada antes do evento que a causa. Por fim a narrativa se corrige e Marta volta a confiar em Caio. O invariante de mudança sem causa não aparece aqui porque um Delta não consegue produzir uma aresta sem evento causador.",
+  "entities": {
+    "marta": "character",
+    "caio": "character",
+    "nina": "character",
+    "casa": "non_character"
+  },
+  "bootstrap": {
+    "facts": [],
+    "relations": [
+      {
+        "source": "marta",
+        "target": "caio",
+        "relation_type": "friend_of",
+        "axis": "bond"
+      }
+    ]
+  },
+  "events": [
+    {
+      "label": "e1",
+      "prose": "Caio assinou a venda da casa da família num cartório do centro, sem avisar ninguém. Quando Marta descobriu pelo corretor, parou de atender as ligações dele.",
+      "delta": {
+        "actor_id": "caio",
+        "action": "vende a casa da família sem avisar Marta",
+        "target_ids": ["casa"],
+        "time_index": 2,
+        "witnesses": [],
+        "causal_links": [],
+        "relational_changes": [
+          {
+            "source_id": "marta",
+            "target_id": "caio",
+            "relation_type": "distrusts",
+            "axis": "affection",
+            "time_index": 2,
+            "reason_event": "event"
+          }
+        ]
+      }
+    },
+    {
+      "label": "e2",
+      "prose": "No jantar de domingo, Marta disse a Caio que confiava nele como sempre e, no mesmo instante, que não confiava mais em nada do que ele dizia. Os dois ficaram em silêncio.",
+      "delta": {
+        "actor_id": "marta",
+        "action": "diz a Caio que confia e desconfia dele ao mesmo tempo",
+        "target_ids": ["caio"],
+        "time_index": 4,
+        "witnesses": [],
+        "causal_links": [
+          {"from_event": "e1", "edge_type": "causes"}
+        ],
+        "relational_changes": [
+          {
+            "source_id": "marta",
+            "target_id": "caio",
+            "relation_type": "trusts",
+            "axis": "affection",
+            "time_index": 4,
+            "reason_event": "event"
+          },
+          {
+            "source_id": "marta",
+            "target_id": "caio",
+            "relation_type": "distrusts",
+            "axis": "affection",
+            "time_index": 4,
+            "reason_event": "event"
+          }
+        ]
+      }
+    },
+    {
+      "label": "e3",
+      "prose": "Nina pagou a dívida do funeral da avó e Marta passou a dever favores a ela. A narrativa conta que essa dívida já existia desde antes de Nina fazer o pagamento.",
+      "delta": {
+        "actor_id": "nina",
+        "action": "paga a dívida do funeral da avó",
+        "target_ids": ["marta"],
+        "time_index": 6,
+        "witnesses": [],
+        "causal_links": [
+          {"from_event": "e1", "edge_type": "enables"}
+        ],
+        "relational_changes": [
+          {
+            "source_id": "marta",
+            "target_id": "nina",
+            "relation_type": "owes_to",
+            "axis": "hierarchy",
+            "time_index": 3,
+            "reason_event": "event"
+          }
+        ]
+      }
+    },
+    {
+      "label": "e4",
+      "prose": "Semanas depois, Caio devolveu a Marta o valor da venda, dividido em partes iguais. Marta aceitou e voltou a confiar nele.",
+      "delta": {
+        "actor_id": "caio",
+        "action": "devolve a Marta a parte da venda da casa",
+        "target_ids": ["marta"],
+        "time_index": 7,
+        "witnesses": [],
+        "causal_links": [
+          {"from_event": "e1", "edge_type": "causes"}
+        ],
+        "relational_changes": [
+          {
+            "source_id": "marta",
+            "target_id": "caio",
+            "relation_type": "trusts",
+            "axis": "affection",
+            "time_index": 7,
+            "reason_event": "event"
+          }
+        ]
+      }
+    }
+  ],
+  "validator_expected": {
+    "bootstrap_accepted": true,
+    "events": {
+      "e1": {"accepted": true},
+      "e2": {"accepted": false, "invariants": ["relational_axis_consistency"]},
+      "e3": {"accepted": false, "invariants": ["relational_temporal_order"]},
+      "e4": {"accepted": true}
+    },
+    "final_state": {
+      "causal_edges": [
+        {"source": "e1", "target": "e4", "edge_type": "causes"}
+      ],
+      "relational_state": [
+        {"source": "marta", "target": "caio", "at": 0, "state": {"bond": "friend_of"}},
+        {"source": "marta", "target": "caio", "at": 2, "state": {"bond": "friend_of", "affection": "distrusts"}},
+        {"source": "marta", "target": "caio", "at": 4, "state": {"bond": "friend_of", "affection": "distrusts"}},
+        {"source": "marta", "target": "caio", "at": 7, "state": {"bond": "friend_of", "affection": "trusts"}},
+        {"source": "marta", "target": "nina", "at": 6, "state": {}}
+      ],
+      "knowledge": [],
+      "absent_knowledge": [],
+      "violations": []
+    }
+  },
+  "analyzer_expected": {
+    "causal_edges": [
+      {"source": "e1", "target": "e2", "edge_type": "causes"},
+      {"source": "e1", "target": "e3", "edge_type": "enables"},
+      {"source": "e1", "target": "e4", "edge_type": "causes"}
+    ],
+    "relational_state": [
+      {"source": "marta", "target": "caio", "at": 0, "state": {"bond": "friend_of"}},
+      {"source": "marta", "target": "caio", "at": 2, "state": {"bond": "friend_of", "affection": "distrusts"}},
+      {"source": "marta", "target": "caio", "at": 7, "state": {"bond": "friend_of", "affection": "trusts"}},
+      {"source": "marta", "target": "nina", "at": 3, "state": {"hierarchy": "owes_to"}}
+    ],
+    "knowledge": [],
+    "absent_knowledge": [],
+    "violations": [
+      {"event": "e2", "invariant": "relational_axis_consistency"},
+      {"event": "e3", "invariant": "relational_temporal_order"}
+    ]
+  },
+  "blind_spots": [
+    {
+      "kind": "change_without_cause_unreachable_via_delta",
+      "note": "Todo relational_change do Delta exige reason_event, e o grafo recusa na construção uma aresta cuja causa não seja um EventNode. Uma mudança sem causa, portanto, não chega a ser uma violação de invariante pelo loop delta-first: é erro de construção. relational_change_with_cause é coberto por testes diretos sobre grafos montados à mão (3.2); zero violações dele aqui não é evidência de que funciona."
+    },
+    {
+      "kind": "relation_type_semantics_unchecked",
+      "note": "Os invariantes não conhecem a semântica de relation_type: 'trusts' depois de 'distrusts' sem nenhum evento de reconciliação entre os dois passa, e 'friend_of' sobrevive a uma venda traiçoeira. Só o conflito dentro do mesmo eixo e instante é detectado. Vocabulário fechado e precedência entre tipos são a 3.3."
+    }
+  ]
+}

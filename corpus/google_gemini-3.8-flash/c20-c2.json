@@ -1,0 +1,847 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c20-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No edifício Itaúba, em São Paulo, a assembleia de quinta-feira, em três dias, elege o novo síndico entre o atual, Jurandir, e a moradora Eliane. Jurandir e a tesoureira Rute sabem que o fundo de reserva foi gasto numa obra da garagem que nunca existiu. A zeladora Cida viu o empreiteiro devolver dinheiro a Jurandir na portaria; não contou a ninguém. Eliane sabe que falta dinheiro no fundo, mas não quanto nem quem o tirou. Hélio, marido de Rute, apoia Jurandir.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+   "name": "Jurandir",
+   "entity_type": "character"
+  },
+  {
+   "id": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+   "name": "Eliane",
+   "entity_type": "character"
+  },
+  {
+   "id": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+   "name": "Rute",
+   "entity_type": "character"
+  },
+  {
+   "id": "baa14580-eb29-4b37-b3ea-7485f7bf0cc1",
+   "name": "Cida",
+   "entity_type": "character"
+  },
+  {
+   "id": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+   "name": "Hélio",
+   "entity_type": "character"
+  },
+  {
+   "id": "e049eb3a-d7cf-435b-acf6-59c8aa9193fb",
+   "name": "Edifício Itaúba",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "9396fd40-ee09-4fca-9c44-ad25fecae2ab",
+   "name": "fundo de reserva",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "9dc304b7-1421-4c07-a80e-09dabaf85d8d",
+   "name": "portaria do Itaúba",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "b89bea82-93eb-4b37-8ed3-3a1244dcc1cd",
+   "name": "garagem do Itaúba",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "d3dfc851-5c9e-4941-ab9d-b823b8cc367a",
+ "events": [
+  {
+   "event_id": "20880515-a26e-419f-b2ee-56ae3b703005",
+   "prose": "Eliane interceptou Rute na portaria do Itaúba, com o semblante tenso e a postura rígida. Sem rodeios, colocou-se à frente dela para confrontá-la diretamente sobre as contas do condomínio.\n— Eu quero os extratos bancários do fundo de reserva agora mesmo, na minha mão — exigiu Eliane, sustentando o olhar.\nA cobrança ríspida rompeu de vez qualquer aliança que existisse entre as duas, transformando-as abertamente em rivais. Rute recuou um passo, tomada por uma desconfiança imediata diante da agressividade daquela abordagem. A partir daquele instante, o laço que compartilhavam desfez-se por completo, restando apenas a mútua rivalidade diante da nova postura de cobrança."
+  },
+  {
+   "event_id": "1f6a7485-d08b-47a3-aac1-7698254c69ef",
+   "prose": "Rute desceu apressada até a garagem do Itaúba para encontrar Jurandir entre os carros estacionados. Embora os dois mantivessem uma aliança, a inquietação fez com que uma ponta de desconfiança em relação a ele se instalasse nela naquele instante. Aproximando-se com passos firmes, ela avisou sobre o que acabara de enfrentar com Eliane.\n— A Eliane veio me cobrar na portaria e exigiu os extratos, então você vai cobrir o rombo do fundo de reserva agora mesmo — exigiu Rute, apontando o dedo na direção dele.\nCom a cobrança direta e o peso daquela responsabilidade nas costas, Jurandir passou a dever satisfações e uma solução imediata a ela."
+  },
+  {
+   "event_id": "eaf5f928-0dd2-4143-bdb5-ff9bed26189e",
+   "prose": "Jurandir subiu até a portaria do Itaúba e abordou Cida diretamente, aproveitando-se da autoridade que exercia sobre ela para contê-la. Com uma postura intimidadora diante da subordinada, ele a pressionou sem rodeios para garantir que nada saísse dali.\n— Você vai ficar de bico calado sobre a devolução do dinheiro do empreiteiro, ouviu bem? — ordenou ele, aproximando-se com frieza.\nA exigência brusca quebrou a segurança entre os dois, fazendo com que Cida passasse a desconfiar dele de imediato. Ao mesmo tempo, Jurandir também passou a desconfiar da mulher, encarando-a com suspeita enquanto aguardava a submissão de sua ordem."
+  },
+  {
+   "event_id": "da1f573c-4993-4e09-930b-1ebdeb20fefe",
+   "prose": "Cida procurou Eliane na portaria do Itaúba, decidida a romper a barreira imposta pelo medo de seu superior. Aproximando-se com cautela, ela expôs abertamente o que havia presenciado.\n— Eu vi o Jurandir receber dinheiro vivo do empreiteiro da obra da garagem — revelou Cida, sustentando a confidência em tom firme.\nAo ouvir o relato, Eliane passou a confiar na mulher, encontrando naquela denúncia a confirmação de que precisava. Diante do segredo compartilhado, as duas passaram a ser aliadas contra o esquema do prédio. A iniciativa selou também a nova postura de Cida, que passou a ser rival declarada de Jurandir a partir daquela delação."
+  },
+  {
+   "event_id": "ed8bd3f4-8700-49f3-adbd-5f49c15e8062",
+   "prose": "Eliane desceu resoluta até a garagem do Itaúba para encarar Jurandir, com o peso da revelação recente guiando seus passos. Ao vê-lo perto dos pilares de concreto, ela se plantou à frente de seu rival e o confrontou sem hesitar.\n— Eu já sei de todo o desvio na obra e exijo a sua renúncia imediata — disparou ela, sustentando o olhar com firmeza.\nJurandir franziu a testa, atingido em cheio pela cobrança repentina da mulher. Enquanto aguardava a reação dele, Eliane sentiu uma profunda mágoa se consolidar dentro de si, passando a guardar um forte ressentimento pelo homem."
+  },
+  {
+   "event_id": "e37f472d-bd73-4bea-820b-aa71ac7e673c",
+   "prose": "Jurandir deixou a garagem e foi direto à portaria do Itaúba para encontrar Hélio, que já se mantinha como seu aliado. Aproximando-se do homem com urgência, ele cobrou o posicionamento necessário diante da afronta que acabara de sofrer.\n— Preciso que você me apoie publicamente na assembleia contra as ameaças da Eliane — exigiu Jurandir, gesticulando com firmeza para enfatizar o pedido.\nAo buscar essa sustentação e obter a garantia de que precisava naquele momento crítico, Jurandir também passou a ser aliado de Hélio. O pacto entre os dois se consolidou ali mesmo, fechando o cerco para o embate que se aproximava."
+  },
+  {
+   "event_id": "475765b1-6064-4d58-8ad2-44067b90a848",
+   "prose": "Hélio foi ao encontro de Rute no Edifício Itaúba, carregando a inquietação deixada pelo contato recente com Jurandir. Parando diante de sua esposa, ele a confrontou diretamente sobre a conversa suspeita que ela tivera com o homem.\n— Quero explicações claras sobre o que você andou falando com o Jurandir e sobre as contas do condomínio — exigiu Hélio, com a voz rígida.\nA reação e as evasivas de Rute diante da cobrança abalaram as certezas que ele mantinha até então. Diante daquela postura incerta da mulher, Hélio passou a desconfiar dela, sentindo a suspeita se instalar de vez no casamento."
+  },
+  {
+   "event_id": "e36c61f7-c59c-41b4-99af-548b0492c614",
+   "prose": "Pressionada pela exigência do marido no Edifício Itaúba, Rute não sustentou o peso do segredo e cedeu.\n— O Jurandir realmente desviou o dinheiro da obra, e fui eu quem acobertou a fraude nas contas — confessou ela, rompendo de vez sua aliança com Jurandir ao expor o esquema.\nAs palavras caíram sobre Hélio como um golpe definitivo, destruindo qualquer lealdade que ele ainda pudesse manter. Naquele mesmo instante, Hélio deixou de ser aliado de Jurandir e passou a desconfiar abertamente do homem em quem antes confiava."
+  },
+  {
+   "event_id": "9dc44111-be6c-4dab-ba68-3126f5bc2e20",
+   "prose": "Tomado pela desconfiança recente, Hélio retornou à portaria do Itaúba para encarar Jurandir sem qualquer hesitação. Postando-se diante do homem, ele pôs um fim imediato à relação que os unia até então.\n— Não conte mais com o meu apoio para nada, e se você não se afastar imediatamente, eu mesmo vou revelar todo o esquema para o condomínio — avisou Hélio, cortando de vez os laços que restavam.\nA imposição das condições enterrou qualquer possibilidade de conciliação entre as partes naquele instante. A partir daquela ruptura definitiva, Jurandir deixou de ser aliado de Hélio e tornou-se seu rival, enquanto Hélio também passou a tratá-lo abertamente como rival."
+  },
+  {
+   "event_id": "3d1f749a-1114-4c69-87a2-02ddd4cc66ba",
+   "prose": "Rute desceu até a portaria do Itaúba carregando os comprovantes bancários do fundo de reserva para se resguardar das acusações que recaíam sobre Jurandir. Diante de Eliane, ela estendeu os papéis sem hesitar, entregando-os em mãos para selar sua própria proteção. A entrega dos documentos dissolveu a rivalidade mútua, transformando Rute e Eliane em aliadas a partir daquele momento. Com aquele ato definitivo, Rute consolidou sua posição contra o antigo parceiro, passando a ser rival de Jurandir, enquanto ele também deixou de ser seu aliado para se tornar seu rival declarado."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "baa14580-eb29-4b37-b3ea-7485f7bf0cc1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e049eb3a-d7cf-435b-acf6-59c8aa9193fb",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "9396fd40-ee09-4fca-9c44-ad25fecae2ab",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "9dc304b7-1421-4c07-a80e-09dabaf85d8d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "b89bea82-93eb-4b37-8ed3-3a1244dcc1cd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "d3dfc851-5c9e-4941-ab9d-b823b8cc367a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "20880515-a26e-419f-b2ee-56ae3b703005",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Eliane confronta Rute na portaria do Itaúba e exige os extratos bancários do fundo de reserva"
+   },
+   {
+    "id": "1f6a7485-d08b-47a3-aac1-7698254c69ef",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Rute procura Jurandir na garagem do Itaúba para avisar sobre a cobrança de Eliane e exigir que ele cubra o rombo do fundo de reserva."
+   },
+   {
+    "id": "eaf5f928-0dd2-4143-bdb5-ff9bed26189e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Jurandir aborda Cida na portaria do Itaúba e a pressiona para garantir seu silêncio sobre a devolução de dinheiro do empreiteiro."
+   },
+   {
+    "id": "da1f573c-4993-4e09-930b-1ebdeb20fefe",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Cida procura Eliane na portaria do Itaúba e revela que viu Jurandir receber dinheiro vivo do empreiteiro da obra da garagem."
+   },
+   {
+    "id": "ed8bd3f4-8700-49f3-adbd-5f49c15e8062",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Eliane confronta Jurandir na garagem do Itaúba, afirmando que sabe do desvio na obra e exigindo sua renúncia imediata."
+   },
+   {
+    "id": "e37f472d-bd73-4bea-820b-aa71ac7e673c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Jurandir procura Hélio na portaria do Itaúba para cobrar seu apoio público na assembleia contra a ameaça de Eliane."
+   },
+   {
+    "id": "475765b1-6064-4d58-8ad2-44067b90a848",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Hélio confronta Rute sobre a conversa suspeita com Jurandir e exige explicações sobre as contas do condomínio."
+   },
+   {
+    "id": "e36c61f7-c59c-41b4-99af-548b0492c614",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Rute confessa a Hélio que Jurandir desviou a verba da obra e que ela acobertou a fraude."
+   },
+   {
+    "id": "9dc44111-be6c-4dab-ba68-3126f5bc2e20",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Hélio rompe com Jurandir na portaria do Itaúba, avisando que não o apoiará mais e que revelará o esquema caso ele não se afaste."
+   },
+   {
+    "id": "3d1f749a-1114-4c69-87a2-02ddd4cc66ba",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Rute entrega os comprovantes bancários do fundo de reserva a Eliane na portaria do Itaúba para se proteger das acusações contra Jurandir."
+   }
+  ],
+  "edges": [
+   {
+    "source": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "target": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d3dfc851-5c9e-4941-ab9d-b823b8cc367a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "target": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d3dfc851-5c9e-4941-ab9d-b823b8cc367a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "target": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "1f6a7485-d08b-47a3-aac1-7698254c69ef",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "target": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "3d1f749a-1114-4c69-87a2-02ddd4cc66ba",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "target": "baa14580-eb29-4b37-b3ea-7485f7bf0cc1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "d3dfc851-5c9e-4941-ab9d-b823b8cc367a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "target": "baa14580-eb29-4b37-b3ea-7485f7bf0cc1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "eaf5f928-0dd2-4143-bdb5-ff9bed26189e",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "target": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "e37f472d-bd73-4bea-820b-aa71ac7e673c",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "target": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9dc44111-be6c-4dab-ba68-3126f5bc2e20",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d3dfc851-5c9e-4941-ab9d-b823b8cc367a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "ed8bd3f4-8700-49f3-adbd-5f49c15e8062",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "target": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "20880515-a26e-419f-b2ee-56ae3b703005",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "target": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3d1f749a-1114-4c69-87a2-02ddd4cc66ba",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "target": "baa14580-eb29-4b37-b3ea-7485f7bf0cc1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "da1f573c-4993-4e09-930b-1ebdeb20fefe",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "target": "baa14580-eb29-4b37-b3ea-7485f7bf0cc1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "da1f573c-4993-4e09-930b-1ebdeb20fefe",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d3dfc851-5c9e-4941-ab9d-b823b8cc367a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "1f6a7485-d08b-47a3-aac1-7698254c69ef",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "e36c61f7-c59c-41b4-99af-548b0492c614",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "3d1f749a-1114-4c69-87a2-02ddd4cc66ba",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "target": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "d3dfc851-5c9e-4941-ab9d-b823b8cc367a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "target": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "20880515-a26e-419f-b2ee-56ae3b703005",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "target": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "20880515-a26e-419f-b2ee-56ae3b703005",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "target": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3d1f749a-1114-4c69-87a2-02ddd4cc66ba",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "baa14580-eb29-4b37-b3ea-7485f7bf0cc1",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "d3dfc851-5c9e-4941-ab9d-b823b8cc367a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "baa14580-eb29-4b37-b3ea-7485f7bf0cc1",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "eaf5f928-0dd2-4143-bdb5-ff9bed26189e",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "baa14580-eb29-4b37-b3ea-7485f7bf0cc1",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "da1f573c-4993-4e09-930b-1ebdeb20fefe",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "baa14580-eb29-4b37-b3ea-7485f7bf0cc1",
+    "target": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "da1f573c-4993-4e09-930b-1ebdeb20fefe",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "target": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "d3dfc851-5c9e-4941-ab9d-b823b8cc367a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "target": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "475765b1-6064-4d58-8ad2-44067b90a848",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d3dfc851-5c9e-4941-ab9d-b823b8cc367a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "e36c61f7-c59c-41b4-99af-548b0492c614",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "e36c61f7-c59c-41b4-99af-548b0492c614",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9dc44111-be6c-4dab-ba68-3126f5bc2e20",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "d3dfc851-5c9e-4941-ab9d-b823b8cc367a",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "20880515-a26e-419f-b2ee-56ae3b703005",
+    "target": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "20880515-a26e-419f-b2ee-56ae3b703005",
+    "target": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "20880515-a26e-419f-b2ee-56ae3b703005",
+    "target": "9396fd40-ee09-4fca-9c44-ad25fecae2ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "20880515-a26e-419f-b2ee-56ae3b703005",
+    "target": "1f6a7485-d08b-47a3-aac1-7698254c69ef",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A cobrança direta e pública de Eliane sobre os extratos apavora Rute, que vai cobrar uma solução urgente de Jurandir."
+   },
+   {
+    "source": "20880515-a26e-419f-b2ee-56ae3b703005",
+    "target": "da1f573c-4993-4e09-930b-1ebdeb20fefe",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A pressão pública de Eliane sobre o dinheiro do condomínio encoraja Cida a contar o que sabe."
+   },
+   {
+    "source": "20880515-a26e-419f-b2ee-56ae3b703005",
+    "target": "3d1f749a-1114-4c69-87a2-02ddd4cc66ba",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Eliane já havia exigido formalmente os extratos a Rute."
+   },
+   {
+    "source": "1f6a7485-d08b-47a3-aac1-7698254c69ef",
+    "target": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1f6a7485-d08b-47a3-aac1-7698254c69ef",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1f6a7485-d08b-47a3-aac1-7698254c69ef",
+    "target": "9396fd40-ee09-4fca-9c44-ad25fecae2ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1f6a7485-d08b-47a3-aac1-7698254c69ef",
+    "target": "eaf5f928-0dd2-4143-bdb5-ff9bed26189e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A cobrança de Rute sobre o rombo faz Jurandir tentar blindar seu segredo pressionando Cida."
+   },
+   {
+    "source": "eaf5f928-0dd2-4143-bdb5-ff9bed26189e",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "eaf5f928-0dd2-4143-bdb5-ff9bed26189e",
+    "target": "baa14580-eb29-4b37-b3ea-7485f7bf0cc1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "eaf5f928-0dd2-4143-bdb5-ff9bed26189e",
+    "target": "da1f573c-4993-4e09-930b-1ebdeb20fefe",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A intimidação de Jurandir leva Cida a buscar apoio em Eliane e delatar o síndico."
+   },
+   {
+    "source": "da1f573c-4993-4e09-930b-1ebdeb20fefe",
+    "target": "baa14580-eb29-4b37-b3ea-7485f7bf0cc1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "da1f573c-4993-4e09-930b-1ebdeb20fefe",
+    "target": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "da1f573c-4993-4e09-930b-1ebdeb20fefe",
+    "target": "ed8bd3f4-8700-49f3-adbd-5f49c15e8062",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A revelação de Cida dá a Eliane a prova necessária para confrontar Jurandir diretamente."
+   },
+   {
+    "source": "ed8bd3f4-8700-49f3-adbd-5f49c15e8062",
+    "target": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ed8bd3f4-8700-49f3-adbd-5f49c15e8062",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ed8bd3f4-8700-49f3-adbd-5f49c15e8062",
+    "target": "e37f472d-bd73-4bea-820b-aa71ac7e673c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O ultimato de Eliane faz Jurandir buscar mobilizar seus aliados antes da assembleia."
+   },
+   {
+    "source": "e37f472d-bd73-4bea-820b-aa71ac7e673c",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e37f472d-bd73-4bea-820b-aa71ac7e673c",
+    "target": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e37f472d-bd73-4bea-820b-aa71ac7e673c",
+    "target": "475765b1-6064-4d58-8ad2-44067b90a848",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A cobrança desesperada de Jurandir faz Hélio suspeitar da conduta de Rute como tesoureira."
+   },
+   {
+    "source": "475765b1-6064-4d58-8ad2-44067b90a848",
+    "target": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "475765b1-6064-4d58-8ad2-44067b90a848",
+    "target": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "475765b1-6064-4d58-8ad2-44067b90a848",
+    "target": "e36c61f7-c59c-41b4-99af-548b0492c614",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Hélio pressionou Rute por explicações sobre a conversa suspeita e as contas do condomínio."
+   },
+   {
+    "source": "e36c61f7-c59c-41b4-99af-548b0492c614",
+    "target": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e36c61f7-c59c-41b4-99af-548b0492c614",
+    "target": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e36c61f7-c59c-41b4-99af-548b0492c614",
+    "target": "9dc44111-be6c-4dab-ba68-3126f5bc2e20",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Rute sobre o desvio de Jurandir faz Hélio romper a aliança com o síndico."
+   },
+   {
+    "source": "9dc44111-be6c-4dab-ba68-3126f5bc2e20",
+    "target": "f63d2037-83bb-43e5-b7b3-961553b1ae74",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9dc44111-be6c-4dab-ba68-3126f5bc2e20",
+    "target": "11765e9f-6b7c-4de8-abc8-1b1a01a9a9c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9dc44111-be6c-4dab-ba68-3126f5bc2e20",
+    "target": "3d1f749a-1114-4c69-87a2-02ddd4cc66ba",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O rompimento de Hélio com Jurandir e a ameaça de revelação forçam Rute a colaborar com Eliane."
+   },
+   {
+    "source": "3d1f749a-1114-4c69-87a2-02ddd4cc66ba",
+    "target": "74a22a5c-5614-4f1b-ba48-9a18d2f349dc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3d1f749a-1114-4c69-87a2-02ddd4cc66ba",
+    "target": "bea26251-3838-4e45-9a37-4d85c66bd7e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3d1f749a-1114-4c69-87a2-02ddd4cc66ba",
+    "target": "9396fd40-ee09-4fca-9c44-ad25fecae2ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

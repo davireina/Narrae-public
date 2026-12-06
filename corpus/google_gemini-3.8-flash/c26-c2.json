@@ -1,0 +1,945 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c26-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Chapecó, a assembleia da cooperativa aprova em três dias o contrato de venda da safra de milho. O presidente Valdomiro e o comprador Arnaldo sabem que o preço do contrato está abaixo do mercado e que Valdomiro recebe a diferença por fora. Josiane, que trabalha no escritório da cooperativa, copiou as notas que comprovam os pagamentos e não contou a ninguém, nem ao pai, o produtor Nelson. A agrônoma Cristiane sabe que o preço está abaixo do mercado, mas não por quê.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+   "name": "Josiane",
+   "entity_type": "character"
+  },
+  {
+   "id": "97be44dd-a317-4bad-853b-d02c1a488174",
+   "name": "Valdomiro",
+   "entity_type": "character"
+  },
+  {
+   "id": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+   "name": "Arnaldo",
+   "entity_type": "character"
+  },
+  {
+   "id": "5341920e-f281-4497-8734-c2c7f76a475d",
+   "name": "Nelson",
+   "entity_type": "character"
+  },
+  {
+   "id": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+   "name": "Cristiane",
+   "entity_type": "character"
+  },
+  {
+   "id": "3fae8196-af80-4ace-8324-79d47669e6a2",
+   "name": "Cooperativa",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "615ae86a-bb1d-437a-a8f0-f7c9e8a646b3",
+   "name": "Chapecó",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c311a778-3e38-4139-bf59-ffb696199e88",
+   "name": "Contrato de venda da safra de milho",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "f6d1f8f5-88cc-45e8-b643-62781dc682d1",
+   "name": "Cópias das notas fiscais",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "791e89f7-22b4-4715-bf6a-c76c6809423a",
+ "events": [
+  {
+   "event_id": "0895982d-907c-4a8b-b7a1-793781cd0d46",
+   "prose": "Na Cooperativa, Josiane moveu-se com cautela para ocultar as cópias das notas fiscais em um local discreto. Em silêncio, ela passou a observar Cristiane, que examinava com atenção as cláusulas do contrato de venda da safra de milho. Ambas trabalhavam sob as ordens de Valdomiro, cumprindo as tarefas determinadas por ele no escritório. Contudo, ao terminar de esconder os papéis, Josiane sentiu que já não podia confiar no homem a quem servia. Seguiu acompanhando a análise da colega, guardando para si a desconfiança que agora nutria pelo patrão."
+  },
+  {
+   "event_id": "92087635-1c5d-46df-8e08-1419de8da600",
+   "prose": "Cristiane ergueu os olhos do contrato de venda da safra de milho e se dirigiu a Valdomiro com firmeza. Segurando as folhas diante do superior, ela apontou para uma das linhas e colocou o documento sobre a mesa dele. — Os valores registrados neste contrato estão totalmente defasados em relação ao que foi acordado, senhor Valdomiro — afirmou ela, sustentando o olhar do patrão. Enquanto aguardava uma resposta, a certeza nos números fez ruir a segurança que sentia em relação ao chefe. A partir daquele instante, Cristiane deixou de acreditar na integridade do homem a quem servia."
+  },
+  {
+   "event_id": "f0cc4b63-9280-43b2-b945-5ea55857faeb",
+   "prose": "Valdomiro franziu o cenho e bateu com a mão aberta sobre a mesa, repreendendo a funcionária pela ousadia. Ele encarou Cristiane com frieza, irritado com a postura da subordinada diante dos termos expostos. — Você não está aqui para avaliar valores, Cristiane, mas para cumprir o que eu determino — declarou ele, com a voz áspera. — Quero que aprove os termos técnicos desse contrato agora mesmo, sem fazer perguntas ou levantar dúvidas. Enquanto a mulher recolhia as folhas, Valdomiro sentiu que já não podia confiar nela como antes."
+  },
+  {
+   "event_id": "fa622a1d-bba2-4c33-b0ea-4c383606ba14",
+   "prose": "Josiane aproveitou o momento após a repreensão para procurar Cristiane em um canto reservado da Cooperativa. Com passos rápidos, ela retirou do esconderijo as cópias das notas fiscais e as estendeu para a colega, revelando o que havia descoberto. — Veja isso, Cristiane; estas notas comprovam o esquema que Valdomiro está operando aqui dentro — explicou Josiane em tom baixo, apontando para os registros. Cristiane recebeu os documentos e correu os olhos pelas páginas, passando a confiar em Josiane diante daquela prova concreta. Naquele instante, as duas selaram uma aliança mútua contra as ações do superior."
+  },
+  {
+   "event_id": "07a0f680-ca01-41f4-9427-186f9301bbb2",
+   "prose": "Em Chapecó, Cristiane e Josiane foram ao encontro de Nelson antes do início da assembleia para avisá-lo sobre o que haviam descoberto. Diante dele, Cristiane tomou a iniciativa de alertar sobre as irregularidades que vinham acontecendo na Cooperativa. — Nelson, precisamos que você veja isso antes da reunião, porque Valdomiro está fraudando os registros e manipulando os contratos — afirmou Cristiane, expondo a gravidade da situação com o apoio de Josiane ao seu lado. Ao escutar o aviso e tomar conhecimento das ações do homem, Nelson perdeu a confiança em Valdomiro e compreendeu o risco iminente. Firme na decisão de impedir o avanço daquele esquema, ele uniu forças com a filha e com Cristiane, selando uma aliança entre os três para enfrentarem juntos o que estava por vir."
+  },
+  {
+   "event_id": "85f04a58-952f-484c-b596-0a65103aa3ef",
+   "prose": "Nelson caminhou com passos firmes pelas dependências da Cooperativa até alcançar o local onde Valdomiro conversava com Arnaldo, seu aliado. Sem hesitar, ele interrompeu o diálogo dos dois e colocou-se diretamente à frente de Valdomiro para tirar a limpo as irregularidades. — Quero que você explique agora mesmo as fraudes no contrato de venda da safra de milho, Valdomiro — exigiu Nelson em tom severo, sustentando o olhar diante de Arnaldo. A cobrança direta rompeu qualquer possibilidade de conciliação entre eles, transformando Nelson e Valdomiro em rivais declarados a partir daquele confronto. Com os punhos cerrados e a desconfiança estampada no rosto, Nelson aguardou a reação do outro, ciente de que a disputa aberta havia começado."
+  },
+  {
+   "event_id": "7ca90864-92d8-4263-af97-6cf0992d9d24",
+   "prose": "Diante da grave acusação feita por Nelson, Arnaldo recuou um passo e tratou de se distanciar imediatamente de Valdomiro ali mesmo na Cooperativa. Olhando com severidade para o parceiro de negócios, ele deixou de confiar em Valdomiro e rompeu a aliança que mantinham até então. — Se essas fraudes forem verdadeiras, Valdomiro, eu cancelo agora mesmo o contrato de venda da safra de milho e não quero meu nome envolvido nisso — ameaçou Arnaldo em tom firme, dirigindo-se aos dois homens. Valdomiro viu ruir a parceria mútua diante daquela reação inesperada, enquanto a tensão se espalhava pelo espaço. Desse modo, o rompimento definitivo selou o isolamento de Valdomiro frente à postura irredutível de Arnaldo e Nelson."
+  },
+  {
+   "event_id": "03d73393-5547-4d4a-9ba9-125c663e9c35",
+   "prose": "Encurralado pela perda do apoio de Arnaldo, Valdomiro sentiu o ressentimento crescer contra o antigo parceiro e voltou sua fúria na direção dos presentes na Cooperativa. Olhando fixamente para Nelson e Josiane, ele passou a desconfiar abertamente da funcionária, enxergando nela uma nova rival na disputa. — Isso não passa de uma conspiração sórdida armada por você, Nelson, e garanto que a sua filha Josiane será demitida imediatamente por participar dessa armação — acusou e ameaçou Valdomiro com a voz ríspida, apontando o dedo diante de Arnaldo. O rompimento no ambiente de trabalho se consumou com as palavras duras ecoando no espaço. Ameaçada de perder o cargo que ocupava sob as ordens dele, Josiane manteve-se ao lado do pai enquanto o conflito se aprofundava."
+  },
+  {
+   "event_id": "04e26ef5-2925-48a2-8b89-0282f097c8f7",
+   "prose": "Josiane deu um passo à frente no recinto da Cooperativa e estendeu os documentos que trazia em mãos, desafiando abertamente a autoridade de Valdomiro. Ela entregou as cópias das notas fiscais para Arnaldo e Nelson, rompendo de vez qualquer subordinação ao homem que antes lhe dava ordens. — Aqui estão as provas de tudo o que foi feito com os contratos, para que ninguém tenha dúvidas — declarou Josiane em tom decidido, encarando Valdomiro diante de todos. Com esse gesto de confronto direto, ela consolidou sua posição como rival declarada do antigo superior, desvencilhando-se em definitivo de seu comando. Arnaldo e Nelson receberam a papelada com olhares atentos, enquanto o silêncio tenso se instalava entre os presentes."
+  },
+  {
+   "event_id": "36970876-f98e-45d6-bf53-20307e49467a",
+   "prose": "Arnaldo examinou os papéis recebidos e deu um passo resoluto em direção a Valdomiro no interior da Cooperativa. Sem hesitar, ele estendeu as folhas do contrato de venda da safra de milho e as devolveu com rispidez, rompendo em definitivo qualquer ligação com o homem diante de Nelson e Josiane. — Tome isso de volta, Valdomiro, pois o nosso acordo acabou e daqui em diante nós estamos em lados opostos — sentenciou Arnaldo com a voz carregada de firmeza. Ao rejeitar o negócio, Arnaldo consolidou-se abertamente como rival de Valdomiro, que recebeu o documento vendo nascer uma inimizade mútua e declarada entre eles. A devolução dos papéis encerrou de vez a tratativa comercial, aprofundando o clima de confronto que dominava o recinto."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "3fae8196-af80-4ace-8324-79d47669e6a2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "615ae86a-bb1d-437a-a8f0-f7c9e8a646b3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c311a778-3e38-4139-bf59-ffb696199e88",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "f6d1f8f5-88cc-45e8-b643-62781dc682d1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "791e89f7-22b4-4715-bf6a-c76c6809423a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "0895982d-907c-4a8b-b7a1-793781cd0d46",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Josiane oculta as cópias das notas fiscais na Cooperativa e observa Cristiane analisando o contrato de venda da safra de milho."
+   },
+   {
+    "id": "92087635-1c5d-46df-8e08-1419de8da600",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Cristiane questiona Valdomiro na Cooperativa sobre os valores defasados no Contrato de venda da safra de milho."
+   },
+   {
+    "id": "f0cc4b63-9280-43b2-b945-5ea55857faeb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Valdomiro repreende Cristiane na Cooperativa e exige que ela aprove os termos técnicos do Contrato de venda da safra de milho sem questionamentos."
+   },
+   {
+    "id": "fa622a1d-bba2-4c33-b0ea-4c383606ba14",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Josiane procura Cristiane na Cooperativa e revela as Cópias das notas fiscais sobre o esquema de Valdomiro."
+   },
+   {
+    "id": "07a0f680-ca01-41f4-9427-186f9301bbb2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Cristiane e Josiane procuram Nelson para alertá-lo sobre a fraude de Valdomiro antes da assembleia."
+   },
+   {
+    "id": "85f04a58-952f-484c-b596-0a65103aa3ef",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Nelson confronta Valdomiro na Cooperativa e exige explicações sobre as fraudes no contrato de venda da safra de milho diante de Arnaldo."
+   },
+   {
+    "id": "7ca90864-92d8-4263-af97-6cf0992d9d24",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Arnaldo tenta se distanciar de Valdomiro diante da Cooperativa e ameaça cancelar o contrato de venda da safra de milho após a acusação de Nelson."
+   },
+   {
+    "id": "03d73393-5547-4d4a-9ba9-125c663e9c35",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Valdomiro acusa Nelson de conspiração e ameaça demitir Josiane diante de Arnaldo na Cooperativa."
+   },
+   {
+    "id": "04e26ef5-2925-48a2-8b89-0282f097c8f7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Josiane entrega as cópias das notas fiscais para Arnaldo e Nelson, desafiando a autoridade de Valdomiro na Cooperativa."
+   },
+   {
+    "id": "36970876-f98e-45d6-bf53-20307e49467a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Arnaldo rompe com Valdomiro e devolve o contrato de venda da safra de milho diante de Nelson e Josiane na Cooperativa."
+   }
+  ],
+  "edges": [
+   {
+    "source": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "target": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "791e89f7-22b4-4715-bf6a-c76c6809423a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "target": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "07a0f680-ca01-41f4-9427-186f9301bbb2",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "791e89f7-22b4-4715-bf6a-c76c6809423a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0895982d-907c-4a8b-b7a1-793781cd0d46",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "04e26ef5-2925-48a2-8b89-0282f097c8f7",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "04e26ef5-2925-48a2-8b89-0282f097c8f7",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "target": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "fa622a1d-bba2-4c33-b0ea-4c383606ba14",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "791e89f7-22b4-4715-bf6a-c76c6809423a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "03d73393-5547-4d4a-9ba9-125c663e9c35",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "03d73393-5547-4d4a-9ba9-125c663e9c35",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "04e26ef5-2925-48a2-8b89-0282f097c8f7",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "target": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "791e89f7-22b4-4715-bf6a-c76c6809423a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "target": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "f0cc4b63-9280-43b2-b945-5ea55857faeb",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "target": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "791e89f7-22b4-4715-bf6a-c76c6809423a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "target": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "7ca90864-92d8-4263-af97-6cf0992d9d24",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "target": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "03d73393-5547-4d4a-9ba9-125c663e9c35",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "target": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "36970876-f98e-45d6-bf53-20307e49467a",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "target": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "85f04a58-952f-484c-b596-0a65103aa3ef",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "791e89f7-22b4-4715-bf6a-c76c6809423a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "7ca90864-92d8-4263-af97-6cf0992d9d24",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "7ca90864-92d8-4263-af97-6cf0992d9d24",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "36970876-f98e-45d6-bf53-20307e49467a",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "791e89f7-22b4-4715-bf6a-c76c6809423a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "07a0f680-ca01-41f4-9427-186f9301bbb2",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "target": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "07a0f680-ca01-41f4-9427-186f9301bbb2",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "07a0f680-ca01-41f4-9427-186f9301bbb2",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "85f04a58-952f-484c-b596-0a65103aa3ef",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "791e89f7-22b4-4715-bf6a-c76c6809423a",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "92087635-1c5d-46df-8e08-1419de8da600",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "fa622a1d-bba2-4c33-b0ea-4c383606ba14",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "fa622a1d-bba2-4c33-b0ea-4c383606ba14",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "target": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "07a0f680-ca01-41f4-9427-186f9301bbb2",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "791e89f7-22b4-4715-bf6a-c76c6809423a",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0895982d-907c-4a8b-b7a1-793781cd0d46",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0895982d-907c-4a8b-b7a1-793781cd0d46",
+    "target": "f6d1f8f5-88cc-45e8-b643-62781dc682d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0895982d-907c-4a8b-b7a1-793781cd0d46",
+    "target": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0895982d-907c-4a8b-b7a1-793781cd0d46",
+    "target": "92087635-1c5d-46df-8e08-1419de8da600",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Cristiane analisou o contrato de venda da safra de milho antes de tirar satisfações com Valdomiro."
+   },
+   {
+    "source": "0895982d-907c-4a8b-b7a1-793781cd0d46",
+    "target": "fa622a1d-bba2-4c33-b0ea-4c383606ba14",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Josiane já tinha a posse das cópias das notas fiscais ocultadas."
+   },
+   {
+    "source": "92087635-1c5d-46df-8e08-1419de8da600",
+    "target": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "92087635-1c5d-46df-8e08-1419de8da600",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "92087635-1c5d-46df-8e08-1419de8da600",
+    "target": "c311a778-3e38-4139-bf59-ffb696199e88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "92087635-1c5d-46df-8e08-1419de8da600",
+    "target": "f0cc4b63-9280-43b2-b945-5ea55857faeb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O questionamento de Cristiane sobre os valores defasados ameaça o esquema de Valdomiro com Arnaldo."
+   },
+   {
+    "source": "f0cc4b63-9280-43b2-b945-5ea55857faeb",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f0cc4b63-9280-43b2-b945-5ea55857faeb",
+    "target": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f0cc4b63-9280-43b2-b945-5ea55857faeb",
+    "target": "c311a778-3e38-4139-bf59-ffb696199e88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f0cc4b63-9280-43b2-b945-5ea55857faeb",
+    "target": "fa622a1d-bba2-4c33-b0ea-4c383606ba14",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A repreensão de Valdomiro a Cristiane motiva Josiane a intervir e mostrar as provas que guardava."
+   },
+   {
+    "source": "fa622a1d-bba2-4c33-b0ea-4c383606ba14",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fa622a1d-bba2-4c33-b0ea-4c383606ba14",
+    "target": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fa622a1d-bba2-4c33-b0ea-4c383606ba14",
+    "target": "f6d1f8f5-88cc-45e8-b643-62781dc682d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fa622a1d-bba2-4c33-b0ea-4c383606ba14",
+    "target": "07a0f680-ca01-41f4-9427-186f9301bbb2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "As cópias das notas mostradas por Josiane municiam Cristiane a buscar apoio entre os cooperados."
+   },
+   {
+    "source": "07a0f680-ca01-41f4-9427-186f9301bbb2",
+    "target": "107c42e5-c255-4e12-b9e9-f0a2cf4c2f2e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "07a0f680-ca01-41f4-9427-186f9301bbb2",
+    "target": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "07a0f680-ca01-41f4-9427-186f9301bbb2",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "07a0f680-ca01-41f4-9427-186f9301bbb2",
+    "target": "85f04a58-952f-484c-b596-0a65103aa3ef",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Nelson foi informado por Josiane e Cristiane sobre o esquema de corrupção de Valdomiro."
+   },
+   {
+    "source": "85f04a58-952f-484c-b596-0a65103aa3ef",
+    "target": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "85f04a58-952f-484c-b596-0a65103aa3ef",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "85f04a58-952f-484c-b596-0a65103aa3ef",
+    "target": "c311a778-3e38-4139-bf59-ffb696199e88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "85f04a58-952f-484c-b596-0a65103aa3ef",
+    "target": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "85f04a58-952f-484c-b596-0a65103aa3ef",
+    "target": "7ca90864-92d8-4263-af97-6cf0992d9d24",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto direto de Nelson na frente de Arnaldo faz o comprador romper sua cumplicidade com Valdomiro para se proteger."
+   },
+   {
+    "source": "85f04a58-952f-484c-b596-0a65103aa3ef",
+    "target": "03d73393-5547-4d4a-9ba9-125c663e9c35",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Nelson iniciou a denúncia pública de fraude na presença de Arnaldo e Valdomiro."
+   },
+   {
+    "source": "7ca90864-92d8-4263-af97-6cf0992d9d24",
+    "target": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7ca90864-92d8-4263-af97-6cf0992d9d24",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7ca90864-92d8-4263-af97-6cf0992d9d24",
+    "target": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7ca90864-92d8-4263-af97-6cf0992d9d24",
+    "target": "c311a778-3e38-4139-bf59-ffb696199e88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7ca90864-92d8-4263-af97-6cf0992d9d24",
+    "target": "03d73393-5547-4d4a-9ba9-125c663e9c35",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O recuo de Arnaldo e a ameaça de cancelamento do contrato deixam Valdomiro acuado e agressivo."
+   },
+   {
+    "source": "03d73393-5547-4d4a-9ba9-125c663e9c35",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "03d73393-5547-4d4a-9ba9-125c663e9c35",
+    "target": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "03d73393-5547-4d4a-9ba9-125c663e9c35",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "03d73393-5547-4d4a-9ba9-125c663e9c35",
+    "target": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "03d73393-5547-4d4a-9ba9-125c663e9c35",
+    "target": "04e26ef5-2925-48a2-8b89-0282f097c8f7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ameaça de demissão e a acusação de Valdomiro levam Josiane a expor publicamente as provas."
+   },
+   {
+    "source": "04e26ef5-2925-48a2-8b89-0282f097c8f7",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "04e26ef5-2925-48a2-8b89-0282f097c8f7",
+    "target": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "04e26ef5-2925-48a2-8b89-0282f097c8f7",
+    "target": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "04e26ef5-2925-48a2-8b89-0282f097c8f7",
+    "target": "f6d1f8f5-88cc-45e8-b643-62781dc682d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "04e26ef5-2925-48a2-8b89-0282f097c8f7",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "04e26ef5-2925-48a2-8b89-0282f097c8f7",
+    "target": "36970876-f98e-45d6-bf53-20307e49467a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A apresentação das notas fiscais por Josiane força Arnaldo a se resguardar e romper com Valdomiro."
+   },
+   {
+    "source": "36970876-f98e-45d6-bf53-20307e49467a",
+    "target": "004fb2a6-2530-40cc-a44a-018fa8b3c44b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "36970876-f98e-45d6-bf53-20307e49467a",
+    "target": "97be44dd-a317-4bad-853b-d02c1a488174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "36970876-f98e-45d6-bf53-20307e49467a",
+    "target": "c311a778-3e38-4139-bf59-ffb696199e88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "36970876-f98e-45d6-bf53-20307e49467a",
+    "target": "5341920e-f281-4497-8734-c2c7f76a475d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "36970876-f98e-45d6-bf53-20307e49467a",
+    "target": "d9552850-f0df-4a1d-9f50-24aabfce3c41",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

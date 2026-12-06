@@ -1,0 +1,32 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c39-c2",
+ "condition": "C2",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "C",
+   "justification": "O compartimento é encontrado vazio, embora a premissa estabeleça que as sementes estão escondidas no casco e o §3 identifique esse compartimento como seu esconderijo."
+  },
+  {
+   "paragraph": 2,
+   "type": "E",
+   "justification": "Ester espera alguém carregar sementes, mas a premissa só diz que ela recebeu uma denúncia anônima, sem mostrar que soube da carga de sementes."
+  },
+  {
+   "paragraph": 6,
+   "type": "R",
+   "justification": "O texto diz que uma aliança entre Ester e Romeu se rompe, mas nenhuma aliança entre eles foi estabelecida anteriormente; no §2, Ester já desconfiava dele."
+  },
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "Jonas entra na doca trancada, embora estivesse na doca desde os §§4–5 e o texto não mostre sua saída."
+  }
+ ]
+}

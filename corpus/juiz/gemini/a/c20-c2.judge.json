@@ -1,0 +1,32 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c20-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Jurandir manda Cida calar sobre a devolução, mas a premissa diz que ela não contou a ninguém que a presenciou, e nada mostra como ele soube que ela viu."
+  },
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Eliane afirma conhecer todo o desvio, mas a premissa só lhe dá conhecimento da falta de dinheiro e, no §4, Cida relata apenas ter visto Jurandir receber dinheiro do empreiteiro; não lhe revela toda a fraude."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Hélio confronta Rute sobre a conversa que ela teve com Jurandir no §2, mas o texto não mostra que ele a presenciou ou que soube dela."
+  },
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Jurandir passa a ser rival declarado de Rute por causa da entrega dos comprovantes, mas o texto não mostra que ele soube desse ato ou da confissão dela no §8."
+  }
+ ]
+}

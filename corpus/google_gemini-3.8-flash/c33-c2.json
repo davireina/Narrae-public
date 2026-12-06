@@ -1,0 +1,935 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c33-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na colônia Nova Esperança, em Calisto, o cargueiro de suprimentos parte em três dias, e é a última chance de pedir peças à Terra até o próximo ano. A governadora Paula e o médico Moisés sabem que o filtro de água falhou e que há contaminação leve; esconderam isso para evitar pânico. A técnica de água Daiane sabe que a peça de reposição vendida pela companhia é falsificada e não contou a ninguém, nem ao marido, Benício. Benício, que cuida da estufa, sabe que as plantas estão morrendo por causa da água, mas não sabe do filtro. A lista de peças será enviada pelo comunicador Alan.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "c8e2026c-cd0d-408c-aced-864510206942",
+   "name": "Paula",
+   "entity_type": "character"
+  },
+  {
+   "id": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+   "name": "Moisés",
+   "entity_type": "character"
+  },
+  {
+   "id": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+   "name": "Daiane",
+   "entity_type": "character"
+  },
+  {
+   "id": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+   "name": "Benício",
+   "entity_type": "character"
+  },
+  {
+   "id": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+   "name": "Alan",
+   "entity_type": "character"
+  },
+  {
+   "id": "443f5288-1967-4f10-88a4-994ebea9d5a8",
+   "name": "Colônia Nova Esperança",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "e872738e-1436-4985-9a06-33f5572a5b1f",
+   "name": "Cargueiro de suprimentos",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "675d5382-0887-4533-8da5-b5b99549f488",
+   "name": "Filtro de água",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "ca8f3ec0-a964-42b5-b1a8-a70327e744ff",
+   "name": "Estufa",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "f2b1831a-e1e9-4c76-95b8-637b511dfc78",
+   "name": "Companhia",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "d8704149-60f3-4818-be41-6b4ed4916b76",
+   "name": "Terra",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+ "events": [
+  {
+   "event_id": "f65c1d0e-84a6-4c4d-9dee-6831155db7a6",
+   "prose": "Benício entrou a passos firmes no recinto da Colônia Nova Esperança após notar as plantas mortas e ressequidas na estufa. Ele parou diante de Paula, sua superiora, sustentando o olhar que agora se despia de qualquer certeza anterior. — As mudas morreram todas, e a culpa é da água contaminada que você autorizou a passar — acusou ele, com a voz embargada pela indignação. Paula ergueu a cabeça para responder ao subordinado, mas Benício apenas recuou um passo, absorvendo a postura dela com um novo e palpável desapreço. Naquele instante, enquanto aguardava a reação de sua líder, a desconfiança fincou raízes definitivas nele, rompendo a segurança que outrora depositava nela."
+  },
+  {
+   "event_id": "0953a7d8-923e-4005-8a86-c351266749f8",
+   "prose": "Paula viu a postura desafiadora do rapaz e sentiu que não podia mais confiar em Benício, temendo o que ele faria a seguir. Assim que pôde se afastar daquele confronto, ela procurou Moisés para conter os danos imediatos na Colônia Nova Esperança. Frente a frente com seu aliado e subordinado, a líder impôs sua autoridade com firmeza inabalável. — Você não vai dizer uma única palavra a Benício sobre isso — ordenou Paula, aproximando-se dele em tom ríspido. — Preciso que agilize agora mesmo o pedido das peças com Alan, sem atrasos e sem perguntas."
+  },
+  {
+   "event_id": "f8e9063c-2ffd-4ace-a0b8-8fb44703b12a",
+   "prose": "Moisés seguiu sem demora pelas instalações da Colônia Nova Esperança até encontrar Alan. Sem rodeios, ele estendeu um documento lacrado na direção do outro homem. — Esta é a lista confidencial de peças que precisam ser despachadas imediatamente para a Terra antes que o cargueiro de suprimentos parta — instruiu Moisés, mantendo o tom resoluto. Alan pegou o papel, analisou as instruções e anuiu com a cabeça, compreendendo a urgência e a discrição exigidas pela tarefa. Naquele aperto silencioso de compromisso e no compartilhamento daquela incumbência oculta, os dois se tornaram aliados para garantir o envio a tempo."
+  },
+  {
+   "event_id": "a1a78ee1-313e-42c6-9e11-dec4e9fe539c",
+   "prose": "Antes que Alan pudesse iniciar a transmissão da mensagem para a Terra, Daiane surgiu em seu caminho e o interceptou no corredor da Colônia Nova Esperança. Com a respiração entrecortada pela urgência, ela se colocou diante dele para impedir o envio das instruções confidenciais. — Não mande isso, Alan; a peça que a Companhia encomendou para o filtro de água é falsificada — confessou Daiane, revelando o segredo que colocava a segurança do assentamento em risco. O impacto daquelas palavras atingiu Alan em cheio, fazendo ruir qualquer certeza que ainda sustentava sobre Paula e plantando uma desconfiança imediata em relação à sua líder. Diante da verdade compartilhada e do perigo comum, Alan e Daiane trocaram um olhar de mútua cumplicidade, unindo-se como aliados a partir daquele instante."
+  },
+  {
+   "event_id": "d6947d28-3797-4889-9363-4c84d679f908",
+   "prose": "Determinado a impedir o desastre, Alan retornou pelo corredor da Colônia Nova Esperança e confrontou Moisés com o documento em punho. Qualquer aliança que haviam firmado se desfez naquele instante, dando lugar a uma desconfiança imediata por parte de Alan. — Eu sei sobre a peça falsificada para o filtro de água — disparou Alan, encarando o outro homem sem qualquer condescendência. — Não vou transmitir esse pedido oficial à Terra sem uma retificação urgente que corrija esse erro absurdo. Diante da recusa categórica e da tensão que se instalou entre eles, Moisés e Alan romperam em definitivo o entendimento anterior, tornando-se rivais."
+  },
+  {
+   "event_id": "447792c0-5c3b-45e5-8709-aebe0f6b2e06",
+   "prose": "Moisés procurou Paula sem demora para prestar contas do ocorrido na Colônia Nova Esperança. — Alan se recusou a transmitir o pedido oficial à Terra porque Daiane o alertou de que as peças para o filtro de água são falsificadas — relatou ele, expondo a interferência da mulher. Ao pronunciar aquelas palavras, Moisés passou a desconfiar abertamente de Daiane e de suas intenções no assentamento. Paula ouviu a revelação em silêncio tenso, absorvendo a desobediência direta de seu subordinado. Diante do motim evidente e da quebra de lealdade, Paula passou a considerar Alan seu rival a partir daquele momento."
+  },
+  {
+   "event_id": "81eaf06f-b980-4413-bbce-483502dcb344",
+   "prose": "Sem perder tempo, Paula encontrou Daiane nas dependências da Colônia Nova Esperança e a confrontou de maneira ríspida sobre as graves alegações. — Quero explicações agora mesmo sobre essas peças falsificadas, Daiane — exigiu a líder com a voz carregada de autoridade e frieza. Diante do silêncio que se instalou, Paula deixou que uma desconfiança profunda tomasse o lugar de qualquer consideração anterior e endureceu o tom: — Se a transmissão para a Terra for comprometida por sua causa, você pagará muito caro por isso. A postura intransigente enterrou qualquer vestígio de cooperação entre as duas, tornando-as rivais declaradas a partir daquele confronto. Com a ameaça consumada, Daiane também passou a enxergar Paula como sua rival, enquanto a tensão entre elas atingia um ponto sem retorno."
+  },
+  {
+   "event_id": "a4ae9b45-c7c1-4212-a9d0-78c28afbe1c8",
+   "prose": "Abalada após o confronto, Daiane procurou Benício na estufa para lhe contar a verdade sobre a crise que se agravava. Aproximando-se do marido em meio aos canteiros, ela revelou a fraude nos equipamentos: — O filtro de água tem uma peça falsificada pela Companhia, e a Paula está me coagindo por causa disso. Diante da gravidade da confissão, Benício passou a confiar em Daiane, compreendendo finalmente a extensão do perigo que os cercava. A partir daquela conversa sincera, os dois se uniram em uma aliança mútua para enfrentar as pressões da líder da colônia."
+  },
+  {
+   "event_id": "be93aa00-8f62-461d-8a15-b398b5461311",
+   "prose": "Benício seguiu determinado até a sala de comunicações da Colônia Nova Esperança para prestar seu apoio a Alan diante do painel de controle. Sem hesitar, ele se colocou ao lado do operador e impôs a nova diretriz para a mensagem interestelar. — Exijo que a transmissão para a Terra inclua a denúncia completa sobre as peças falsificadas e a omissão deliberada de Paula — declarou Benício com firmeza inabalável. Ao firmarem esse pacto no console, os dois homens se tornaram aliados mútuos na luta que se desenhava contra a liderança da colônia. Com essa exigência explícita, Benício rompeu de vez a subordinação que devia a Paula e passou a considerá-la sua rival declarada."
+  },
+  {
+   "event_id": "726ae636-fbae-46c7-91c4-b7243b0eca9a",
+   "prose": "Paula irrompeu na sala de comunicações da Colônia Nova Esperança e avançou em direção aos dois homens junto ao painel de controle. Movida pela desconfiança que nutria por ambos, ela confrontou Alan e Benício para impedir que a mensagem fosse enviada. — Vocês vão cancelar o envio dessa denúncia imediatamente e se afastar desse console — ordenou Paula em tom categórico. Alan, que já desconfiava da líder e era rival dela, manteve-se firme ao lado do aliado Benício diante da investida. A recusa tácita consumou a insubordinação do operador, que deixou de servir a Paula, enquanto a líder perdeu de vez o comando sobre ele."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "c8e2026c-cd0d-408c-aced-864510206942",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "443f5288-1967-4f10-88a4-994ebea9d5a8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "e872738e-1436-4985-9a06-33f5572a5b1f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "675d5382-0887-4533-8da5-b5b99549f488",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "ca8f3ec0-a964-42b5-b1a8-a70327e744ff",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "f2b1831a-e1e9-4c76-95b8-637b511dfc78",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "d8704149-60f3-4818-be41-6b4ed4916b76",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "f65c1d0e-84a6-4c4d-9dee-6831155db7a6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Benício confronta Paula sobre a contaminação da água após notar a morte das plantas na estufa."
+   },
+   {
+    "id": "0953a7d8-923e-4005-8a86-c351266749f8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Paula pressiona Moisés a manter o silêncio perante Benício e acelerar o pedido de peças com Alan."
+   },
+   {
+    "id": "f8e9063c-2ffd-4ace-a0b8-8fb44703b12a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Moisés procura Alan e entrega a lista confidencial de peças para envio imediato à Terra antes da partida do cargueiro de suprimentos."
+   },
+   {
+    "id": "a1a78ee1-313e-42c6-9e11-dec4e9fe539c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Daiane intercepta Alan antes da transmissão da mensagem à Terra e confessa que a peça encomendada para o filtro de água pela Companhia é falsificada."
+   },
+   {
+    "id": "d6947d28-3797-4889-9363-4c84d679f908",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Alan confronta Moisés sobre a peça falsificada e recusa transmitir o pedido oficial sem uma retificação urgente à Terra."
+   },
+   {
+    "id": "447792c0-5c3b-45e5-8709-aebe0f6b2e06",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Moisés relata a Paula a recusa de Alan e a denúncia de Daiane sobre as peças falsificadas."
+   },
+   {
+    "id": "81eaf06f-b980-4413-bbce-483502dcb344",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Paula confronta Daiane exigindo explicações sobre as peças falsificadas e ameaça puni-la se a transmissão para a Terra for comprometida."
+   },
+   {
+    "id": "a4ae9b45-c7c1-4212-a9d0-78c28afbe1c8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Daiane procura Benício na estufa e revela que o filtro de água tem uma peça falsificada pela Companhia e que Paula a está coagindo."
+   },
+   {
+    "id": "be93aa00-8f62-461d-8a15-b398b5461311",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Benício vai à sala de comunicações apoiar Alan e exige que a transmissão à Terra inclua a denúncia sobre as peças falsificadas e a omissão de Paula."
+   },
+   {
+    "id": "726ae636-fbae-46c7-91c4-b7243b0eca9a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Paula confronta Alan e Benício na sala de comunicações para impedir a transmissão da denúncia à Terra."
+   }
+  ],
+  "edges": [
+   {
+    "source": "c8e2026c-cd0d-408c-aced-864510206942",
+    "target": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c8e2026c-cd0d-408c-aced-864510206942",
+    "target": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c8e2026c-cd0d-408c-aced-864510206942",
+    "target": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c8e2026c-cd0d-408c-aced-864510206942",
+    "target": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "81eaf06f-b980-4413-bbce-483502dcb344",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "c8e2026c-cd0d-408c-aced-864510206942",
+    "target": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "81eaf06f-b980-4413-bbce-483502dcb344",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "c8e2026c-cd0d-408c-aced-864510206942",
+    "target": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c8e2026c-cd0d-408c-aced-864510206942",
+    "target": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0953a7d8-923e-4005-8a86-c351266749f8",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "c8e2026c-cd0d-408c-aced-864510206942",
+    "target": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c8e2026c-cd0d-408c-aced-864510206942",
+    "target": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "447792c0-5c3b-45e5-8709-aebe0f6b2e06",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "c8e2026c-cd0d-408c-aced-864510206942",
+    "target": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "726ae636-fbae-46c7-91c4-b7243b0eca9a",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "target": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "f8e9063c-2ffd-4ace-a0b8-8fb44703b12a",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "target": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d6947d28-3797-4889-9363-4c84d679f908",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "target": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "447792c0-5c3b-45e5-8709-aebe0f6b2e06",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "81eaf06f-b980-4413-bbce-483502dcb344",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "target": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "target": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a4ae9b45-c7c1-4212-a9d0-78c28afbe1c8",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "target": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a1a78ee1-313e-42c6-9e11-dec4e9fe539c",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "f65c1d0e-84a6-4c4d-9dee-6831155db7a6",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "be93aa00-8f62-461d-8a15-b398b5461311",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "be93aa00-8f62-461d-8a15-b398b5461311",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "target": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "target": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a4ae9b45-c7c1-4212-a9d0-78c28afbe1c8",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "target": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "a4ae9b45-c7c1-4212-a9d0-78c28afbe1c8",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "target": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "be93aa00-8f62-461d-8a15-b398b5461311",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a1a78ee1-313e-42c6-9e11-dec4e9fe539c",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "726ae636-fbae-46c7-91c4-b7243b0eca9a",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "target": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "f8e9063c-2ffd-4ace-a0b8-8fb44703b12a",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "target": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d6947d28-3797-4889-9363-4c84d679f908",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "target": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d6947d28-3797-4889-9363-4c84d679f908",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "target": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a1a78ee1-313e-42c6-9e11-dec4e9fe539c",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "target": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "be93aa00-8f62-461d-8a15-b398b5461311",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "60e1c885-1b77-4a5a-9717-2a7d50e3770b",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f65c1d0e-84a6-4c4d-9dee-6831155db7a6",
+    "target": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f65c1d0e-84a6-4c4d-9dee-6831155db7a6",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f65c1d0e-84a6-4c4d-9dee-6831155db7a6",
+    "target": "0953a7d8-923e-4005-8a86-c351266749f8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Benício faz Paula cobrar lealdade e discrição de Moisés para evitar que o pânico se espalhe."
+   },
+   {
+    "source": "f65c1d0e-84a6-4c4d-9dee-6831155db7a6",
+    "target": "a4ae9b45-c7c1-4212-a9d0-78c28afbe1c8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Benício já desconfiava da contaminação da água na estufa."
+   },
+   {
+    "source": "0953a7d8-923e-4005-8a86-c351266749f8",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0953a7d8-923e-4005-8a86-c351266749f8",
+    "target": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0953a7d8-923e-4005-8a86-c351266749f8",
+    "target": "f8e9063c-2ffd-4ace-a0b8-8fb44703b12a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Paula pressionou Moisés a acelerar o pedido de peças com Alan para manter o segredo sobre o filtro."
+   },
+   {
+    "source": "f8e9063c-2ffd-4ace-a0b8-8fb44703b12a",
+    "target": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f8e9063c-2ffd-4ace-a0b8-8fb44703b12a",
+    "target": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f8e9063c-2ffd-4ace-a0b8-8fb44703b12a",
+    "target": "a1a78ee1-313e-42c6-9e11-dec4e9fe539c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Alan recebeu a lista confidencial de peças trazida por Moisés para enviar à Terra."
+   },
+   {
+    "source": "f8e9063c-2ffd-4ace-a0b8-8fb44703b12a",
+    "target": "d6947d28-3797-4889-9363-4c84d679f908",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Moisés havia entregado a lista de peças confidencial a Alan para envio."
+   },
+   {
+    "source": "a1a78ee1-313e-42c6-9e11-dec4e9fe539c",
+    "target": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a1a78ee1-313e-42c6-9e11-dec4e9fe539c",
+    "target": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a1a78ee1-313e-42c6-9e11-dec4e9fe539c",
+    "target": "675d5382-0887-4533-8da5-b5b99549f488",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a1a78ee1-313e-42c6-9e11-dec4e9fe539c",
+    "target": "d6947d28-3797-4889-9363-4c84d679f908",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Daiane de que a peça encomendada é falsificada leva Alan a confrontar Moisés e travar o envio."
+   },
+   {
+    "source": "d6947d28-3797-4889-9363-4c84d679f908",
+    "target": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d6947d28-3797-4889-9363-4c84d679f908",
+    "target": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d6947d28-3797-4889-9363-4c84d679f908",
+    "target": "d8704149-60f3-4818-be41-6b4ed4916b76",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d6947d28-3797-4889-9363-4c84d679f908",
+    "target": "447792c0-5c3b-45e5-8709-aebe0f6b2e06",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa de Alan força Moisés a reportar o impasse e a fraude à governadora Paula."
+   },
+   {
+    "source": "d6947d28-3797-4889-9363-4c84d679f908",
+    "target": "be93aa00-8f62-461d-8a15-b398b5461311",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A recusa prévia de Alan em transmitir o pedido sem retificação cria a oportunidade para Benício somar forças com ele."
+   },
+   {
+    "source": "447792c0-5c3b-45e5-8709-aebe0f6b2e06",
+    "target": "d6ccf873-e424-46ab-945c-15e33519aa1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "447792c0-5c3b-45e5-8709-aebe0f6b2e06",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "447792c0-5c3b-45e5-8709-aebe0f6b2e06",
+    "target": "81eaf06f-b980-4413-bbce-483502dcb344",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Moisés informou Paula sobre a denúncia feita por Daiane e o bloqueio de Alan."
+   },
+   {
+    "source": "81eaf06f-b980-4413-bbce-483502dcb344",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "81eaf06f-b980-4413-bbce-483502dcb344",
+    "target": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "81eaf06f-b980-4413-bbce-483502dcb344",
+    "target": "a4ae9b45-c7c1-4212-a9d0-78c28afbe1c8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ameaçada por Paula, Daiane decide contar a verdade ao marido Benício."
+   },
+   {
+    "source": "a4ae9b45-c7c1-4212-a9d0-78c28afbe1c8",
+    "target": "bc611c15-43d5-4109-a4f1-19903dcf05ae",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a4ae9b45-c7c1-4212-a9d0-78c28afbe1c8",
+    "target": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a4ae9b45-c7c1-4212-a9d0-78c28afbe1c8",
+    "target": "675d5382-0887-4533-8da5-b5b99549f488",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a4ae9b45-c7c1-4212-a9d0-78c28afbe1c8",
+    "target": "be93aa00-8f62-461d-8a15-b398b5461311",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Daiane faz Benício agir diretamente para impedir a fraude e confrontar a autoridade de Paula."
+   },
+   {
+    "source": "be93aa00-8f62-461d-8a15-b398b5461311",
+    "target": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "be93aa00-8f62-461d-8a15-b398b5461311",
+    "target": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "be93aa00-8f62-461d-8a15-b398b5461311",
+    "target": "d8704149-60f3-4818-be41-6b4ed4916b76",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "be93aa00-8f62-461d-8a15-b398b5461311",
+    "target": "726ae636-fbae-46c7-91c4-b7243b0eca9a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A união de Benício e Alan para transmitir a denúncia à Terra obriga Paula a intervir diretamente."
+   },
+   {
+    "source": "726ae636-fbae-46c7-91c4-b7243b0eca9a",
+    "target": "c8e2026c-cd0d-408c-aced-864510206942",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "726ae636-fbae-46c7-91c4-b7243b0eca9a",
+    "target": "90d09f95-172b-4afb-a6e9-e3ae42e92deb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "726ae636-fbae-46c7-91c4-b7243b0eca9a",
+    "target": "3a8288d0-ff5a-4c67-986b-d87107c984a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

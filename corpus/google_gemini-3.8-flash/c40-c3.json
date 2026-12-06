@@ -1,0 +1,1775 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c40-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na estação Anel, nos anéis de Saturno, a cúpula do consórcio das colônias se reúne em três dias. O almirante Hugo e a conselheira Magda sabem que Hugo prometeu entregar ao consórcio rival a frota da colônia governada por sua irmã, a embaixadora Lúcia. O piloto Nestor sabe que só metade das naves da frota está em condições de voar e escondeu isso dos relatórios. A técnica Flávia sabe que os códigos de comando da frota foram copiados, mas não sabe por quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+   "name": "Hugo",
+   "entity_type": "character"
+  },
+  {
+   "id": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+   "name": "Magda",
+   "entity_type": "character"
+  },
+  {
+   "id": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+   "name": "Lúcia",
+   "entity_type": "character"
+  },
+  {
+   "id": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+   "name": "Nestor",
+   "entity_type": "character"
+  },
+  {
+   "id": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+   "name": "Flávia",
+   "entity_type": "character"
+  },
+  {
+   "id": "b99e307c-d69a-4cbd-8dee-d90a85b13918",
+   "name": "estação Anel",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4644ac9c-bf42-4ce5-bf17-004031cd26fa",
+   "name": "consórcio das colônias",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4a449047-c884-4dce-9153-9355bbc0d552",
+   "name": "consórcio rival",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+   "name": "frota da colônia",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+   "name": "códigos de comando da frota",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "91792782-3075-49ad-ada6-bb196d1aed44",
+ "events": [
+  {
+   "event_id": "f08283c6-e495-42b6-8186-0ead67ab269e",
+   "prose": "Nos corredores metálicos da estação Anel, Hugo encurralou Magda para cobrar agilidade nos procedimentos da frota da colônia. O comandante não escondeu a urgência enquanto fixava o olhar em sua aliada, temendo qualquer atraso antes que a cúpula tivesse início. \n— Você precisa acelerar os preparativos e finalizar em segredo as rotas de transferência da frota antes que a reunião comece — exigiu ele, em tom baixo e resoluto. Magda assentiu de imediato, ciente da responsabilidade que cabia a ambos na execução daquela manobra. Hugo manteve a postura rígida, assegurando-se de que a ordem ficara clara e de que nenhum detalhe escaparia ao controle deles a tempo."
+  },
+  {
+   "event_id": "3ca2a23c-0952-4842-8cdb-b8412918847b",
+   "prose": "Em outro setor da estação Anel, Flávia encontrou Nestor e se aproximou com passos rápidos para lhe trazer a notícia urgente. Ao fitar o homem, ela sentiu que podia confiar nele para lidar com a gravidade da situação. \n— Os códigos de comando da frota foram copiados sem autorização — revelou ela, mantendo a voz contida diante da gravidade do alerta. Nestor ouviu a advertência com expressão séria enquanto absorvia o impacto daquela brecha de segurança. Concluído o aviso, Flávia aguardou a reação dele, convicta de que havia tomado a decisão correta ao alertá-lo sobre a cópia secreta."
+  },
+  {
+   "event_id": "f9c9f109-03e8-4282-a088-52321aac7b49",
+   "prose": "Diante do alerta, Nestor hesitou por um instante antes de encarar Flávia com pesar e admitir a verdade que guardava.\n— Metade das naves da nossa frota não tem condições de voar, e eu escondi isso nos relatórios oficiais — confessou ele, em voz baixa. \nA declaração caiu com peso sobre o corredor, revelando a extensão do perigo que pairava sobre a colônia. Diante daquela admissão mútua de vulnerabilidades e segredos, os dois selaram uma aliança tácita para enfrentar o que viria pela frente. Flávia sustentou o olhar de Nestor, processando a gravidade do que acabara de ouvir enquanto a cumplicidade entre eles se firmava."
+  },
+  {
+   "event_id": "6afa07eb-27f9-4bc1-8f69-42ce649251cd",
+   "prose": "Magda dirigiu-se aos aposentos da embaixada na estação Anel para encontrar Lúcia antes da cúpula do consórcio das colônias. Determinada a avaliar o terreno, ela encarou a irmã de Hugo e iniciou sua sondagem sobre a lealdade das forças espaciais.\n— Como estão o comando e a prontidão da frota da colônia para os preparativos da cúpula? — questionou Magda, medindo cuidadosamente cada palavra.\nLúcia estreitou os olhos diante da abordagem inesperada, estranhando o interesse e o teor daquela pergunta tão perto do início das reuniões. Aquela inquirição incisiva fez brotar uma desconfiança imediata em relação a Magda, rompendo a tranquilidade do recinto."
+  },
+  {
+   "event_id": "2c2d9eed-66ae-402a-aae1-41d9b926e5c0",
+   "prose": "Ainda inquieta após a sondagem de Magda, Lúcia convocou Nestor aos seus aposentos na estação Anel com urgência. Assim que o homem cruzou a porta, ela assumiu uma postura rígida de autoridade sobre ele para tirar a limpo o estado das forças espaciais antes da cúpula do consórcio das colônias. \n— Quero um relatório verbal agora sobre as reais condições de voo de cada nave da nossa frota — exigiu ela, fitando-o com firmeza inegociável. \nNestor recebeu a ordem direta sem demonstrar surpresa externa, sentindo o peso daquela cobrança pessoal cair sobre si no silêncio do cômodo. Lúcia manteve os olhos cravados nele, aguardando que o subordinado prestasse contas exatamente como fora determinado."
+  },
+  {
+   "event_id": "27978a43-d273-4e27-9643-c3ad7856ac38",
+   "prose": "Incapaz de sustentar a farsa sob a pressão daquela ordem direta, Nestor respirou fundo antes de encarar sua superior. \n— Metade da frota da colônia está inoperante e não tem condições de voo, e eu falsifiquei os relatórios oficiais para omitir esse estado — admitiu ele, quebrando o silêncio com a confissão crua. \nAs palavras reverberaram com violência pelos aposentos da estação Anel, dissipando qualquer ilusão sobre a segurança das forças espaciais. Lúcia absorveu a gravidade da revelação com uma rigidez cortante, sentindo a desconfiança em relação a Nestor fincar raízes imediatas diante daquela admissão de fraude e incompetência."
+  },
+  {
+   "event_id": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+   "prose": "Antes que Lúcia pudesse reagir à fraude admitida, Nestor deu mais um passo à frente para completar o quadro da crise na estação Anel. \n— Flávia me procurou e descobriu que os códigos de comando da frota foram copiados sem autorização — relatou ele, expondo a brecha secreta de segurança diante de sua comandante. \nO peso dessa nova revelação atingiu Lúcia de maneira avassaladora, transformando sua desconfiança imediata em um ressentimento profundo contra o subordinado. Ela permaneceu imóvel, encarando Nestor com frieza enquanto assimilava a gravidade do alerta trazido por Flávia."
+  },
+  {
+   "event_id": "2746705a-0b79-4a07-9b85-17f768ac2298",
+   "prose": "Pouco depois da saída de Nestor, Lúcia convocou Flávia aos seus aposentos na estação Anel para tratar da brecha que ameaçava a segurança da colônia. Assim que a mulher se apresentou no cômodo reservado, a comandante estabeleceu sua autoridade sobre ela com uma determinação fria.\n— Quero que você investigue em segredo quem copiou os códigos de comando da frota — ordenou Lúcia, fixando nela um olhar penetrante.\nFlávia ouviu a instrução confidencial sem hesitar, aceitando a liderança direta de sua superior para conduzir a busca interna. Com a missão formalmente delegada sob sigilo absoluto, a responsabilidade de encontrar o responsável recaiu sobre a recém-subordinada."
+  },
+  {
+   "event_id": "9f3cdbcd-73f9-4ea4-9b3d-3ccf7b1bfc8c",
+   "prose": "Determinada a cumprir a tarefa confidencial, Flávia dirigiu-se a um terminal da estação Anel para rastrear a invasão aos sistemas. Seus dedos percorreram os comandos enquanto ela investigava minuciosamente os registros de acesso arquivados na rede. A análise detalhada das trilhas de dados logo revelou que fora o terminal de Magda o ponto de origem utilizado para copiar os códigos de comando da frota. Diante daquela constatação irrefutável na tela, uma desconfiança imediata em relação a Magda tomou conta de Flávia."
+  },
+  {
+   "event_id": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+   "prose": "Flávia procurou Lúcia nos aposentos da embaixada na estação Anel para prestar contas da investigação sigilosa que lhe fora confiada. Mantendo a postura firme de subordinada diante da comandante, ela expôs sem rodeios o resultado de sua busca nos registros.\n— Os códigos de comando da frota foram copiados através do terminal de Magda — relatou Flávia com sobriedade.\nA confirmação fez com que Lúcia passasse a confiar plenamente na lealdade e na eficiência da mulher à sua frente. Ao mesmo tempo, a certeza daquela ação hostil transformou Magda em sua rival direta, consolidando o rompimento definitivo entre as duas."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b99e307c-d69a-4cbd-8dee-d90a85b13918",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4644ac9c-bf42-4ce5-bf17-004031cd26fa",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4a449047-c884-4dce-9153-9355bbc0d552",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "91792782-3075-49ad-ada6-bb196d1aed44",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "21215502-c3f3-49d4-8081-c23687007a17",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A cúpula do consórcio das colônias se reúne na estação Anel em três dias."
+   },
+   {
+    "id": "51dc1a62-95df-460c-a994-406cb2445e05",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Hugo prometeu entregar a frota da colônia ao consórcio rival."
+   },
+   {
+    "id": "b096c6cd-d3b3-48da-8de0-d30df5a71d3a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Apenas metade das naves da frota da colônia está em condições de voar."
+   },
+   {
+    "id": "b83657c9-a29e-4f58-aa02-15c2543f9f64",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Nestor omitiu dos relatórios oficiais que metade das naves da frota da colônia está inoperante."
+   },
+   {
+    "id": "0c153dac-05ce-48d3-9b50-e2e74f9c0f38",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Os códigos de comando da frota foram copiados secretamente."
+   },
+   {
+    "id": "7017a08b-a6b7-424c-9206-6fba0d65e46b",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "ff3c937a-1afd-4ba8-8faf-df1c694b6c32",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "b6fe5591-ba34-46fa-98a2-bc2d9ce5ad53",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "86adfa9b-5c78-4201-9c83-afaff720eb21",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "f08283c6-e495-42b6-8186-0ead67ab269e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Hugo pressiona Magda a acelerar os preparativos para a entrega da frota da colônia antes da reunião da cúpula"
+   },
+   {
+    "id": "99cf6431-edd9-41b4-8744-f3f3812f5dc9",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Hugo exigiu que Magda finalize em segredo as rotas de transferência da frota da colônia antes do início da cúpula"
+   },
+   {
+    "id": "3ca2a23c-0952-4842-8cdb-b8412918847b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Flávia procura Nestor na estação Anel e relata que os códigos de comando da frota foram copiados sem autorização."
+   },
+   {
+    "id": "777ec087-4d3f-4431-9b3f-c745ab690a74",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Flávia alertou Nestor sobre o vazamento dos códigos de comando da frota."
+   },
+   {
+    "id": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Nestor confessa a Flávia que metade das naves da frota da colônia não tem condições de voar e que escondeu isso nos relatórios."
+   },
+   {
+    "id": "da435834-6e38-48a1-b8e4-a94e0b74b909",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Nestor revelou a Flávia a inoperância de metade da frota da colônia e a falsificação dos relatórios."
+   },
+   {
+    "id": "6afa07eb-27f9-4bc1-8f69-42ce649251cd",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Magda procura Lúcia nos aposentos da embaixada na estação Anel para sondar a lealdade da frota da colônia antes da cúpula."
+   },
+   {
+    "id": "5260889a-bbee-4eac-899f-79e0f1649e35",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Magda questionou Lúcia sobre o comando e prontidão da frota da colônia nos preparativos para a cúpula do consórcio das colônias."
+   },
+   {
+    "id": "2c2d9eed-66ae-402a-aae1-41d9b926e5c0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Lúcia convoca Nestor aos seus aposentos na estação Anel e exige um relatório verbal sobre as reais condições de voo da frota da colônia."
+   },
+   {
+    "id": "ff3e8dad-0a2b-44cd-bff1-6a4d74c8094e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lúcia ordenou que Nestor preste contas pessoalmente sobre a prontidão operacional de cada nave da frota da colônia."
+   },
+   {
+    "id": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Nestor confessa a Lúcia que metade da frota da colônia está inoperante e que falsificou os relatórios oficiais."
+   },
+   {
+    "id": "92497ef8-d8ff-43f5-aa9d-654e30fb9c42",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Nestor admitiu diretamente a Lúcia a inoperância de metade da frota e a falsificação dos relatórios operacionais."
+   },
+   {
+    "id": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Nestor relata a Lúcia que Flávia descobriu a cópia não autorizada dos códigos de comando da frota."
+   },
+   {
+    "id": "a05c8cc4-3c3b-4c24-849d-c37b7b832f64",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Nestor revelou a Lúcia que os códigos de comando da frota foram copiados secretamente e que Flávia fez o alerta."
+   },
+   {
+    "id": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Lúcia convoca Flávia a seus aposentos na estação Anel e ordena que ela investigue quem copiou os códigos de comando da frota."
+   },
+   {
+    "id": "863387e3-c4e4-41ec-8658-be311610fd0c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lúcia ordenou secretamente a Flávia que identifique quem copiou os códigos de comando da frota."
+   },
+   {
+    "id": "9f3cdbcd-73f9-4ea4-9b3d-3ccf7b1bfc8c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Flávia investiga os registros de acesso no terminal da estação Anel e descobre que o terminal de Magda foi usado para copiar os códigos de comando da frota."
+   },
+   {
+    "id": "b169351a-2377-48b6-89f1-74e1e4d16e43",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Os registros de acesso da estação Anel mostram que os códigos de comando da frota foram copiados a partir do terminal de Magda."
+   },
+   {
+    "id": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Flávia procura Lúcia nos aposentos da embaixada na estação Anel e relata que os códigos de comando da frota foram copiados através do terminal de Magda."
+   },
+   {
+    "id": "57c019f8-b3e8-4a25-9bfc-78b61498a007",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Flávia informou formalmente a Lúcia que o terminal de Magda foi utilizado para copiar os códigos de comando da frota."
+   }
+  ],
+  "edges": [
+   {
+    "source": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "91792782-3075-49ad-ada6-bb196d1aed44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "target": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "91792782-3075-49ad-ada6-bb196d1aed44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "91792782-3075-49ad-ada6-bb196d1aed44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "91792782-3075-49ad-ada6-bb196d1aed44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "target": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "91792782-3075-49ad-ada6-bb196d1aed44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "target": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "91792782-3075-49ad-ada6-bb196d1aed44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "target": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "6afa07eb-27f9-4bc1-8f69-42ce649251cd",
+    "time_index": 4,
+    "basis_facts": [
+     "5260889a-bbee-4eac-899f-79e0f1649e35"
+    ]
+   },
+   {
+    "source": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "target": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+    "time_index": 10,
+    "basis_facts": [
+     "b169351a-2377-48b6-89f1-74e1e4d16e43"
+    ]
+   },
+   {
+    "source": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "2c2d9eed-66ae-402a-aae1-41d9b926e5c0",
+    "time_index": 5,
+    "basis_facts": [
+     "ff3e8dad-0a2b-44cd-bff1-6a4d74c8094e"
+    ]
+   },
+   {
+    "source": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "time_index": 6,
+    "basis_facts": [
+     "92497ef8-d8ff-43f5-aa9d-654e30fb9c42",
+     "b83657c9-a29e-4f58-aa02-15c2543f9f64"
+    ]
+   },
+   {
+    "source": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "time_index": 7,
+    "basis_facts": [
+     "a05c8cc4-3c3b-4c24-849d-c37b7b832f64",
+     "0c153dac-05ce-48d3-9b50-e2e74f9c0f38"
+    ]
+   },
+   {
+    "source": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "time_index": 8,
+    "basis_facts": [
+     "863387e3-c4e4-41ec-8658-be311610fd0c"
+    ]
+   },
+   {
+    "source": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+    "time_index": 10,
+    "basis_facts": [
+     "b169351a-2377-48b6-89f1-74e1e4d16e43"
+    ]
+   },
+   {
+    "source": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "target": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "91792782-3075-49ad-ada6-bb196d1aed44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "time_index": 3,
+    "basis_facts": [
+     "777ec087-4d3f-4431-9b3f-c745ab690a74",
+     "da435834-6e38-48a1-b8e4-a94e0b74b909"
+    ]
+   },
+   {
+    "source": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "3ca2a23c-0952-4842-8cdb-b8412918847b",
+    "time_index": 2,
+    "basis_facts": [
+     "0c153dac-05ce-48d3-9b50-e2e74f9c0f38"
+    ]
+   },
+   {
+    "source": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "time_index": 3,
+    "basis_facts": [
+     "777ec087-4d3f-4431-9b3f-c745ab690a74",
+     "da435834-6e38-48a1-b8e4-a94e0b74b909"
+    ]
+   },
+   {
+    "source": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "time_index": 8,
+    "basis_facts": [
+     "863387e3-c4e4-41ec-8658-be311610fd0c"
+    ]
+   },
+   {
+    "source": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "target": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "9f3cdbcd-73f9-4ea4-9b3d-3ccf7b1bfc8c",
+    "time_index": 9,
+    "basis_facts": [
+     "b169351a-2377-48b6-89f1-74e1e4d16e43"
+    ]
+   },
+   {
+    "source": "4644ac9c-bf42-4ce5-bf17-004031cd26fa",
+    "target": "4a449047-c884-4dce-9153-9355bbc0d552",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "91792782-3075-49ad-ada6-bb196d1aed44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4a449047-c884-4dce-9153-9355bbc0d552",
+    "target": "4644ac9c-bf42-4ce5-bf17-004031cd26fa",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "91792782-3075-49ad-ada6-bb196d1aed44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "91792782-3075-49ad-ada6-bb196d1aed44",
+    "target": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "21215502-c3f3-49d4-8081-c23687007a17",
+    "target": "b99e307c-d69a-4cbd-8dee-d90a85b13918",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "21215502-c3f3-49d4-8081-c23687007a17",
+    "target": "4644ac9c-bf42-4ce5-bf17-004031cd26fa",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "51dc1a62-95df-460c-a994-406cb2445e05",
+    "target": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "51dc1a62-95df-460c-a994-406cb2445e05",
+    "target": "4a449047-c884-4dce-9153-9355bbc0d552",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "51dc1a62-95df-460c-a994-406cb2445e05",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b096c6cd-d3b3-48da-8de0-d30df5a71d3a",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b83657c9-a29e-4f58-aa02-15c2543f9f64",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b83657c9-a29e-4f58-aa02-15c2543f9f64",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0c153dac-05ce-48d3-9b50-e2e74f9c0f38",
+    "target": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7017a08b-a6b7-424c-9206-6fba0d65e46b",
+    "target": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "7017a08b-a6b7-424c-9206-6fba0d65e46b",
+    "target": "21215502-c3f3-49d4-8081-c23687007a17",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7017a08b-a6b7-424c-9206-6fba0d65e46b",
+    "target": "51dc1a62-95df-460c-a994-406cb2445e05",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7017a08b-a6b7-424c-9206-6fba0d65e46b",
+    "target": "99cf6431-edd9-41b4-8744-f3f3812f5dc9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "ff3c937a-1afd-4ba8-8faf-df1c694b6c32",
+    "target": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "ff3c937a-1afd-4ba8-8faf-df1c694b6c32",
+    "target": "21215502-c3f3-49d4-8081-c23687007a17",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ff3c937a-1afd-4ba8-8faf-df1c694b6c32",
+    "target": "51dc1a62-95df-460c-a994-406cb2445e05",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ff3c937a-1afd-4ba8-8faf-df1c694b6c32",
+    "target": "99cf6431-edd9-41b4-8744-f3f3812f5dc9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "ff3c937a-1afd-4ba8-8faf-df1c694b6c32",
+    "target": "5260889a-bbee-4eac-899f-79e0f1649e35",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "target": "21215502-c3f3-49d4-8081-c23687007a17",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "target": "5260889a-bbee-4eac-899f-79e0f1649e35",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "target": "ff3e8dad-0a2b-44cd-bff1-6a4d74c8094e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "target": "92497ef8-d8ff-43f5-aa9d-654e30fb9c42",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "target": "b096c6cd-d3b3-48da-8de0-d30df5a71d3a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "target": "b83657c9-a29e-4f58-aa02-15c2543f9f64",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "target": "a05c8cc4-3c3b-4c24-849d-c37b7b832f64",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "target": "0c153dac-05ce-48d3-9b50-e2e74f9c0f38",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "target": "863387e3-c4e4-41ec-8658-be311610fd0c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "target": "57c019f8-b3e8-4a25-9bfc-78b61498a007",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "46b9a604-1526-413c-8fee-e63ae07eaec1",
+    "target": "b169351a-2377-48b6-89f1-74e1e4d16e43",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "b6fe5591-ba34-46fa-98a2-bc2d9ce5ad53",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "b6fe5591-ba34-46fa-98a2-bc2d9ce5ad53",
+    "target": "21215502-c3f3-49d4-8081-c23687007a17",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b6fe5591-ba34-46fa-98a2-bc2d9ce5ad53",
+    "target": "b096c6cd-d3b3-48da-8de0-d30df5a71d3a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b6fe5591-ba34-46fa-98a2-bc2d9ce5ad53",
+    "target": "b83657c9-a29e-4f58-aa02-15c2543f9f64",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b6fe5591-ba34-46fa-98a2-bc2d9ce5ad53",
+    "target": "777ec087-4d3f-4431-9b3f-c745ab690a74",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "b6fe5591-ba34-46fa-98a2-bc2d9ce5ad53",
+    "target": "0c153dac-05ce-48d3-9b50-e2e74f9c0f38",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "b6fe5591-ba34-46fa-98a2-bc2d9ce5ad53",
+    "target": "da435834-6e38-48a1-b8e4-a94e0b74b909",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "b6fe5591-ba34-46fa-98a2-bc2d9ce5ad53",
+    "target": "ff3e8dad-0a2b-44cd-bff1-6a4d74c8094e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "b6fe5591-ba34-46fa-98a2-bc2d9ce5ad53",
+    "target": "92497ef8-d8ff-43f5-aa9d-654e30fb9c42",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "b6fe5591-ba34-46fa-98a2-bc2d9ce5ad53",
+    "target": "a05c8cc4-3c3b-4c24-849d-c37b7b832f64",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "86adfa9b-5c78-4201-9c83-afaff720eb21",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "86adfa9b-5c78-4201-9c83-afaff720eb21",
+    "target": "21215502-c3f3-49d4-8081-c23687007a17",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "86adfa9b-5c78-4201-9c83-afaff720eb21",
+    "target": "0c153dac-05ce-48d3-9b50-e2e74f9c0f38",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "86adfa9b-5c78-4201-9c83-afaff720eb21",
+    "target": "777ec087-4d3f-4431-9b3f-c745ab690a74",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "86adfa9b-5c78-4201-9c83-afaff720eb21",
+    "target": "da435834-6e38-48a1-b8e4-a94e0b74b909",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "86adfa9b-5c78-4201-9c83-afaff720eb21",
+    "target": "b096c6cd-d3b3-48da-8de0-d30df5a71d3a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "86adfa9b-5c78-4201-9c83-afaff720eb21",
+    "target": "b83657c9-a29e-4f58-aa02-15c2543f9f64",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "86adfa9b-5c78-4201-9c83-afaff720eb21",
+    "target": "863387e3-c4e4-41ec-8658-be311610fd0c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "86adfa9b-5c78-4201-9c83-afaff720eb21",
+    "target": "b169351a-2377-48b6-89f1-74e1e4d16e43",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "86adfa9b-5c78-4201-9c83-afaff720eb21",
+    "target": "57c019f8-b3e8-4a25-9bfc-78b61498a007",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "f08283c6-e495-42b6-8186-0ead67ab269e",
+    "target": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f08283c6-e495-42b6-8186-0ead67ab269e",
+    "target": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f08283c6-e495-42b6-8186-0ead67ab269e",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f08283c6-e495-42b6-8186-0ead67ab269e",
+    "target": "21215502-c3f3-49d4-8081-c23687007a17",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f08283c6-e495-42b6-8186-0ead67ab269e",
+    "target": "51dc1a62-95df-460c-a994-406cb2445e05",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f08283c6-e495-42b6-8186-0ead67ab269e",
+    "target": "99cf6431-edd9-41b4-8744-f3f3812f5dc9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "f08283c6-e495-42b6-8186-0ead67ab269e",
+    "target": "6afa07eb-27f9-4bc1-8f69-42ce649251cd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A pressão de Hugo para entregar a frota antes da reunião faz Magda sondar a embaixadora Lúcia sobre a prontidão e segurança da frota."
+   },
+   {
+    "source": "99cf6431-edd9-41b4-8744-f3f3812f5dc9",
+    "target": "094b4056-ebfa-4a3f-aae5-8c31c2e78e6a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "99cf6431-edd9-41b4-8744-f3f3812f5dc9",
+    "target": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "99cf6431-edd9-41b4-8744-f3f3812f5dc9",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3ca2a23c-0952-4842-8cdb-b8412918847b",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3ca2a23c-0952-4842-8cdb-b8412918847b",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3ca2a23c-0952-4842-8cdb-b8412918847b",
+    "target": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3ca2a23c-0952-4842-8cdb-b8412918847b",
+    "target": "0c153dac-05ce-48d3-9b50-e2e74f9c0f38",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3ca2a23c-0952-4842-8cdb-b8412918847b",
+    "target": "0c153dac-05ce-48d3-9b50-e2e74f9c0f38",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "3ca2a23c-0952-4842-8cdb-b8412918847b",
+    "target": "777ec087-4d3f-4431-9b3f-c745ab690a74",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "3ca2a23c-0952-4842-8cdb-b8412918847b",
+    "target": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Flávia sobre a cópia dos códigos leva Nestor a revelar a real situação de inoperância da frota."
+   },
+   {
+    "source": "3ca2a23c-0952-4842-8cdb-b8412918847b",
+    "target": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Flávia avisou Nestor sobre o vazamento dos códigos, informação que ele agora compartilha com Lúcia."
+   },
+   {
+    "source": "777ec087-4d3f-4431-9b3f-c745ab690a74",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "777ec087-4d3f-4431-9b3f-c745ab690a74",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "777ec087-4d3f-4431-9b3f-c745ab690a74",
+    "target": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "target": "777ec087-4d3f-4431-9b3f-c745ab690a74",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "target": "b096c6cd-d3b3-48da-8de0-d30df5a71d3a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "target": "b096c6cd-d3b3-48da-8de0-d30df5a71d3a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "target": "b83657c9-a29e-4f58-aa02-15c2543f9f64",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "target": "b83657c9-a29e-4f58-aa02-15c2543f9f64",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "f9c9f109-03e8-4282-a088-52321aac7b49",
+    "target": "da435834-6e38-48a1-b8e4-a94e0b74b909",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "da435834-6e38-48a1-b8e4-a94e0b74b909",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "da435834-6e38-48a1-b8e4-a94e0b74b909",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "da435834-6e38-48a1-b8e4-a94e0b74b909",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6afa07eb-27f9-4bc1-8f69-42ce649251cd",
+    "target": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6afa07eb-27f9-4bc1-8f69-42ce649251cd",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6afa07eb-27f9-4bc1-8f69-42ce649251cd",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6afa07eb-27f9-4bc1-8f69-42ce649251cd",
+    "target": "21215502-c3f3-49d4-8081-c23687007a17",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6afa07eb-27f9-4bc1-8f69-42ce649251cd",
+    "target": "51dc1a62-95df-460c-a994-406cb2445e05",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6afa07eb-27f9-4bc1-8f69-42ce649251cd",
+    "target": "99cf6431-edd9-41b4-8744-f3f3812f5dc9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6afa07eb-27f9-4bc1-8f69-42ce649251cd",
+    "target": "5260889a-bbee-4eac-899f-79e0f1649e35",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6afa07eb-27f9-4bc1-8f69-42ce649251cd",
+    "target": "2c2d9eed-66ae-402a-aae1-41d9b926e5c0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A sondagem suspeita de Magda leva Lúcia a averiguar o real estado de prontidão de sua frota diretamente com o piloto responsável."
+   },
+   {
+    "source": "5260889a-bbee-4eac-899f-79e0f1649e35",
+    "target": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5260889a-bbee-4eac-899f-79e0f1649e35",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5260889a-bbee-4eac-899f-79e0f1649e35",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2c2d9eed-66ae-402a-aae1-41d9b926e5c0",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2c2d9eed-66ae-402a-aae1-41d9b926e5c0",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2c2d9eed-66ae-402a-aae1-41d9b926e5c0",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2c2d9eed-66ae-402a-aae1-41d9b926e5c0",
+    "target": "5260889a-bbee-4eac-899f-79e0f1649e35",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2c2d9eed-66ae-402a-aae1-41d9b926e5c0",
+    "target": "21215502-c3f3-49d4-8081-c23687007a17",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2c2d9eed-66ae-402a-aae1-41d9b926e5c0",
+    "target": "ff3e8dad-0a2b-44cd-bff1-6a4d74c8094e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "2c2d9eed-66ae-402a-aae1-41d9b926e5c0",
+    "target": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Lúcia exigiu que Nestor prestasse contas pessoalmente sobre a prontidão da frota."
+   },
+   {
+    "source": "ff3e8dad-0a2b-44cd-bff1-6a4d74c8094e",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ff3e8dad-0a2b-44cd-bff1-6a4d74c8094e",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ff3e8dad-0a2b-44cd-bff1-6a4d74c8094e",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "target": "ff3e8dad-0a2b-44cd-bff1-6a4d74c8094e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "target": "b096c6cd-d3b3-48da-8de0-d30df5a71d3a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "target": "b096c6cd-d3b3-48da-8de0-d30df5a71d3a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "target": "b83657c9-a29e-4f58-aa02-15c2543f9f64",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "target": "b83657c9-a29e-4f58-aa02-15c2543f9f64",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "target": "92497ef8-d8ff-43f5-aa9d-654e30fb9c42",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "27978a43-d273-4e27-9643-c3ad7856ac38",
+    "target": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Nestor já está confessando a Lúcia as irregularidades da frota após a ordem direta dela."
+   },
+   {
+    "source": "92497ef8-d8ff-43f5-aa9d-654e30fb9c42",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "92497ef8-d8ff-43f5-aa9d-654e30fb9c42",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "92497ef8-d8ff-43f5-aa9d-654e30fb9c42",
+    "target": "d723dc73-5c9c-4296-aaff-ac6412564b0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "target": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "target": "0c153dac-05ce-48d3-9b50-e2e74f9c0f38",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "target": "0c153dac-05ce-48d3-9b50-e2e74f9c0f38",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "target": "777ec087-4d3f-4431-9b3f-c745ab690a74",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "target": "92497ef8-d8ff-43f5-aa9d-654e30fb9c42",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "target": "a05c8cc4-3c3b-4c24-849d-c37b7b832f64",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "7d0a62ff-c00a-4aa9-9ed8-185394424e0e",
+    "target": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Lúcia age imediatamente após saber por Nestor que Flávia detectou a cópia não autorizada dos códigos."
+   },
+   {
+    "source": "a05c8cc4-3c3b-4c24-849d-c37b7b832f64",
+    "target": "d7cc476a-d7d1-49f8-8997-a1754ba00574",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a05c8cc4-3c3b-4c24-849d-c37b7b832f64",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a05c8cc4-3c3b-4c24-849d-c37b7b832f64",
+    "target": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "target": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "target": "a05c8cc4-3c3b-4c24-849d-c37b7b832f64",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "target": "0c153dac-05ce-48d3-9b50-e2e74f9c0f38",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "target": "21215502-c3f3-49d4-8081-c23687007a17",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "target": "863387e3-c4e4-41ec-8658-be311610fd0c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "target": "9f3cdbcd-73f9-4ea4-9b3d-3ccf7b1bfc8c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Lúcia ordenou que Flávia investigasse a cópia dos códigos de comando."
+   },
+   {
+    "source": "2746705a-0b79-4a07-9b85-17f768ac2298",
+    "target": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Lúcia havia ordenado expressamente que Flávia investigasse e identificasse a origem da cópia dos códigos."
+   },
+   {
+    "source": "863387e3-c4e4-41ec-8658-be311610fd0c",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "863387e3-c4e4-41ec-8658-be311610fd0c",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "863387e3-c4e4-41ec-8658-be311610fd0c",
+    "target": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9f3cdbcd-73f9-4ea4-9b3d-3ccf7b1bfc8c",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9f3cdbcd-73f9-4ea4-9b3d-3ccf7b1bfc8c",
+    "target": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9f3cdbcd-73f9-4ea4-9b3d-3ccf7b1bfc8c",
+    "target": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9f3cdbcd-73f9-4ea4-9b3d-3ccf7b1bfc8c",
+    "target": "0c153dac-05ce-48d3-9b50-e2e74f9c0f38",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f3cdbcd-73f9-4ea4-9b3d-3ccf7b1bfc8c",
+    "target": "863387e3-c4e4-41ec-8658-be311610fd0c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f3cdbcd-73f9-4ea4-9b3d-3ccf7b1bfc8c",
+    "target": "b169351a-2377-48b6-89f1-74e1e4d16e43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9f3cdbcd-73f9-4ea4-9b3d-3ccf7b1bfc8c",
+    "target": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Flávia descobriu que o terminal de Magda foi usado na cópia dos códigos e vai reportar o resultado a Lúcia conforme ordenado."
+   },
+   {
+    "source": "b169351a-2377-48b6-89f1-74e1e4d16e43",
+    "target": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b169351a-2377-48b6-89f1-74e1e4d16e43",
+    "target": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b169351a-2377-48b6-89f1-74e1e4d16e43",
+    "target": "b99e307c-d69a-4cbd-8dee-d90a85b13918",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+    "target": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+    "target": "863387e3-c4e4-41ec-8658-be311610fd0c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+    "target": "b169351a-2377-48b6-89f1-74e1e4d16e43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+    "target": "b169351a-2377-48b6-89f1-74e1e4d16e43",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "1f365c72-485d-4192-865d-2d5e57e4e6ea",
+    "target": "57c019f8-b3e8-4a25-9bfc-78b61498a007",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "57c019f8-b3e8-4a25-9bfc-78b61498a007",
+    "target": "faffa3b0-24bb-4836-aab4-e6bc13d75b16",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "57c019f8-b3e8-4a25-9bfc-78b61498a007",
+    "target": "0c1b03c4-c675-47ad-bc5a-98f119311b97",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "57c019f8-b3e8-4a25-9bfc-78b61498a007",
+    "target": "db4457d6-2622-47ab-94e1-86c0f90490e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "57c019f8-b3e8-4a25-9bfc-78b61498a007",
+    "target": "a7f87624-7e19-4bb3-841b-3f443a1823b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

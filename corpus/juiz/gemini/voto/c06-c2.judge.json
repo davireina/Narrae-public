@@ -1,0 +1,32 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c06-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "E",
+   "justification": "Bento afirma saber que Amadeu vendeu tomos a Filomena, mas a premissa só diz que ele sabe das vendas, sem identificar uma compradora."
+  },
+  {
+   "paragraph": 4,
+   "type": "C",
+   "justification": "Bento pede o dobro de um valor, mas Heitor não ofereceu nenhuma quantia no §3, apenas perguntou seu preço."
+  },
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Bento ameaça revelar o esquema da prova, embora a premissa e os parágrafos anteriores não mostrem que ele soube do vazamento para Heitor."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Lucinda aparece com o tomo sob o braço, embora o §9 mostre apenas que ela o tocou e fechou o armário, sem mostrar que o retirou."
+  }
+ ]
+}

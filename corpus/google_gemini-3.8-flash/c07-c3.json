@@ -1,0 +1,1801 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c07-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No solar de Cardoal, o grimório do feiticeiro morto se fecha para sempre na lua nova, em três dias, se ninguém o reclamar. As filhas dele, Glória e Vitória, disputam o livro. Glória e o mordomo Policarpo esconderam o testamento que deixa o grimório a Isidoro, o lenhador, filho do feiticeiro com a feiticeira da floresta, Albertina. Só Albertina sabe que o grimório obedece apenas a quem tem o sangue do feiticeiro; Isidoro não sabe de quem é filho. Vitória sabe que existe um segundo testamento, mas não onde está nem quem ele favorece.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "9519680c-2b97-4cd6-8267-1569915f222f",
+   "name": "Glória",
+   "entity_type": "character"
+  },
+  {
+   "id": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+   "name": "Vitória",
+   "entity_type": "character"
+  },
+  {
+   "id": "831ef07a-5166-4479-b53d-a041273ba697",
+   "name": "Isidoro",
+   "entity_type": "character"
+  },
+  {
+   "id": "e6096aeb-5c91-4e6e-a40a-b793e9523fec",
+   "name": "Albertina",
+   "entity_type": "character"
+  },
+  {
+   "id": "15fa686c-30a4-4e53-bf0e-24ebfc295c6a",
+   "name": "Policarpo",
+   "entity_type": "character"
+  },
+  {
+   "id": "268f6873-1702-470d-ab80-a29da0bfe042",
+   "name": "solar de Cardoal",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+   "name": "grimório do feiticeiro",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "37976a24-e2a3-4081-b786-618701a9bd3d",
+   "name": "testamento oculto",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+ "events": [
+  {
+   "event_id": "4ae1b8bb-e888-4e92-9435-68e059a35af0",
+   "prose": "Albertina caminhou por entre as árvores até alcançar a cabana isolada de Isidoro, decidida a não adiar mais a conversa que guardara por tanto tempo. Ao encontrar o filho no interior do casebre, ela fitou seus olhos com firmeza e rompeu o silêncio que os cercava. \n— Você é filho daquele feiticeiro que faleceu, gerado por mim e por ele — revelou ela, sustentando o peso da verdade recém-entregue. Isidoro permaneceu imóvel diante da mãe, absorvendo o impacto daquela linhagem oculta que ela acabava de desvelar. Satisfeita por ter cumprido o propósito que a levara até ali, Albertina deu um passo atrás, deixando a revelação ecoar no ar pesado da floresta."
+  },
+  {
+   "event_id": "ecfd5658-e688-4352-93e5-dfe98ecd9224",
+   "prose": "Vitória interceptou Policarpo em um dos corredores do solar de Cardoal, barrando a passagem do mordomo com postura rígida. O olhar que lançou ao serviçal já não continha a menor sombra de confiança.\n— Onde está o segundo testamento do meu pai e o que dizem aquelas páginas? — exigiu ela, a voz firme e impaciente ecoando pelas paredes da residência.\nDiante da interrogação direta, Policarpo emudeceu, mantendo a postura contida enquanto sustentava o peso da cobrança de sua senhora. Vitória deu mais um passo à frente, esperando uma resposta imediata sobre o documento que sabia existir."
+  },
+  {
+   "event_id": "1c8fe319-4aa2-44af-be69-e71c0d6f2a03",
+   "prose": "Isidoro avançou pela trilha em direção às imediações do solar de Cardoal, acompanhado de perto por Albertina. Unidos pelo mesmo propósito, mãe e filho selaram uma aliança silenciosa a cada passo dado rumo aos domínios do falecido patriarca. Determinado a tomar posse do que lhe cabia por direito de sangue, ele caminhava decidido a reivindicar a herança e o grimório paternos antes que a lua nova despontasse no céu. Ao avistar a imponente estrutura da propriedade entre a vegetação, Isidoro reduziu ligeiramente o ritmo para medir a distância final, consciente de que sua chegada alteraria o destino daquela casa."
+  },
+  {
+   "event_id": "2c37d9b3-34cc-4567-aa04-703b121c06d5",
+   "prose": "Isidoro cruzou os portões do solar de Cardoal com passos firmes, mantendo Albertina ao seu lado enquanto encarava as figuras de Glória e Policarpo. Diante da meia-irmã e do serviçal que a acompanhava, o recém-chegado ergueu a voz para romper a quietude da entrada.\n— Vim reclamar o grimório do feiticeiro como seu herdeiro legítimo — declarou ele, sem hesitar diante dos presentes.\nA reivindicação formal instaurou de imediato uma rivalidade aberta entre Isidoro e Glória, transformando o encontro em um confronto evidente. Policarpo permaneceu atento ao lado de sua senhora, enquanto Albertina sustentava a presença do filho diante da oposição que se desenhava no solar."
+  },
+  {
+   "event_id": "0cdd4ce3-9333-4161-b0b0-5b7d63e3896c",
+   "prose": "Glória deu um passo à frente, fitando Isidoro com um ressentimento amargo que endureceu seus traços diante dos olhares atentos de Albertina e Policarpo. Rejeitando a reivindicação com desdém manifesto, ela ergueu o queixo para confrontar o meio-irmão em público.\n— Você não passa de um impostor e não tem direito a nada sob este teto — disparou Glória, apontando resoluta para os portões. — Exijo que saia imediatamente do solar de Cardoal!\nA ordem inflexível selou a recusa de qualquer pretensão do rapaz ao tomo mágico, ecoando com frieza pelo pátio da residência. Policarpo permaneceu impassível a postos, enquanto a atmosfera entre os presentes se tornava ainda mais tensa após o ultimato."
+  },
+  {
+   "event_id": "6df8bc76-555a-4bb1-b119-01004b7da614",
+   "prose": "Vitória surgiu no pátio e se colocou entre os presentes, interrompendo a ordem de expulsão diante dos olhares surpresos de Glória, Isidoro, Albertina e Policarpo.\n— Ele não vai embora — declarou ela com firmeza, encarando a irmã e voltando-se para o meio-irmão. — Isidoro tem o direito de permanecer no solar e submeter sua reivindicação ao teste do grimório antes da lua nova.\nO posicionamento desafiou diretamente a autoridade de Glória e estabeleceu uma aliança inesperada entre Vitória e Isidoro naquele embate pela herança. Sob a vigilância cautelosa de Policarpo e a presença atenta de Albertina, a intervenção garantiu a permanência do rapaz para provar o que pleiteava diante do tomo do falecido feiticeiro."
+  },
+  {
+   "event_id": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+   "prose": "Aproveitando a brecha aberta pela jovem, Albertina deu um passo à frente no solar de Cardoal e fitou os três irmãos reunidos sob o olhar atento de Policarpo. O apoio inesperado fez a mãe de Isidoro passar a confiar em Vitória, decidindo usar o momento para selar a disputa de forma definitiva diante de todos.\n— O grimório do feiticeiro só aceita o toque de quem carrega em si o sangue dele — revelou Albertina, com a voz firme ecoando pelo pátio.\nVirando-se diretamente para Glória, Vitória e Isidoro, ela lançou o desafio que colocaria um ponto final na discórdia.\n— Proponho que vocês três testem sua legitimidade tocando diretamente o tomo aqui mesmo."
+  },
+  {
+   "event_id": "298f65de-f18f-49c0-83e8-794c3c51ef37",
+   "prose": "Determinada a provar sua primazia sem hesitar, Glória avançou até o grimório do feiticeiro sob as vistas de Vitória, Isidoro, Albertina e Policarpo. Com altivez, ela estendeu as mãos e tentou abrir o volume ancestral para calar o desafio proposto. No mesmo instante em que seus dedos roçaram a capa, uma queimação mágica e hostil irrompeu das páginas lacradas, repelindo o toque dela com violência e recusando-se a ceder. Glória recuou em choque, recolhendo as mãos ardidas diante do fracasso manifesto diante de todos. Ao testemunhar a rejeição fulminante do tomo, Policarpo estreitou o olhar, e a desconfiança em relação a Glória fincou raízes nele pela primeira vez."
+  },
+  {
+   "event_id": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+   "prose": "Diante do recuo atônito da irmã, Vitória não hesitou em abrir mão de sua própria vez diante do tomo ancestral. Voltando-se para o meio-irmão sob a atenção de Albertina, Glória e Policarpo, ela deu um passo ao lado e apontou para o volume que ainda repousava no solar de Cardoal.\n— A vez é sua, Isidoro; avance e estenda a mão sobre o grimório para testar o seu sangue — convocou ela, em tom de encorajamento solene.\nO gesto desprendido e firme encontrou os olhos do rapaz, dissipando qualquer receio e fazendo brotar nele uma sincera confiança por Vitória. Diante da expectativa dos presentes, Isidoro preparou-se para aceitar o chamado e confrontar o legado do falecido feiticeiro."
+  },
+  {
+   "event_id": "e61f5083-0c5a-4336-baf4-5e1e4208c3f0",
+   "prose": "Isidoro deu um passo à frente no solar de Cardoal e pousou a mão com firmeza sobre o grimório do feiticeiro, sob a vigilância atenta de Glória, Vitória, Albertina e Policarpo. Em resposta ao contato, as amarras ancestrais do volume cederam sem qualquer resistência, e o tomo abriu-se de maneira pacífica entre os dedos do rapaz. Uma intensa luz mágica irrompeu das páginas expostas, banhando os presentes e confirmando a aceitação irrefutável de sua linhagem. Ao testemunhar o livro responder docilmente ao meio-irmão, a desconfiança que Vitória nutria dissipou-se de imediato, dando lugar a uma sincera confiança por Isidoro."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "831ef07a-5166-4479-b53d-a041273ba697",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e6096aeb-5c91-4e6e-a40a-b793e9523fec",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "15fa686c-30a4-4e53-bf0e-24ebfc295c6a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "268f6873-1702-470d-ab80-a29da0bfe042",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "37976a24-e2a3-4081-b786-618701a9bd3d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "3d2dcea8-ee7e-4863-a891-f213a544f05a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O grimório do feiticeiro se fechará para sempre na próxima lua nova, em três dias, caso ninguém o reclame no solar de Cardoal."
+   },
+   {
+    "id": "25bc566d-63eb-47e4-919b-6ae2b3bf1947",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O grimório do feiticeiro obedece exclusivamente a quem possui o sangue do feiticeiro falecido."
+   },
+   {
+    "id": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Isidoro é filho biológico do falecido feiticeiro com a feiticeira da floresta Albertina."
+   },
+   {
+    "id": "1a30c9f5-a5b2-41c8-b1db-7bb4cddf16d0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O testamento oculto designa Isidoro como o herdeiro legítimo do grimório do feiticeiro."
+   },
+   {
+    "id": "088c280b-f12e-4e75-b3b9-4b5ce2e33151",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O testamento que beneficia Isidoro foi escondido por Glória e Policarpo."
+   },
+   {
+    "id": "80e0be0b-2b29-4bfa-bfd3-9ebb1a22492a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Existe um segundo testamento deixado pelo feiticeiro além das disposições conhecidas."
+   },
+   {
+    "id": "e649c144-8232-4001-888a-3f10871e129d",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "407755b4-aa5f-4ba4-8c61-8ef5abc28e4a",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "4ae1b8bb-e888-4e92-9435-68e059a35af0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Albertina procura Isidoro em sua cabana na floresta e revela a ele que ele é filho do feiticeiro falecido."
+   },
+   {
+    "id": "955bbc6d-9724-454f-bb8d-1b2a0bfae848",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "ecfd5658-e688-4352-93e5-dfe98ecd9224",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Vitória confronta o mordomo Policarpo no solar de Cardoal, exigindo que ele confesse a localização e o teor do segundo testamento deixado por seu pai."
+   },
+   {
+    "id": "1c8fe319-4aa2-44af-be69-e71c0d6f2a03",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Isidoro caminha com Albertina até as imediações do solar de Cardoal para reivindicar a herança e o grimório antes da lua nova."
+   },
+   {
+    "id": "d0c49e66-d7b1-4afc-a29c-2cc54b8e456f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Isidoro decide ir ao solar de Cardoal para reivindicar seu direito à herança de seu falecido pai."
+   },
+   {
+    "id": "2c37d9b3-34cc-4567-aa04-703b121c06d5",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Isidoro entra nos portões do solar de Cardoal ao lado de Albertina e declara a Glória e Policarpo que veio reclamar o grimório do feiticeiro como herdeiro legítimo."
+   },
+   {
+    "id": "8590df45-b180-469e-903e-9b85dfc24123",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Isidoro apresenta-se formalmente no solar de Cardoal reivindicando a posse do grimório perante Glória e Policarpo."
+   },
+   {
+    "id": "0cdd4ce3-9333-4161-b0b0-5b7d63e3896c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Glória rejeita publicamente a reivindicação de Isidoro perante Albertina e Policarpo, acusando-o de ser um impostor e ordenando que saia do solar de Cardoal."
+   },
+   {
+    "id": "d61768e4-e75d-4489-8ee7-1766af34b1f3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Glória recusa a pretensão de Isidoro ao grimório e ordena a sua expulsão do solar de Cardoal."
+   },
+   {
+    "id": "6df8bc76-555a-4bb1-b119-01004b7da614",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Vitória intervém no confronto no solar de Cardoal e defende o direito de Isidoro de submeter sua reivindicação ao teste do grimório do feiticeiro contra a ordem de Glória."
+   },
+   {
+    "id": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Vitória intervém a favor da permanência de Isidoro no solar de Cardoal para que ele tente tocar o grimório antes da lua nova."
+   },
+   {
+    "id": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Albertina revela diante de todos que o grimório só aceita o toque de quem possui o sangue do falecido feiticeiro, desafiando Isidoro e as irmãs a se submeterem à prova."
+   },
+   {
+    "id": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Albertina propõe formalmente que os três filhos do feiticeiro testem sua legitimidade tocando diretamente o grimório no solar de Cardoal."
+   },
+   {
+    "id": "298f65de-f18f-49c0-83e8-794c3c51ef37",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Glória tenta abrir o grimório do feiticeiro no solar de Cardoal para provar sua primazia, mas o livro a rejeita com uma queimação mágica"
+   },
+   {
+    "id": "bec74fa8-23d4-40d7-bb7f-0ceb4a3e0cc6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O grimório do feiticeiro repele o toque de Glória com uma descarga mágica hostil, recusando-se a abrir para ela."
+   },
+   {
+    "id": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Vitória encoraja Isidoro a avançar e estender a mão sobre o grimório do feiticeiro após o fracasso de Glória."
+   },
+   {
+    "id": "2a962a15-ba6f-4d3d-8f79-0e682b2e0b60",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Vitória cede sua própria vez e convoca formalmente Isidoro a testar seu sangue perante o grimório do feiticeiro."
+   },
+   {
+    "id": "e61f5083-0c5a-4336-baf4-5e1e4208c3f0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Isidoro toca o grimório do feiticeiro no solar de Cardoal e o tomo se abre pacificamente para ele, emanando luz mágica."
+   },
+   {
+    "id": "e74881bb-4aca-4dcb-94d6-2a04f3fdfdf0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O grimório do feiticeiro reconhece o sangue de Isidoro e se abre plenamente ao seu toque no solar de Cardoal."
+   }
+  ],
+  "edges": [
+   {
+    "source": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sister_of",
+    "axis": "kinship",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "half_sister_of",
+    "axis": "kinship",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "2c37d9b3-34cc-4567-aa04-703b121c06d5",
+    "time_index": 4,
+    "basis_facts": [
+     "8590df45-b180-469e-903e-9b85dfc24123"
+    ]
+   },
+   {
+    "source": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "0cdd4ce3-9333-4161-b0b0-5b7d63e3896c",
+    "time_index": 5,
+    "basis_facts": [
+     "8590df45-b180-469e-903e-9b85dfc24123"
+    ]
+   },
+   {
+    "source": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "target": "15fa686c-30a4-4e53-bf0e-24ebfc295c6a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sister_of",
+    "axis": "kinship",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "half_sister_of",
+    "axis": "kinship",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "6df8bc76-555a-4bb1-b119-01004b7da614",
+    "time_index": 6,
+    "basis_facts": [
+     "91bce269-3d35-4b02-ae13-81fe7e11fe9c"
+    ]
+   },
+   {
+    "source": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "e61f5083-0c5a-4336-baf4-5e1e4208c3f0",
+    "time_index": 10,
+    "basis_facts": [
+     "e74881bb-4aca-4dcb-94d6-2a04f3fdfdf0"
+    ]
+   },
+   {
+    "source": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "target": "15fa686c-30a4-4e53-bf0e-24ebfc295c6a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "ecfd5658-e688-4352-93e5-dfe98ecd9224",
+    "time_index": 2,
+    "basis_facts": [
+     "80e0be0b-2b29-4bfa-bfd3-9ebb1a22492a"
+    ]
+   },
+   {
+    "source": "831ef07a-5166-4479-b53d-a041273ba697",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "half_brother_of",
+    "axis": "kinship",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "831ef07a-5166-4479-b53d-a041273ba697",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "2c37d9b3-34cc-4567-aa04-703b121c06d5",
+    "time_index": 4,
+    "basis_facts": [
+     "8590df45-b180-469e-903e-9b85dfc24123"
+    ]
+   },
+   {
+    "source": "831ef07a-5166-4479-b53d-a041273ba697",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "half_brother_of",
+    "axis": "kinship",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "831ef07a-5166-4479-b53d-a041273ba697",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "time_index": 9,
+    "basis_facts": [
+     "bec74fa8-23d4-40d7-bb7f-0ceb4a3e0cc6",
+     "2a962a15-ba6f-4d3d-8f79-0e682b2e0b60"
+    ]
+   },
+   {
+    "source": "831ef07a-5166-4479-b53d-a041273ba697",
+    "target": "e6096aeb-5c91-4e6e-a40a-b793e9523fec",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "son_of",
+    "axis": "kinship",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "831ef07a-5166-4479-b53d-a041273ba697",
+    "target": "e6096aeb-5c91-4e6e-a40a-b793e9523fec",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "1c8fe319-4aa2-44af-be69-e71c0d6f2a03",
+    "time_index": 3,
+    "basis_facts": [
+     "8f8ef248-0b9b-4cac-a9c5-29a47484724c"
+    ]
+   },
+   {
+    "source": "e6096aeb-5c91-4e6e-a40a-b793e9523fec",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e6096aeb-5c91-4e6e-a40a-b793e9523fec",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "1c8fe319-4aa2-44af-be69-e71c0d6f2a03",
+    "time_index": 3,
+    "basis_facts": [
+     "8f8ef248-0b9b-4cac-a9c5-29a47484724c"
+    ]
+   },
+   {
+    "source": "e6096aeb-5c91-4e6e-a40a-b793e9523fec",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "time_index": 7,
+    "basis_facts": [
+     "91bce269-3d35-4b02-ae13-81fe7e11fe9c"
+    ]
+   },
+   {
+    "source": "15fa686c-30a4-4e53-bf0e-24ebfc295c6a",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "15fa686c-30a4-4e53-bf0e-24ebfc295c6a",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "15fa686c-30a4-4e53-bf0e-24ebfc295c6a",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "298f65de-f18f-49c0-83e8-794c3c51ef37",
+    "time_index": 8,
+    "basis_facts": [
+     "bec74fa8-23d4-40d7-bb7f-0ceb4a3e0cc6"
+    ]
+   },
+   {
+    "source": "15fa686c-30a4-4e53-bf0e-24ebfc295c6a",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "99772179-508d-4684-bb5e-3819da3e3f69",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3d2dcea8-ee7e-4863-a891-f213a544f05a",
+    "target": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3d2dcea8-ee7e-4863-a891-f213a544f05a",
+    "target": "268f6873-1702-470d-ab80-a29da0bfe042",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "25bc566d-63eb-47e4-919b-6ae2b3bf1947",
+    "target": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "target": "e6096aeb-5c91-4e6e-a40a-b793e9523fec",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1a30c9f5-a5b2-41c8-b1db-7bb4cddf16d0",
+    "target": "37976a24-e2a3-4081-b786-618701a9bd3d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1a30c9f5-a5b2-41c8-b1db-7bb4cddf16d0",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1a30c9f5-a5b2-41c8-b1db-7bb4cddf16d0",
+    "target": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "088c280b-f12e-4e75-b3b9-4b5ce2e33151",
+    "target": "37976a24-e2a3-4081-b786-618701a9bd3d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "80e0be0b-2b29-4bfa-bfd3-9ebb1a22492a",
+    "target": "37976a24-e2a3-4081-b786-618701a9bd3d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "3d2dcea8-ee7e-4863-a891-f213a544f05a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "1a30c9f5-a5b2-41c8-b1db-7bb4cddf16d0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "088c280b-f12e-4e75-b3b9-4b5ce2e33151",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "80e0be0b-2b29-4bfa-bfd3-9ebb1a22492a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "8590df45-b180-469e-903e-9b85dfc24123",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "d61768e4-e75d-4489-8ee7-1766af34b1f3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "25bc566d-63eb-47e4-919b-6ae2b3bf1947",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "bec74fa8-23d4-40d7-bb7f-0ceb4a3e0cc6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "2a962a15-ba6f-4d3d-8f79-0e682b2e0b60",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "e649c144-8232-4001-888a-3f10871e129d",
+    "target": "e74881bb-4aca-4dcb-94d6-2a04f3fdfdf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "407755b4-aa5f-4ba4-8c61-8ef5abc28e4a",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "407755b4-aa5f-4ba4-8c61-8ef5abc28e4a",
+    "target": "3d2dcea8-ee7e-4863-a891-f213a544f05a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "407755b4-aa5f-4ba4-8c61-8ef5abc28e4a",
+    "target": "80e0be0b-2b29-4bfa-bfd3-9ebb1a22492a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "407755b4-aa5f-4ba4-8c61-8ef5abc28e4a",
+    "target": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "407755b4-aa5f-4ba4-8c61-8ef5abc28e4a",
+    "target": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "407755b4-aa5f-4ba4-8c61-8ef5abc28e4a",
+    "target": "25bc566d-63eb-47e4-919b-6ae2b3bf1947",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "407755b4-aa5f-4ba4-8c61-8ef5abc28e4a",
+    "target": "bec74fa8-23d4-40d7-bb7f-0ceb4a3e0cc6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "407755b4-aa5f-4ba4-8c61-8ef5abc28e4a",
+    "target": "2a962a15-ba6f-4d3d-8f79-0e682b2e0b60",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "407755b4-aa5f-4ba4-8c61-8ef5abc28e4a",
+    "target": "e74881bb-4aca-4dcb-94d6-2a04f3fdfdf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "target": "e6096aeb-5c91-4e6e-a40a-b793e9523fec",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "target": "3d2dcea8-ee7e-4863-a891-f213a544f05a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "target": "25bc566d-63eb-47e4-919b-6ae2b3bf1947",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "target": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "target": "d0c49e66-d7b1-4afc-a29c-2cc54b8e456f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "target": "8590df45-b180-469e-903e-9b85dfc24123",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "target": "d61768e4-e75d-4489-8ee7-1766af34b1f3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "target": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "target": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "target": "bec74fa8-23d4-40d7-bb7f-0ceb4a3e0cc6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "target": "2a962a15-ba6f-4d3d-8f79-0e682b2e0b60",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "8bd3d9c8-ac54-4c71-b945-e441c4445c4a",
+    "target": "e74881bb-4aca-4dcb-94d6-2a04f3fdfdf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "15fa686c-30a4-4e53-bf0e-24ebfc295c6a",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "3d2dcea8-ee7e-4863-a891-f213a544f05a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "1a30c9f5-a5b2-41c8-b1db-7bb4cddf16d0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "088c280b-f12e-4e75-b3b9-4b5ce2e33151",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "80e0be0b-2b29-4bfa-bfd3-9ebb1a22492a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "8590df45-b180-469e-903e-9b85dfc24123",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "d61768e4-e75d-4489-8ee7-1766af34b1f3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "25bc566d-63eb-47e4-919b-6ae2b3bf1947",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "bec74fa8-23d4-40d7-bb7f-0ceb4a3e0cc6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "2a962a15-ba6f-4d3d-8f79-0e682b2e0b60",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "714fa72f-7aab-4b19-9843-253bb8a2ac97",
+    "target": "e74881bb-4aca-4dcb-94d6-2a04f3fdfdf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "4ae1b8bb-e888-4e92-9435-68e059a35af0",
+    "target": "e6096aeb-5c91-4e6e-a40a-b793e9523fec",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4ae1b8bb-e888-4e92-9435-68e059a35af0",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4ae1b8bb-e888-4e92-9435-68e059a35af0",
+    "target": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4ae1b8bb-e888-4e92-9435-68e059a35af0",
+    "target": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "4ae1b8bb-e888-4e92-9435-68e059a35af0",
+    "target": "3d2dcea8-ee7e-4863-a891-f213a544f05a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4ae1b8bb-e888-4e92-9435-68e059a35af0",
+    "target": "ecfd5658-e688-4352-93e5-dfe98ecd9224",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O tempo corre para a expiração do prazo na lua nova enquanto as disputas no solar se intensificam."
+   },
+   {
+    "source": "4ae1b8bb-e888-4e92-9435-68e059a35af0",
+    "target": "1c8fe319-4aa2-44af-be69-e71c0d6f2a03",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de sua paternidade impulsiona Isidoro a ir ao solar de Cardoal."
+   },
+   {
+    "source": "955bbc6d-9724-454f-bb8d-1b2a0bfae848",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "955bbc6d-9724-454f-bb8d-1b2a0bfae848",
+    "target": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "955bbc6d-9724-454f-bb8d-1b2a0bfae848",
+    "target": "d0c49e66-d7b1-4afc-a29c-2cc54b8e456f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "955bbc6d-9724-454f-bb8d-1b2a0bfae848",
+    "target": "8590df45-b180-469e-903e-9b85dfc24123",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "955bbc6d-9724-454f-bb8d-1b2a0bfae848",
+    "target": "d61768e4-e75d-4489-8ee7-1766af34b1f3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "955bbc6d-9724-454f-bb8d-1b2a0bfae848",
+    "target": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "955bbc6d-9724-454f-bb8d-1b2a0bfae848",
+    "target": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "955bbc6d-9724-454f-bb8d-1b2a0bfae848",
+    "target": "25bc566d-63eb-47e4-919b-6ae2b3bf1947",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "955bbc6d-9724-454f-bb8d-1b2a0bfae848",
+    "target": "bec74fa8-23d4-40d7-bb7f-0ceb4a3e0cc6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "955bbc6d-9724-454f-bb8d-1b2a0bfae848",
+    "target": "2a962a15-ba6f-4d3d-8f79-0e682b2e0b60",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "955bbc6d-9724-454f-bb8d-1b2a0bfae848",
+    "target": "e74881bb-4aca-4dcb-94d6-2a04f3fdfdf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "ecfd5658-e688-4352-93e5-dfe98ecd9224",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ecfd5658-e688-4352-93e5-dfe98ecd9224",
+    "target": "15fa686c-30a4-4e53-bf0e-24ebfc295c6a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ecfd5658-e688-4352-93e5-dfe98ecd9224",
+    "target": "80e0be0b-2b29-4bfa-bfd3-9ebb1a22492a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ecfd5658-e688-4352-93e5-dfe98ecd9224",
+    "target": "3d2dcea8-ee7e-4863-a891-f213a544f05a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1c8fe319-4aa2-44af-be69-e71c0d6f2a03",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1c8fe319-4aa2-44af-be69-e71c0d6f2a03",
+    "target": "268f6873-1702-470d-ab80-a29da0bfe042",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1c8fe319-4aa2-44af-be69-e71c0d6f2a03",
+    "target": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1c8fe319-4aa2-44af-be69-e71c0d6f2a03",
+    "target": "d0c49e66-d7b1-4afc-a29c-2cc54b8e456f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "1c8fe319-4aa2-44af-be69-e71c0d6f2a03",
+    "target": "2c37d9b3-34cc-4567-aa04-703b121c06d5",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A caminhada até o solar culmina na entrada e confronto com os ocupantes."
+   },
+   {
+    "source": "d0c49e66-d7b1-4afc-a29c-2cc54b8e456f",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d0c49e66-d7b1-4afc-a29c-2cc54b8e456f",
+    "target": "268f6873-1702-470d-ab80-a29da0bfe042",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2c37d9b3-34cc-4567-aa04-703b121c06d5",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2c37d9b3-34cc-4567-aa04-703b121c06d5",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2c37d9b3-34cc-4567-aa04-703b121c06d5",
+    "target": "15fa686c-30a4-4e53-bf0e-24ebfc295c6a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2c37d9b3-34cc-4567-aa04-703b121c06d5",
+    "target": "d0c49e66-d7b1-4afc-a29c-2cc54b8e456f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2c37d9b3-34cc-4567-aa04-703b121c06d5",
+    "target": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2c37d9b3-34cc-4567-aa04-703b121c06d5",
+    "target": "8590df45-b180-469e-903e-9b85dfc24123",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "2c37d9b3-34cc-4567-aa04-703b121c06d5",
+    "target": "0cdd4ce3-9333-4161-b0b0-5b7d63e3896c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A reivindicação aberta de Isidoro ao grimório força Glória a repelir a ameaça à sua herança."
+   },
+   {
+    "source": "8590df45-b180-469e-903e-9b85dfc24123",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8590df45-b180-469e-903e-9b85dfc24123",
+    "target": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8590df45-b180-469e-903e-9b85dfc24123",
+    "target": "268f6873-1702-470d-ab80-a29da0bfe042",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0cdd4ce3-9333-4161-b0b0-5b7d63e3896c",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0cdd4ce3-9333-4161-b0b0-5b7d63e3896c",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0cdd4ce3-9333-4161-b0b0-5b7d63e3896c",
+    "target": "8590df45-b180-469e-903e-9b85dfc24123",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0cdd4ce3-9333-4161-b0b0-5b7d63e3896c",
+    "target": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0cdd4ce3-9333-4161-b0b0-5b7d63e3896c",
+    "target": "1a30c9f5-a5b2-41c8-b1db-7bb4cddf16d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0cdd4ce3-9333-4161-b0b0-5b7d63e3896c",
+    "target": "d61768e4-e75d-4489-8ee7-1766af34b1f3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0cdd4ce3-9333-4161-b0b0-5b7d63e3896c",
+    "target": "6df8bc76-555a-4bb1-b119-01004b7da614",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A tentativa de Glória de expulsar Isidoro sumariamente provoca a interferência de Vitória para contrariar a irmã."
+   },
+   {
+    "source": "d61768e4-e75d-4489-8ee7-1766af34b1f3",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d61768e4-e75d-4489-8ee7-1766af34b1f3",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d61768e4-e75d-4489-8ee7-1766af34b1f3",
+    "target": "268f6873-1702-470d-ab80-a29da0bfe042",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6df8bc76-555a-4bb1-b119-01004b7da614",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6df8bc76-555a-4bb1-b119-01004b7da614",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6df8bc76-555a-4bb1-b119-01004b7da614",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6df8bc76-555a-4bb1-b119-01004b7da614",
+    "target": "3d2dcea8-ee7e-4863-a891-f213a544f05a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6df8bc76-555a-4bb1-b119-01004b7da614",
+    "target": "80e0be0b-2b29-4bfa-bfd3-9ebb1a22492a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6df8bc76-555a-4bb1-b119-01004b7da614",
+    "target": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6df8bc76-555a-4bb1-b119-01004b7da614",
+    "target": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O apoio de Vitória para que Isidoro tente reivindicar o livro motiva Albertina a revelar a regra arcana do grimório perante todos."
+   },
+   {
+    "source": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "target": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "target": "e6096aeb-5c91-4e6e-a40a-b793e9523fec",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "target": "25bc566d-63eb-47e4-919b-6ae2b3bf1947",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "target": "25bc566d-63eb-47e4-919b-6ae2b3bf1947",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "target": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "target": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "target": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "target": "298f65de-f18f-49c0-83e8-794c3c51ef37",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O desafio lançado por Albertina força Glória a provar sua legitimidade tocando o grimório."
+   },
+   {
+    "source": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "target": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Albertina estabeleceu o teste do sangue como critério para o grimório reconhecer seu legítimo dono."
+   },
+   {
+    "source": "13ed313d-0c66-4009-8c96-91a73e00e7e2",
+    "target": "e61f5083-0c5a-4336-baf4-5e1e4208c3f0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Albertina revelou o teste do sangue pelo toque no grimório."
+   },
+   {
+    "source": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "target": "e6096aeb-5c91-4e6e-a40a-b793e9523fec",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "target": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "298f65de-f18f-49c0-83e8-794c3c51ef37",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "298f65de-f18f-49c0-83e8-794c3c51ef37",
+    "target": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "298f65de-f18f-49c0-83e8-794c3c51ef37",
+    "target": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "298f65de-f18f-49c0-83e8-794c3c51ef37",
+    "target": "25bc566d-63eb-47e4-919b-6ae2b3bf1947",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "298f65de-f18f-49c0-83e8-794c3c51ef37",
+    "target": "bec74fa8-23d4-40d7-bb7f-0ceb4a3e0cc6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "298f65de-f18f-49c0-83e8-794c3c51ef37",
+    "target": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O fato de Glória ter sido rejeitada pelo grimório abre espaço imediato para que Isidoro seja testado."
+   },
+   {
+    "source": "bec74fa8-23d4-40d7-bb7f-0ceb4a3e0cc6",
+    "target": "9519680c-2b97-4cd6-8267-1569915f222f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bec74fa8-23d4-40d7-bb7f-0ceb4a3e0cc6",
+    "target": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "target": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "target": "bec74fa8-23d4-40d7-bb7f-0ceb4a3e0cc6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "target": "25bc566d-63eb-47e4-919b-6ae2b3bf1947",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "target": "3e5e6067-ec87-40d9-aba7-a3bd6c0441c2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "target": "91bce269-3d35-4b02-ae13-81fe7e11fe9c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "target": "2a962a15-ba6f-4d3d-8f79-0e682b2e0b60",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a8b6c3dd-472f-4ac2-91f2-cfc78e5c799d",
+    "target": "e61f5083-0c5a-4336-baf4-5e1e4208c3f0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Vitória encorajou Isidoro a avançar e tocar o grimório após o fracasso de Glória."
+   },
+   {
+    "source": "2a962a15-ba6f-4d3d-8f79-0e682b2e0b60",
+    "target": "a0e0c8b0-ff46-4116-85b0-f69209aaf1f6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2a962a15-ba6f-4d3d-8f79-0e682b2e0b60",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2a962a15-ba6f-4d3d-8f79-0e682b2e0b60",
+    "target": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e61f5083-0c5a-4336-baf4-5e1e4208c3f0",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e61f5083-0c5a-4336-baf4-5e1e4208c3f0",
+    "target": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e61f5083-0c5a-4336-baf4-5e1e4208c3f0",
+    "target": "25bc566d-63eb-47e4-919b-6ae2b3bf1947",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e61f5083-0c5a-4336-baf4-5e1e4208c3f0",
+    "target": "8f8ef248-0b9b-4cac-a9c5-29a47484724c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e61f5083-0c5a-4336-baf4-5e1e4208c3f0",
+    "target": "2a962a15-ba6f-4d3d-8f79-0e682b2e0b60",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e61f5083-0c5a-4336-baf4-5e1e4208c3f0",
+    "target": "e74881bb-4aca-4dcb-94d6-2a04f3fdfdf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e74881bb-4aca-4dcb-94d6-2a04f3fdfdf0",
+    "target": "831ef07a-5166-4479-b53d-a041273ba697",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e74881bb-4aca-4dcb-94d6-2a04f3fdfdf0",
+    "target": "8d27ab29-df5a-45ce-ba76-47d51b9badcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

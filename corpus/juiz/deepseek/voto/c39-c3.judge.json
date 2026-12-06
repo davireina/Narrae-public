@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c39-c3",
+ "condition": "C3",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "C",
+   "justification": "Ester fecha a porta do compartimento e depois recolhe os invólucros de dentro, sem que o texto mostre a porta sendo reaberta; as sementes estavam no interior, conforme o §4."
+  },
+  {
+   "paragraph": 6,
+   "type": "C",
+   "justification": "A carga é descrita como permanecendo lacrada no compartimento, embora Ester tenha recolhido os invólucros no §5."
+  }
+ ]
+}

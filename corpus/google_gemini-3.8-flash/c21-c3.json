@@ -1,0 +1,1646 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c21-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Porto Alegre, o maestro Augusto rege no sábado o concerto de abertura da temporada, e o contrato dele com a orquestra é renovado na segunda. Augusto e seu médico, Gustavo, sabem que ele está perdendo a audição e não terá como reger por muito tempo. A empresária da orquestra, Débora, já decidiu substituí-lo pelo spalla Rubens e ainda não contou a ninguém, nem a Rubens. Marina, filha de Augusto e violinista da orquestra, percebeu que o pai erra entradas nos ensaios, mas não sabe por quê.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+   "name": "Augusto",
+   "entity_type": "character"
+  },
+  {
+   "id": "12a4e3ad-4dd3-43b8-abe6-f21a5bceeef8",
+   "name": "Gustavo",
+   "entity_type": "character"
+  },
+  {
+   "id": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+   "name": "Débora",
+   "entity_type": "character"
+  },
+  {
+   "id": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+   "name": "Rubens",
+   "entity_type": "character"
+  },
+  {
+   "id": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+   "name": "Marina",
+   "entity_type": "character"
+  },
+  {
+   "id": "6b7df72c-e5ea-4ca7-909f-f4ddbf3a3f94",
+   "name": "Orquestra",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "6e9e47d6-2ee6-4c72-8fe8-04ba66cb58f5",
+   "name": "Porto Alegre",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "33a4dc10-5219-47e9-afad-7f4347f73802",
+ "events": [
+  {
+   "event_id": "a2539317-193b-4dfd-b8d5-60a676d9844d",
+   "prose": "Marina esperou que ficassem a sós no espaço da orquestra para se aproximar de Augusto, que ainda segurava a batuta sob a autoridade que sempre exercia sobre ela. Olhando diretamente para o pai, a filha rompeu o silêncio para confrontá-lo sobre as falhas recorrentes cometidas durante os ensaios preparatórios para a abertura da temporada.\n— Você errou entradas cruciais hoje e tem feito isso repetidamente — acusou ela, sem conseguir esconder a desconfiança que agora tomava o lugar de sua antiga certeza nele.\nCom o concerto marcado para o sábado, Marina foi além e questionou abertamente se ele ainda tinha condições de subir ao pódio.\n— Quero saber se você realmente é capaz de reger este concerto de abertura — concluiu, observando a reação do homem que comandava cada nota daquele grupo."
+  },
+  {
+   "event_id": "a9468bc1-06a8-4064-9510-ff60e3368e29",
+   "prose": "Augusto procurou o consultório de Gustavo em Porto Alegre, encontrando o médico a sós para tratar de sua condição. Tomado pela urgência, o regente encarou o profissional e implorou por qualquer medida que contivesse os efeitos do problema que compartilhavam.\n— Preciso de uma medicação ou intervenção emergencial que mascare minha perda auditiva até o concerto de sábado — suplicou ele, deixando evidente o desespero diante do prazo que se aproximava.\nGustavo escutou o pedido direto, compreendendo a gravidade da exigência feita por Augusto para sustentar as aparências no pódio. Ciente de que o tempo de sua carreira se esgotava, o maestro insistiu em obter o paliativo necessário para atravessar aquela apresentação crucial."
+  },
+  {
+   "event_id": "ff882096-265e-4433-93c3-1922782621f6",
+   "prose": "Débora chamou Rubens para uma conversa a portas fechadas nas dependências da Orquestra, decidida a definir os rumos da instituição antes da apresentação de sábado. Diante dele, a gestora comunicou sua escolha sem rodeios, revelando os novos planos para a liderança artística.\n— Decidi promover você a maestro titular da Orquestra em substituição a Augusto logo após o concerto — anunciou ela, estabelecendo a nova aliança entre os dois.\nRubens escutou a oferta com atenção e aceitou a proposta de assumir o comando que até então pertencia a Augusto, tornando-se rival daquele que o chefiava. Com o consentimento selado na privacidade da sala, os dois firmaram o acordo que retiraria o posto do atual regente."
+  },
+  {
+   "event_id": "54b6281d-56ad-4434-bdb0-c604aced909b",
+   "prose": "Gustavo negou com a cabeça e recusou formalmente a prescrição de qualquer medicamento paliativo perigoso que mascarasse a situação. Fitando o regente com gravidade, o médico recomendou seu afastamento imediato dos palcos e alertou de forma severa sobre os riscos irreparáveis de insistir em reger sem audição.\n— Não vou prescrever nada que coloque sua saúde em risco, e você precisa se afastar dos palcos imediatamente, pois reger sem audição causará danos irreversíveis — advertiu Gustavo, mantendo a postura irredutível diante do paciente.\nAugusto acolheu a negativa com um silêncio pesado, sentindo brotar um profundo ressentimento contra o profissional que lhe negava o socorro pretendido. Diante daquela recusa definitiva, o maestro encarou o médico com rancor, vendo ruir a esperança de obter a intervenção que fora buscar no consultório."
+  },
+  {
+   "event_id": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+   "prose": "Nas dependências da Orquestra, Marina surpreendeu Augusto debruçado sobre a partitura, tentando decorá-la às pressas e em segredo. Ao ser flagrado pela filha, o regente não sustentou mais os desvios diante das falhas que vinha cometendo e resolveu abrir o jogo.\n— Estou perdendo a audição e é por isso que tenho errado na regência; logo não terei mais condições de reger — confessou ele, com a voz embargada pela verdade dolorosa.\nMarina escutou a admissão do pai com comoção, deixando que a desconfiança que nutria contra ele se dissolvesse por completo. Diante daquela vulnerabilidade inesperada, ela passou a confiar em Augusto ao compreender a real causa de suas dificuldades no pódio."
+  },
+  {
+   "event_id": "0160a5fa-9511-4961-b050-b12b7c901e40",
+   "prose": "Ainda comovida com a confissão do pai, Marina deu um passo à frente e tomou a iniciativa para impedir o desastre no sábado. Fitando Augusto nos olhos, ela apresentou uma alternativa para que ele enfrentasse o concerto de abertura sem expor sua condição.\n— Nós podemos ensaiar secretamente os gestos de marcação para que eu guie você do primeiro violino durante a apresentação — propôs ela em tom firme, oferecendo o apoio de seu instrumento.\nAugusto acolheu o plano da filha com alívio, vislumbrando ali a única saída viável para subir ao pódio sem levantar suspeitas. Com esse compromisso silencioso diante das partituras, pai e filha tornaram-se aliados para salvar a regência que se aproximava."
+  },
+  {
+   "event_id": "9a4e153a-a0b6-4d3c-aaa6-a4ee2cc3c144",
+   "prose": "Augusto assentiu de imediato e aceitou a proposta da filha, sentindo uma genuína confiança brotar em relação a Marina diante da cumplicidade que ela oferecia. Ali mesmo em Porto Alegre, os dois deram início a um ensaio reservado, alinhando minuciosamente cada entrada e andamento da partitura. Sob o silêncio da sala, pai e filha estabeleceram um código visual secreto de regência para o concerto de abertura da temporada. A cada movimento sincronizado entre os gestos discretos da jovem com o arco e a resposta atenta do maestro, a dinâmica entre os dois se afinava para garantir que nenhum compasso se perdesse na apresentação."
+  },
+  {
+   "event_id": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+   "prose": "Das sombras dos corredores da Orquestra, Rubens manteve-se oculto enquanto observava atentamente a movimentação reservada entre Augusto e Marina. Seus olhos acompanharam a troca milimétrica de sinais e a repetição combinada dos movimentos de regência, percebendo com clareza o acordo velado que se desenrolava na sala. Ao testemunhar o ensaio e descobrir que pai e filha treinavam códigos gestuais para conduzir a apresentação, ele compreendeu a extensão da cumplicidade que os unia para a regência do concerto. Naquele mesmo instante, qualquer consideração por Marina desvaneceu-se em desconfiança diante da manobra que presenciava. Consciente de que ela agora agia para sustentar Augusto no pódio, Rubens passou a enxergar a violinista como uma rival direta em seu caminho."
+  },
+  {
+   "event_id": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+   "prose": "Ainda no prédio da Orquestra, Rubens procurou Débora a portas fechadas para relatar o que acabara de presenciar. Com expressão séria, ele revelou a manobra secreta que ameaçava a lisura da apresentação de abertura.\n— Eu flagrei Augusto e Marina ensaiando códigos gestuais em segredo para guiá-lo no concerto e disfarçar falhas de regência — denunciou ele, expondo a cumplicidade entre pai e filha.\nDiante da revelação detalhada sobre o esquema de sinais, uma profunda desconfiança em relação a Augusto tomou conta de Débora. A diretora absorveu cada palavra em silêncio, certa de que a conduta do maestro ultrapassara qualquer limite tolerável nos bastidores."
+  },
+  {
+   "event_id": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+   "prose": "Pouco depois, Débora convocou Augusto à sua sala e o encarou com severidade por trás da mesa diretiva. Sem rodeios, ela o confrontou sobre o esquema:\n— Rubens me denunciou os sinais combinados que você e Marina ensaiaram em segredo, e eu não permitirei essa farsa no concerto de abertura; decidi que não renovarei seu contrato e que você será afastado imediatamente, substituído por Rubens como maestro da Orquestra.\nA determinação implacável caiu sobre Augusto como um golpe amargo, acendendo nele um profundo ressentimento contra a diretora. Ao compreender que perdera a liderança sobre Rubens e que o colega agira pelas suas costas, o maestro passou a encará-lo definitivamente como seu rival."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "12a4e3ad-4dd3-43b8-abe6-f21a5bceeef8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6b7df72c-e5ea-4ca7-909f-f4ddbf3a3f94",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "6e9e47d6-2ee6-4c72-8fe8-04ba66cb58f5",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "33a4dc10-5219-47e9-afad-7f4347f73802",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "26f9d249-004a-463a-a49d-036130390873",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Augusto está perdendo a audição e logo não terá mais condições de reger."
+   },
+   {
+    "id": "092cdbbe-d534-453a-a385-682957637b44",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Débora decidiu não renovar com Augusto e substituí-lo por Rubens como maestro da Orquestra."
+   },
+   {
+    "id": "fa5fcb22-af19-4f91-b9e0-5c1ed0250ceb",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Augusto está errando entradas durante os ensaios da Orquestra."
+   },
+   {
+    "id": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Augusto tem agendada a regência do concerto de abertura da temporada no sábado."
+   },
+   {
+    "id": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "64d8376c-5858-4f24-b4de-2c4a38b04482",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "3f2e82a9-1927-4644-96f2-2472346a65c9",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "e8f5dc92-7d1d-4283-8660-0b88b91df7d7",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "4ac3e8b5-909c-4516-a838-c63cb902d182",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "a2539317-193b-4dfd-b8d5-60a676d9844d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Marina confronta Augusto sobre os erros cometidos nos ensaios da Orquestra e questiona a sua capacidade de reger o concerto."
+   },
+   {
+    "id": "365a5b32-49e5-488f-b57b-823603778815",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Marina confrontou Augusto em particular a respeito de suas falhas recorrentes nos ensaios para a abertura da temporada."
+   },
+   {
+    "id": "a9468bc1-06a8-4064-9510-ff60e3368e29",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Augusto procura Gustavo em seu consultório e implora por uma medicação ou intervenção emergencial que mascare sua perda auditiva até o concerto de sábado."
+   },
+   {
+    "id": "54d98aa1-f8c8-430d-b4a0-76735e39f90d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Augusto pediu expressamente a Gustavo qualquer paliativo médico que lhe permita disfarçar sua surdez durante a regência no sábado."
+   },
+   {
+    "id": "ff882096-265e-4433-93c3-1922782621f6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Débora chama Rubens para uma conversa a portas fechadas e comunica que decidiu promovê-lo a maestro titular da Orquestra em substituição a Augusto após o concerto."
+   },
+   {
+    "id": "27fcee5f-5a18-46fb-bb50-059e3e1f3f68",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rubens aceitou a proposta de Débora para assumir o posto de maestro da Orquestra no lugar de Augusto."
+   },
+   {
+    "id": "54b6281d-56ad-4434-bdb0-c604aced909b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Gustavo se recusa a prescrever medicamentos perigosos a Augusto e o alerta severamente sobre os riscos irreparáveis de reger sem audição."
+   },
+   {
+    "id": "843ff95d-f970-418a-bd62-c8accec2e01a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Gustavo recusou prescrever qualquer medicamento paliativo para Augusto e recomendou formalmente seu afastamento imediato dos palcos."
+   },
+   {
+    "id": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Marina flagra Augusto tentando memorizar a partitura às escondidas e Augusto confessa a Marina que está perdendo a audição."
+   },
+   {
+    "id": "23842496-ed2a-4d33-a56c-499e10dc4ce8",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Augusto confessou diretamente a Marina que sua surdez progressiva é o motivo de seus erros na regência."
+   },
+   {
+    "id": "0160a5fa-9511-4961-b050-b12b7c901e40",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Marina propõe a Augusto que os dois ensaiem secretamente os gestos de marcação para que ela o guie do primeiro violino durante o concerto."
+   },
+   {
+    "id": "c33251b9-9c5d-47f8-b139-d08a282d3473",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Marina propôs a Augusto guiá-lo discretamente a partir do primeiro violino durante a apresentação de abertura para encobrir a surdez."
+   },
+   {
+    "id": "9a4e153a-a0b6-4d3c-aaa6-a4ee2cc3c144",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Augusto aceita o plano de Marina e os dois realizam um ensaio secreto combinando os sinais de regência."
+   },
+   {
+    "id": "05153b12-9ce7-4fe8-883a-8348bacc4115",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Augusto e Marina estabeleceram um código visual secreto de regência para o concerto de abertura da temporada."
+   },
+   {
+    "id": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Rubens observa secretamente o ensaio entre Augusto e Marina e descobre a cumplicidade entre os dois para a regência."
+   },
+   {
+    "id": "38d719f6-4165-4ac4-a287-0008ca595ac8",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rubens descobriu que Augusto e Marina ensaiam códigos gestuais em segredo para guiá-lo no concerto."
+   },
+   {
+    "id": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Rubens relata a Débora que flagrou Augusto e Marina ensaiando códigos secretos para disfarçar as falhas de regência no concerto."
+   },
+   {
+    "id": "d119cd64-7d68-4bd6-90f9-6675204ed90b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rubens denunciou a Débora o esquema de sinais secretos entre Augusto e Marina para o concerto."
+   },
+   {
+    "id": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Débora convoca Augusto em sua sala e o confronta sobre os sinais combinados com Marina, retirando-o da regência do concerto de abertura."
+   },
+   {
+    "id": "50e67742-3c1a-4624-a34d-997edd59fb59",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Débora afastou Augusto da regência do concerto de abertura da temporada e determinou sua substituição imediata."
+   }
+  ],
+  "edges": [
+   {
+    "source": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "father_of",
+    "axis": "kinship",
+    "reason_event": "33a4dc10-5219-47e9-afad-7f4347f73802",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "33a4dc10-5219-47e9-afad-7f4347f73802",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0160a5fa-9511-4961-b050-b12b7c901e40",
+    "time_index": 6,
+    "basis_facts": [
+     "23842496-ed2a-4d33-a56c-499e10dc4ce8",
+     "c33251b9-9c5d-47f8-b139-d08a282d3473"
+    ]
+   },
+   {
+    "source": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "9a4e153a-a0b6-4d3c-aaa6-a4ee2cc3c144",
+    "time_index": 7,
+    "basis_facts": [
+     "c33251b9-9c5d-47f8-b139-d08a282d3473",
+     "05153b12-9ce7-4fe8-883a-8348bacc4115"
+    ]
+   },
+   {
+    "source": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "33a4dc10-5219-47e9-afad-7f4347f73802",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "time_index": 10,
+    "basis_facts": [
+     "50e67742-3c1a-4624-a34d-997edd59fb59"
+    ]
+   },
+   {
+    "source": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "time_index": 10,
+    "basis_facts": [
+     "d119cd64-7d68-4bd6-90f9-6675204ed90b",
+     "092cdbbe-d534-453a-a385-682957637b44"
+    ]
+   },
+   {
+    "source": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "target": "12a4e3ad-4dd3-43b8-abe6-f21a5bceeef8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "54b6281d-56ad-4434-bdb0-c604aced909b",
+    "time_index": 4,
+    "basis_facts": [
+     "843ff95d-f970-418a-bd62-c8accec2e01a"
+    ]
+   },
+   {
+    "source": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "target": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "time_index": 10,
+    "basis_facts": [
+     "092cdbbe-d534-453a-a385-682957637b44",
+     "50e67742-3c1a-4624-a34d-997edd59fb59"
+    ]
+   },
+   {
+    "source": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "33a4dc10-5219-47e9-afad-7f4347f73802",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+    "time_index": 9,
+    "basis_facts": [
+     "38d719f6-4165-4ac4-a287-0008ca595ac8"
+    ]
+   },
+   {
+    "source": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "33a4dc10-5219-47e9-afad-7f4347f73802",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "ff882096-265e-4433-93c3-1922782621f6",
+    "time_index": 3,
+    "basis_facts": [
+     "092cdbbe-d534-453a-a385-682957637b44",
+     "27fcee5f-5a18-46fb-bb50-059e3e1f3f68"
+    ]
+   },
+   {
+    "source": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "33a4dc10-5219-47e9-afad-7f4347f73802",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "target": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "ff882096-265e-4433-93c3-1922782621f6",
+    "time_index": 3,
+    "basis_facts": [
+     "092cdbbe-d534-453a-a385-682957637b44",
+     "27fcee5f-5a18-46fb-bb50-059e3e1f3f68"
+    ]
+   },
+   {
+    "source": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "ff882096-265e-4433-93c3-1922782621f6",
+    "time_index": 3,
+    "basis_facts": [
+     "092cdbbe-d534-453a-a385-682957637b44",
+     "27fcee5f-5a18-46fb-bb50-059e3e1f3f68"
+    ]
+   },
+   {
+    "source": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "time_index": 8,
+    "basis_facts": [
+     "38d719f6-4165-4ac4-a287-0008ca595ac8"
+    ]
+   },
+   {
+    "source": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "time_index": 8,
+    "basis_facts": [
+     "38d719f6-4165-4ac4-a287-0008ca595ac8"
+    ]
+   },
+   {
+    "source": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "daughter_of",
+    "axis": "kinship",
+    "reason_event": "33a4dc10-5219-47e9-afad-7f4347f73802",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a2539317-193b-4dfd-b8d5-60a676d9844d",
+    "time_index": 1,
+    "basis_facts": [
+     "fa5fcb22-af19-4f91-b9e0-5c1ed0250ceb"
+    ]
+   },
+   {
+    "source": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "time_index": 5,
+    "basis_facts": [
+     "23842496-ed2a-4d33-a56c-499e10dc4ce8"
+    ]
+   },
+   {
+    "source": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0160a5fa-9511-4961-b050-b12b7c901e40",
+    "time_index": 6,
+    "basis_facts": [
+     "23842496-ed2a-4d33-a56c-499e10dc4ce8",
+     "c33251b9-9c5d-47f8-b139-d08a282d3473"
+    ]
+   },
+   {
+    "source": "33a4dc10-5219-47e9-afad-7f4347f73802",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "26f9d249-004a-463a-a49d-036130390873",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "092cdbbe-d534-453a-a385-682957637b44",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "092cdbbe-d534-453a-a385-682957637b44",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "092cdbbe-d534-453a-a385-682957637b44",
+    "target": "6b7df72c-e5ea-4ca7-909f-f4ddbf3a3f94",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fa5fcb22-af19-4f91-b9e0-5c1ed0250ceb",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fa5fcb22-af19-4f91-b9e0-5c1ed0250ceb",
+    "target": "6b7df72c-e5ea-4ca7-909f-f4ddbf3a3f94",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "target": "6b7df72c-e5ea-4ca7-909f-f4ddbf3a3f94",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "26f9d249-004a-463a-a49d-036130390873",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "fa5fcb22-af19-4f91-b9e0-5c1ed0250ceb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "365a5b32-49e5-488f-b57b-823603778815",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "54d98aa1-f8c8-430d-b4a0-76735e39f90d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "843ff95d-f970-418a-bd62-c8accec2e01a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "23842496-ed2a-4d33-a56c-499e10dc4ce8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "c33251b9-9c5d-47f8-b139-d08a282d3473",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "05153b12-9ce7-4fe8-883a-8348bacc4115",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "50e67742-3c1a-4624-a34d-997edd59fb59",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "092cdbbe-d534-453a-a385-682957637b44",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "0976458b-0c6a-4429-81fb-a50e81de81a8",
+    "target": "d119cd64-7d68-4bd6-90f9-6675204ed90b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "64d8376c-5858-4f24-b4de-2c4a38b04482",
+    "target": "12a4e3ad-4dd3-43b8-abe6-f21a5bceeef8",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "64d8376c-5858-4f24-b4de-2c4a38b04482",
+    "target": "26f9d249-004a-463a-a49d-036130390873",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "64d8376c-5858-4f24-b4de-2c4a38b04482",
+    "target": "54d98aa1-f8c8-430d-b4a0-76735e39f90d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "64d8376c-5858-4f24-b4de-2c4a38b04482",
+    "target": "843ff95d-f970-418a-bd62-c8accec2e01a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "3f2e82a9-1927-4644-96f2-2472346a65c9",
+    "target": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "3f2e82a9-1927-4644-96f2-2472346a65c9",
+    "target": "092cdbbe-d534-453a-a385-682957637b44",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "3f2e82a9-1927-4644-96f2-2472346a65c9",
+    "target": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "3f2e82a9-1927-4644-96f2-2472346a65c9",
+    "target": "27fcee5f-5a18-46fb-bb50-059e3e1f3f68",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "3f2e82a9-1927-4644-96f2-2472346a65c9",
+    "target": "d119cd64-7d68-4bd6-90f9-6675204ed90b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "3f2e82a9-1927-4644-96f2-2472346a65c9",
+    "target": "38d719f6-4165-4ac4-a287-0008ca595ac8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "3f2e82a9-1927-4644-96f2-2472346a65c9",
+    "target": "50e67742-3c1a-4624-a34d-997edd59fb59",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "e8f5dc92-7d1d-4283-8660-0b88b91df7d7",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "e8f5dc92-7d1d-4283-8660-0b88b91df7d7",
+    "target": "fa5fcb22-af19-4f91-b9e0-5c1ed0250ceb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e8f5dc92-7d1d-4283-8660-0b88b91df7d7",
+    "target": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e8f5dc92-7d1d-4283-8660-0b88b91df7d7",
+    "target": "365a5b32-49e5-488f-b57b-823603778815",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "e8f5dc92-7d1d-4283-8660-0b88b91df7d7",
+    "target": "23842496-ed2a-4d33-a56c-499e10dc4ce8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "e8f5dc92-7d1d-4283-8660-0b88b91df7d7",
+    "target": "26f9d249-004a-463a-a49d-036130390873",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "e8f5dc92-7d1d-4283-8660-0b88b91df7d7",
+    "target": "c33251b9-9c5d-47f8-b139-d08a282d3473",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "e8f5dc92-7d1d-4283-8660-0b88b91df7d7",
+    "target": "05153b12-9ce7-4fe8-883a-8348bacc4115",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "4ac3e8b5-909c-4516-a838-c63cb902d182",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "4ac3e8b5-909c-4516-a838-c63cb902d182",
+    "target": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "4ac3e8b5-909c-4516-a838-c63cb902d182",
+    "target": "27fcee5f-5a18-46fb-bb50-059e3e1f3f68",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "4ac3e8b5-909c-4516-a838-c63cb902d182",
+    "target": "092cdbbe-d534-453a-a385-682957637b44",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "4ac3e8b5-909c-4516-a838-c63cb902d182",
+    "target": "38d719f6-4165-4ac4-a287-0008ca595ac8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "4ac3e8b5-909c-4516-a838-c63cb902d182",
+    "target": "d119cd64-7d68-4bd6-90f9-6675204ed90b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "a2539317-193b-4dfd-b8d5-60a676d9844d",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a2539317-193b-4dfd-b8d5-60a676d9844d",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a2539317-193b-4dfd-b8d5-60a676d9844d",
+    "target": "fa5fcb22-af19-4f91-b9e0-5c1ed0250ceb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a2539317-193b-4dfd-b8d5-60a676d9844d",
+    "target": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a2539317-193b-4dfd-b8d5-60a676d9844d",
+    "target": "365a5b32-49e5-488f-b57b-823603778815",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a2539317-193b-4dfd-b8d5-60a676d9844d",
+    "target": "a9468bc1-06a8-4064-9510-ff60e3368e29",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto com Marina sobre seus erros evidentes nos ensaios fez Augusto entrar em desespero para manter as aparências até a apresentação de sábado."
+   },
+   {
+    "source": "a2539317-193b-4dfd-b8d5-60a676d9844d",
+    "target": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A desconfiança prévia de Marina faz com que ela pressione o pai até que ele admita a verdade sobre suas falhas."
+   },
+   {
+    "source": "365a5b32-49e5-488f-b57b-823603778815",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "365a5b32-49e5-488f-b57b-823603778815",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a9468bc1-06a8-4064-9510-ff60e3368e29",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a9468bc1-06a8-4064-9510-ff60e3368e29",
+    "target": "12a4e3ad-4dd3-43b8-abe6-f21a5bceeef8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a9468bc1-06a8-4064-9510-ff60e3368e29",
+    "target": "26f9d249-004a-463a-a49d-036130390873",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a9468bc1-06a8-4064-9510-ff60e3368e29",
+    "target": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a9468bc1-06a8-4064-9510-ff60e3368e29",
+    "target": "365a5b32-49e5-488f-b57b-823603778815",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a9468bc1-06a8-4064-9510-ff60e3368e29",
+    "target": "54d98aa1-f8c8-430d-b4a0-76735e39f90d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a9468bc1-06a8-4064-9510-ff60e3368e29",
+    "target": "54b6281d-56ad-4434-bdb0-c604aced909b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Augusto implorou por uma intervenção médica no evento anterior."
+   },
+   {
+    "source": "54d98aa1-f8c8-430d-b4a0-76735e39f90d",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "54d98aa1-f8c8-430d-b4a0-76735e39f90d",
+    "target": "12a4e3ad-4dd3-43b8-abe6-f21a5bceeef8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ff882096-265e-4433-93c3-1922782621f6",
+    "target": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ff882096-265e-4433-93c3-1922782621f6",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ff882096-265e-4433-93c3-1922782621f6",
+    "target": "092cdbbe-d534-453a-a385-682957637b44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ff882096-265e-4433-93c3-1922782621f6",
+    "target": "092cdbbe-d534-453a-a385-682957637b44",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "ff882096-265e-4433-93c3-1922782621f6",
+    "target": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ff882096-265e-4433-93c3-1922782621f6",
+    "target": "27fcee5f-5a18-46fb-bb50-059e3e1f3f68",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ff882096-265e-4433-93c3-1922782621f6",
+    "target": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A promessa de assumir o posto de maestro titular motiva Rubens a vigiar Augusto."
+   },
+   {
+    "source": "ff882096-265e-4433-93c3-1922782621f6",
+    "target": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A aliança e a promessa de Débora a Rubens motivam-no a expor a fraude de Augusto."
+   },
+   {
+    "source": "27fcee5f-5a18-46fb-bb50-059e3e1f3f68",
+    "target": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "27fcee5f-5a18-46fb-bb50-059e3e1f3f68",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "27fcee5f-5a18-46fb-bb50-059e3e1f3f68",
+    "target": "6b7df72c-e5ea-4ca7-909f-f4ddbf3a3f94",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "54b6281d-56ad-4434-bdb0-c604aced909b",
+    "target": "12a4e3ad-4dd3-43b8-abe6-f21a5bceeef8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "54b6281d-56ad-4434-bdb0-c604aced909b",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "54b6281d-56ad-4434-bdb0-c604aced909b",
+    "target": "26f9d249-004a-463a-a49d-036130390873",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "54b6281d-56ad-4434-bdb0-c604aced909b",
+    "target": "54d98aa1-f8c8-430d-b4a0-76735e39f90d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "54b6281d-56ad-4434-bdb0-c604aced909b",
+    "target": "843ff95d-f970-418a-bd62-c8accec2e01a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "54b6281d-56ad-4434-bdb0-c604aced909b",
+    "target": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Sem a ajuda médica de Gustavo, Augusto se vê sem alternativas médicas para contornar o problema sozinho."
+   },
+   {
+    "source": "843ff95d-f970-418a-bd62-c8accec2e01a",
+    "target": "12a4e3ad-4dd3-43b8-abe6-f21a5bceeef8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "843ff95d-f970-418a-bd62-c8accec2e01a",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "target": "fa5fcb22-af19-4f91-b9e0-5c1ed0250ceb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "target": "26f9d249-004a-463a-a49d-036130390873",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "target": "26f9d249-004a-463a-a49d-036130390873",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "target": "365a5b32-49e5-488f-b57b-823603778815",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "target": "843ff95d-f970-418a-bd62-c8accec2e01a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "target": "23842496-ed2a-4d33-a56c-499e10dc4ce8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "54e3fbca-8506-4f37-8b43-ec53bbc3b42b",
+    "target": "0160a5fa-9511-4961-b050-b12b7c901e40",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Marina propõe a ajuda após saber da perda auditiva do pai."
+   },
+   {
+    "source": "23842496-ed2a-4d33-a56c-499e10dc4ce8",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "23842496-ed2a-4d33-a56c-499e10dc4ce8",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0160a5fa-9511-4961-b050-b12b7c901e40",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0160a5fa-9511-4961-b050-b12b7c901e40",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0160a5fa-9511-4961-b050-b12b7c901e40",
+    "target": "23842496-ed2a-4d33-a56c-499e10dc4ce8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0160a5fa-9511-4961-b050-b12b7c901e40",
+    "target": "26f9d249-004a-463a-a49d-036130390873",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0160a5fa-9511-4961-b050-b12b7c901e40",
+    "target": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0160a5fa-9511-4961-b050-b12b7c901e40",
+    "target": "c33251b9-9c5d-47f8-b139-d08a282d3473",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0160a5fa-9511-4961-b050-b12b7c901e40",
+    "target": "9a4e153a-a0b6-4d3c-aaa6-a4ee2cc3c144",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Marina propôs o ensaio secreto e os sinais visuais para guiar Augusto."
+   },
+   {
+    "source": "c33251b9-9c5d-47f8-b139-d08a282d3473",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c33251b9-9c5d-47f8-b139-d08a282d3473",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9a4e153a-a0b6-4d3c-aaa6-a4ee2cc3c144",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9a4e153a-a0b6-4d3c-aaa6-a4ee2cc3c144",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9a4e153a-a0b6-4d3c-aaa6-a4ee2cc3c144",
+    "target": "23842496-ed2a-4d33-a56c-499e10dc4ce8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9a4e153a-a0b6-4d3c-aaa6-a4ee2cc3c144",
+    "target": "26f9d249-004a-463a-a49d-036130390873",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9a4e153a-a0b6-4d3c-aaa6-a4ee2cc3c144",
+    "target": "c33251b9-9c5d-47f8-b139-d08a282d3473",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9a4e153a-a0b6-4d3c-aaa6-a4ee2cc3c144",
+    "target": "05153b12-9ce7-4fe8-883a-8348bacc4115",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9a4e153a-a0b6-4d3c-aaa6-a4ee2cc3c144",
+    "target": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O ensaio secreto entre Augusto e Marina permite que Rubens os espione."
+   },
+   {
+    "source": "05153b12-9ce7-4fe8-883a-8348bacc4115",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "05153b12-9ce7-4fe8-883a-8348bacc4115",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "target": "092cdbbe-d534-453a-a385-682957637b44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "target": "27fcee5f-5a18-46fb-bb50-059e3e1f3f68",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "target": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "target": "38d719f6-4165-4ac4-a287-0008ca595ac8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "target": "38d719f6-4165-4ac4-a287-0008ca595ac8",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f1d51d1-25f8-4c2b-b940-04a56917be8f",
+    "target": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Rubens viu o ensaio secreto entre Augusto e Marina e decide denunciá-lo à administradora da orquestra."
+   },
+   {
+    "source": "38d719f6-4165-4ac4-a287-0008ca595ac8",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "38d719f6-4165-4ac4-a287-0008ca595ac8",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "38d719f6-4165-4ac4-a287-0008ca595ac8",
+    "target": "8a1ec36c-0851-4c64-be04-91cde6d4b2e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+    "target": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+    "target": "092cdbbe-d534-453a-a385-682957637b44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+    "target": "27fcee5f-5a18-46fb-bb50-059e3e1f3f68",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+    "target": "38d719f6-4165-4ac4-a287-0008ca595ac8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+    "target": "38d719f6-4165-4ac4-a287-0008ca595ac8",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+    "target": "d119cd64-7d68-4bd6-90f9-6675204ed90b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0f588e32-bb00-4a59-86ff-aa36af34b030",
+    "target": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A denúncia de Rubens motiva Débora a intervir imediatamente e afastar Augusto da regência."
+   },
+   {
+    "source": "d119cd64-7d68-4bd6-90f9-6675204ed90b",
+    "target": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d119cd64-7d68-4bd6-90f9-6675204ed90b",
+    "target": "2d563c35-0b4b-4ca7-8a2d-48981a930ae9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d119cd64-7d68-4bd6-90f9-6675204ed90b",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "target": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "target": "092cdbbe-d534-453a-a385-682957637b44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "target": "092cdbbe-d534-453a-a385-682957637b44",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "target": "1a0b2025-667b-4c47-9a1f-b1e80401b73e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "target": "d119cd64-7d68-4bd6-90f9-6675204ed90b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "target": "d119cd64-7d68-4bd6-90f9-6675204ed90b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "023d2824-ae66-4c60-8e07-fd2b84f8a73f",
+    "target": "50e67742-3c1a-4624-a34d-997edd59fb59",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "50e67742-3c1a-4624-a34d-997edd59fb59",
+    "target": "19f08cfd-f513-4a06-9826-391f3eb6b6dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "50e67742-3c1a-4624-a34d-997edd59fb59",
+    "target": "9dc431dd-094e-4b53-be4c-d887553dd81c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "50e67742-3c1a-4624-a34d-997edd59fb59",
+    "target": "6b7df72c-e5ea-4ca7-909f-f4ddbf3a3f94",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

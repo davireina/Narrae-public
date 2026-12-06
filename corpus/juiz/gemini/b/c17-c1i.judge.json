@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c17-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "Norberto vê um envelope das cartas na bolsa de Bianca, embora Graziela tenha guardado as cartas no próprio bolso no §2 e não haja devolução mostrada."
+  }
+ ]
+}

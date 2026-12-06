@@ -1,0 +1,2015 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "p03-c3",
+ "condition": "C3",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "premise": "Na colônia Aurora, sob o gelo de Encélado, a médica Noemi certificou como limpa a amostra trazida pela equipe de perfuração, mas o teste deu positivo para um microrganismo desconhecido. Só ela e o assistente Kauã viram o resultado. Kauã é irmão de Joel, o chefe da perfuração, que quer abrir um segundo poço na mesma camada. A administradora Celeste confia em Noemi e responde pela colônia perante a companhia. A nave de suprimentos parte em dois dias e só embarca quem tiver liberação médica",
+ "genre": "",
+ "detail": "",
+ "entities": [
+  {
+   "id": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+   "name": "Noemi",
+   "entity_type": "character"
+  },
+  {
+   "id": "53154695-588f-4fe4-9933-88ac790afe71",
+   "name": "Kauã",
+   "entity_type": "character"
+  },
+  {
+   "id": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+   "name": "Joel",
+   "entity_type": "character"
+  },
+  {
+   "id": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+   "name": "Celeste",
+   "entity_type": "character"
+  },
+  {
+   "id": "b9730f0c-ad1e-4e45-ad0f-4a97516074e9",
+   "name": "Colônia Aurora",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "bb5a89fd-ab35-493e-bdc9-93ee0689fc1e",
+   "name": "Encélado",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+   "name": "a equipe de perfuração",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "d562e09e-5f19-4423-baf8-a280989caa6e",
+   "name": "a amostra",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "95715ffc-b72c-4aa8-8bee-dfa1dfb3359d",
+   "name": "a nave de suprimentos",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "9c0c0d1d-d944-4917-ad0a-0d666a6b471e",
+   "name": "a Companhia",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "6af9cc7f-4f04-44cd-8ae8-eafa45252406",
+ "events": [
+  {
+   "event_id": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+   "prose": "Noemi encontrou Celeste na administração da Colônia Aurora e estendeu-lhe o terminal com o resultado do teste. — A amostra que a equipe de perfuração trouxe foi certificada como limpa por mim, mas o teste deu positivo para um microrganismo desconhecido. — Até que ela seja reexaminada, suspendo todas as liberações médicas para a nave de suprimentos. Celeste pegou o terminal e leu a tela em silêncio, enquanto Noemi permanecia de pé, sem se aproximar da mesa. Quando a administradora ergueu os olhos, a médica aguardou sua palavra antes de recolher o aparelho."
+  },
+  {
+   "event_id": "bb0b4cbf-8585-4228-a55a-483846ef8955",
+   "prose": "Kauã procurou o irmão Joel junto aos equipamentos da perfuração e contou o que sabia. — A amostra que a equipe trouxe foi certificada como limpa pela Noemi, mas o teste deu positivo para um microrganismo desconhecido — disse ele, sem desviar os olhos do rosto de Joel. Joel ficou parado por um instante, os dedos pousados na bancada. — Ela assinou o laudo limpo e o teste mostra outra coisa? — perguntou, a voz mais baixa. — Quero ver o laudo e o resultado com meus próprios olhos; não vou aceitar a certificação dela sem conferir. Kauã recuou meio passo ao ouvir o tom cortante, e Joel voltou-se para os papéis sobre a bancada como se já não esperasse outra resposta."
+  },
+  {
+   "event_id": "51b44229-28ee-4658-98dd-60a18cdd60da",
+   "prose": "Joel entrou na enfermaria com Kauã e exigiu de Noemi, sem rodeios, que mantivesse o laudo limpo da amostra e não registrasse o resultado positivo, para que a nave de suprimentos partisse no prazo e a perfuração do segundo poço não fosse interrompida. — O laudo fica limpo como está, e esse positivo não entra em registro nenhum — disse ele, a voz baixa e cortante. — A nave parte em dois dias; não quero atraso. Noemi fechou o terminal sobre a bancada e o encarou sem recuar, o rosto tenso; Kauã ficou junto à porta, imóvel. Ela não respondeu logo, e a desconfiança com que mediu Joel antes de falar deixou claro que a exigência não seria esquecida."
+  },
+  {
+   "event_id": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+   "prose": "Noemi voltou à administração e contou a Celeste que Joel a havia procurado na enfermaria, com Kauã ao lado, e exigido que mantivesse o laudo limpo da amostra e não registrasse o resultado positivo, para que a nave de suprimentos partisse em dois dias e a perfuração do segundo poço não fosse interrompida. — Vou registrar o positivo e manter as liberações médicas suspensas até um novo exame — disse, sem desviar os olhos. — Preciso que a senhora me sustente perante a Companhia. Celeste ouviu sem interromper, o rosto sério, e deixou o silêncio durar até que Noemi terminasse. — O registro fica como você decidiu — respondeu por fim, com a voz firme. — E que fique claro que a administração não endossa pressão nenhuma sobre laudo médico."
+  },
+  {
+   "event_id": "b55fbcce-92bf-4247-9692-16398400e97f",
+   "prose": "Joel entrou no escritório da administração sem bater e parou diante da mesa de Celeste. — A nave parte em dois dias e o segundo poço tem de ser aberto na mesma camada — disse, apoiando as mãos na borda da mesa. — Ordene à Noemi que libere o embarque e não atrase a partida por causa da amostra; não espero novo exame. Celeste ergueu os olhos dos papéis e o encarou em silêncio, o rosto fechado, sem mover a caneta da mão. — A administração não dá ordens sobre laudo médico — respondeu por fim, com voz baixa e firme. Joel sustentou o olhar por um instante, os dedos crispados na mesa, e saiu sem responder, deixando a porta aberta atrás de si."
+  },
+  {
+   "event_id": "733765eb-ea1b-427c-8a40-30111837174a",
+   "prose": "Celeste entrou na enfermaria e parou diante de Noemi e Kauã, sem rodeios. — O resultado positivo da amostra será registrado — declarou, com a voz firme. — A administração sustenta a Noemi perante a Companhia, e as liberações médicas da nave de suprimentos seguem suspensas até novo exame. Em seguida, registrou a ordem formal para que a equipe de perfuração entregasse novas amostras da mesma camada de gelo de onde viera a amostra contaminada, para reexame. Noemi sustentou o olhar e assentiu, enquanto Kauã permanecia imóvel junto à porta."
+  },
+  {
+   "event_id": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+   "prose": "Na plataforma de perfuração, Joel encontrou afixada a ordem assinada por Celeste, exigindo novas amostras da mesma camada de gelo para reexame e mantendo o segundo poço parado até a entrega. Leu o papel até o fim, o maxilar travado, e o arrancou da parede com um puxão seco. Voltou-se para a equipe de perfuração e ordenou: — Sigam com a abertura do segundo poço na mesma camada. Não entreguem amostras novas para reexame; essa exigência não vai segurar o trabalho. A equipe ouviu em silêncio, os olhos indo do papel amassado na mão de Joel para a parede vazia. Joel guardou o papel no bolso e apontou para a broca, sem olhar para a assinatura de Celeste outra vez."
+  },
+  {
+   "event_id": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+   "prose": "Celeste subiu à plataforma e parou à entrada, os olhos na parede vazia onde a ordem estivera afixada e, mais adiante, na broca que já mordia o gelo do segundo poço. Atravessou o ruído das máquinas até Joel, sem desviar do papel amassado que despontava do bolso dele. — A ordem que assinei continua valendo — disse, a voz cortando o barulho. — A abertura do segundo poço para agora, e novas amostras da mesma camada de gelo serão entregues para reexame. Joel sustentou o olhar, o maxilar travado, mas Celeste não recuou; ficou parada diante dele, o rosto fechado, os olhos fixos nos dele."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "53154695-588f-4fe4-9933-88ac790afe71",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b9730f0c-ad1e-4e45-ad0f-4a97516074e9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "bb5a89fd-ab35-493e-bdc9-93ee0689fc1e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "d562e09e-5f19-4423-baf8-a280989caa6e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "95715ffc-b72c-4aa8-8bee-dfa1dfb3359d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "9c0c0d1d-d944-4917-ad0a-0d666a6b471e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "6af9cc7f-4f04-44cd-8ae8-eafa45252406",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A amostra trazida pela equipe de perfuração foi certificada como limpa por Noemi, mas o teste deu positivo para um microrganismo desconhecido."
+   },
+   {
+    "id": "de09a586-8a6e-4efe-b2d2-723416b3c2d9",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Joel quer abrir um segundo poço na mesma camada de gelo de onde veio a amostra."
+   },
+   {
+    "id": "e8c20d0b-1375-4658-aa41-377d56e57640",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Joel é o chefe da equipe de perfuração da Colônia Aurora."
+   },
+   {
+    "id": "878f5d50-8773-4933-b033-44e7938280fb",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Noemi é a médica da Colônia Aurora e Kauã é seu assistente."
+   },
+   {
+    "id": "daea6fe1-0317-4380-8202-6de3f6a9dabb",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A liberação médica exigida de quem embarca é dada por Noemi."
+   },
+   {
+    "id": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A nave de suprimentos parte de Encélado em dois dias e só embarca quem tiver liberação médica."
+   },
+   {
+    "id": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Celeste é a administradora da Colônia Aurora e responde pela colônia perante a Companhia."
+   },
+   {
+    "id": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "bf335e62-fb4f-4d03-b3d6-583f7b919c58",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Noemi procura Celeste, mostra o resultado positivo do teste da amostra e suspende todas as liberações médicas da nave de suprimentos até que a amostra seja reexaminada"
+   },
+   {
+    "id": "6fcb5f75-bc5f-4d3b-863d-764cced075b4",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Noemi suspendeu todas as liberações médicas para a nave de suprimentos até que a amostra seja reexaminada"
+   },
+   {
+    "id": "bb0b4cbf-8585-4228-a55a-483846ef8955",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Kauã procura o irmão Joel e conta que a amostra trazida pela perfuração deu positivo para um microrganismo desconhecido, apesar do laudo limpo que Noemi assinou."
+   },
+   {
+    "id": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Joel confronta Noemi na enfermaria, diante de Kauã, e exige que ela mantenha o laudo limpo da amostra e não registre o resultado positivo, para que a nave de suprimentos parta no prazo e o segundo poço não seja interrompido."
+   },
+   {
+    "id": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Joel exigiu de Noemi que o laudo limpo da amostra fosse mantido e que o resultado positivo do teste não fosse registrado, para não atrasar a partida da nave nem a perfuração do segundo poço."
+   },
+   {
+    "id": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Noemi procura Celeste no escritório da administração e conta que Joel a pressionou na enfermaria para manter o laudo limpo e não registrar o resultado positivo; declara que vai registrar o positivo e manter suspensas as liberações médicas até um novo exame, e pede que Celeste a sustente perante a Companhia."
+   },
+   {
+    "id": "de1676fb-951c-4264-a3d7-e4b80602c89a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Noemi decidiu registrar oficialmente o resultado positivo do teste da amostra e manter suspensas as liberações médicas da nave de suprimentos até um novo exame, contrariando a exigência de Joel"
+   },
+   {
+    "id": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Joel vai ao escritório da administração e exige de Celeste que a nave de suprimentos parta no prazo e que o segundo poço seja aberto, pedindo que ela ordene a Noemi liberar o embarque e não atrasar a partida por causa da amostra."
+   },
+   {
+    "id": "99a28684-75c8-4740-92f4-58aeaa0b4c8f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Joel foi ao escritório da administração exigir de Celeste que a nave de suprimentos parta no prazo e que o segundo poço na mesma camada seja aberto, pedindo que ela ordene a Noemi liberar o embarque sem esperar novo exame da amostra."
+   },
+   {
+    "id": "733765eb-ea1b-427c-8a40-30111837174a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Celeste vai à enfermaria e, diante de Noemi e Kauã, declara que sustenta Noemi perante a Companhia — o resultado positivo da amostra será registrado e as liberações médicas da nave de suprimentos seguem suspensas até novo exame — e registra ordem para que a equipe de perfuração entregue novas amostras da mesma camada de gelo para reexame."
+   },
+   {
+    "id": "9b2d9961-c309-400a-a677-73bdc19b5ab0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Celeste sustenta oficialmente Noemi perante a Companhia: o resultado positivo do teste da amostra será registrado e as liberações médicas da nave de suprimentos seguem suspensas até um novo exame."
+   },
+   {
+    "id": "cf0df382-143b-4ee2-b924-27034ecda5c3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Celeste emitiu ordem formal para que a equipe de perfuração entregue novas amostras da mesma camada de gelo de onde veio a amostra contaminada, para reexame."
+   },
+   {
+    "id": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Joel encontra afixada na plataforma de perfuração a ordem assinada por Celeste exigindo novas amostras da mesma camada de gelo para reexame, arranca o papel da parede e ordena à equipe de perfuração que siga com a abertura do segundo poço sem entregar novas amostras."
+   },
+   {
+    "id": "f6ab2b08-8286-4e66-bbee-1cca93566011",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A ordem formal de Celeste exige que a equipe de perfuração entregue novas amostras da mesma camada de gelo para reexame, e o segundo poço fica parado até que essas amostras sejam entregues."
+   },
+   {
+    "id": "05da00df-296f-408a-9fb0-04c30ca635ca",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Joel ordenou à equipe de perfuração que ignorasse a exigência de novas amostras e seguisse com a abertura do segundo poço na mesma camada de gelo."
+   },
+   {
+    "id": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Celeste vai à plataforma de perfuração, encontra a ordem que assinou arrancada da parede e a equipe já abrindo o segundo poço, e declara a Joel que a ordem continua valendo: a abertura do segundo poço para e novas amostras da mesma camada de gelo serão entregues para reexame."
+   },
+   {
+    "id": "c9ca6956-7b0a-4f47-b254-da381e8df4fa",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A ordem assinada por Celeste foi arrancada da parede da plataforma de perfuração e a equipe de perfuração já começou a abrir o segundo poço sem ter entregue novas amostras da mesma camada de gelo."
+   },
+   {
+    "id": "4ec36daa-d0db-4490-a3a3-769048f7f559",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Celeste reafirmou na plataforma de perfuração, diante de Joel, que a ordem formal segue valendo: a abertura do segundo poço fica parada e novas amostras da mesma camada de gelo devem ser entregues para reexame."
+   }
+  ],
+  "edges": [
+   {
+    "source": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "target": "b9730f0c-ad1e-4e45-ad0f-4a97516074e9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "6af9cc7f-4f04-44cd-8ae8-eafa45252406",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "defers_to",
+    "axis": "hierarchy",
+    "reason_event": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "time_index": 1,
+    "basis_facts": [
+     "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+     "45e5581a-5418-4aa5-a15c-6005633503e3",
+     "6fcb5f75-bc5f-4d3b-863d-764cced075b4"
+    ]
+   },
+   {
+    "source": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "733765eb-ea1b-427c-8a40-30111837174a",
+    "time_index": 6,
+    "basis_facts": [
+     "9b2d9961-c309-400a-a677-73bdc19b5ab0"
+    ]
+   },
+   {
+    "source": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "time_index": 3,
+    "basis_facts": [
+     "5f6a1ae0-0150-41c5-8665-d7351054266e"
+    ]
+   },
+   {
+    "source": "53154695-588f-4fe4-9933-88ac790afe71",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "brother_of",
+    "axis": "kinship",
+    "reason_event": "6af9cc7f-4f04-44cd-8ae8-eafa45252406",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "53154695-588f-4fe4-9933-88ac790afe71",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "6af9cc7f-4f04-44cd-8ae8-eafa45252406",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "target": "53154695-588f-4fe4-9933-88ac790afe71",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "brother_of",
+    "axis": "kinship",
+    "reason_event": "6af9cc7f-4f04-44cd-8ae8-eafa45252406",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "6af9cc7f-4f04-44cd-8ae8-eafa45252406",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "bb0b4cbf-8585-4228-a55a-483846ef8955",
+    "time_index": 2,
+    "basis_facts": [
+     "45e5581a-5418-4aa5-a15c-6005633503e3"
+    ]
+   },
+   {
+    "source": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "time_index": 3,
+    "basis_facts": [
+     "45e5581a-5418-4aa5-a15c-6005633503e3",
+     "ae6960c8-6eac-420e-9cab-547ba7d5f6cc"
+    ]
+   },
+   {
+    "source": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "time_index": 5,
+    "basis_facts": [
+     "99a28684-75c8-4740-92f4-58aeaa0b4c8f",
+     "9ff72f98-1c6e-4a00-8935-38bc325d7c5e"
+    ]
+   },
+   {
+    "source": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "time_index": 7,
+    "basis_facts": [
+     "f6ab2b08-8286-4e66-bbee-1cca93566011",
+     "99a28684-75c8-4740-92f4-58aeaa0b4c8f"
+    ]
+   },
+   {
+    "source": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "6af9cc7f-4f04-44cd-8ae8-eafa45252406",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "time_index": 4,
+    "basis_facts": [
+     "45e5581a-5418-4aa5-a15c-6005633503e3",
+     "5f6a1ae0-0150-41c5-8665-d7351054266e"
+    ]
+   },
+   {
+    "source": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "target": "b9730f0c-ad1e-4e45-ad0f-4a97516074e9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "6af9cc7f-4f04-44cd-8ae8-eafa45252406",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "time_index": 4,
+    "basis_facts": [
+     "5f6a1ae0-0150-41c5-8665-d7351054266e",
+     "9ff72f98-1c6e-4a00-8935-38bc325d7c5e"
+    ]
+   },
+   {
+    "source": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "time_index": 8,
+    "basis_facts": [
+     "cf0df382-143b-4ee2-b924-27034ecda5c3",
+     "c9ca6956-7b0a-4f47-b254-da381e8df4fa"
+    ]
+   },
+   {
+    "source": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "733765eb-ea1b-427c-8a40-30111837174a",
+    "time_index": 6,
+    "basis_facts": [
+     "cf0df382-143b-4ee2-b924-27034ecda5c3",
+     "9ff72f98-1c6e-4a00-8935-38bc325d7c5e"
+    ]
+   },
+   {
+    "source": "b9730f0c-ad1e-4e45-ad0f-4a97516074e9",
+    "target": "9c0c0d1d-d944-4917-ad0a-0d666a6b471e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "6af9cc7f-4f04-44cd-8ae8-eafa45252406",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "6af9cc7f-4f04-44cd-8ae8-eafa45252406",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6af9cc7f-4f04-44cd-8ae8-eafa45252406",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "target": "d562e09e-5f19-4423-baf8-a280989caa6e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "de09a586-8a6e-4efe-b2d2-723416b3c2d9",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "de09a586-8a6e-4efe-b2d2-723416b3c2d9",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "de09a586-8a6e-4efe-b2d2-723416b3c2d9",
+    "target": "bb5a89fd-ab35-493e-bdc9-93ee0689fc1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e8c20d0b-1375-4658-aa41-377d56e57640",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e8c20d0b-1375-4658-aa41-377d56e57640",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e8c20d0b-1375-4658-aa41-377d56e57640",
+    "target": "b9730f0c-ad1e-4e45-ad0f-4a97516074e9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "878f5d50-8773-4933-b033-44e7938280fb",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "878f5d50-8773-4933-b033-44e7938280fb",
+    "target": "53154695-588f-4fe4-9933-88ac790afe71",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "878f5d50-8773-4933-b033-44e7938280fb",
+    "target": "b9730f0c-ad1e-4e45-ad0f-4a97516074e9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "daea6fe1-0317-4380-8202-6de3f6a9dabb",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "daea6fe1-0317-4380-8202-6de3f6a9dabb",
+    "target": "95715ffc-b72c-4aa8-8bee-dfa1dfb3359d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "target": "95715ffc-b72c-4aa8-8bee-dfa1dfb3359d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "target": "bb5a89fd-ab35-493e-bdc9-93ee0689fc1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "target": "b9730f0c-ad1e-4e45-ad0f-4a97516074e9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "target": "9c0c0d1d-d944-4917-ad0a-0d666a6b471e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "target": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "target": "e8c20d0b-1375-4658-aa41-377d56e57640",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "target": "878f5d50-8773-4933-b033-44e7938280fb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "target": "daea6fe1-0317-4380-8202-6de3f6a9dabb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "target": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "target": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "target": "6fcb5f75-bc5f-4d3b-863d-764cced075b4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "target": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "target": "de1676fb-951c-4264-a3d7-e4b80602c89a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "target": "9b2d9961-c309-400a-a677-73bdc19b5ab0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "42737946-a2fb-47fa-befa-e58fb8c7bacc",
+    "target": "cf0df382-143b-4ee2-b924-27034ecda5c3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "bf335e62-fb4f-4d03-b3d6-583f7b919c58",
+    "target": "53154695-588f-4fe4-9933-88ac790afe71",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "bf335e62-fb4f-4d03-b3d6-583f7b919c58",
+    "target": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "bf335e62-fb4f-4d03-b3d6-583f7b919c58",
+    "target": "e8c20d0b-1375-4658-aa41-377d56e57640",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "bf335e62-fb4f-4d03-b3d6-583f7b919c58",
+    "target": "878f5d50-8773-4933-b033-44e7938280fb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "bf335e62-fb4f-4d03-b3d6-583f7b919c58",
+    "target": "daea6fe1-0317-4380-8202-6de3f6a9dabb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "bf335e62-fb4f-4d03-b3d6-583f7b919c58",
+    "target": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "bf335e62-fb4f-4d03-b3d6-583f7b919c58",
+    "target": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "bf335e62-fb4f-4d03-b3d6-583f7b919c58",
+    "target": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "bf335e62-fb4f-4d03-b3d6-583f7b919c58",
+    "target": "9b2d9961-c309-400a-a677-73bdc19b5ab0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "bf335e62-fb4f-4d03-b3d6-583f7b919c58",
+    "target": "cf0df382-143b-4ee2-b924-27034ecda5c3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "de09a586-8a6e-4efe-b2d2-723416b3c2d9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "e8c20d0b-1375-4658-aa41-377d56e57640",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "878f5d50-8773-4933-b033-44e7938280fb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "99a28684-75c8-4740-92f4-58aeaa0b4c8f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "f6ab2b08-8286-4e66-bbee-1cca93566011",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "05da00df-296f-408a-9fb0-04c30ca635ca",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "c9ca6956-7b0a-4f47-b254-da381e8df4fa",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "4ec36daa-d0db-4490-a3a3-769048f7f559",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "ff2088a3-42f8-4c3c-8c2f-d8c8045481eb",
+    "target": "cf0df382-143b-4ee2-b924-27034ecda5c3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "e8c20d0b-1375-4658-aa41-377d56e57640",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "878f5d50-8773-4933-b033-44e7938280fb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "daea6fe1-0317-4380-8202-6de3f6a9dabb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "6fcb5f75-bc5f-4d3b-863d-764cced075b4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "de1676fb-951c-4264-a3d7-e4b80602c89a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "9b2d9961-c309-400a-a677-73bdc19b5ab0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "cf0df382-143b-4ee2-b924-27034ecda5c3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "c9ca6956-7b0a-4f47-b254-da381e8df4fa",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "165fc4b6-9c4d-4d9d-9bc8-91424fdb182e",
+    "target": "4ec36daa-d0db-4490-a3a3-769048f7f559",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "daea6fe1-0317-4380-8202-6de3f6a9dabb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "878f5d50-8773-4933-b033-44e7938280fb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "6fcb5f75-bc5f-4d3b-863d-764cced075b4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "6fcb5f75-bc5f-4d3b-863d-764cced075b4",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "bb0b4cbf-8585-4228-a55a-483846ef8955",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "O resultado positivo que Noemi levou a Celeste é o mesmo segredo que Kauã, sem saber do passo dela, agora divide com o irmão poucas horas antes da partida da nave."
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "O resultado positivo já corre na colônia e é o que move tanto a suspensão de Noemi quanto a pressão de Joel."
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Foi a Noemi que informou Celeste e suspendeu as liberações; agora ela retorna com o desdobramento."
+   },
+   {
+    "source": "6f616325-8f1e-471c-bd37-b2ee6edf9b15",
+    "target": "733765eb-ea1b-427c-8a40-30111837174a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Foi Noemi quem suspendeu as liberações médicas e apresentou o resultado positivo, tornando possível a Celeste endossar essa linha."
+   },
+   {
+    "source": "6fcb5f75-bc5f-4d3b-863d-764cced075b4",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6fcb5f75-bc5f-4d3b-863d-764cced075b4",
+    "target": "95715ffc-b72c-4aa8-8bee-dfa1dfb3359d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6fcb5f75-bc5f-4d3b-863d-764cced075b4",
+    "target": "d562e09e-5f19-4423-baf8-a280989caa6e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bb0b4cbf-8585-4228-a55a-483846ef8955",
+    "target": "53154695-588f-4fe4-9933-88ac790afe71",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bb0b4cbf-8585-4228-a55a-483846ef8955",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bb0b4cbf-8585-4228-a55a-483846ef8955",
+    "target": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bb0b4cbf-8585-4228-a55a-483846ef8955",
+    "target": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "bb0b4cbf-8585-4228-a55a-483846ef8955",
+    "target": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bb0b4cbf-8585-4228-a55a-483846ef8955",
+    "target": "e8c20d0b-1375-4658-aa41-377d56e57640",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bb0b4cbf-8585-4228-a55a-483846ef8955",
+    "target": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Sabendo pelo irmão que a amostra deu positivo, Joel vai cobrar de Noemi que o laudo limpo prevaleça."
+   },
+   {
+    "source": "bb0b4cbf-8585-4228-a55a-483846ef8955",
+    "target": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Foi Kauã quem revelou a Joel o resultado positivo, sem o qual ele não teria o que temer nem motivo para cobrar a partida."
+   },
+   {
+    "source": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "target": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "target": "de09a586-8a6e-4efe-b2d2-723416b3c2d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "target": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "target": "e8c20d0b-1375-4658-aa41-377d56e57640",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "target": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "target": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "target": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência de Joel na enfermaria é o que Noemi leva a Celeste e o que a decide a registrar o positivo."
+   },
+   {
+    "source": "51b44229-28ee-4658-98dd-60a18cdd60da",
+    "target": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Como Noemi não cedeu ao seu ultimato na enfermaria, Joel escala a pressão para a administradora."
+   },
+   {
+    "source": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "target": "d562e09e-5f19-4423-baf8-a280989caa6e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "target": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "target": "6fcb5f75-bc5f-4d3b-863d-764cced075b4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "target": "daea6fe1-0317-4380-8202-6de3f6a9dabb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "target": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "target": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "target": "878f5d50-8773-4933-b033-44e7938280fb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "target": "de1676fb-951c-4264-a3d7-e4b80602c89a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "target": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9f211805-1643-44ca-9bf5-b2e5e08ff260",
+    "target": "733765eb-ea1b-427c-8a40-30111837174a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Noemi pediu a Celeste que a sustentasse perante a Companhia ao registrar o positivo e manter as liberações suspensas."
+   },
+   {
+    "source": "de1676fb-951c-4264-a3d7-e4b80602c89a",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "de1676fb-951c-4264-a3d7-e4b80602c89a",
+    "target": "d562e09e-5f19-4423-baf8-a280989caa6e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "de1676fb-951c-4264-a3d7-e4b80602c89a",
+    "target": "95715ffc-b72c-4aa8-8bee-dfa1dfb3359d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "de1676fb-951c-4264-a3d7-e4b80602c89a",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "de09a586-8a6e-4efe-b2d2-723416b3c2d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "e8c20d0b-1375-4658-aa41-377d56e57640",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "5f6a1ae0-0150-41c5-8665-d7351054266e",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "99a28684-75c8-4740-92f4-58aeaa0b4c8f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "99a28684-75c8-4740-92f4-58aeaa0b4c8f",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "733765eb-ea1b-427c-8a40-30111837174a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Pressionada por Joel a ordenar a liberação do embarque, Celeste decide em sentido contrário e sustenta Noemi."
+   },
+   {
+    "source": "b55fbcce-92bf-4247-9692-16398400e97f",
+    "target": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Como exigira de Celeste a partida no prazo e o segundo poço, Joel foi à plataforma conferir o que havia sido decidido sobre a perfuração."
+   },
+   {
+    "source": "99a28684-75c8-4740-92f4-58aeaa0b4c8f",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "99a28684-75c8-4740-92f4-58aeaa0b4c8f",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "99a28684-75c8-4740-92f4-58aeaa0b4c8f",
+    "target": "95715ffc-b72c-4aa8-8bee-dfa1dfb3359d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "99a28684-75c8-4740-92f4-58aeaa0b4c8f",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "99a28684-75c8-4740-92f4-58aeaa0b4c8f",
+    "target": "bb5a89fd-ab35-493e-bdc9-93ee0689fc1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "53154695-588f-4fe4-9933-88ac790afe71",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "45e5581a-5418-4aa5-a15c-6005633503e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "de1676fb-951c-4264-a3d7-e4b80602c89a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "6fcb5f75-bc5f-4d3b-863d-764cced075b4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "daea6fe1-0317-4380-8202-6de3f6a9dabb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "9b2d9961-c309-400a-a677-73bdc19b5ab0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "cf0df382-143b-4ee2-b924-27034ecda5c3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem formal que Celeste registrou na enfermaria foi a que ficou afixada na plataforma e que Joel lê agora."
+   },
+   {
+    "source": "733765eb-ea1b-427c-8a40-30111837174a",
+    "target": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A ordem que ela mesma emitiu e mandou afixar é o que a leva à plataforma para verificar se está sendo cumprida."
+   },
+   {
+    "source": "9b2d9961-c309-400a-a677-73bdc19b5ab0",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9b2d9961-c309-400a-a677-73bdc19b5ab0",
+    "target": "9dc93d1c-c1d4-422f-80be-a1d23e0389a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9b2d9961-c309-400a-a677-73bdc19b5ab0",
+    "target": "9c0c0d1d-d944-4917-ad0a-0d666a6b471e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9b2d9961-c309-400a-a677-73bdc19b5ab0",
+    "target": "d562e09e-5f19-4423-baf8-a280989caa6e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9b2d9961-c309-400a-a677-73bdc19b5ab0",
+    "target": "95715ffc-b72c-4aa8-8bee-dfa1dfb3359d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cf0df382-143b-4ee2-b924-27034ecda5c3",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cf0df382-143b-4ee2-b924-27034ecda5c3",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cf0df382-143b-4ee2-b924-27034ecda5c3",
+    "target": "d562e09e-5f19-4423-baf8-a280989caa6e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cf0df382-143b-4ee2-b924-27034ecda5c3",
+    "target": "bb5a89fd-ab35-493e-bdc9-93ee0689fc1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "target": "de09a586-8a6e-4efe-b2d2-723416b3c2d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "target": "e8c20d0b-1375-4658-aa41-377d56e57640",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "target": "99a28684-75c8-4740-92f4-58aeaa0b4c8f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "target": "ae6960c8-6eac-420e-9cab-547ba7d5f6cc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "target": "f6ab2b08-8286-4e66-bbee-1cca93566011",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "target": "f6ab2b08-8286-4e66-bbee-1cca93566011",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "target": "05da00df-296f-408a-9fb0-04c30ca635ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e1b2ecab-556e-47c3-8e22-aabf599cb1c2",
+    "target": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "É o papel arrancado da parede e a equipe já trabalhando no segundo poço que Celeste encontra ao chegar à plataforma."
+   },
+   {
+    "source": "f6ab2b08-8286-4e66-bbee-1cca93566011",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f6ab2b08-8286-4e66-bbee-1cca93566011",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f6ab2b08-8286-4e66-bbee-1cca93566011",
+    "target": "bb5a89fd-ab35-493e-bdc9-93ee0689fc1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f6ab2b08-8286-4e66-bbee-1cca93566011",
+    "target": "d562e09e-5f19-4423-baf8-a280989caa6e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "05da00df-296f-408a-9fb0-04c30ca635ca",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "05da00df-296f-408a-9fb0-04c30ca635ca",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "05da00df-296f-408a-9fb0-04c30ca635ca",
+    "target": "bb5a89fd-ab35-493e-bdc9-93ee0689fc1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "target": "d562e09e-5f19-4423-baf8-a280989caa6e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "target": "cf0df382-143b-4ee2-b924-27034ecda5c3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "target": "cf0df382-143b-4ee2-b924-27034ecda5c3",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "target": "9b2d9961-c309-400a-a677-73bdc19b5ab0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "target": "9ff72f98-1c6e-4a00-8935-38bc325d7c5e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "target": "c9ca6956-7b0a-4f47-b254-da381e8df4fa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "target": "c9ca6956-7b0a-4f47-b254-da381e8df4fa",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a6171cd9-2bae-4916-a513-8edab5fd98f2",
+    "target": "4ec36daa-d0db-4490-a3a3-769048f7f559",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c9ca6956-7b0a-4f47-b254-da381e8df4fa",
+    "target": "b9730f0c-ad1e-4e45-ad0f-4a97516074e9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c9ca6956-7b0a-4f47-b254-da381e8df4fa",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c9ca6956-7b0a-4f47-b254-da381e8df4fa",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c9ca6956-7b0a-4f47-b254-da381e8df4fa",
+    "target": "d562e09e-5f19-4423-baf8-a280989caa6e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4ec36daa-d0db-4490-a3a3-769048f7f559",
+    "target": "ec8daee8-4849-42d6-aa3b-78c260afb485",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4ec36daa-d0db-4490-a3a3-769048f7f559",
+    "target": "d3d5cbe6-dbcf-44cd-9543-9561c33e70a5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4ec36daa-d0db-4490-a3a3-769048f7f559",
+    "target": "d562e09e-5f19-4423-baf8-a280989caa6e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4ec36daa-d0db-4490-a3a3-769048f7f559",
+    "target": "bb5a89fd-ab35-493e-bdc9-93ee0689fc1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4ec36daa-d0db-4490-a3a3-769048f7f559",
+    "target": "efec13e3-50e7-4cc0-a017-0c3d3c81ce7d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

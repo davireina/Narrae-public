@@ -1,0 +1,941 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c37-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Recife, em 2052, a startup de biotecnologia fundada pela cientista Rosana e por Wilmar fecha em três dias uma rodada de investimento. Wilmar e o investidor Aurino sabem que Wilmar registrou em nome próprio a patente da vacina que Rosana criou, com dinheiro de Aurino. Kelly, sobrinha de Rosana e técnica do laboratório, guarda os cadernos datados que provam a autoria da tia; só ela sabe que eles existem. A advogada Alessandra sabe que há um pedido de patente concorrente, mas não sabe de quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "236c785d-00ab-4135-8848-f48261317702",
+   "name": "Rosana",
+   "entity_type": "character"
+  },
+  {
+   "id": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+   "name": "Wilmar",
+   "entity_type": "character"
+  },
+  {
+   "id": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+   "name": "Aurino",
+   "entity_type": "character"
+  },
+  {
+   "id": "d06595ae-4531-447f-8168-884b782bef33",
+   "name": "Kelly",
+   "entity_type": "character"
+  },
+  {
+   "id": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+   "name": "Alessandra",
+   "entity_type": "character"
+  },
+  {
+   "id": "42ca52a3-a94a-4189-b81f-446a90ae4194",
+   "name": "startup de biotecnologia",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "a3bc8301-9e30-44d7-8ec1-cb1b823cda7f",
+   "name": "cadernos datados",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c749c784-2b11-4535-bcb6-31dc5b13cf18",
+   "name": "patente da vacina",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4b21e89e-a021-4148-a4aa-fec23a43099f",
+   "name": "Recife",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+ "events": [
+  {
+   "event_id": "74bfbecd-1577-4ed1-add0-eafd1f04c85d",
+   "prose": "Alessandra entrou apressada na sala da startup de biotecnologia e colocou os documentos sobre a mesa de Rosana.\n— Encontrei um pedido concorrente de patente que coloca em risco direto a nossa vacina e pode travar o fechamento da rodada de investimentos — avisou Alessandra, apontando para os registros oficiais.\nRosana examinou as páginas com atenção, sentindo o peso daquela informação crítica para o futuro do projeto. Diante da lealdade demonstrada com aquele aviso decisivo, Rosana passou a confiar em Alessandra."
+  },
+  {
+   "event_id": "a9e7eaac-cc63-4f62-9437-cfe92b33b8ca",
+   "prose": "Com os documentos em mãos, Rosana foi direto até Wilmar para tirar a história a limpo nas dependências da startup de biotecnologia. Ela jogou as páginas sobre a bancada e confrontou o cofundador a respeito do pedido de patente concorrente da vacina.\n— Quero acesso imediato a todos os nossos registros de submissão agora mesmo — exigiu Rosana, sustentando o olhar firme diante dele.\nWilmar hesitou por um segundo antes de tentar responder à cobrança repentina. Diante da postura evasiva do sócio, Rosana passou a desconfiar dele."
+  },
+  {
+   "event_id": "69ce1b30-a72e-47cc-a7be-ce58c6a1c195",
+   "prose": "Wilmar afastou-se da bancada e foi atrás de Aurino nos corredores da startup de biotecnologia. Ao encontrar o aliado, a quem devia obrigações, relatou a cobrança que acabara de enfrentar e expôs a urgência de agir.\n— Rosana já desconfia e exigiu acesso imediato aos registros, então precisamos fechar essa rodada de investimentos antes que ela descubra quem é o verdadeiro titular da patente da vacina — disse Wilmar, com a voz apressada.\nAurino assentiu com gravidade, compreendendo o risco iminente de serem desmascarados. A partir daquele momento de confronto, Wilmar passou a desconfiar de Rosana e a enxergá-la não mais como cofundadora, mas como sua rival."
+  },
+  {
+   "event_id": "a00560d2-71ca-44a5-a7fa-9c1a0d25014b",
+   "prose": "Kelly aproximou-se de Rosana na startup de biotecnologia trazendo um volume volumoso de anotações sob o braço. A sobrinha e subordinada colocou os cadernos datados sobre a superfície de trabalho para expor o material que garantia a autoria da vacina contra a manobra de Wilmar.\n— Eu guardei estes registros com todas as datas e etapas do desenvolvimento para comprovar que o projeto é seu — revelou Kelly, abrindo as páginas diante da tia.\nRosana examinou as evidências com atenção e alívio ao perceber o valor daquela proteção contra as ações do cofundador. Diante do gesto decisivo para assegurar a verdade da pesquisa, Rosana passou a confiar em Kelly, e ambas tornaram-se aliadas."
+  },
+  {
+   "event_id": "116379ea-e343-4c0e-9105-44674e239a00",
+   "prose": "Rosana levou os cadernos datados até Alessandra nas dependências da startup de biotecnologia. Depositando os volumes sobre a mesa, ela entregou os registros para comprovar a fraude na patente da vacina e romper em definitivo a sociedade com Wilmar. Diante daquelas provas irrefutáveis, Alessandra uniu forças com Rosana e passou a ser sua aliada. Com a decisão de romper os laços corporativos, Rosana deixou de ser cofundadora com Wilmar e passou a considerá-lo seu rival."
+  },
+  {
+   "event_id": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+   "prose": "Alessandra dirigiu-se até Wilmar e Aurino nos corredores da startup de biotecnologia empunhando os cadernos datados. Diante dos dois aliados, ela abriu os registros sobre uma bancada próxima para confrontá-los diretamente com o conteúdo das anotações.\n— A manobra sobre a patente da vacina está formalmente anulada diante destas provas irrefutáveis de autoria — declarou Alessandra, apontando as páginas abertas aos dois.\nA constatação do golpe desarticulado abriu uma fratura imediata entre os presentes. A partir daquela notificação, Alessandra tornou-se rival de Wilmar e de Aurino, e ambos passaram igualmente a tratá-la como sua rival."
+  },
+  {
+   "event_id": "7ddc438e-a988-4189-b4be-834cf03cf548",
+   "prose": "Aurino encarou Wilmar naquele mesmo espaço da startup de biotecnologia com a fisionomia tomada pela exasperação. Decidido a evitar processos judiciais pelo roubo da patente da vacina, ele deu um passo para trás e rompeu categoricamente com o comparsa.\n— Estou retirando todo o meu apoio financeiro a partir deste instante para não ser arrastado junto com você à justiça — declarou Aurino com firmeza.\nCom essa recusa em prosseguir ao lado do parceiro diante do risco iminente, Aurino e Wilmar deixaram de ser aliados. O corte imediato dos recursos também extinguiu a dívida que Wilmar tinha para com Aurino, desfazendo em definitivo os vínculos que sustentavam o conluio dos dois."
+  },
+  {
+   "event_id": "a8f39ab3-bdbd-42a1-8987-f9b19c581e4d",
+   "prose": "Rosana avançou pelo espaço da startup de biotecnologia e postou-se diante de Wilmar, aproveitando o colapso definitivo da posição dele. Firme no controle da empresa, ela comunicou que ele estava formalmente destituído do comando da organização diante da fraude comprovada e do abandono do investidor. Wilmar fitou a rival com um silêncio carregado, vendo escapar a última parcela de poder que ainda exercia sobre o negócio. Ele perdeu de vez o comando da startup de biotecnologia em decorrência da destituição imposta por ela. Daquela ruptura consumada, o antigo parceiro passou a nutrir um profundo ressentimento por Rosana."
+  },
+  {
+   "event_id": "eaaab71c-781c-42a6-bc00-a6f41c7b160a",
+   "prose": "Em Recife, Alessandra compareceu perante as autoridades competentes para protocolar a retificação da titularidade da patente da vacina em favor exclusivo de Rosana. Munida dos registros que desmontavam a fraude anterior, ela entregou os documentos oficiais aos responsáveis pelo procedimento legal. Com o cumprimento dessa etapa administrativa crucial, Alessandra consolidou uma nova dinâmica e passou a servir a Rosana. A conclusão formal do trâmite fortaleceu os laços existentes, mantendo Alessandra como aliada de Rosana, enquanto Rosana continuava a confiar plenamente nela."
+  },
+  {
+   "event_id": "dad5c949-30a3-420e-acb4-b40fb21a90e2",
+   "prose": "No interior da startup de biotecnologia, Rosana chamou a sobrinha para perto com um semblante sereno. Ciente da importância vital que os registros tiveram para desmantelar a fraude, a líder decidiu recompensar a lealdade da jovem. \n— Pelo papel crucial dos seus cadernos datados em todo esse processo, você assume a partir de agora a diretoria técnica da empresa — anunciou Rosana diretamente a ela. \nKelly assentiu diante da nomeação formal feita por sua tia, a quem servia e de quem era aliada naquele novo capítulo. Com a promoção consumada diante da confiança que recebia de Rosana, Kelly passou a comandar a startup de biotecnologia junto à direção."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "236c785d-00ab-4135-8848-f48261317702",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d06595ae-4531-447f-8168-884b782bef33",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "42ca52a3-a94a-4189-b81f-446a90ae4194",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "a3bc8301-9e30-44d7-8ec1-cb1b823cda7f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c749c784-2b11-4535-bcb6-31dc5b13cf18",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4b21e89e-a021-4148-a4aa-fec23a43099f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "74bfbecd-1577-4ed1-add0-eafd1f04c85d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Alessandra alerta Rosana sobre a existência de um pedido concorrente de patente que ameaça o fechamento da rodada de investimentos"
+   },
+   {
+    "id": "a9e7eaac-cc63-4f62-9437-cfe92b33b8ca",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Rosana confronta Wilmar sobre o pedido de patente concorrente e exige acesso imediato aos registros de submissão da startup de biotecnologia."
+   },
+   {
+    "id": "69ce1b30-a72e-47cc-a7be-ce58c6a1c195",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Wilmar procura Aurino para relatar a pressão de Rosana e coordenar a pressa no fechamento da rodada antes que ela descubra a titularidade da patente."
+   },
+   {
+    "id": "a00560d2-71ca-44a5-a7fa-9c1a0d25014b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Kelly revela a Rosana a posse dos cadernos datados para garantir a prova de autoria da vacina contra a manobra de Wilmar."
+   },
+   {
+    "id": "116379ea-e343-4c0e-9105-44674e239a00",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Rosana entrega os cadernos datados a Alessandra para comprovar a fraude na patente da vacina e romper a sociedade com Wilmar."
+   },
+   {
+    "id": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Alessandra confronta Wilmar e Aurino com as provas dos cadernos datados, notificando-os da anulação da manobra da patente da vacina."
+   },
+   {
+    "id": "7ddc438e-a988-4189-b4be-834cf03cf548",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Aurino rompe com Wilmar e retira seu apoio financeiro para evitar processos pelo roubo da patente da vacina."
+   },
+   {
+    "id": "a8f39ab3-bdbd-42a1-8987-f9b19c581e4d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Rosana destitui Wilmar do comando da startup de biotecnologia após a perda do investidor e a comprovação da fraude na patente da vacina."
+   },
+   {
+    "id": "eaaab71c-781c-42a6-bc00-a6f41c7b160a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Alessandra protocola a retificação da titularidade da patente da vacina em favor exclusivo de Rosana perante as autoridades."
+   },
+   {
+    "id": "dad5c949-30a3-420e-acb4-b40fb21a90e2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Rosana promove Kelly a diretora técnica da startup de biotecnologia em reconhecimento ao papel crucial dos cadernos datados."
+   }
+  ],
+  "edges": [
+   {
+    "source": "236c785d-00ab-4135-8848-f48261317702",
+    "target": "d06595ae-4531-447f-8168-884b782bef33",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "aunt_of",
+    "axis": "kinship",
+    "reason_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "236c785d-00ab-4135-8848-f48261317702",
+    "target": "d06595ae-4531-447f-8168-884b782bef33",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "236c785d-00ab-4135-8848-f48261317702",
+    "target": "d06595ae-4531-447f-8168-884b782bef33",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a00560d2-71ca-44a5-a7fa-9c1a0d25014b",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "236c785d-00ab-4135-8848-f48261317702",
+    "target": "d06595ae-4531-447f-8168-884b782bef33",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "a00560d2-71ca-44a5-a7fa-9c1a0d25014b",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "236c785d-00ab-4135-8848-f48261317702",
+    "target": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "co_founder_with",
+    "axis": "alliance",
+    "reason_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "236c785d-00ab-4135-8848-f48261317702",
+    "target": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a9e7eaac-cc63-4f62-9437-cfe92b33b8ca",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "236c785d-00ab-4135-8848-f48261317702",
+    "target": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "116379ea-e343-4c0e-9105-44674e239a00",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "236c785d-00ab-4135-8848-f48261317702",
+    "target": "42ca52a3-a94a-4189-b81f-446a90ae4194",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "236c785d-00ab-4135-8848-f48261317702",
+    "target": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "74bfbecd-1577-4ed1-add0-eafd1f04c85d",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "co_founder_with",
+    "axis": "alliance",
+    "reason_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "69ce1b30-a72e-47cc-a7be-ce58c6a1c195",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "69ce1b30-a72e-47cc-a7be-ce58c6a1c195",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "a8f39ab3-bdbd-42a1-8987-f9b19c581e4d",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "target": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "target": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "target": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "7ddc438e-a988-4189-b4be-834cf03cf548",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "target": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "7ddc438e-a988-4189-b4be-834cf03cf548",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "target": "42ca52a3-a94a-4189-b81f-446a90ae4194",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "target": "42ca52a3-a94a-4189-b81f-446a90ae4194",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "a8f39ab3-bdbd-42a1-8987-f9b19c581e4d",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "target": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+    "target": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+    "target": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "7ddc438e-a988-4189-b4be-834cf03cf548",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+    "target": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "d06595ae-4531-447f-8168-884b782bef33",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "niece_of",
+    "axis": "kinship",
+    "reason_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d06595ae-4531-447f-8168-884b782bef33",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d06595ae-4531-447f-8168-884b782bef33",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a00560d2-71ca-44a5-a7fa-9c1a0d25014b",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "d06595ae-4531-447f-8168-884b782bef33",
+    "target": "42ca52a3-a94a-4189-b81f-446a90ae4194",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "dad5c949-30a3-420e-acb4-b40fb21a90e2",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "target": "42ca52a3-a94a-4189-b81f-446a90ae4194",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "116379ea-e343-4c0e-9105-44674e239a00",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "eaaab71c-781c-42a6-bc00-a6f41c7b160a",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "target": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "target": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "de680dbc-cd11-4c93-9a0e-67ecd2244e5e",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "74bfbecd-1577-4ed1-add0-eafd1f04c85d",
+    "target": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "74bfbecd-1577-4ed1-add0-eafd1f04c85d",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "74bfbecd-1577-4ed1-add0-eafd1f04c85d",
+    "target": "c749c784-2b11-4535-bcb6-31dc5b13cf18",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "74bfbecd-1577-4ed1-add0-eafd1f04c85d",
+    "target": "a9e7eaac-cc63-4f62-9437-cfe92b33b8ca",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Alessandra sobre a patente concorrente faz Rosana cobrar explicações de seu sócio."
+   },
+   {
+    "source": "74bfbecd-1577-4ed1-add0-eafd1f04c85d",
+    "target": "116379ea-e343-4c0e-9105-44674e239a00",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta original de Alessandra sobre a patente concorrente mobiliza a ação legal de Rosana com as provas em mãos."
+   },
+   {
+    "source": "a9e7eaac-cc63-4f62-9437-cfe92b33b8ca",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a9e7eaac-cc63-4f62-9437-cfe92b33b8ca",
+    "target": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a9e7eaac-cc63-4f62-9437-cfe92b33b8ca",
+    "target": "c749c784-2b11-4535-bcb6-31dc5b13cf18",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a9e7eaac-cc63-4f62-9437-cfe92b33b8ca",
+    "target": "69ce1b30-a72e-47cc-a7be-ce58c6a1c195",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência de Rosana pelos registros de submissão força Wilmar a se alinhar com Aurino para acelerar a transação e ocultar a fraude."
+   },
+   {
+    "source": "a9e7eaac-cc63-4f62-9437-cfe92b33b8ca",
+    "target": "a00560d2-71ca-44a5-a7fa-9c1a0d25014b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto entre Rosana e Wilmar leva Kelly a intervir trazendo as provas que guardava em segredo."
+   },
+   {
+    "source": "69ce1b30-a72e-47cc-a7be-ce58c6a1c195",
+    "target": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "69ce1b30-a72e-47cc-a7be-ce58c6a1c195",
+    "target": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "69ce1b30-a72e-47cc-a7be-ce58c6a1c195",
+    "target": "c749c784-2b11-4535-bcb6-31dc5b13cf18",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "69ce1b30-a72e-47cc-a7be-ce58c6a1c195",
+    "target": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A manobra de Wilmar e Aurino para apressar a rodada e ocultar a titularidade é interceptada por Alessandra."
+   },
+   {
+    "source": "a00560d2-71ca-44a5-a7fa-9c1a0d25014b",
+    "target": "d06595ae-4531-447f-8168-884b782bef33",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a00560d2-71ca-44a5-a7fa-9c1a0d25014b",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a00560d2-71ca-44a5-a7fa-9c1a0d25014b",
+    "target": "a3bc8301-9e30-44d7-8ec1-cb1b823cda7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a00560d2-71ca-44a5-a7fa-9c1a0d25014b",
+    "target": "116379ea-e343-4c0e-9105-44674e239a00",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Kelly ter revelado e disponibilizado os cadernos permitiu que Rosana os levasse à advogada."
+   },
+   {
+    "source": "116379ea-e343-4c0e-9105-44674e239a00",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "116379ea-e343-4c0e-9105-44674e239a00",
+    "target": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "116379ea-e343-4c0e-9105-44674e239a00",
+    "target": "a3bc8301-9e30-44d7-8ec1-cb1b823cda7f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "116379ea-e343-4c0e-9105-44674e239a00",
+    "target": "c749c784-2b11-4535-bcb6-31dc5b13cf18",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "116379ea-e343-4c0e-9105-44674e239a00",
+    "target": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Rosana entregou os cadernos datados a Alessandra para embasar a contestação da patente."
+   },
+   {
+    "source": "116379ea-e343-4c0e-9105-44674e239a00",
+    "target": "eaaab71c-781c-42a6-bc00-a6f41c7b160a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A entrega dos cadernos datados forneceu as provas necessárias para retificar o registro."
+   },
+   {
+    "source": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "target": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "target": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "target": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "target": "c749c784-2b11-4535-bcb6-31dc5b13cf18",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "target": "7ddc438e-a988-4189-b4be-834cf03cf548",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A notificação formal feita por Alessandra com os cadernos datados desmascarou a fraude de Wilmar."
+   },
+   {
+    "source": "22fa0b7d-c306-4530-afae-3a38d1a42666",
+    "target": "a8f39ab3-bdbd-42a1-8987-f9b19c581e4d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A notificação jurídica e a prova de fraude tornam insustentável a permanência de Wilmar na gestão."
+   },
+   {
+    "source": "7ddc438e-a988-4189-b4be-834cf03cf548",
+    "target": "616af3f6-7079-4f99-82d8-df9de0d5e91c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7ddc438e-a988-4189-b4be-834cf03cf548",
+    "target": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7ddc438e-a988-4189-b4be-834cf03cf548",
+    "target": "c749c784-2b11-4535-bcb6-31dc5b13cf18",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7ddc438e-a988-4189-b4be-834cf03cf548",
+    "target": "a8f39ab3-bdbd-42a1-8987-f9b19c581e4d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O rompimento de Aurino deixa Wilmar sem apoio financeiro nem sustentação política na startup."
+   },
+   {
+    "source": "a8f39ab3-bdbd-42a1-8987-f9b19c581e4d",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a8f39ab3-bdbd-42a1-8987-f9b19c581e4d",
+    "target": "8f5112fd-5cb1-4adf-851d-26eb44b07263",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a8f39ab3-bdbd-42a1-8987-f9b19c581e4d",
+    "target": "42ca52a3-a94a-4189-b81f-446a90ae4194",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a8f39ab3-bdbd-42a1-8987-f9b19c581e4d",
+    "target": "c749c784-2b11-4535-bcb6-31dc5b13cf18",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a8f39ab3-bdbd-42a1-8987-f9b19c581e4d",
+    "target": "eaaab71c-781c-42a6-bc00-a6f41c7b160a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A destituição de Wilmar permitiu que a advogada formalizasse legalmente a autoria exclusiva de Rosana."
+   },
+   {
+    "source": "a8f39ab3-bdbd-42a1-8987-f9b19c581e4d",
+    "target": "dad5c949-30a3-420e-acb4-b40fb21a90e2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A destituição de Wilmar abriu espaço na liderança da empresa."
+   },
+   {
+    "source": "eaaab71c-781c-42a6-bc00-a6f41c7b160a",
+    "target": "5238ea3d-820d-454e-87b3-05e7cd53ea9d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "eaaab71c-781c-42a6-bc00-a6f41c7b160a",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "eaaab71c-781c-42a6-bc00-a6f41c7b160a",
+    "target": "c749c784-2b11-4535-bcb6-31dc5b13cf18",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "eaaab71c-781c-42a6-bc00-a6f41c7b160a",
+    "target": "dad5c949-30a3-420e-acb4-b40fb21a90e2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A retificação definitiva da patente assegurou a sobrevivência e autonomia da startup sob Rosana."
+   },
+   {
+    "source": "dad5c949-30a3-420e-acb4-b40fb21a90e2",
+    "target": "236c785d-00ab-4135-8848-f48261317702",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "dad5c949-30a3-420e-acb4-b40fb21a90e2",
+    "target": "d06595ae-4531-447f-8168-884b782bef33",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "dad5c949-30a3-420e-acb4-b40fb21a90e2",
+    "target": "42ca52a3-a94a-4189-b81f-446a90ae4194",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

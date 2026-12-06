@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c04-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "E",
+   "justification": "Zuleica afirma que o papel era um contrato de empenho, embora a premissa diga que ela não sabia o que era e nada mostre que ela tenha descoberto."
+  }
+ ]
+}

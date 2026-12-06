@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c16-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Gilson demite Pâmela como seu superior, embora tenha vendido sua parte no restaurante no §8 e o rompimento dos laços de trabalho com ele tenha sido declarado no §9; é duvidoso que ainda tenha autoridade para demiti-la."
+  }
+ ]
+}

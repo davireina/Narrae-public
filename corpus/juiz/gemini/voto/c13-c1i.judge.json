@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c13-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 6,
+   "type": "C",
+   "justification": "A mesa do gabinete é descrita como de mogno, embora no §1 fosse de carvalho; há dúvida porque o texto não esclarece se são mesas diferentes."
+  }
+ ]
+}

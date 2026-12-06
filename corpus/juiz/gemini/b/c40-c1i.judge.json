@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c40-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Flávia afirma que alguém está vendendo a defesa da colônia, mas a premissa diz que somente Hugo e Magda conhecem a promessa de entregar a frota, e ninguém a informou disso."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Flávia denuncia relatórios de prontidão adulterados, embora a premissa atribua esse segredo a Nestor e os parágrafos anteriores não mostrem que ela descobriu a fraude."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c39-c1o",
+ "condition": "C1",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Bárbara diz que viu caixas, mas no §1 ela só é mostrada vendo Jonas e Romeu saírem do hangar, não as caixas no compartimento."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Bárbara confessa ter enviado a denúncia do §1, que identificava sementes proibidas no casco, embora a premissa e o relato dela não mostrem como sabia disso."
+  }
+ ]
+}

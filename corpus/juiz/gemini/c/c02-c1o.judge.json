@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c02-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "C",
+   "justification": "O parágrafo chama Dâmaso de cunhado de Cândida, embora a premissa estabeleça que ele é seu marido."
+  },
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Cândida revela que Elmo e Dâmaso venderam o desfiladeiro, mas a premissa e a conversa que ela ouviu no §2 não mostram como ela soube desse detalhe do acordo."
+  }
+ ]
+}

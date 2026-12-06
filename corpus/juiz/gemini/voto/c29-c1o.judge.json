@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c29-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Há dúvida quanto à decisão de Lázaro de encontrar a rocha antes que Agnes descubra seu conteúdo: a premissa reserva o conhecimento dos microfósseis a Saulo e Tainá, e até aqui Lázaro só viu a ausência de um tubo e uma anomalia térmica (§1 e §3)."
+  }
+ ]
+}

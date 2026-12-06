@@ -1,0 +1,37 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c24-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "C",
+   "justification": "Priscila aparece com o recibo original, embora o tenha devolvido a Ademar no §4 e não se mostre que o recuperou."
+  },
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Priscila desmascara os planos de Henrique e Osvaldo, mas a premissa e o §4 não mostram como ela descobriu o plano de Henrique nem a participação de Osvaldo."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Henrique cobra Ademar por ter entregado o recibo a Priscila, mas o texto não mostra como ele soube que foi Ademar quem o entregou no §4."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Henrique fica surpreso com a venda legítima, embora Priscila já a tivesse revelado a ele no §5; a confirmação por Ademar não elimina essa dúvida."
+  },
+  {
+   "paragraph": 9,
+   "type": "R",
+   "justification": "A rivalidade de Henrique com Ademar desaparece pela verdade exposta, embora essa mesma verdade tenha motivado a rivalidade no §8 e nenhum novo acontecimento entre eles explique a mudança."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c08-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "E",
+   "justification": "Simeão afirma que o tapete era de Amélia, mas a premissa só diz que ele viu Cirilo receber um tapete, sem mostrar que soube de quem era."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Inácio pergunta a Cirilo sobre o tapete de Amélia, mas nem a premissa nem os parágrafos anteriores mostram que ele soube do tapete."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Cirilo sabe que Inácio lhe entregou o mapa, embora a premissa diga que só Inácio sabe disso e não mostre Cirilo descobrindo o fato."
+  }
+ ]
+}

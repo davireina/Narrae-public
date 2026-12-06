@@ -1,0 +1,32 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c24-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Osvaldo sabe que Henrique deixou papéis com seu nome verdadeiro na pousada, embora não tenha presenciado a descoberta de Priscila no §1 nem recebido essa informação."
+  },
+  {
+   "paragraph": 6,
+   "type": "C",
+   "justification": "Henrique põe as mãos nos bolsos da calça, embora no §1 estivesse usando bermuda e nenhuma troca de roupa tenha sido mostrada."
+  },
+  {
+   "paragraph": 7,
+   "type": "C",
+   "justification": "Priscila volta a apresentar o documento que Henrique tomou dela e guardou no bolso no §1, sem que o tenha recuperado na história."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Ademar identifica Henrique como filho do antigo dono, mas a premissa reserva esse segredo a Henrique e Osvaldo, e o que Ademar viu ou ouviu nos §§5–7 não mostra que ele tenha descoberto a identidade do hóspede."
+  }
+ ]
+}

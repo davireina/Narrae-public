@@ -1,0 +1,868 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c32-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em São Paulo, em 2081, o testamento em vídeo da fundadora de uma empresa de robótica, Antonieta, será exibido oficialmente em três dias. Sua neta Regina e a advogada Cecília sabem que o vídeo foi editado por síntese digital para tirar do testamento o irmão de Regina, Fábio. O engenheiro-chefe Renan, leal a Antonieta, guarda o arquivo original num servidor de backup; só ele sabe disso. Fábio sabe que a avó gravou dois vídeos, mas só viu um deles.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+   "name": "Regina",
+   "entity_type": "character"
+  },
+  {
+   "id": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+   "name": "Cecília",
+   "entity_type": "character"
+  },
+  {
+   "id": "27071b7c-796e-472b-baba-013e536d5829",
+   "name": "Fábio",
+   "entity_type": "character"
+  },
+  {
+   "id": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+   "name": "Renan",
+   "entity_type": "character"
+  },
+  {
+   "id": "5eeb510f-474f-4b8d-9e8b-1e2536168f9d",
+   "name": "Antonieta",
+   "entity_type": "character"
+  },
+  {
+   "id": "7902f8c1-d25f-48ed-bfcd-54f48f6b9a75",
+   "name": "empresa de robótica",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "ce9647c2-7dc8-4886-9383-62ba9caea08f",
+   "name": "vídeo adulterado do testamento",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "ce2bf6c6-af4e-4889-a9a7-b32f6d8af298",
+   "name": "arquivo original do testamento",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "a1479e3c-0834-4ec5-827c-d9ced5aedb46",
+   "name": "servidor de backup",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "f37815f2-fdfa-4117-9338-d3c7878e345d",
+   "name": "São Paulo",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+ "events": [
+  {
+   "event_id": "1cc7d2c9-4b7d-4a7e-820f-6bb6d892b292",
+   "prose": "Nos corredores da empresa de robótica, Fábio interceptou a irmã antes que ela entrasse na sala de reuniões. Ele a encarou com frieza, sem o menor traço da cumplicidade que antes compartilhavam, e foi direto ao ponto.\n— Eu sei que existe um segundo vídeo gravado por Antonieta, Regina, e você escondeu isso de mim — disparou ele, com a voz carregada de acusação.\nRegina hesitou por uma fração de segundo, mas manteve a postura diante do irmão. Ao notar a hesitação dela, Fábio sentiu ruir qualquer confiança que ainda depositava na mulher que crescera ao seu lado. A partir daquele instante, ao perceber que não podia mais acreditar em suas palavras, ele assumiu sua posição como rival aberta dela."
+  },
+  {
+   "event_id": "09f94b0a-6d35-477f-adcd-137bdb7c0a75",
+   "prose": "Após o embate com o irmão, Regina afastou-se pelo corredor da empresa de robótica sentindo a desconfiança em relação a Fábio instalar-se de vez em seu peito. Determinada a conter qualquer dano, ela procurou Cecília e assumiu uma postura de comando diante da aliada.\n— Verifique imediatamente a integridade de todos os registros de vídeo nos sistemas da empresa — ordenou Regina, com tom firme e incisivo.\nEla precisava garantir que nenhum arquivo fora violado ou exposto antes que seu irmão tomasse qualquer iniciativa. Cecília assentiu prontamente, reconhecendo a autoridade de Regina e a urgência da tarefa que acabara de receber."
+  },
+  {
+   "event_id": "d1dadfab-49cd-432f-a837-1cab6ef7a18b",
+   "prose": "Cecília dirigiu-se até Renan nas instalações da empresa de robótica para cumprir a determinação recebida. Diante do funcionário que prestava serviços à organização, ela foi direta em sua abordagem técnica.\n— Renan, como está a integridade dos nossos servidores e quem teve acesso recente aos arquivos deixados por Antonieta? — questionou ela, fitando-o com seriedade.\nRenan sentiu o peso da interpelação repentina e recuou um passo, surpreso com o teor daquelas perguntas. Diante daquela cobrança inesperada sobre dados tão sensíveis, ele passou a nutrir desconfiança em relação a Cecília."
+  },
+  {
+   "event_id": "b2f19f2b-d1d1-4573-a0e2-a6316a796b58",
+   "prose": "— Está tudo operando dentro dos parâmetros de rotina, sem qualquer alteração digna de nota nos registros gerais — desconversou Renan, esquivando-se deliberadamente das perguntas diretas sobre os acessos. Sem perder tempo, ele deu as costas a Cecília e caminhou até a porta do compartimento técnico na empresa de robótica. Com um movimento rápido e firme, trancou o acesso físico ao servidor de backup, decidido a proteger o arquivo original do testamento que guardava ali dentro. A postura evasiva e a barreira erguida selaram o rompimento entre os dois, transformando-o em rival declarado de Cecília. Ao girar a chave na fechadura, Renan teve a certeza de que não cederia à pressão dela."
+  },
+  {
+   "event_id": "5586041e-862d-4cb8-9860-e06fa4e96598",
+   "prose": "Cecília retornou imediatamente a Regina para reportar o ocorrido na empresa de robótica.\n— Renan desconversou de forma totalmente suspeita sobre os acessos e trancou a sala dos servidores; ele pode ter guardado uma cópia do testamento — advertiu ela, expondo a situação à sua aliada e superior.\nAo escutar o aviso e compreender a gravidade do comportamento do engenheiro, Regina sentiu a desconfiança tomar conta de seus pensamentos. O gesto de ocultação colocou Renan em rota de colisão direta com seus interesses, tornando-o agora seu rival declarado. Diante da ameaça concreta representada por aquela cópia, a determinação de Regina em neutralizar qualquer obstáculo apenas se intensificou."
+  },
+  {
+   "event_id": "3c14325a-55ad-42cf-bb25-f2bad9b3c002",
+   "prose": "Regina encarou sua aliada com frieza calculada, decidida a agir sem hesitação no ambiente da empresa de robótica. Exercendo sua autoridade, ela emitiu a ordem com voz firme e categórica.\n— Revogue imediatamente todas as credenciais de Renan e force o acesso ao servidor de backup agora mesmo — determinou Regina a Cecília.\nA determinação de neutralizar o funcionário consolidou de vez Renan como seu rival na hierarquia da disputa. Sem desviar o olhar, Cecília assentiu prontamente, pronta para executar o comando e romper o bloqueio imposto."
+  },
+  {
+   "event_id": "73e70c33-cab3-44fd-9a41-888e4d6284ee",
+   "prose": "Cecília posicionou-se diante do terminal principal na empresa de robótica e digitou os comandos necessários para revogar todas as credenciais de acesso de Renan. Com a exclusão definitiva das permissões dele nos sistemas corporativos, o vínculo funcional que o mantinha a serviço da instituição desfez-se por completo. Em seguida, ela avançou contra as barreiras digitais do servidor de backup, inserindo códigos sucessivos para tentar forçar a invasão daquela máquina protegida. Cada tentativa de quebra de segurança reafirmou o embate aberto, consolidando Cecília como rival de Renan em meio à disputa deflagrada."
+  },
+  {
+   "event_id": "c33b4888-70f3-4935-abce-f5ed2de53e51",
+   "prose": "Ao notar na tela que suas credenciais haviam sido revogadas e que o sistema sofria investidas para ser invadido, Renan compreendeu de imediato a manobra em curso. A certeza de que Regina agia contra ele fez ruir qualquer resquício de segurança, despertando nele uma desconfiança irremediável em relação a ela. Sem hesitar, ele desconectou e retirou a unidade física que continha o arquivo original do testamento diretamente do servidor de backup. Guardando o dispositivo consigo, Renan abandonou às pressas a empresa de robótica e fugiu em direção a Fábio, irmão e rival da mulher que ordenara o ataque. Ao procurar o homem que partilhava a mútua desconfiança com a própria irmã, Renan uniu forças a Fábio, selando uma aliança para enfrentar a investida que acabara de sofrer."
+  },
+  {
+   "event_id": "bfa01922-c245-4b6b-86ac-6a151f2411a0",
+   "prose": "Renan encontrou Fábio em São Paulo, trazendo consigo o dispositivo que conseguira resgatar antes de sua fuga. Sem hesitar, ele estendeu a mão e entregou ao homem o arquivo original do testamento gravado por Antonieta. Diante da prova concreta colocada sob sua custódia, Fábio passou a confiar em Renan e consolidou de vez a aliança entre os dois contra a oponente comum. O gesto decisivo selou o pacto mútuo no novo refúgio, redefinindo as forças para os embates que viriam a seguir."
+  },
+  {
+   "event_id": "08e05d82-4bbf-4b36-ab5a-8f55d927b796",
+   "prose": "Fábio conectou o dispositivo e iniciou a reprodução do arquivo original do testamento deixado por Antonieta. Conforme as imagens e as palavras se sucediam na tela, ele descobriu as legítimas instruções da mulher, confirmando de maneira irrefutável a fraude cometida por Regina. Diante da comprovação explícita da traição articulada pela irmã, o sentimento que ele nutria por ela transformou-se, e a desconfiança cedeu lugar a um profundo ressentimento. Com as mãos cerradas diante do visor, Fábio encarou a gravação que desmascarava a rival com quem partilhava laços de sangue."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "27071b7c-796e-472b-baba-013e536d5829",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5eeb510f-474f-4b8d-9e8b-1e2536168f9d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7902f8c1-d25f-48ed-bfcd-54f48f6b9a75",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "ce9647c2-7dc8-4886-9383-62ba9caea08f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "ce2bf6c6-af4e-4889-a9a7-b32f6d8af298",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "a1479e3c-0834-4ec5-827c-d9ced5aedb46",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "f37815f2-fdfa-4117-9338-d3c7878e345d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "1cc7d2c9-4b7d-4a7e-820f-6bb6d892b292",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Fábio confronta Regina sobre a existência do segundo vídeo gravado por Antonieta."
+   },
+   {
+    "id": "09f94b0a-6d35-477f-adcd-137bdb7c0a75",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Regina instrui Cecília a verificar a integridade dos registros de vídeo nos sistemas da empresa de robótica após o confronto com Fábio."
+   },
+   {
+    "id": "d1dadfab-49cd-432f-a837-1cab6ef7a18b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Cecília questiona Renan na empresa de robótica sobre a integridade dos servidores e o acesso aos arquivos de Antonieta."
+   },
+   {
+    "id": "b2f19f2b-d1d1-4573-a0e2-a6316a796b58",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Renan desconversa diante da inquirição de Cecília e tranca o acesso físico ao servidor de backup na empresa de robótica para proteger o arquivo original do testamento."
+   },
+   {
+    "id": "5586041e-862d-4cb8-9860-e06fa4e96598",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Cecília relata a Regina a postura suspeita de Renan e adverte que o engenheiro pode ter guardado uma cópia do testamento."
+   },
+   {
+    "id": "3c14325a-55ad-42cf-bb25-f2bad9b3c002",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Regina ordena a Cecília que revogue as credenciais de Renan e force o acesso ao servidor de backup na empresa de robótica."
+   },
+   {
+    "id": "73e70c33-cab3-44fd-9a41-888e4d6284ee",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Cecília revoga as credenciais de acesso de Renan nos sistemas da empresa de robótica e tenta invadir o servidor de backup."
+   },
+   {
+    "id": "c33b4888-70f3-4935-abce-f5ed2de53e51",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Renan percebe o bloqueio de suas credenciais, retira a unidade física com o arquivo original do testamento do servidor de backup e foge da empresa de robótica em direção a Fábio."
+   },
+   {
+    "id": "bfa01922-c245-4b6b-86ac-6a151f2411a0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Renan encontra Fábio em São Paulo e entrega-lhe o arquivo original do testamento gravado por Antonieta."
+   },
+   {
+    "id": "08e05d82-4bbf-4b36-ab5a-8f55d927b796",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Fábio reproduz o arquivo original do testamento e descobre as instruções legítimas de Antonieta, confirmando a fraude de Regina."
+   }
+  ],
+  "edges": [
+   {
+    "source": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "target": "5eeb510f-474f-4b8d-9e8b-1e2536168f9d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "granddaughter_of",
+    "axis": "kinship",
+    "reason_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "target": "27071b7c-796e-472b-baba-013e536d5829",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "target": "27071b7c-796e-472b-baba-013e536d5829",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "09f94b0a-6d35-477f-adcd-137bdb7c0a75",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "target": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "target": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "09f94b0a-6d35-477f-adcd-137bdb7c0a75",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "5586041e-862d-4cb8-9860-e06fa4e96598",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "5586041e-862d-4cb8-9860-e06fa4e96598",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "hierarchy",
+    "reason_event": "3c14325a-55ad-42cf-bb25-f2bad9b3c002",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "target": "5eeb510f-474f-4b8d-9e8b-1e2536168f9d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "hierarchy",
+    "reason_event": "73e70c33-cab3-44fd-9a41-888e4d6284ee",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "27071b7c-796e-472b-baba-013e536d5829",
+    "target": "5eeb510f-474f-4b8d-9e8b-1e2536168f9d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "grandson_of",
+    "axis": "kinship",
+    "reason_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "27071b7c-796e-472b-baba-013e536d5829",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "27071b7c-796e-472b-baba-013e536d5829",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "1cc7d2c9-4b7d-4a7e-820f-6bb6d892b292",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "27071b7c-796e-472b-baba-013e536d5829",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "1cc7d2c9-4b7d-4a7e-820f-6bb6d892b292",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "27071b7c-796e-472b-baba-013e536d5829",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "08e05d82-4bbf-4b36-ab5a-8f55d927b796",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "27071b7c-796e-472b-baba-013e536d5829",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "bfa01922-c245-4b6b-86ac-6a151f2411a0",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "27071b7c-796e-472b-baba-013e536d5829",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "bfa01922-c245-4b6b-86ac-6a151f2411a0",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "target": "7902f8c1-d25f-48ed-bfcd-54f48f6b9a75",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "target": "7902f8c1-d25f-48ed-bfcd-54f48f6b9a75",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "73e70c33-cab3-44fd-9a41-888e4d6284ee",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "target": "5eeb510f-474f-4b8d-9e8b-1e2536168f9d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "target": "5eeb510f-474f-4b8d-9e8b-1e2536168f9d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "target": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d1dadfab-49cd-432f-a837-1cab6ef7a18b",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "target": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "b2f19f2b-d1d1-4573-a0e2-a6316a796b58",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "target": "27071b7c-796e-472b-baba-013e536d5829",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c33b4888-70f3-4935-abce-f5ed2de53e51",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "c33b4888-70f3-4935-abce-f5ed2de53e51",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "5eeb510f-474f-4b8d-9e8b-1e2536168f9d",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "grandmother_of",
+    "axis": "kinship",
+    "reason_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5eeb510f-474f-4b8d-9e8b-1e2536168f9d",
+    "target": "27071b7c-796e-472b-baba-013e536d5829",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "grandmother_of",
+    "axis": "kinship",
+    "reason_event": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8a66a57b-8ab5-418a-a06b-ca83e2f45182",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1cc7d2c9-4b7d-4a7e-820f-6bb6d892b292",
+    "target": "27071b7c-796e-472b-baba-013e536d5829",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1cc7d2c9-4b7d-4a7e-820f-6bb6d892b292",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1cc7d2c9-4b7d-4a7e-820f-6bb6d892b292",
+    "target": "09f94b0a-6d35-477f-adcd-137bdb7c0a75",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Fábio fez Regina temer que a existência da gravação original venha à tona antes da leitura do testamento."
+   },
+   {
+    "source": "09f94b0a-6d35-477f-adcd-137bdb7c0a75",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "09f94b0a-6d35-477f-adcd-137bdb7c0a75",
+    "target": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "09f94b0a-6d35-477f-adcd-137bdb7c0a75",
+    "target": "7902f8c1-d25f-48ed-bfcd-54f48f6b9a75",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "09f94b0a-6d35-477f-adcd-137bdb7c0a75",
+    "target": "d1dadfab-49cd-432f-a837-1cab6ef7a18b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A instrução de Regina levou Cecília a investigar o sistema e confrontar o engenheiro-chefe responsável pelos dados."
+   },
+   {
+    "source": "d1dadfab-49cd-432f-a837-1cab6ef7a18b",
+    "target": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d1dadfab-49cd-432f-a837-1cab6ef7a18b",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d1dadfab-49cd-432f-a837-1cab6ef7a18b",
+    "target": "7902f8c1-d25f-48ed-bfcd-54f48f6b9a75",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d1dadfab-49cd-432f-a837-1cab6ef7a18b",
+    "target": "b2f19f2b-d1d1-4573-a0e2-a6316a796b58",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "As perguntas insistentes de Cecília sobre os arquivos de Antonieta colocam Renan em alerta, levando-o a proteger o servidor."
+   },
+   {
+    "source": "b2f19f2b-d1d1-4573-a0e2-a6316a796b58",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b2f19f2b-d1d1-4573-a0e2-a6316a796b58",
+    "target": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b2f19f2b-d1d1-4573-a0e2-a6316a796b58",
+    "target": "a1479e3c-0834-4ec5-827c-d9ced5aedb46",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b2f19f2b-d1d1-4573-a0e2-a6316a796b58",
+    "target": "ce2bf6c6-af4e-4889-a9a7-b32f6d8af298",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b2f19f2b-d1d1-4573-a0e2-a6316a796b58",
+    "target": "5586041e-862d-4cb8-9860-e06fa4e96598",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A resistência e esquiva de Renan fazem Cecília alertar Regina sobre a ameaça."
+   },
+   {
+    "source": "5586041e-862d-4cb8-9860-e06fa4e96598",
+    "target": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5586041e-862d-4cb8-9860-e06fa4e96598",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5586041e-862d-4cb8-9860-e06fa4e96598",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5586041e-862d-4cb8-9860-e06fa4e96598",
+    "target": "3c14325a-55ad-42cf-bb25-f2bad9b3c002",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O aviso de Cecília sobre a atitude suspeita de Renan faz Regina agir para neutralizar o engenheiro."
+   },
+   {
+    "source": "3c14325a-55ad-42cf-bb25-f2bad9b3c002",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3c14325a-55ad-42cf-bb25-f2bad9b3c002",
+    "target": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3c14325a-55ad-42cf-bb25-f2bad9b3c002",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3c14325a-55ad-42cf-bb25-f2bad9b3c002",
+    "target": "a1479e3c-0834-4ec5-827c-d9ced5aedb46",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3c14325a-55ad-42cf-bb25-f2bad9b3c002",
+    "target": "73e70c33-cab3-44fd-9a41-888e4d6284ee",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Regina ordenou que Cecília revogasse as credenciais de Renan e forçasse o acesso ao servidor."
+   },
+   {
+    "source": "73e70c33-cab3-44fd-9a41-888e4d6284ee",
+    "target": "439223c6-41f3-468f-b6c7-52bf4fc0a2c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "73e70c33-cab3-44fd-9a41-888e4d6284ee",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "73e70c33-cab3-44fd-9a41-888e4d6284ee",
+    "target": "a1479e3c-0834-4ec5-827c-d9ced5aedb46",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "73e70c33-cab3-44fd-9a41-888e4d6284ee",
+    "target": "7902f8c1-d25f-48ed-bfcd-54f48f6b9a75",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "73e70c33-cab3-44fd-9a41-888e4d6284ee",
+    "target": "c33b4888-70f3-4935-abce-f5ed2de53e51",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revogação de suas credenciais força Renan a remover fisicamente o arquivo original e fugir para proteger a vontade de Antonieta."
+   },
+   {
+    "source": "c33b4888-70f3-4935-abce-f5ed2de53e51",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c33b4888-70f3-4935-abce-f5ed2de53e51",
+    "target": "ce2bf6c6-af4e-4889-a9a7-b32f6d8af298",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c33b4888-70f3-4935-abce-f5ed2de53e51",
+    "target": "a1479e3c-0834-4ec5-827c-d9ced5aedb46",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c33b4888-70f3-4935-abce-f5ed2de53e51",
+    "target": "27071b7c-796e-472b-baba-013e536d5829",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c33b4888-70f3-4935-abce-f5ed2de53e51",
+    "target": "bfa01922-c245-4b6b-86ac-6a151f2411a0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Renan fugiu da empresa com a unidade física contendo o testamento original para encontrar Fábio."
+   },
+   {
+    "source": "bfa01922-c245-4b6b-86ac-6a151f2411a0",
+    "target": "e112499c-4aa2-4ad5-a7b1-c28f137bda72",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bfa01922-c245-4b6b-86ac-6a151f2411a0",
+    "target": "27071b7c-796e-472b-baba-013e536d5829",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bfa01922-c245-4b6b-86ac-6a151f2411a0",
+    "target": "ce2bf6c6-af4e-4889-a9a7-b32f6d8af298",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bfa01922-c245-4b6b-86ac-6a151f2411a0",
+    "target": "08e05d82-4bbf-4b36-ab5a-8f55d927b796",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Renan entregou o arquivo original do testamento a Fábio, permitindo que ele o assista."
+   },
+   {
+    "source": "08e05d82-4bbf-4b36-ab5a-8f55d927b796",
+    "target": "27071b7c-796e-472b-baba-013e536d5829",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "08e05d82-4bbf-4b36-ab5a-8f55d927b796",
+    "target": "ce2bf6c6-af4e-4889-a9a7-b32f6d8af298",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "08e05d82-4bbf-4b36-ab5a-8f55d927b796",
+    "target": "50079ff6-35d7-4c96-b95f-abba4f0d425f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c18-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Patrícia acusa Reinaldo de encobrir uma assinatura divergente, mas o §6 mostra apenas Reinaldo examinando a assinatura adulterada, sem mostrar que ela percebeu a divergência."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Patrícia pressupõe que Jair e Ivone limparam a tubulação no mês anterior, mas nem a premissa nem os parágrafos anteriores mostram como ela soube disso ou mesmo que a limpeza ocorreu."
+  }
+ ]
+}

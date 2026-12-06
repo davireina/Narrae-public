@@ -1,0 +1,1649 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c34-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na estação Lagrange 4, a negociadora Valéria assina em dois dias o tratado de mineração entre sua corporação e a de Arthur. Arthur e o técnico Péricles sabem que Arthur grava as reuniões e que Péricles vende as gravações a uma terceira corporação. A intérprete Mirela, namorada de Arthur, sabe que a proposta final de Valéria é um blefe; só ela sabe disso, porque traduziu as instruções da diretoria. O segurança Domingos sabe que um dispositivo de gravação entrou na sala, mas não sabe com quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "7358aabb-c2b5-4162-b5a4-1d4389045899",
+   "name": "Valéria",
+   "entity_type": "character"
+  },
+  {
+   "id": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+   "name": "Arthur",
+   "entity_type": "character"
+  },
+  {
+   "id": "a450708b-142c-44c7-b387-67953bf5b9f1",
+   "name": "Péricles",
+   "entity_type": "character"
+  },
+  {
+   "id": "8c3c7d9a-7886-4582-b41c-f67b56a4ce3e",
+   "name": "Mirela",
+   "entity_type": "character"
+  },
+  {
+   "id": "71e7552e-821f-411f-b4eb-fb4898543536",
+   "name": "Domingos",
+   "entity_type": "character"
+  },
+  {
+   "id": "c24bb9a8-043d-42dc-b87b-97ab9c8e615d",
+   "name": "estação Lagrange 4",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "a41db74d-18d4-4ac5-92d0-ef9457ad9ecc",
+   "name": "corporação de Valéria",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c788d42c-dce7-4f61-8b35-86ba8ac561df",
+   "name": "corporação de Arthur",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "3565ec95-46f1-4e8e-b4fb-e0c82af579be",
+   "name": "terceira corporação",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "92763ea6-8e44-4b58-a572-53643c57ee4e",
+   "name": "tratado de mineração",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+   "name": "dispositivo de gravação",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "37638cce-eb5d-40c6-80a8-e074bace325f",
+ "events": [
+  {
+   "event_id": "d6d7db7f-8f52-4d3a-a9bd-177cd5bb82ce",
+   "prose": "Mirela procurou Arthur em particular em um dos corredores reservados da estação Lagrange 4. Movida pelo amor que sentia por ele, ela se aproximou com cautela para garantir que ninguém os ouvisse antes de falar.\n— A proposta final de Valéria para o tratado de mineração é um blefe — revelou ela, em tom confidencial.\nArthur a escutou atentamente, absorvendo cada detalhe da advertência sobre sua rival corporativa. Diante daquela lealdade demonstrada pelo aviso, o amor que ele nutria por Mirela transformou-se em uma firme confiança."
+  },
+  {
+   "event_id": "8a411610-7fa4-4195-bba7-cd99f330c5c8",
+   "prose": "Logo depois, Arthur reuniu-se com seu aliado Péricles em outro setor da estação Lagrange 4 para redefinir os passos seguintes. Sem rodeios, ele compartilhou a informação crucial que mudava o rumo das negociações com sua rival.\n— A proposta de Valéria é um blefe — revelou Arthur, mantendo o tom firme e controlado. — Atrase a entrega das gravações à terceira corporação.\nPéricles recebeu a ordem diretamente, compreendendo a necessidade de suspender o repasse do material naquele momento. Ciente da nova diretriz de Arthur, ele assentiu, pronto para segurar o envio conforme as instruções."
+  },
+  {
+   "event_id": "4dde1c5b-148b-49d9-b7a7-f19971aea2da",
+   "prose": "Pouco depois, Domingos interceptou Péricles em uma das passagens da estação Lagrange 4, bloqueando seu caminho com uma postura rígida. Sem rodeios, ele começou a interrogar o técnico sobre a quebra de segurança que havia detectado.\n— Um dispositivo de gravação entrou na sala de negociações — disparou Domingos, encarando-o com severidade. — Como esse aparelho não autorizado foi parar lá dentro?\nPéricles sustentou o olhar, medindo cada reação diante daquela cobrança direta e incisiva. Ao confrontar o técnico e notar sua postura evasiva, Domingos passou a desconfiar abertamente dele."
+  },
+  {
+   "event_id": "c7d6beae-a56d-4901-a49a-83b4361a64e6",
+   "prose": "Após a abordagem nos corredores, Péricles foi imediatamente ao encontro de Arthur na estação Lagrange 4. Mantendo a discrição exigida pela aliança entre eles, o técnico aproximou-se para repassar o aviso urgente.\n— Domingos me interrogou sobre a presença de um dispositivo de gravação não autorizado na sala de negociações — relatou Péricles, com seriedade.\nArthur ouviu a advertência em silêncio, compreendendo de imediato que a segurança da estação já investigava o caso por meio daquele oficial. O relato confirmou a ambos que a vigilância em torno do aparelho havia começado a se fechar."
+  },
+  {
+   "event_id": "ed791a69-82f9-435e-9052-ba586525037e",
+   "prose": "Ciente do risco iminente, Arthur procurou Mirela em uma área reservada da estação Lagrange 4. Confiando nela, ele decidiu compartilhar a complicação que acabara de surgir nos bastidores das tratativas.\n— Péricles me alertou que a segurança da estação, através de Domingos, está investigando o dispositivo de gravação — revelou Arthur, em tom baixo e direto.\nMirela recebeu a notícia com atenção redobrada, assimilando o alerta sobre a movimentação daquele oficial. O aviso colocou ambos a par do cerco que começava a se formar em torno do aparelho."
+  },
+  {
+   "event_id": "1f014e69-d2d3-46c1-bbd8-e9ced9e34922",
+   "prose": "Mirela processou a gravidade da situação naquele mesmo recanto reservado da estação Lagrange 4, encarando Arthur com afeto e visível preocupação. Ela sabia que precisavam agir rápido diante da movimentação do oficial de segurança para evitar consequências maiores.\n— Precisamos esconder ou destruir esse dispositivo de gravação antes que Domingos consiga provar a posse do aparelho — sugeriu Mirela em tom firme, olhando-o nos olhos.\nCom essa proposta direta, ela buscou convencê-lo de que se desfazer do objeto seria a melhor saída para neutralizar a investigação. Arthur sustentou o olhar dela em silêncio, ponderando o conselho urgente que acabara de receber."
+  },
+  {
+   "event_id": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+   "prose": "Decidido a conter o avanço da segurança, Arthur reuniu-se novamente com Péricles na estação Lagrange 4 para tomar uma atitude definitiva. Sem hesitar, ele retirou o dispositivo de gravação e passou o aparelho diretamente para as mãos de seu aliado. Assumindo o comando da situação com firmeza, Arthur deu instruções estritas sobre o destino imediato do objeto.\n— Esconda este dispositivo longe de qualquer vigilância de Domingos — ordenou Arthur, em tom imperativo.\nPéricles recolheu o aparelho sob a autoridade daquela ordem, ciente da responsabilidade de mantê-lo oculto do investigador. Com esse gesto, a posse da gravação mudou de mãos para frustrar as buscas que se aproximavam."
+  },
+  {
+   "event_id": "6bf3adb9-09af-434b-8ef5-58aed4a67903",
+   "prose": "Com o aparelho em mãos, Péricles afastou-se pelos corredores da estação Lagrange 4 para cumprir prontamente a ordem de seu aliado. Ele localizou um painel de manutenção discreto na parede metálica e destravou a tampa com movimentos rápidos e calculados. Sem hesitar, Péricles acomodou o dispositivo de gravação na fiação interna do compartimento, garantindo que ficasse completamente fora da vista de Domingos. Ele fechou a placa de proteção até ouvir o estalo suave do encaixe, certificando-se de que nada ali aparentasse ter sido violado. Satisfeito com o esconderijo improvisado, Péricles recompôs sua postura e deixou o setor, guardando para si o destino exato do objeto."
+  },
+  {
+   "event_id": "b948fd63-eeb0-402f-961c-828f246cac01",
+   "prose": "Avançando com passos firmes pelos corredores de serviço da estação Lagrange 4, Domingos inspecionava cada recanto metálico em sua ronda. Em uma curva estreita do setor, o investigador deteve a marcha ao avistar uma movimentação incomum junto à parede. Seus olhos alcançaram Péricles exatamente no instante em que o técnico terminava de empurrar e fechar a tampa de um painel de manutenção. O flagrante súbito fez o técnico estancar de costas rígidas, virando-se para encarar a aproximação austera do homem da segurança. Diante daquela vigilância implacável sobre seus passos, a desconfiança de Péricles em relação a Domingos consolidou-se em um silêncio tenso."
+  },
+  {
+   "event_id": "fa549cc6-08ae-402c-a76d-19f58b453927",
+   "prose": "Sem desviar o olhar severo de Péricles, Domingos avançou até a parede metálica e forçou a trava do compartimento recém-fechado. A tampa cedeu com um estalo metálico sob a pressão decidida do investigador, expondo o emaranhado de cabos em seu interior. Vasculhando a fiação sem hesitar, ele logo encontrou o dispositivo de gravação e puxou o aparelho para fora, apreendendo-o diante dos olhos do técnico. Domingos então imobilizou Péricles de imediato, assumindo a custódia do homem que vigiava com crescente desconfiança. Mantido sob a detenção firme da segurança, Péricles não pôde evitar que o objeto ocultado caísse em definitivo nas mãos de seu adversário."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "7358aabb-c2b5-4162-b5a4-1d4389045899",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8c3c7d9a-7886-4582-b41c-f67b56a4ce3e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "c24bb9a8-043d-42dc-b87b-97ab9c8e615d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "a41db74d-18d4-4ac5-92d0-ef9457ad9ecc",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c788d42c-dce7-4f61-8b35-86ba8ac561df",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "3565ec95-46f1-4e8e-b4fb-e0c82af579be",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "92763ea6-8e44-4b58-a572-53643c57ee4e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "37638cce-eb5d-40c6-80a8-e074bace325f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "93daf6fc-4bb5-4dec-9c90-f86c0edb6a01",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Valéria assinará em dois dias o tratado de mineração entre sua corporação e a corporação de Arthur na estação Lagrange 4."
+   },
+   {
+    "id": "e93a8c09-1be3-4308-bacb-45a1ea488c94",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Arthur grava as reuniões com o dispositivo de gravação."
+   },
+   {
+    "id": "a5a083e8-95a9-4830-81ea-a77059ee4b64",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Péricles vende as gravações das reuniões para uma terceira corporação."
+   },
+   {
+    "id": "142085ff-ea57-4499-80e6-253c7203b634",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A proposta final de Valéria para o acordo de mineração é um blefe."
+   },
+   {
+    "id": "41593033-84d0-4f3d-bd77-4c169e88be72",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Um dispositivo de gravação entrou na sala de negociações da estação Lagrange 4."
+   },
+   {
+    "id": "dbb38620-fa49-4dd3-9187-0a585b88f515",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "351e5f5f-abeb-4b83-b87a-e63bedefc0fe",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "97de3c09-d406-4403-9bc6-27d2e669d78a",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "d6d7db7f-8f52-4d3a-a9bd-177cd5bb82ce",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Mirela procura Arthur em particular na estação Lagrange 4 e revela que a proposta final de Valéria para o tratado de mineração é um blefe."
+   },
+   {
+    "id": "750e644d-0d3a-420e-87a3-28937ec294e1",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Mirela avisou Arthur em confidência de que a proposta final de Valéria é um blefe."
+   },
+   {
+    "id": "8a411610-7fa4-4195-bba7-cd99f330c5c8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Arthur se reúne com Péricles na estação Lagrange 4 e ordena que ele atrase a entrega das gravações à terceira corporação, revelando que a proposta de Valéria é um blefe."
+   },
+   {
+    "id": "5ef16dbb-5a4f-4464-86c3-3f273b2bf369",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Arthur instruiu Péricles a adiar a entrega das gravações da negociação à terceira corporação."
+   },
+   {
+    "id": "4dde1c5b-148b-49d9-b7a7-f19971aea2da",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Domingos aborda Péricles na estação Lagrange 4 e interroga o técnico sobre a presença do dispositivo de gravação na sala de negociações."
+   },
+   {
+    "id": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Domingos interrogou Péricles sobre a entrada de um dispositivo de gravação não autorizado na sala de negociações."
+   },
+   {
+    "id": "c7d6beae-a56d-4901-a49a-83b4361a64e6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Péricles procura Arthur na estação Lagrange 4 e relata que Domingos o interrogou a respeito do dispositivo de gravação."
+   },
+   {
+    "id": "ff8610a2-1607-48bb-858b-e9960cef945e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Péricles alertou Arthur de que a segurança da estação, através de Domingos, está investigando o dispositivo de gravação."
+   },
+   {
+    "id": "ed791a69-82f9-435e-9052-ba586525037e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Arthur procura Mirela na estação Lagrange 4 e conta que Domingos começou a investigar o dispositivo de gravação."
+   },
+   {
+    "id": "26a5590b-02c8-4096-b037-ff104a9f941e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Arthur informou Mirela sobre a investigação de Domingos a respeito do dispositivo de gravação."
+   },
+   {
+    "id": "1f014e69-d2d3-46c1-bbd8-e9ced9e34922",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Mirela sugere a Arthur que escondam ou destruam o dispositivo de gravação antes que Domingos consiga provar a posse do aparelho."
+   },
+   {
+    "id": "8bc29ac0-c157-48e7-b175-9c233b1d74f5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Mirela propôs a Arthur se desfazer do dispositivo de gravação para despistar a investigação de Domingos."
+   },
+   {
+    "id": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Arthur entrega o dispositivo de gravação para Péricles na estação Lagrange 4 e ordena que ele esconda o aparelho longe da vigilância de Domingos."
+   },
+   {
+    "id": "81478ec9-a470-4fe0-bde5-27cfeeccdc3a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Arthur transferiu a posse do dispositivo de gravação para Péricles, ordenando que este o ocultasse de Domingos."
+   },
+   {
+    "id": "6bf3adb9-09af-434b-8ef5-58aed4a67903",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Péricles oculta o dispositivo de gravação em um painel de manutenção na estação Lagrange 4."
+   },
+   {
+    "id": "8b41df21-93eb-4307-b162-78434376e9c5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Péricles escondeu o dispositivo de gravação dentro de um painel de manutenção na estação Lagrange 4."
+   },
+   {
+    "id": "b948fd63-eeb0-402f-961c-828f246cac01",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Domingos revista os corredores de serviço e flagra Péricles fechando o painel de manutenção na estação Lagrange 4."
+   },
+   {
+    "id": "9f8d8838-f9c2-4bf1-ba5a-d6d5a8306b75",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Domingos flagrou Péricles manipulando de forma suspeita um painel de manutenção na estação Lagrange 4."
+   },
+   {
+    "id": "fa549cc6-08ae-402c-a76d-19f58b453927",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Domingos abre à força o painel de manutenção e apreende o dispositivo de gravação diante de Péricles."
+   },
+   {
+    "id": "ab0b30f3-6f66-41c1-85c9-73e00ac7c623",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Domingos apreendeu o dispositivo de gravação encontrado no painel de manutenção na presença de Péricles."
+   }
+  ],
+  "edges": [
+   {
+    "source": "7358aabb-c2b5-4162-b5a4-1d4389045899",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "37638cce-eb5d-40c6-80a8-e074bace325f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7358aabb-c2b5-4162-b5a4-1d4389045899",
+    "target": "a41db74d-18d4-4ac5-92d0-ef9457ad9ecc",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "37638cce-eb5d-40c6-80a8-e074bace325f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "target": "8c3c7d9a-7886-4582-b41c-f67b56a4ce3e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "37638cce-eb5d-40c6-80a8-e074bace325f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "target": "8c3c7d9a-7886-4582-b41c-f67b56a4ce3e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "d6d7db7f-8f52-4d3a-a9bd-177cd5bb82ce",
+    "time_index": 1,
+    "basis_facts": [
+     "142085ff-ea57-4499-80e6-253c7203b634",
+     "750e644d-0d3a-420e-87a3-28937ec294e1"
+    ]
+   },
+   {
+    "source": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "37638cce-eb5d-40c6-80a8-e074bace325f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "time_index": 7,
+    "basis_facts": [
+     "e93a8c09-1be3-4308-bacb-45a1ea488c94",
+     "81478ec9-a470-4fe0-bde5-27cfeeccdc3a"
+    ]
+   },
+   {
+    "source": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "target": "7358aabb-c2b5-4162-b5a4-1d4389045899",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "37638cce-eb5d-40c6-80a8-e074bace325f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "target": "c788d42c-dce7-4f61-8b35-86ba8ac561df",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "37638cce-eb5d-40c6-80a8-e074bace325f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "37638cce-eb5d-40c6-80a8-e074bace325f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "target": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b948fd63-eeb0-402f-961c-828f246cac01",
+    "time_index": 9,
+    "basis_facts": [
+     "9f8d8838-f9c2-4bf1-ba5a-d6d5a8306b75",
+     "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3"
+    ]
+   },
+   {
+    "source": "8c3c7d9a-7886-4582-b41c-f67b56a4ce3e",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "37638cce-eb5d-40c6-80a8-e074bace325f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "4dde1c5b-148b-49d9-b7a7-f19971aea2da",
+    "time_index": 3,
+    "basis_facts": [
+     "41593033-84d0-4f3d-bd77-4c169e88be72"
+    ]
+   },
+   {
+    "source": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "detains",
+    "axis": "hierarchy",
+    "reason_event": "fa549cc6-08ae-402c-a76d-19f58b453927",
+    "time_index": 10,
+    "basis_facts": [
+     "ab0b30f3-6f66-41c1-85c9-73e00ac7c623",
+     "9f8d8838-f9c2-4bf1-ba5a-d6d5a8306b75"
+    ]
+   },
+   {
+    "source": "37638cce-eb5d-40c6-80a8-e074bace325f",
+    "target": "7358aabb-c2b5-4162-b5a4-1d4389045899",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "93daf6fc-4bb5-4dec-9c90-f86c0edb6a01",
+    "target": "7358aabb-c2b5-4162-b5a4-1d4389045899",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "93daf6fc-4bb5-4dec-9c90-f86c0edb6a01",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "93daf6fc-4bb5-4dec-9c90-f86c0edb6a01",
+    "target": "92763ea6-8e44-4b58-a572-53643c57ee4e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "93daf6fc-4bb5-4dec-9c90-f86c0edb6a01",
+    "target": "c24bb9a8-043d-42dc-b87b-97ab9c8e615d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e93a8c09-1be3-4308-bacb-45a1ea488c94",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e93a8c09-1be3-4308-bacb-45a1ea488c94",
+    "target": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a5a083e8-95a9-4830-81ea-a77059ee4b64",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a5a083e8-95a9-4830-81ea-a77059ee4b64",
+    "target": "3565ec95-46f1-4e8e-b4fb-e0c82af579be",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a5a083e8-95a9-4830-81ea-a77059ee4b64",
+    "target": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "142085ff-ea57-4499-80e6-253c7203b634",
+    "target": "7358aabb-c2b5-4162-b5a4-1d4389045899",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "142085ff-ea57-4499-80e6-253c7203b634",
+    "target": "a41db74d-18d4-4ac5-92d0-ef9457ad9ecc",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "41593033-84d0-4f3d-bd77-4c169e88be72",
+    "target": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "41593033-84d0-4f3d-bd77-4c169e88be72",
+    "target": "c24bb9a8-043d-42dc-b87b-97ab9c8e615d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "dbb38620-fa49-4dd3-9187-0a585b88f515",
+    "target": "7358aabb-c2b5-4162-b5a4-1d4389045899",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "dbb38620-fa49-4dd3-9187-0a585b88f515",
+    "target": "93daf6fc-4bb5-4dec-9c90-f86c0edb6a01",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "93daf6fc-4bb5-4dec-9c90-f86c0edb6a01",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "e93a8c09-1be3-4308-bacb-45a1ea488c94",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "a5a083e8-95a9-4830-81ea-a77059ee4b64",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "41593033-84d0-4f3d-bd77-4c169e88be72",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "750e644d-0d3a-420e-87a3-28937ec294e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "142085ff-ea57-4499-80e6-253c7203b634",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "5ef16dbb-5a4f-4464-86c3-3f273b2bf369",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "ff8610a2-1607-48bb-858b-e9960cef945e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "26a5590b-02c8-4096-b037-ff104a9f941e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "8bc29ac0-c157-48e7-b175-9c233b1d74f5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "b19b162c-0a76-4e52-8818-cfd886d2aea1",
+    "target": "81478ec9-a470-4fe0-bde5-27cfeeccdc3a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "351e5f5f-abeb-4b83-b87a-e63bedefc0fe",
+    "target": "8c3c7d9a-7886-4582-b41c-f67b56a4ce3e",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "351e5f5f-abeb-4b83-b87a-e63bedefc0fe",
+    "target": "93daf6fc-4bb5-4dec-9c90-f86c0edb6a01",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "351e5f5f-abeb-4b83-b87a-e63bedefc0fe",
+    "target": "142085ff-ea57-4499-80e6-253c7203b634",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "351e5f5f-abeb-4b83-b87a-e63bedefc0fe",
+    "target": "750e644d-0d3a-420e-87a3-28937ec294e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "351e5f5f-abeb-4b83-b87a-e63bedefc0fe",
+    "target": "26a5590b-02c8-4096-b037-ff104a9f941e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "351e5f5f-abeb-4b83-b87a-e63bedefc0fe",
+    "target": "ff8610a2-1607-48bb-858b-e9960cef945e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "351e5f5f-abeb-4b83-b87a-e63bedefc0fe",
+    "target": "8bc29ac0-c157-48e7-b175-9c233b1d74f5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "93daf6fc-4bb5-4dec-9c90-f86c0edb6a01",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "e93a8c09-1be3-4308-bacb-45a1ea488c94",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "a5a083e8-95a9-4830-81ea-a77059ee4b64",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "41593033-84d0-4f3d-bd77-4c169e88be72",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "41593033-84d0-4f3d-bd77-4c169e88be72",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "5ef16dbb-5a4f-4464-86c3-3f273b2bf369",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "142085ff-ea57-4499-80e6-253c7203b634",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "ff8610a2-1607-48bb-858b-e9960cef945e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "81478ec9-a470-4fe0-bde5-27cfeeccdc3a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "8b41df21-93eb-4307-b162-78434376e9c5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "9f8d8838-f9c2-4bf1-ba5a-d6d5a8306b75",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "c02b21a0-c8a7-4dc3-a072-f930377a9f51",
+    "target": "ab0b30f3-6f66-41c1-85c9-73e00ac7c623",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "97de3c09-d406-4403-9bc6-27d2e669d78a",
+    "target": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "97de3c09-d406-4403-9bc6-27d2e669d78a",
+    "target": "93daf6fc-4bb5-4dec-9c90-f86c0edb6a01",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "97de3c09-d406-4403-9bc6-27d2e669d78a",
+    "target": "41593033-84d0-4f3d-bd77-4c169e88be72",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "97de3c09-d406-4403-9bc6-27d2e669d78a",
+    "target": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "97de3c09-d406-4403-9bc6-27d2e669d78a",
+    "target": "9f8d8838-f9c2-4bf1-ba5a-d6d5a8306b75",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "97de3c09-d406-4403-9bc6-27d2e669d78a",
+    "target": "ab0b30f3-6f66-41c1-85c9-73e00ac7c623",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "d6d7db7f-8f52-4d3a-a9bd-177cd5bb82ce",
+    "target": "8c3c7d9a-7886-4582-b41c-f67b56a4ce3e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d6d7db7f-8f52-4d3a-a9bd-177cd5bb82ce",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d6d7db7f-8f52-4d3a-a9bd-177cd5bb82ce",
+    "target": "142085ff-ea57-4499-80e6-253c7203b634",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d6d7db7f-8f52-4d3a-a9bd-177cd5bb82ce",
+    "target": "142085ff-ea57-4499-80e6-253c7203b634",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "d6d7db7f-8f52-4d3a-a9bd-177cd5bb82ce",
+    "target": "93daf6fc-4bb5-4dec-9c90-f86c0edb6a01",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d6d7db7f-8f52-4d3a-a9bd-177cd5bb82ce",
+    "target": "750e644d-0d3a-420e-87a3-28937ec294e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "d6d7db7f-8f52-4d3a-a9bd-177cd5bb82ce",
+    "target": "8a411610-7fa4-4195-bba7-cd99f330c5c8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Mirela informou Arthur sobre o blefe de Valéria, permitindo que ele recalcule sua estratégia com Péricles."
+   },
+   {
+    "source": "750e644d-0d3a-420e-87a3-28937ec294e1",
+    "target": "8c3c7d9a-7886-4582-b41c-f67b56a4ce3e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "750e644d-0d3a-420e-87a3-28937ec294e1",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "750e644d-0d3a-420e-87a3-28937ec294e1",
+    "target": "7358aabb-c2b5-4162-b5a4-1d4389045899",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8a411610-7fa4-4195-bba7-cd99f330c5c8",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8a411610-7fa4-4195-bba7-cd99f330c5c8",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8a411610-7fa4-4195-bba7-cd99f330c5c8",
+    "target": "142085ff-ea57-4499-80e6-253c7203b634",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8a411610-7fa4-4195-bba7-cd99f330c5c8",
+    "target": "142085ff-ea57-4499-80e6-253c7203b634",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "8a411610-7fa4-4195-bba7-cd99f330c5c8",
+    "target": "e93a8c09-1be3-4308-bacb-45a1ea488c94",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8a411610-7fa4-4195-bba7-cd99f330c5c8",
+    "target": "a5a083e8-95a9-4830-81ea-a77059ee4b64",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8a411610-7fa4-4195-bba7-cd99f330c5c8",
+    "target": "93daf6fc-4bb5-4dec-9c90-f86c0edb6a01",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8a411610-7fa4-4195-bba7-cd99f330c5c8",
+    "target": "5ef16dbb-5a4f-4464-86c3-3f273b2bf369",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "5ef16dbb-5a4f-4464-86c3-3f273b2bf369",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5ef16dbb-5a4f-4464-86c3-3f273b2bf369",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5ef16dbb-5a4f-4464-86c3-3f273b2bf369",
+    "target": "3565ec95-46f1-4e8e-b4fb-e0c82af579be",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4dde1c5b-148b-49d9-b7a7-f19971aea2da",
+    "target": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4dde1c5b-148b-49d9-b7a7-f19971aea2da",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4dde1c5b-148b-49d9-b7a7-f19971aea2da",
+    "target": "41593033-84d0-4f3d-bd77-4c169e88be72",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4dde1c5b-148b-49d9-b7a7-f19971aea2da",
+    "target": "41593033-84d0-4f3d-bd77-4c169e88be72",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "4dde1c5b-148b-49d9-b7a7-f19971aea2da",
+    "target": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "4dde1c5b-148b-49d9-b7a7-f19971aea2da",
+    "target": "c7d6beae-a56d-4901-a49a-83b4361a64e6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O interrogatório de Domingos faz Péricles alertar Arthur sobre a suspeita da segurança."
+   },
+   {
+    "source": "4dde1c5b-148b-49d9-b7a7-f19971aea2da",
+    "target": "b948fd63-eeb0-402f-961c-828f246cac01",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A suspeita prévia e interrogação levaram Domingos a monitorar os passos de Péricles."
+   },
+   {
+    "source": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "target": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "target": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c7d6beae-a56d-4901-a49a-83b4361a64e6",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c7d6beae-a56d-4901-a49a-83b4361a64e6",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c7d6beae-a56d-4901-a49a-83b4361a64e6",
+    "target": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c7d6beae-a56d-4901-a49a-83b4361a64e6",
+    "target": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "c7d6beae-a56d-4901-a49a-83b4361a64e6",
+    "target": "e93a8c09-1be3-4308-bacb-45a1ea488c94",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c7d6beae-a56d-4901-a49a-83b4361a64e6",
+    "target": "ff8610a2-1607-48bb-858b-e9960cef945e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c7d6beae-a56d-4901-a49a-83b4361a64e6",
+    "target": "ed791a69-82f9-435e-9052-ba586525037e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O aviso de Péricles faz com que Arthur busque Mirela para alinhar a situação diante da investigação de Domingos."
+   },
+   {
+    "source": "c7d6beae-a56d-4901-a49a-83b4361a64e6",
+    "target": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O aviso prévio de Péricles sobre a investigação de Domingos motivou a necessidade de ocultação."
+   },
+   {
+    "source": "ff8610a2-1607-48bb-858b-e9960cef945e",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ff8610a2-1607-48bb-858b-e9960cef945e",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ff8610a2-1607-48bb-858b-e9960cef945e",
+    "target": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ed791a69-82f9-435e-9052-ba586525037e",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ed791a69-82f9-435e-9052-ba586525037e",
+    "target": "8c3c7d9a-7886-4582-b41c-f67b56a4ce3e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ed791a69-82f9-435e-9052-ba586525037e",
+    "target": "ff8610a2-1607-48bb-858b-e9960cef945e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ed791a69-82f9-435e-9052-ba586525037e",
+    "target": "ff8610a2-1607-48bb-858b-e9960cef945e",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "ed791a69-82f9-435e-9052-ba586525037e",
+    "target": "750e644d-0d3a-420e-87a3-28937ec294e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ed791a69-82f9-435e-9052-ba586525037e",
+    "target": "26a5590b-02c8-4096-b037-ff104a9f941e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ed791a69-82f9-435e-9052-ba586525037e",
+    "target": "1f014e69-d2d3-46c1-bbd8-e9ced9e34922",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Arthur avisou Mirela de que Domingos estava investigando o dispositivo de gravação."
+   },
+   {
+    "source": "26a5590b-02c8-4096-b037-ff104a9f941e",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "26a5590b-02c8-4096-b037-ff104a9f941e",
+    "target": "8c3c7d9a-7886-4582-b41c-f67b56a4ce3e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "26a5590b-02c8-4096-b037-ff104a9f941e",
+    "target": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1f014e69-d2d3-46c1-bbd8-e9ced9e34922",
+    "target": "8c3c7d9a-7886-4582-b41c-f67b56a4ce3e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1f014e69-d2d3-46c1-bbd8-e9ced9e34922",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1f014e69-d2d3-46c1-bbd8-e9ced9e34922",
+    "target": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1f014e69-d2d3-46c1-bbd8-e9ced9e34922",
+    "target": "26a5590b-02c8-4096-b037-ff104a9f941e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1f014e69-d2d3-46c1-bbd8-e9ced9e34922",
+    "target": "ff8610a2-1607-48bb-858b-e9960cef945e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1f014e69-d2d3-46c1-bbd8-e9ced9e34922",
+    "target": "8bc29ac0-c157-48e7-b175-9c233b1d74f5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "1f014e69-d2d3-46c1-bbd8-e9ced9e34922",
+    "target": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recomendação de Mirela convence Arthur a se livrar da posse direta do dispositivo."
+   },
+   {
+    "source": "8bc29ac0-c157-48e7-b175-9c233b1d74f5",
+    "target": "8c3c7d9a-7886-4582-b41c-f67b56a4ce3e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8bc29ac0-c157-48e7-b175-9c233b1d74f5",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8bc29ac0-c157-48e7-b175-9c233b1d74f5",
+    "target": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "target": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "target": "8bc29ac0-c157-48e7-b175-9c233b1d74f5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "target": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "target": "e93a8c09-1be3-4308-bacb-45a1ea488c94",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "target": "ff8610a2-1607-48bb-858b-e9960cef945e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "target": "81478ec9-a470-4fe0-bde5-27cfeeccdc3a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "42d8c190-bcea-4c08-b2af-3aaa1380d0c7",
+    "target": "6bf3adb9-09af-434b-8ef5-58aed4a67903",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Arthur entregou o dispositivo a Péricles com ordens expressas de escondê-lo de Domingos."
+   },
+   {
+    "source": "81478ec9-a470-4fe0-bde5-27cfeeccdc3a",
+    "target": "0ff36dbd-ca1d-4c24-a4fe-93df1606b02a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "81478ec9-a470-4fe0-bde5-27cfeeccdc3a",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "81478ec9-a470-4fe0-bde5-27cfeeccdc3a",
+    "target": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6bf3adb9-09af-434b-8ef5-58aed4a67903",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6bf3adb9-09af-434b-8ef5-58aed4a67903",
+    "target": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6bf3adb9-09af-434b-8ef5-58aed4a67903",
+    "target": "81478ec9-a470-4fe0-bde5-27cfeeccdc3a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6bf3adb9-09af-434b-8ef5-58aed4a67903",
+    "target": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6bf3adb9-09af-434b-8ef5-58aed4a67903",
+    "target": "8b41df21-93eb-4307-b162-78434376e9c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6bf3adb9-09af-434b-8ef5-58aed4a67903",
+    "target": "b948fd63-eeb0-402f-961c-828f246cac01",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A ação de Péricles no painel de manutenção forneceu a oportunidade de flagrante."
+   },
+   {
+    "source": "8b41df21-93eb-4307-b162-78434376e9c5",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8b41df21-93eb-4307-b162-78434376e9c5",
+    "target": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8b41df21-93eb-4307-b162-78434376e9c5",
+    "target": "c24bb9a8-043d-42dc-b87b-97ab9c8e615d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b948fd63-eeb0-402f-961c-828f246cac01",
+    "target": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b948fd63-eeb0-402f-961c-828f246cac01",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b948fd63-eeb0-402f-961c-828f246cac01",
+    "target": "41593033-84d0-4f3d-bd77-4c169e88be72",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b948fd63-eeb0-402f-961c-828f246cac01",
+    "target": "93a693dc-4ffd-4bbb-889c-bcc53d62e2b3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b948fd63-eeb0-402f-961c-828f246cac01",
+    "target": "9f8d8838-f9c2-4bf1-ba5a-d6d5a8306b75",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "b948fd63-eeb0-402f-961c-828f246cac01",
+    "target": "fa549cc6-08ae-402c-a76d-19f58b453927",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Domingos flagrou Péricles fechando o painel de manutenção e decide inspecionar o local."
+   },
+   {
+    "source": "9f8d8838-f9c2-4bf1-ba5a-d6d5a8306b75",
+    "target": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9f8d8838-f9c2-4bf1-ba5a-d6d5a8306b75",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9f8d8838-f9c2-4bf1-ba5a-d6d5a8306b75",
+    "target": "c24bb9a8-043d-42dc-b87b-97ab9c8e615d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fa549cc6-08ae-402c-a76d-19f58b453927",
+    "target": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fa549cc6-08ae-402c-a76d-19f58b453927",
+    "target": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fa549cc6-08ae-402c-a76d-19f58b453927",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fa549cc6-08ae-402c-a76d-19f58b453927",
+    "target": "9f8d8838-f9c2-4bf1-ba5a-d6d5a8306b75",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fa549cc6-08ae-402c-a76d-19f58b453927",
+    "target": "41593033-84d0-4f3d-bd77-4c169e88be72",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fa549cc6-08ae-402c-a76d-19f58b453927",
+    "target": "ab0b30f3-6f66-41c1-85c9-73e00ac7c623",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ab0b30f3-6f66-41c1-85c9-73e00ac7c623",
+    "target": "71e7552e-821f-411f-b4eb-fb4898543536",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ab0b30f3-6f66-41c1-85c9-73e00ac7c623",
+    "target": "a450708b-142c-44c7-b387-67953bf5b9f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ab0b30f3-6f66-41c1-85c9-73e00ac7c623",
+    "target": "55839114-646f-4db6-83e8-3d594bdaaf2a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ab0b30f3-6f66-41c1-85c9-73e00ac7c623",
+    "target": "c24bb9a8-043d-42dc-b87b-97ab9c8e615d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

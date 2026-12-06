@@ -1,0 +1,836 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c34-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na estação Lagrange 4, a negociadora Valéria assina em dois dias o tratado de mineração entre sua corporação e a de Arthur. Arthur e o técnico Péricles sabem que Arthur grava as reuniões e que Péricles vende as gravações a uma terceira corporação. A intérprete Mirela, namorada de Arthur, sabe que a proposta final de Valéria é um blefe; só ela sabe disso, porque traduziu as instruções da diretoria. O segurança Domingos sabe que um dispositivo de gravação entrou na sala, mas não sabe com quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "a55f83d9-51d5-4362-b1e9-18e45db3d76e",
+   "name": "Valéria",
+   "entity_type": "character"
+  },
+  {
+   "id": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+   "name": "Arthur",
+   "entity_type": "character"
+  },
+  {
+   "id": "dc943d0c-2b12-4be7-8b0f-384144e28f8f",
+   "name": "Péricles",
+   "entity_type": "character"
+  },
+  {
+   "id": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+   "name": "Mirela",
+   "entity_type": "character"
+  },
+  {
+   "id": "708837da-631a-4d91-97b1-0f36f102473d",
+   "name": "Domingos",
+   "entity_type": "character"
+  },
+  {
+   "id": "b7003560-ae3d-47f7-82b3-ec9713108f13",
+   "name": "Estação Lagrange 4",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "89c409c4-cb6c-4ee4-915e-3d2837871c8e",
+   "name": "Corporação de Valéria",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "42d8de0b-3921-4a70-8aec-ae9cffadf0b7",
+   "name": "Corporação de Arthur",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4618d018-e8ba-4d34-b336-1d315f2519d0",
+   "name": "Terceira corporação",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "7511d079-57b0-49f3-a9a3-035d96d1044f",
+   "name": "Tratado de mineração",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "ba3b673b-914b-4303-9a58-963ae5ceeeb4",
+   "name": "Dispositivo de gravação",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "2bffd43e-d196-4966-814e-fa84b177fd99",
+ "events": [
+  {
+   "event_id": "ed283712-fe59-4bd0-b5fc-bb930833da26",
+   "prose": "Na Estação Lagrange 4, a sessão de negociação teve início com a costumeira rigidez diplomática entre as partes. Arthur acomodou-se diante de Valéria, mantendo a postura neutra enquanto organizava os itens sobre a mesa. Com um movimento sutil e deliberado, ele acionou o dispositivo de gravação sob a aba de seu casaco, sem que ela percebesse a manobra. O aparelho emitiu uma vibração quase imperceptível ao começar a registrar o áudio do encontro clandestinamente. Valéria ajustou os próprios papéis, alheia ao fato de que cada palavra a ser dita já estava sendo capturada. Arthur entrelaçou as mãos e fixou o olhar nela, pronto para dar sequência à conversa."
+  },
+  {
+   "event_id": "fc019eea-6b3f-43ed-9982-d14dfda3be8c",
+   "prose": "Valéria deslizou o documento holográfico pelo centro da mesa, alinhando os limites da projeção diante de Arthur. Ela sustentou o olhar com firmeza calculada, executando com precisão o blefe determinado por sua diretoria. A versão definitiva continha as cláusulas mais severas que seu comitê já havia aprovado para a exploração mineral do setor. — Esta é a proposta final do tratado de mineração, e não haverá novas concessões por parte dos nossos representados — afirmou ela, com a voz deliberadamente firme para mascarar qualquer hesitação. Arthur observou os dados luminosos flutuando entre ambos, registrando cada detalhe das exigências que lhe eram impostas."
+  },
+  {
+   "event_id": "2b33f966-5d11-463f-bd29-cf10ae415fa5",
+   "prose": "Mirela, atenta a cada oscilação na projeção luminosa, moveu os dedos em um código silencioso sobre a lateral da mesa. Por meio de sinais discretos que compartilhavam, ela advertiu Arthur de que a postura inflexível de Valéria e as cláusulas daquele tratado de mineração não passavam de um blefe. O aviso selou uma aliança imediata entre Mirela e Arthur, unindo suas ações contra as exigências apresentadas. Ao decifrar o recado, Arthur compreendeu a encenação e passou a encarar Valéria definitivamente como sua rival naquela disputa. Com o amor que nutriam um pelo outro servindo de esteio à cumplicidade do momento, ele absorveu o alerta sem desviar os olhos da oponente."
+  },
+  {
+   "event_id": "3fcae3eb-534a-44bd-ac96-47944da5dcd0",
+   "prose": "Arthur afastou o documento holográfico com um toque seco, recusando expressamente os termos que pairavam diante de si. Ele endireitou a coluna e encarou a rival com frieza, desfazendo a ilusão de consenso que ela tentara impor. — Não aceito esta proposta para o tratado de mineração e exijo novas concessões comerciais antes de qualquer assinatura — declarou ele, com a voz firme cortando o silêncio da mesa. Valéria estreitou os olhos diante da recusa categórica, sentindo ruir a segurança de sua manobra e passando a desconfiar abertamente de Arthur e de suas intenções. A tensão entre os dois se aprofundou enquanto a projeção continuava a tremeluzir, intocada, no centro da sala."
+  },
+  {
+   "event_id": "80c0bdc9-c3e8-44be-a409-cd8cbcf76e41",
+   "prose": "A porta da sala de reunião na Estação Lagrange 4 abriu-se com um silvo pneumático quando Domingos interveio no recinto, interrompendo a discussão com passos pesados. Com um escâner em mãos apontando oscilações na rede local, ele passou a desconfiar de Arthur no instante em que localizou a origem dos pulsos eletrônicos. Sem hesitar, Domingos deteve o fluxo do encontro para revistar Arthur, após detectar sinais contínuos de uma transmissão não autorizada. Suas mãos firmes vasculharam os bolsos e os compartimentos dos trajes do negociador, buscando apreender o dispositivo de gravação clandestino que emitia as frequências ilegais. O equipamento de rastreio apitou em confirmação ao se aproximar do alvo, expondo a violação no ambiente restrito."
+  },
+  {
+   "event_id": "990a2f10-5ae5-494f-a533-f26bff2da7e7",
+   "prose": "Percebendo o perigo iminente sobre seu aliado, Péricles golpeou o console mais próximo e simulou uma pane técnica no terminal da sala, fazendo as telas piscarem em alertas vermelhos e ruidosos. A manobra calculada visava desviar a atenção de Domingos e proteger Arthur, além de resguardar o dispositivo de gravação clandestino da apreensão. O sobressalto sonoro interrompeu a revista imediatamente, forçando o homem a erguer a cabeça e fitar o painel desregulado com evidente irritação. Ao notar a intervenção abrupta e a postura suspeita de Péricles junto aos controles, Domingos passou a desconfiar dele no mesmo instante. O clima na sala da Estação Lagrange 4 tornou-se ainda mais pesado enquanto o equipamento continuava emitindo avisos luminosos de sobrecarga."
+  },
+  {
+   "event_id": "d66f7487-3632-41ca-8007-66b3836e4161",
+   "prose": "Aproveitando a confusão gerada pelos alertas luminosos e pelo ruído súbito do terminal, Arthur agiu com rapidez milimétrica. Ele deslizou a mão por baixo da borda da mesa e transferiu discretamente o pequeno dispositivo de gravação para Mirela, ocultando a entrega no meio da agitação. A cumplicidade tática entre os dois aliados ditou o ritmo do gesto clandestino sob a iluminação avermelhada da Estação Lagrange 4. Naquele instante de urgência e cálculo, o sentimento de Arthur por ela se transformou, deixando para trás o amor que sentia e passando a confiar em Mirela para salvaguardar o segredo. A mulher recolheu o objeto com firmeza contra a palma, mantendo a postura serena enquanto a atenção dos presentes permanecia fragmentada pela pane."
+  },
+  {
+   "event_id": "a8ecbb9f-16f5-4aa5-b3a3-9a171a647b1f",
+   "prose": "Com a palma cerrada em torno do aparelho, Mirela aproveitou a luz intermitente dos alertas para agir com extrema discrição na sala da Estação Lagrange 4. Sem demonstrar pressa nos movimentos, ela abriu sutilmente o estojo de seus pertences de tradução sobre a mesa e deslizou o dispositivo de gravação para o fundo acolchoado, camuflando-o entre os cabos e componentes linguísticos. O objetivo era blindar o objeto contra a inspeção iminente de Domingos, que continuava a vasculhar o ambiente em busca da fonte do sinal. Ao observar a postura rígida e invasiva do homem após a interrupção da reunião, Mirela passou a desconfiar de Domingos. Ela fechou o fecho dos seus instrumentos com um clique suave, mantendo os olhos voltados para a confusão gerada no console."
+  },
+  {
+   "event_id": "6c617d20-40e0-48ee-8188-f0b16715a2f0",
+   "prose": "Frustrado por não encontrar nada nos bolsos ou nas roupas de Arthur, Domingos afastou-se do homem com um gesto impaciente e virou-se de imediato para a mulher sentada à mesa. Os olhos dele recaíram sobre o equipamento recém-fechado diante dela, fazendo com que uma profunda desconfiança em relação a Mirela tomasse conta de seus pensamentos. Ignorando os avisos luminosos que ainda piscavam no console da Estação Lagrange 4, ele deu um passo à frente e confrontou os dois com severidade.\n— Nada com você, Arthur, mas isso não encerra a verificação — declarou ele em tom ríspido, estendendo a mão na direção dos instrumentos linguísticos. — Exijo a inspeção imediata de todos os seus pertences agora mesmo, Mirela."
+  },
+  {
+   "event_id": "9c1f1669-d088-4cb9-9476-ef0563acd623",
+   "prose": "Mirela puxou o estojo para junto do próprio corpo e encarou a mão estendida com frieza inabalável.\n— Meus equipamentos de tradução estão sob estrita imunidade diplomática, Domingos, e você não tem autorização para tocá-los — declarou ela com voz firme, recusando a revista para impedir que o dispositivo de gravação fosse apreendido.\nA recusa direta e o tom categórico romperam qualquer possibilidade de cooperação entre os dois, transformando Mirela e Domingos em rivais declarados ali mesmo, na Estação Lagrange 4. Ela manteve os dedos firmes sobre o fecho do estojo, sustentando o olhar desafiador enquanto Domingos recuava um milímetro, contido apenas pelo protocolo legal que acabara de ser invocado."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "a55f83d9-51d5-4362-b1e9-18e45db3d76e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "dc943d0c-2b12-4be7-8b0f-384144e28f8f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "708837da-631a-4d91-97b1-0f36f102473d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b7003560-ae3d-47f7-82b3-ec9713108f13",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "89c409c4-cb6c-4ee4-915e-3d2837871c8e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "42d8de0b-3921-4a70-8aec-ae9cffadf0b7",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4618d018-e8ba-4d34-b336-1d315f2519d0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "7511d079-57b0-49f3-a9a3-035d96d1044f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "ba3b673b-914b-4303-9a58-963ae5ceeeb4",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "2bffd43e-d196-4966-814e-fa84b177fd99",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "ed283712-fe59-4bd0-b5fc-bb930833da26",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Arthur ativa clandestinamente o dispositivo de gravação no início da sessão de negociação com Valéria"
+   },
+   {
+    "id": "fc019eea-6b3f-43ed-9982-d14dfda3be8c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Valéria apresenta a proposta final do tratado de mineração a Arthur, mantendo o blefe determinado por sua diretoria."
+   },
+   {
+    "id": "2b33f966-5d11-463f-bd29-cf10ae415fa5",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Mirela adverte discretamente Arthur por sinais de que a proposta de Valéria para o tratado de mineração é um blefe."
+   },
+   {
+    "id": "3fcae3eb-534a-44bd-ac96-47944da5dcd0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Arthur rejeita a proposta de Valéria para o tratado de mineração e exige novas concessões comerciais."
+   },
+   {
+    "id": "80c0bdc9-c3e8-44be-a409-cd8cbcf76e41",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Domingos intervém na sala de reunião para revistar Arthur após detectar sinais de transmissão não autorizada."
+   },
+   {
+    "id": "990a2f10-5ae5-494f-a533-f26bff2da7e7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Péricles desvia a atenção de Domingos ao simular uma pane técnica no terminal da sala, tentando proteger Arthur e o dispositivo de gravação."
+   },
+   {
+    "id": "d66f7487-3632-41ca-8007-66b3836e4161",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Arthur aproveita a distração causada pela pane de Péricles e passa discretamente o dispositivo de gravação para Mirela."
+   },
+   {
+    "id": "a8ecbb9f-16f5-4aa5-b3a3-9a171a647b1f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Mirela esconde o dispositivo de gravação em seus pertences de tradução para protegê-lo da inspeção de Domingos."
+   },
+   {
+    "id": "6c617d20-40e0-48ee-8188-f0b16715a2f0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Domingos conclui a revista em Arthur sem encontrar nada e passa a exigir a inspeção imediata dos pertences de Mirela."
+   },
+   {
+    "id": "9c1f1669-d088-4cb9-9476-ef0563acd623",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Mirela invoca a imunidade diplomática de seus equipamentos de tradução perante Domingos para recusar a revista e evitar a apreensão do dispositivo de gravação."
+   }
+  ],
+  "edges": [
+   {
+    "source": "a55f83d9-51d5-4362-b1e9-18e45db3d76e",
+    "target": "89c409c4-cb6c-4ee4-915e-3d2837871c8e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "2bffd43e-d196-4966-814e-fa84b177fd99",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a55f83d9-51d5-4362-b1e9-18e45db3d76e",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "3fcae3eb-534a-44bd-ac96-47944da5dcd0",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "target": "42d8de0b-3921-4a70-8aec-ae9cffadf0b7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "2bffd43e-d196-4966-814e-fa84b177fd99",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "target": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "2bffd43e-d196-4966-814e-fa84b177fd99",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "target": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2b33f966-5d11-463f-bd29-cf10ae415fa5",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "target": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "d66f7487-3632-41ca-8007-66b3836e4161",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "target": "dc943d0c-2b12-4be7-8b0f-384144e28f8f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2bffd43e-d196-4966-814e-fa84b177fd99",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "target": "a55f83d9-51d5-4362-b1e9-18e45db3d76e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "2b33f966-5d11-463f-bd29-cf10ae415fa5",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "dc943d0c-2b12-4be7-8b0f-384144e28f8f",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2bffd43e-d196-4966-814e-fa84b177fd99",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dc943d0c-2b12-4be7-8b0f-384144e28f8f",
+    "target": "4618d018-e8ba-4d34-b336-1d315f2519d0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2bffd43e-d196-4966-814e-fa84b177fd99",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "2bffd43e-d196-4966-814e-fa84b177fd99",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2b33f966-5d11-463f-bd29-cf10ae415fa5",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "target": "708837da-631a-4d91-97b1-0f36f102473d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a8ecbb9f-16f5-4aa5-b3a3-9a171a647b1f",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "target": "708837da-631a-4d91-97b1-0f36f102473d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9c1f1669-d088-4cb9-9476-ef0563acd623",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "708837da-631a-4d91-97b1-0f36f102473d",
+    "target": "b7003560-ae3d-47f7-82b3-ec9713108f13",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "2bffd43e-d196-4966-814e-fa84b177fd99",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "708837da-631a-4d91-97b1-0f36f102473d",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "80c0bdc9-c3e8-44be-a409-cd8cbcf76e41",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "708837da-631a-4d91-97b1-0f36f102473d",
+    "target": "dc943d0c-2b12-4be7-8b0f-384144e28f8f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "990a2f10-5ae5-494f-a533-f26bff2da7e7",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "708837da-631a-4d91-97b1-0f36f102473d",
+    "target": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "6c617d20-40e0-48ee-8188-f0b16715a2f0",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "708837da-631a-4d91-97b1-0f36f102473d",
+    "target": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9c1f1669-d088-4cb9-9476-ef0563acd623",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "89c409c4-cb6c-4ee4-915e-3d2837871c8e",
+    "target": "42d8de0b-3921-4a70-8aec-ae9cffadf0b7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "2bffd43e-d196-4966-814e-fa84b177fd99",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "42d8de0b-3921-4a70-8aec-ae9cffadf0b7",
+    "target": "89c409c4-cb6c-4ee4-915e-3d2837871c8e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "2bffd43e-d196-4966-814e-fa84b177fd99",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2bffd43e-d196-4966-814e-fa84b177fd99",
+    "target": "a55f83d9-51d5-4362-b1e9-18e45db3d76e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ed283712-fe59-4bd0-b5fc-bb930833da26",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ed283712-fe59-4bd0-b5fc-bb930833da26",
+    "target": "ba3b673b-914b-4303-9a58-963ae5ceeeb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ed283712-fe59-4bd0-b5fc-bb930833da26",
+    "target": "a55f83d9-51d5-4362-b1e9-18e45db3d76e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ed283712-fe59-4bd0-b5fc-bb930833da26",
+    "target": "fc019eea-6b3f-43ed-9982-d14dfda3be8c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A reunião de negociação já havia começado e estava sendo clandestinamente gravada."
+   },
+   {
+    "source": "ed283712-fe59-4bd0-b5fc-bb930833da26",
+    "target": "80c0bdc9-c3e8-44be-a409-cd8cbcf76e41",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A ativação do gravador permitiu a detecção da presença de um dispositivo na sala por Domingos."
+   },
+   {
+    "source": "fc019eea-6b3f-43ed-9982-d14dfda3be8c",
+    "target": "a55f83d9-51d5-4362-b1e9-18e45db3d76e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fc019eea-6b3f-43ed-9982-d14dfda3be8c",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fc019eea-6b3f-43ed-9982-d14dfda3be8c",
+    "target": "7511d079-57b0-49f3-a9a3-035d96d1044f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fc019eea-6b3f-43ed-9982-d14dfda3be8c",
+    "target": "2b33f966-5d11-463f-bd29-cf10ae415fa5",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Valéria apresenta a proposta que Mirela sabe ser um blefe, motivando Mirela a intervir para proteger Arthur."
+   },
+   {
+    "source": "fc019eea-6b3f-43ed-9982-d14dfda3be8c",
+    "target": "3fcae3eb-534a-44bd-ac96-47944da5dcd0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A apresentação prévia da proposta fornece o objeto da recusa de Arthur."
+   },
+   {
+    "source": "2b33f966-5d11-463f-bd29-cf10ae415fa5",
+    "target": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2b33f966-5d11-463f-bd29-cf10ae415fa5",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2b33f966-5d11-463f-bd29-cf10ae415fa5",
+    "target": "7511d079-57b0-49f3-a9a3-035d96d1044f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2b33f966-5d11-463f-bd29-cf10ae415fa5",
+    "target": "3fcae3eb-534a-44bd-ac96-47944da5dcd0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O aviso de Mirela sobre o blefe motiva Arthur a recusar os termos de Valéria."
+   },
+   {
+    "source": "3fcae3eb-534a-44bd-ac96-47944da5dcd0",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3fcae3eb-534a-44bd-ac96-47944da5dcd0",
+    "target": "a55f83d9-51d5-4362-b1e9-18e45db3d76e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3fcae3eb-534a-44bd-ac96-47944da5dcd0",
+    "target": "7511d079-57b0-49f3-a9a3-035d96d1044f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3fcae3eb-534a-44bd-ac96-47944da5dcd0",
+    "target": "80c0bdc9-c3e8-44be-a409-cd8cbcf76e41",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A tensão gerada pela rejeição da proposta chamou a atenção da segurança para a conferência."
+   },
+   {
+    "source": "80c0bdc9-c3e8-44be-a409-cd8cbcf76e41",
+    "target": "708837da-631a-4d91-97b1-0f36f102473d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "80c0bdc9-c3e8-44be-a409-cd8cbcf76e41",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "80c0bdc9-c3e8-44be-a409-cd8cbcf76e41",
+    "target": "ba3b673b-914b-4303-9a58-963ae5ceeeb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "80c0bdc9-c3e8-44be-a409-cd8cbcf76e41",
+    "target": "990a2f10-5ae5-494f-a533-f26bff2da7e7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A intervenção de Domingos para revistar Arthur força Péricles a agir para evitar o flagrante."
+   },
+   {
+    "source": "80c0bdc9-c3e8-44be-a409-cd8cbcf76e41",
+    "target": "d66f7487-3632-41ca-8007-66b3836e4161",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A iminência da revista por Domingos força Arthur a se livrar do dispositivo."
+   },
+   {
+    "source": "80c0bdc9-c3e8-44be-a409-cd8cbcf76e41",
+    "target": "a8ecbb9f-16f5-4aa5-b3a3-9a171a647b1f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revista iniciada por Domingos força Mirela a esconder o aparelho rapidamente."
+   },
+   {
+    "source": "80c0bdc9-c3e8-44be-a409-cd8cbcf76e41",
+    "target": "6c617d20-40e0-48ee-8188-f0b16715a2f0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Domingos iniciou a revista em Arthur e agora a conclui sem sucesso."
+   },
+   {
+    "source": "990a2f10-5ae5-494f-a533-f26bff2da7e7",
+    "target": "dc943d0c-2b12-4be7-8b0f-384144e28f8f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "990a2f10-5ae5-494f-a533-f26bff2da7e7",
+    "target": "708837da-631a-4d91-97b1-0f36f102473d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "990a2f10-5ae5-494f-a533-f26bff2da7e7",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "990a2f10-5ae5-494f-a533-f26bff2da7e7",
+    "target": "ba3b673b-914b-4303-9a58-963ae5ceeeb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "990a2f10-5ae5-494f-a533-f26bff2da7e7",
+    "target": "d66f7487-3632-41ca-8007-66b3836e4161",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A pane simulada por Péricles desviou a atenção do guarda Domingos."
+   },
+   {
+    "source": "d66f7487-3632-41ca-8007-66b3836e4161",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d66f7487-3632-41ca-8007-66b3836e4161",
+    "target": "ba3b673b-914b-4303-9a58-963ae5ceeeb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d66f7487-3632-41ca-8007-66b3836e4161",
+    "target": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d66f7487-3632-41ca-8007-66b3836e4161",
+    "target": "a8ecbb9f-16f5-4aa5-b3a3-9a171a647b1f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Arthur passou o dispositivo de gravação para Mirela, permitindo que ela o oculte."
+   },
+   {
+    "source": "a8ecbb9f-16f5-4aa5-b3a3-9a171a647b1f",
+    "target": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a8ecbb9f-16f5-4aa5-b3a3-9a171a647b1f",
+    "target": "ba3b673b-914b-4303-9a58-963ae5ceeeb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a8ecbb9f-16f5-4aa5-b3a3-9a171a647b1f",
+    "target": "708837da-631a-4d91-97b1-0f36f102473d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a8ecbb9f-16f5-4aa5-b3a3-9a171a647b1f",
+    "target": "6c617d20-40e0-48ee-8188-f0b16715a2f0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "Mirela acabou de ocultar o dispositivo nos seus pertences antes de se tornar o novo alvo de Domingos."
+   },
+   {
+    "source": "a8ecbb9f-16f5-4aa5-b3a3-9a171a647b1f",
+    "target": "9c1f1669-d088-4cb9-9476-ef0563acd623",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Mirela havia escondido o dispositivo em seu equipamento de tradução."
+   },
+   {
+    "source": "6c617d20-40e0-48ee-8188-f0b16715a2f0",
+    "target": "708837da-631a-4d91-97b1-0f36f102473d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6c617d20-40e0-48ee-8188-f0b16715a2f0",
+    "target": "074bb7c5-566c-4e33-b33a-4880b17a19a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6c617d20-40e0-48ee-8188-f0b16715a2f0",
+    "target": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6c617d20-40e0-48ee-8188-f0b16715a2f0",
+    "target": "9c1f1669-d088-4cb9-9476-ef0563acd623",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Domingos exigiu inspecionar os pertences de Mirela, forçando-a a reagir para não ser descoberta."
+   },
+   {
+    "source": "9c1f1669-d088-4cb9-9476-ef0563acd623",
+    "target": "f8819de0-22e1-4897-989f-a450c5c2a2d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9c1f1669-d088-4cb9-9476-ef0563acd623",
+    "target": "708837da-631a-4d91-97b1-0f36f102473d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9c1f1669-d088-4cb9-9476-ef0563acd623",
+    "target": "ba3b673b-914b-4303-9a58-963ae5ceeeb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c35-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "C",
+   "justification": "O inquérito é apresentado como iminente, em poucas horas, embora a premissa diga que começará em três dias."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Ezequiel exige informações sobre os explosivos que causaram o desabamento, mas a premissa reserva esse conhecimento a Gilberto e Olga, e Robson só lhe fala da carga no §7."
+  }
+ ]
+}

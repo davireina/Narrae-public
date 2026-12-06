@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c25-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Simone afirma saber da venda oculta dos direitos, mas Elaine lhe contou apenas que Abelardo e Viviane armaram uma fraude com as músicas (§7), sem mencionar a venda secreta estabelecida na premissa."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c18-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Jair afirma que há uma tentativa clara de encobrimento, mas a premissa e os §§3–5 não mostram que ele soube da adulteração do laudo ou de outra tentativa de encobrir o vazamento."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Patrícia trata a amostra como evidência crucial do esquema, mas a premissa e os §§6–8 não mostram que ela soube da origem da amostra ou de sua ligação com a fraude."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Murilo anexa um laudo técnico à denúncia, embora o §9 mostre Patrícia entregando-lhe apenas o frasco e nenhum trecho mostre como ele obteve o laudo."
+  }
+ ]
+}

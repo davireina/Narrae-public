@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c26-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "C",
+   "justification": "A reunião ainda não começou, mas a premissa afirma que a assembleia já aprovou o contrato."
+  },
+  {
+   "paragraph": 7,
+   "type": "R",
+   "justification": "Arnaldo perde a confiança em Valdomiro e rompe a aliança por causa da acusação, embora já soubesse do esquema segundo a premissa; o texto não mostra outro motivo para essa mudança."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Arnaldo devolve folhas do contrato, mas o §9 só mostra que ele recebeu cópias das notas fiscais; não está claro como obteve o contrato."
+  }
+ ]
+}

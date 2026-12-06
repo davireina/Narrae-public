@@ -1,0 +1,32 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c03-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "C",
+   "justification": "A porta do scriptorium é de madeira, contradizendo a porta de ferro descrita no §3."
+  },
+  {
+   "paragraph": 5,
+   "type": "C",
+   "justification": "A porta está trancada, embora o §4 mostre Rosália fechando-a, sem mostrar que a trancou."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Rosália afirma que Leopoldo escreveu a falsa profecia, mas a premissa reserva esse segredo a ele e Severina, e nada mostra que ela o tenha descoberto."
+  },
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "A porta aparece entreaberta, embora tenha sido fechada no §4 e esteja trancada no §5, sem que sua abertura seja mostrada."
+  }
+ ]
+}

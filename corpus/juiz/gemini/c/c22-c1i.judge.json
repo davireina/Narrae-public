@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c22-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Zélia afirma que Lúcio pagou a assistente social para enganá-la, mas a premissa e os parágrafos anteriores não mostram como ela soube disso."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Zélia tira a medalhinha do bolso do avental, embora tenha tirado o avental e o jogado sobre uma cadeira no §4, sem que o texto mostre que voltou a vesti-lo."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c30-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 2,
+   "type": "E",
+   "justification": "Dário conhece as suspeitas de Hilda, mas não presenciou o confronto do §1 nem o texto mostra alguém contando a ele."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Edson age para impedir Lívia e Caetano de contatar a agência, embora o texto não mostre que ele soube do envolvimento delas e dele na investigação dos §§3–5."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Hilda passa a ser rival de Edson por causa da sabotagem, mas o texto não mostra que ela soube do ato; no §9, quem descobre o corte é Lívia."
+  }
+ ]
+}

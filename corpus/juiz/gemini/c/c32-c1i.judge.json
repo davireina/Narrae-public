@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c32-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Fábio afirma conhecer a manipulação do vídeo e exige o arquivo original no terminal, mas a premissa reserva o conhecimento da edição a Regina e Cecília e o do backup a Renan, sem mostrar como Fábio descobriu qualquer um deles."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Cecília diz que Fábio conseguiu uma cópia bruta, mas Renan só lhe disse que ele fugiu com dados criptografados no §6, e nada mostra que ela soube da cópia do original."
+  }
+ ]
+}

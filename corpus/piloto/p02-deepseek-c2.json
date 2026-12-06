@@ -1,0 +1,773 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "p02-deepseek-c2",
+ "condition": "C2",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "Na casa da Rua das Acácias, em Ouro Preto, Helena prepara a venda do imóvel onde criou os filhos, marcada para sábado. Antes de morrer, o marido dela, Otávio, deixou com o filho Rodrigo uma carta em que reconhece Tomás, o caseiro da casa, como seu filho. Helena e Tomás não sabem da carta. Rodrigo e a irmã, Júlia, não se falam desde que ela deixou de pagar um empréstimo que ele lhe fez. Júlia é quem mais insiste na venda, e Tomás mora nos fundos da casa há vinte anos",
+ "genre": "",
+ "detail": "",
+ "entities": [
+  {
+   "id": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+   "name": "Helena",
+   "entity_type": "character"
+  },
+  {
+   "id": "0229a827-7fb1-4009-a4b1-e9be603ece35",
+   "name": "Otávio",
+   "entity_type": "character"
+  },
+  {
+   "id": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+   "name": "Rodrigo",
+   "entity_type": "character"
+  },
+  {
+   "id": "7902ba36-889c-4087-bffc-29c25420e97a",
+   "name": "Júlia",
+   "entity_type": "character"
+  },
+  {
+   "id": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+   "name": "Tomás",
+   "entity_type": "character"
+  },
+  {
+   "id": "d3fc0248-5da2-47ee-af65-a934220df523",
+   "name": "A casa da Rua das Acácias",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "03ce3244-368e-4988-a1fd-7f65a46fef5d",
+   "name": "Ouro Preto",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "84127737-24ef-4ece-a515-81e64db29a6d",
+   "name": "A carta de Otávio",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "1b5b5aad-19f3-4c37-b3ff-3ca1c58b9075",
+   "name": "O empréstimo de Rodrigo",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+ "events": [
+  {
+   "event_id": "0c553082-804f-449d-9a07-b8293ccdcb0d",
+   "prose": "Helena parou à porta dos fundos da casa da Rua das Acácias e chamou Tomás pelo nome. — A venda está marcada para sábado — disse ela, com a voz de quem encerrava um assunto. — Você terá de deixar os fundos da casa. Tomás, que morava ali havia vinte anos e servia a Helena, ficou parado com o pano de prato nas mãos, ouvindo o vento nas telhas. A resposta saiu baixa, sem o calor de antes: — Como a senhora quiser. Quando Helena se virou para sair, ele apertou o pano até os nós dos dedos ficarem brancos e fitou a porta com olhos duros."
+  },
+  {
+   "event_id": "700d93b0-22b2-4a33-88f0-3cf3a598a68a",
+   "prose": "Rodrigo entrou pelos fundos da Rua das Acácias e encontrou Tomás ainda junto à porta, o pano de prato torcido entre os dedos. Sem dizer nada de Helena, tirou do bolso uma carta amassada e a estendeu. — Otávio me mandou isto — disse. — Ele escreve que nós dois somos irmãos. Tomás não pegou o papel de imediato; seus olhos correram pelas linhas enquanto o vento batia nas telhas, e, quando enfim ergueu o rosto, encarou Rodrigo como se o visse pela primeira vez. — Irmãos — repetiu, a voz rouca."
+  },
+  {
+   "event_id": "05991d59-eb94-4d0b-87db-ed2c44716e06",
+   "prose": "Tomás encontrou Helena ainda na casa da Rua das Acácias e parou diante dela sem inclinar a cabeça. — Rodrigo me mostrou a carta de Otávio — disse, segurando o pano de prato como quem já não sabia o que fazer com ele. — Não aceito mais servir como caseiro. A voz saiu seca, e ele sustentou o olhar dela depois de dizer aquilo, sem o calor de antes. O vento nas telhas encheu o intervalo entre os dois. Tomás esperou só até ter certeza de que a frase ficara no ar, então virou-se e afastou-se."
+  },
+  {
+   "event_id": "7b7f4f47-fe79-4a20-9d1a-0ef2c09deac1",
+   "prose": "Helena atravessou a casa da Rua das Acácias até encontrar Rodrigo e parou diante dele, sem rodeios. — Quero ver a carta de Otávio — disse, estendendo a mão. — E quero saber por que você a escondeu de mim. Rodrigo hesitou, mas ela não recolheu os dedos nem desviou os olhos. — Se há algo ali que me diz respeito, não é você quem decide quando eu leio. O vento bateu nas telhas, e Helena permaneceu com a mão aberta, exigindo o papel, como se a hesitação dele já fosse uma resposta que não lhe bastava."
+  },
+  {
+   "event_id": "f6426744-e6de-4635-908d-1da9d6cfb1a2",
+   "prose": "Helena fechou os dedos sobre a carta antes que Rodrigo pudesse recuá-la e afastou-se um passo para lê-la à luz da janela. As palavras de Otávio reconheciam Tomás como seu filho, e a folha amassada tremia entre suas mãos. — Então é isso que você escondeu — disse, sem levantar os olhos. — Tomás é filho de Otávio, e você me escondeu isso. Quando enfim encarou Rodrigo, não havia hesitação em seu rosto, só uma mágoa dura. — Você tinha o papel e escolheu o silêncio; Tomás não me deve nada."
+  },
+  {
+   "event_id": "f3a4aaae-bf58-4023-a72a-95738691df57",
+   "prose": "Helena atravessou a casa até os fundos e encontrou Tomás junto ao tanque, com o pano de prato ainda na mão. Parou diante dele, sem rodeios, e disse: — Li a carta de Otávio. Você é filho dele. Não precisa mais deixar esta casa. A voz dela saiu firme, mas os dedos tocaram de leve o braço dele, como quem oferecia um lugar que antes não sabia ser dele. Tomás não correspondeu ao gesto; o olhar permaneceu duro, e ele deu um passo atrás. O vento nas telhas voltou a encher o intervalo, e Helena manteve a mão no ar por um instante antes de baixá-la."
+  },
+  {
+   "event_id": "97c36ead-89ce-471a-8911-5144be36dedc",
+   "prose": "Helena mandou chamar Júlia à casa da Rua das Acácias e a esperou junto à mesa, com a carta de Otávio ainda à vista. Quando Júlia chegou, Helena não rodeou: — Chamei você porque li a carta. Otávio reconhece Tomás como filho dele. Júlia ficou em silêncio, os olhos presos na folha, e depois desviou o olhar para a porta dos fundos. — E por que eu deveria confiar nele agora? — disse, com a voz mais dura do que antes. Helena tentou responder, mas Júlia já se afastava, e seus olhos voltaram-se para a porta dos fundos com uma frieza que antes não havia. A casa da Rua das Acácias continuou silenciosa ao redor das duas, e Helena permaneceu junto à mesa sem insistir."
+  },
+  {
+   "event_id": "44912d70-d84b-40fe-8b47-9ef58b807683",
+   "prose": "Sem responder a Helena, Júlia atravessou a casa da Rua das Acácias e procurou Tomás nos fundos. Encontrou-o junto ao tanque e parou diante dele, sem disfarçar a dureza no rosto. — Você se aproveita da carta de Otávio para ficar com o imóvel — disse. — Agora que sabe o que ela diz, quer que todos aceitem que a casa é sua. Tomás segurou o pano de prato, o corpo imóvel sob o olhar dela. — Vou contestar a venda — avisou Júlia, dando um passo à frente. — Não vou deixar você usar o nome de Otávio para tomar esta casa."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0229a827-7fb1-4009-a4b1-e9be603ece35",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d3fc0248-5da2-47ee-af65-a934220df523",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "03ce3244-368e-4988-a1fd-7f65a46fef5d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "84127737-24ef-4ece-a515-81e64db29a6d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "1b5b5aad-19f3-4c37-b3ff-3ca1c58b9075",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "0c553082-804f-449d-9a07-b8293ccdcb0d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Helena avisa Tomás que, com a venda marcada para sábado, ele terá de deixar os fundos da casa onde mora há vinte anos"
+   },
+   {
+    "id": "700d93b0-22b2-4a33-88f0-3cf3a598a68a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Rodrigo procura Tomás nos fundos da casa e lhe mostra a carta de Otávio, revelando que os dois são irmãos."
+   },
+   {
+    "id": "05991d59-eb94-4d0b-87db-ed2c44716e06",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Tomás procura Helena na casa e lhe conta que Rodrigo lhe mostrou a carta de Otávio, dizendo que não aceita mais servir como caseiro."
+   },
+   {
+    "id": "7b7f4f47-fe79-4a20-9d1a-0ef2c09deac1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Helena procura Rodrigo na casa da Rua das Acácias e exige ver a carta de Otávio, perguntando por que ele a escondeu dela."
+   },
+   {
+    "id": "f6426744-e6de-4635-908d-1da9d6cfb1a2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Helena toma a carta das mãos de Rodrigo e lê que Otávio reconhece Tomás como seu filho"
+   },
+   {
+    "id": "f3a4aaae-bf58-4023-a72a-95738691df57",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Helena vai até os fundos e diz a Tomás que leu a carta de Otávio: ele é filho de Otávio e não precisa mais deixar a casa."
+   },
+   {
+    "id": "97c36ead-89ce-471a-8911-5144be36dedc",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Helena chama Júlia à casa da Rua das Acácias e lhe conta que a carta de Otávio reconhece Tomás como filho dele."
+   },
+   {
+    "id": "44912d70-d84b-40fe-8b47-9ef58b807683",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Júlia procura Tomás nos fundos da casa e o acusa de se aproveitar da carta de Otávio para ficar com o imóvel, avisando que vai contestar a venda."
+   }
+  ],
+  "edges": [
+   {
+    "source": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "target": "0229a827-7fb1-4009-a4b1-e9be603ece35",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "target": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "target": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "7b7f4f47-fe79-4a20-9d1a-0ef2c09deac1",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "target": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "f6426744-e6de-4635-908d-1da9d6cfb1a2",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "target": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "target": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "f6426744-e6de-4635-908d-1da9d6cfb1a2",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "target": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "f3a4aaae-bf58-4023-a72a-95738691df57",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "0229a827-7fb1-4009-a4b1-e9be603ece35",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0229a827-7fb1-4009-a4b1-e9be603ece35",
+    "target": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0229a827-7fb1-4009-a4b1-e9be603ece35",
+    "target": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0229a827-7fb1-4009-a4b1-e9be603ece35",
+    "target": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "target": "0229a827-7fb1-4009-a4b1-e9be603ece35",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "target": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "target": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "estranged_from",
+    "axis": "affection",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "target": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "700d93b0-22b2-4a33-88f0-3cf3a598a68a",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "44912d70-d84b-40fe-8b47-9ef58b807683",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "target": "0229a827-7fb1-4009-a4b1-e9be603ece35",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "target": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "target": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "target": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "estranged_from",
+    "axis": "affection",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "target": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "97c36ead-89ce-471a-8911-5144be36dedc",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "target": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "44912d70-d84b-40fe-8b47-9ef58b807683",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "target": "0229a827-7fb1-4009-a4b1-e9be603ece35",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "0c553082-804f-449d-9a07-b8293ccdcb0d",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "05991d59-eb94-4d0b-87db-ed2c44716e06",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "target": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "700d93b0-22b2-4a33-88f0-3cf3a598a68a",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "222cf0e0-f862-4e71-a27c-abd2b3b4e811",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0c553082-804f-449d-9a07-b8293ccdcb0d",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0c553082-804f-449d-9a07-b8293ccdcb0d",
+    "target": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0c553082-804f-449d-9a07-b8293ccdcb0d",
+    "target": "700d93b0-22b2-4a33-88f0-3cf3a598a68a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Com a saída iminente de Tomás por causa da venda, Rodrigo decide que ele precisa saber a verdade antes de ir embora."
+   },
+   {
+    "source": "0c553082-804f-449d-9a07-b8293ccdcb0d",
+    "target": "05991d59-eb94-4d0b-87db-ed2c44716e06",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O aviso de que teria de deixar os fundos da casa torna urgente a cobrança de seu lugar."
+   },
+   {
+    "source": "0c553082-804f-449d-9a07-b8293ccdcb0d",
+    "target": "f3a4aaae-bf58-4023-a72a-95738691df57",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "Helena lhe anunciara a saída da casa; agora volta atrás dessa decisão."
+   },
+   {
+    "source": "700d93b0-22b2-4a33-88f0-3cf3a598a68a",
+    "target": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "700d93b0-22b2-4a33-88f0-3cf3a598a68a",
+    "target": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "700d93b0-22b2-4a33-88f0-3cf3a598a68a",
+    "target": "05991d59-eb94-4d0b-87db-ed2c44716e06",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ao saber pela carta que é filho de Otávio, Tomás vai confrontar Helena."
+   },
+   {
+    "source": "700d93b0-22b2-4a33-88f0-3cf3a598a68a",
+    "target": "f6426744-e6de-4635-908d-1da9d6cfb1a2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "Foi quando a carta veio à existência pública entre os irmãos, ajudando a entender por que Helena a procura."
+   },
+   {
+    "source": "05991d59-eb94-4d0b-87db-ed2c44716e06",
+    "target": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "05991d59-eb94-4d0b-87db-ed2c44716e06",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "05991d59-eb94-4d0b-87db-ed2c44716e06",
+    "target": "7b7f4f47-fe79-4a20-9d1a-0ef2c09deac1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Tomás conta a Helena sobre a carta, o que a leva a procurar Rodrigo para vê-la."
+   },
+   {
+    "source": "05991d59-eb94-4d0b-87db-ed2c44716e06",
+    "target": "f3a4aaae-bf58-4023-a72a-95738691df57",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Tomás já lhe dissera que não aceitava mais servir como caseiro, tornando urgente que Helena fosse falar com ele."
+   },
+   {
+    "source": "7b7f4f47-fe79-4a20-9d1a-0ef2c09deac1",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7b7f4f47-fe79-4a20-9d1a-0ef2c09deac1",
+    "target": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7b7f4f47-fe79-4a20-9d1a-0ef2c09deac1",
+    "target": "84127737-24ef-4ece-a515-81e64db29a6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7b7f4f47-fe79-4a20-9d1a-0ef2c09deac1",
+    "target": "f6426744-e6de-4635-908d-1da9d6cfb1a2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Helena exigiu ver a carta, e Rodrigo cedeu; da exigência vem a leitura."
+   },
+   {
+    "source": "f6426744-e6de-4635-908d-1da9d6cfb1a2",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f6426744-e6de-4635-908d-1da9d6cfb1a2",
+    "target": "7dd0017d-60a0-41d5-bf92-f4aae63a25f4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f6426744-e6de-4635-908d-1da9d6cfb1a2",
+    "target": "84127737-24ef-4ece-a515-81e64db29a6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f6426744-e6de-4635-908d-1da9d6cfb1a2",
+    "target": "f3a4aaae-bf58-4023-a72a-95738691df57",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Só depois de tomar a carta e ler que Otávio reconhece Tomás como filho, Helena vai procurá-lo."
+   },
+   {
+    "source": "f6426744-e6de-4635-908d-1da9d6cfb1a2",
+    "target": "97c36ead-89ce-471a-8911-5144be36dedc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Helena só pode contar a Júlia o que a carta diz porque a leu."
+   },
+   {
+    "source": "f6426744-e6de-4635-908d-1da9d6cfb1a2",
+    "target": "44912d70-d84b-40fe-8b47-9ef58b807683",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A leitura da carta de Otávio é o que dá a Tomás o direito que Júlia agora contesta."
+   },
+   {
+    "source": "f3a4aaae-bf58-4023-a72a-95738691df57",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f3a4aaae-bf58-4023-a72a-95738691df57",
+    "target": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f3a4aaae-bf58-4023-a72a-95738691df57",
+    "target": "97c36ead-89ce-471a-8911-5144be36dedc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "Ter contado primeiro a Tomás prepara o passo de informar a família."
+   },
+   {
+    "source": "97c36ead-89ce-471a-8911-5144be36dedc",
+    "target": "cae99cd0-bcc9-42fc-80cb-e46af17b5ad6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "97c36ead-89ce-471a-8911-5144be36dedc",
+    "target": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "97c36ead-89ce-471a-8911-5144be36dedc",
+    "target": "44912d70-d84b-40fe-8b47-9ef58b807683",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Saber que a carta reconhece Tomás como filho faz Júlia temer pela venda e ir confrontá-lo."
+   },
+   {
+    "source": "44912d70-d84b-40fe-8b47-9ef58b807683",
+    "target": "7902ba36-889c-4087-bffc-29c25420e97a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "44912d70-d84b-40fe-8b47-9ef58b807683",
+    "target": "62ac2f27-5c74-482d-9f02-7a44e863abba",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

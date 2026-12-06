@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "n04_drama_revelacao_retroativa",
+  "genre": "drama",
+  "title": "O recibo do cofre",
+  "premise": "Rui entrega um envelope a Dora e nada é dito. Semanas depois, Lia acha no cofre um recibo que revela que os dois já eram aliados desde aquela tarde. O evento tardio insere uma aliança datada do passado, com o evento anterior como causa: revelação retroativa, que é legítima e não deve ser acusada.",
+  "entities": {
+    "rui": "character",
+    "dora": "character",
+    "lia": "character",
+    "cofre": "non_character"
+  },
+  "bootstrap": {
+    "facts": [],
+    "relations": []
+  },
+  "events": [
+    {
+      "label": "e1",
+      "prose": "Na biblioteca vazia, Rui entregou um envelope lacrado a Dora e apertou a mão dela. Nenhum dos dois disse uma palavra. Quando saíram, cada um foi para um lado.",
+      "delta": {
+        "actor_id": "rui",
+        "action": "entrega um envelope lacrado a Dora na biblioteca",
+        "target_ids": ["dora"],
+        "time_index": 1,
+        "witnesses": [],
+        "causal_links": []
+      }
+    },
+    {
+      "label": "e2",
+      "prose": "Semanas depois, Lia abriu o cofre da família atrás de outro documento e encontrou um recibo assinado por Rui e Dora, datado do dia do envelope. Só então entendeu que os dois eram aliados desde aquela tarde na biblioteca.",
+      "delta": {
+        "actor_id": "lia",
+        "action": "abre o cofre da família e descobre que Rui e Dora já eram aliados",
+        "target_ids": ["cofre"],
+        "time_index": 3,
+        "witnesses": [],
+        "causal_links": [
+          {
+            "from_event": "e1",
+            "edge_type": "enables",
+            "reason": "o envelope da biblioteca deixou o recibo no cofre"
+          }
+        ],
+        "facts_introduced": [
+          {
+            "id": "f_recibo",
+            "content": "O recibo do cofre traz as assinaturas de Rui e Dora, datado do dia do envelope",
+            "about_ids": ["rui", "dora", "cofre"]
+          }
+        ],
+        "relational_changes": [
+          {
+            "source_id": "rui",
+            "target_id": "dora",
+            "relation_type": "allied_with",
+            "axis": "alliance",
+            "time_index": 1,
+            "reason_event": "e1"
+          },
+          {
+            "source_id": "dora",
+            "target_id": "rui",
+            "relation_type": "allied_with",
+            "axis": "alliance",
+            "time_index": 1,
+            "reason_event": "e1"
+          }
+        ]
+      }
+    }
+  ],
+  "validator_expected": {
+    "bootstrap_accepted": true,
+    "events": {
+      "e1": {"accepted": true},
+      "e2": {"accepted": true}
+    }
+  },
+  "analyzer_expected": {
+    "causal_edges": [
+      {"source": "e1", "target": "e2", "edge_type": "enables"}
+    ],
+    "relational_state": [
+      {"source": "rui", "target": "dora", "at": 0, "state": {}},
+      {"source": "rui", "target": "dora", "at": 1, "as_of": "e1", "state": {}},
+      {"source": "dora", "target": "rui", "at": 1, "as_of": "e1", "state": {}},
+      {"source": "rui", "target": "dora", "at": 1, "state": {"alliance": "allied_with"}},
+      {"source": "dora", "target": "rui", "at": 1, "state": {"alliance": "allied_with"}},
+      {"source": "rui", "target": "dora", "at": 3, "state": {"alliance": "allied_with"}},
+      {"source": "lia", "target": "rui", "at": 3, "state": {}}
+    ],
+    "knowledge": [
+      {"agent": "lia", "fact": "f_recibo", "t": 3}
+    ],
+    "absent_knowledge": [
+      {"agent": "rui", "fact": "f_recibo"},
+      {"agent": "dora", "fact": "f_recibo"}
+    ],
+    "violations": []
+  },
+  "blind_spots": [
+    {
+      "kind": "retroactive_insertion_is_accepted",
+      "note": "O grafo aceita a revelação retroativa e nenhum invariante a distingue de uma aresta inserida na hora: que o passado mudou depois do fato não é detectável, e não deve ser (foreshadowing é o caso simétrico). A diferença entre 'sempre esteve no grafo' e 'foi revelado depois' só existe nas sondas com as_of."
+    }
+  ]
+}

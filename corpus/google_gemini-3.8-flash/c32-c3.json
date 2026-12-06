@@ -1,0 +1,1610 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c32-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em São Paulo, em 2081, o testamento em vídeo da fundadora de uma empresa de robótica, Antonieta, será exibido oficialmente em três dias. Sua neta Regina e a advogada Cecília sabem que o vídeo foi editado por síntese digital para tirar do testamento o irmão de Regina, Fábio. O engenheiro-chefe Renan, leal a Antonieta, guarda o arquivo original num servidor de backup; só ele sabe disso. Fábio sabe que a avó gravou dois vídeos, mas só viu um deles.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "85479964-6a5e-448a-9e9f-e0959c9483db",
+   "name": "Regina",
+   "entity_type": "character"
+  },
+  {
+   "id": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+   "name": "Fábio",
+   "entity_type": "character"
+  },
+  {
+   "id": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+   "name": "Renan",
+   "entity_type": "character"
+  },
+  {
+   "id": "29536a89-50ea-498e-9c70-a9ee19d59710",
+   "name": "Cecília",
+   "entity_type": "character"
+  },
+  {
+   "id": "dabbb4cf-f926-4f04-826e-1ef1110c4dd5",
+   "name": "Antonieta",
+   "entity_type": "character"
+  },
+  {
+   "id": "1b86a3fd-f45f-46c1-abd8-8a14176eaa39",
+   "name": "empresa de robótica",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "f7d3b84a-8a8e-4ac1-be15-a2f024aadbad",
+   "name": "vídeo adulterado do testamento",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+   "name": "vídeo original do testamento",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "1b013096-1677-486e-b3bf-7cd097ff7761",
+   "name": "servidor de backup",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "1dd6e17a-c00f-42c1-a8b8-f73225d81269",
+   "name": "São Paulo",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+ "events": [
+  {
+   "event_id": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+   "prose": "Renan procurou Fábio nas dependências da empresa de robótica, decidido a agir antes da exibição pública do testamento. Ao encontrar o neto de Antonieta a sós, aproximou-se para selar uma aliança em respeito à memória da falecida. — O arquivo com o vídeo original do testamento de Antonieta está guardado no servidor de backup — revelou Renan, oferecendo seu apoio para que a verdadeira vontade dela seja preservada. Diante da revelação e do compromisso assumido, Fábio aceitou a união de forças com o homem leal à sua avó. Juntos, os dois estabeleceram um pacto firme para resguardar o registro autêntico a tempo."
+  },
+  {
+   "event_id": "106d5cc0-380c-4967-a013-998594874199",
+   "prose": "Sem perder tempo, Fábio dirigiu-se ao terminal e acessou o servidor de backup ali mesmo na empresa de robótica. Sob o olhar atento de Renan, ele navegou pelos diretórios do sistema até localizar o arquivo com o vídeo original do testamento de Antonieta. Com as mãos firmes no teclado, realizou a cópia completa do registro para assegurar o conteúdo autêntico. Ao concluir a transferência dos dados com sucesso, Fábio fitou o aliado e sentiu nascer nele a confiança por Renan."
+  },
+  {
+   "event_id": "88d52904-af68-4a26-a8d2-58ce4a47d79d",
+   "prose": "Ainda no terminal da empresa de robótica, Fábio abriu o arquivo recém-copiado e deu início à reprodução da gravação original. A imagem de Antonieta surgiu na tela, com a voz firme que ele conhecia tão bem preenchendo o ambiente silencioso. Conforme assistia ao vídeo, o rapaz ouviu a avó declarar com clareza a intenção de deixar metade da empresa de robótica para ele. A revelação direta daquelas palavras confirmou o verdadeiro propósito de Antonieta, fazendo-o absorver o impacto da herança que ela lhe destinara. Diante do monitor, Fábio permaneceu imóvel por um instante, ciente da magnitude do que acabara de descobrir sobre a sua parte na sucessão."
+  },
+  {
+   "event_id": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+   "prose": "Fábio virou o monitor na direção de Renan para confrontar a adulteração da herança e mostrou o vídeo original do testamento, no qual Antonieta declarava deixar metade da empresa de robótica para ele. A confirmação visual e sonora da fraude levou o rapaz a perder a confiança na irmã, passando a enxergar Regina abertamente como uma rival. — Veja isso, Renan; minha avó me deixou metade de tudo, e não podemos permitir que a gravação falsa prevaleça — afirmou Fábio com determinação. Diante daquela prova incontestável, os dois decidiram que impediriam a exibição do vídeo adulterado expondo a fraude cometida contra Fábio. Unidos no mesmo propósito, ambos selaram o plano de desmascarar a farsa diante de todos antes que fosse tarde demais."
+  },
+  {
+   "event_id": "9c7c991c-738e-4309-853d-61118e2169a5",
+   "prose": "Diante do terminal da empresa de robótica, Fábio voltou-se para Renan a fim de definir os passos seguintes daquela aliança. Os dois combinaram detalhadamente o plano de substituir o arquivo do vídeo adulterado pelo registro original diretamente na transmissão oficial do evento. Com a cópia autêntica em mãos, acertaram os momentos exatos em que a troca precisaria ocorrer no sistema para que todos assistissem à verdadeira vontade de Antonieta. — Vamos trocar o arquivo falso pelo original bem na hora da transmissão pública — determinou Fábio em tom resoluto. Renan assentiu, confirmando a coordenação do plano que desmascararia a farsa perante a empresa."
+  },
+  {
+   "event_id": "c626a2ab-f4f7-43c6-8632-2a842cbdef58",
+   "prose": "Renan voltou a atenção para os controles operacionais e começou a modificar as configurações da transmissão na empresa de robótica. Com comandos rápidos no teclado, ele reconfigurou o fluxo de dados para que a exibição oficial pudesse receber o arquivo autêntico em vez da gravação fraudada. O acesso interno permitiu que ele ajustasse os parâmetros da rede técnica sem chamar a atenção, garantindo a substituição no momento exato da transmissão. Ao concluir os ajustes nos painéis do sistema, Renan verificou a rota de envio que asseguraria a reprodução do vídeo original perante o público. Satisfeito com a preparação silenciosa daquela infraestrutura, ele finalizou o processo com o caminho devidamente liberado para a troca."
+  },
+  {
+   "event_id": "9a9ac9a5-0890-46c7-baf2-6491f34895e7",
+   "prose": "Afastando as mãos do teclado na empresa de robótica, Renan virou-se para Fábio para confirmar o sucesso dos ajustes. O rapaz fitou o aliado com firmeza antes de dar a notícia tão esperada. — A infraestrutura técnica está pronta para fazermos a troca dos vídeos durante a exibição pública — informou Renan. Fábio acolheu a confirmação com um aceno confiante, ciente de que a etapa necessária estava concluída. Com o caminho digital assegurado pelo colega, ambos permaneceram a postos para o momento da transmissão."
+  },
+  {
+   "event_id": "c8b557b0-bb80-4ae6-88a8-7bee6e23ca7f",
+   "prose": "Diante da confirmação técnica de Renan, Fábio deu um passo à frente junto ao terminal da empresa de robótica. Ele retirou o dispositivo de armazenamento que guardava a cópia do vídeo original do testamento e o estendeu com segurança ao aliado. O objeto continha o registro autêntico necessário para ser carregado na infraestrutura recém-preparada do sistema de transmissão. Renan recebeu a unidade em mãos, ciente da responsabilidade de inseri-la nos controles antes do início da exibição pública. Confiando no papel decisivo do companheiro, Fábio acompanhou o gesto em silêncio, pronto para a etapa seguinte daquele plano conjunto."
+  },
+  {
+   "event_id": "0fad9f03-563d-4acd-a2d2-290097e459ce",
+   "prose": "Com o dispositivo em mãos, Renan conectou a unidade ao terminal da empresa de robótica e iniciou a transferência dos dados. Seus dedos percorreram os comandos para integrar a cópia do vídeo original do testamento à fila de reprodução da rede técnica. Sob o olhar atento de Fábio, ele programou o arquivo autêntico para sobrepor com precisão o vídeo adulterado no instante da exibição pública. Uma barra de progresso confirmou o carregamento bem-sucedido do material na infraestrutura previamente ajustada. Renan concluiu a inserção nas configurações do sistema, garantindo que o registro verdadeiro tomasse o lugar da gravação fraudada durante a transmissão."
+  },
+  {
+   "event_id": "f0d1bb65-7b3c-428e-95ba-f16edf9ed6c1",
+   "prose": "Após verificar as linhas finais na tela do terminal da empresa de robótica, Renan voltou-se novamente para o aliado. — O arquivo do vídeo original foi integrado à fila de exibição e está pronto para ir ao ar no dia do testamento — confirmou ele com firmeza. Em seguida, os dois se debruçaram sobre os controles para ajustar os últimos parâmetros técnicos da transmissão. Juntos, definiram as configurações necessárias para garantir que a exibição do registro autêntico ocorresse de forma automática e irreversível durante a cerimônia oficial. Diante do painel concluído, Fábio sustentou o olhar do colega com plena confiança no sucesso daquela etapa decisiva."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "85479964-6a5e-448a-9e9f-e0959c9483db",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "29536a89-50ea-498e-9c70-a9ee19d59710",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "dabbb4cf-f926-4f04-826e-1ef1110c4dd5",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "1b86a3fd-f45f-46c1-abd8-8a14176eaa39",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "f7d3b84a-8a8e-4ac1-be15-a2f024aadbad",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "1b013096-1677-486e-b3bf-7cd097ff7761",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "1dd6e17a-c00f-42c1-a8b8-f73225d81269",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "9ef39d5d-1569-4aaa-8658-448cf24cf90d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O vídeo do testamento oficial foi alterado por síntese digital para deserdar Fábio."
+   },
+   {
+    "id": "8204b004-781e-4047-a2af-5bc50578a5ec",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O arquivo com o vídeo original do testamento de Antonieta está guardado no servidor de backup."
+   },
+   {
+    "id": "5cd27f55-6adc-43e0-b532-b4387dc2409a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Antonieta gravou dois vídeos diferentes para registrar sua vontade testamentária."
+   },
+   {
+    "id": "ce1b54e9-e8de-4d9b-9be1-ebb778db3e31",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O vídeo do testamento de Antonieta será exibido publicamente em três dias."
+   },
+   {
+    "id": "74af50c4-b738-4299-bf7e-fa633228052f",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "d834120c-0268-4155-a3d4-58b62eb6e51b",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Renan procura Fábio na empresa de robótica e revela que o vídeo original do testamento de Antonieta está guardado no servidor de backup."
+   },
+   {
+    "id": "4a70c178-4049-4821-9a76-f78efab64515",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Renan decidiu apoiar Fábio para preservar a verdadeira vontade de Antonieta antes da exibição do testamento."
+   },
+   {
+    "id": "106d5cc0-380c-4967-a013-998594874199",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Fábio acessa o servidor de backup na empresa de robótica e copia o vídeo original do testamento de Antonieta."
+   },
+   {
+    "id": "c393af9a-0557-49c6-ad22-a4fcc6603070",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Fábio obteve uma cópia do arquivo do vídeo original do testamento de Antonieta."
+   },
+   {
+    "id": "88d52904-af68-4a26-a8d2-58ce4a47d79d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Fábio assiste à cópia do vídeo original do testamento e descobre que Antonieta pretendia deixar metade da empresa de robótica para ele."
+   },
+   {
+    "id": "58035417-7b44-4aa4-b2c9-48c6831650ab",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "No vídeo original do testamento, Antonieta declara que deixa metade da empresa de robótica para Fábio."
+   },
+   {
+    "id": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Fábio procura Renan na empresa de robótica e mostra o vídeo original do testamento para confrontar a adulteração da herança."
+   },
+   {
+    "id": "b67c99d3-49bc-4a93-96e8-f1e14eea6c51",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Fábio e Renan decidem impedir a exibição do vídeo adulterado expondo a fraude cometida contra Fábio."
+   },
+   {
+    "id": "9c7c991c-738e-4309-853d-61118e2169a5",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Fábio e Renan combinam um plano de substituir o arquivo do vídeo adulterado pelo vídeo original na transmissão oficial da empresa de robótica."
+   },
+   {
+    "id": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Fábio e Renan planejam trocar o arquivo do vídeo adulterado pelo vídeo original durante a transmissão pública na empresa de robótica."
+   },
+   {
+    "id": "c626a2ab-f4f7-43c6-8632-2a842cbdef58",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Renan altera o sistema de transmissão na empresa de robótica para permitir a substituição do vídeo adulterado pelo vídeo original na exibição oficial."
+   },
+   {
+    "id": "8c7115c2-1946-4dfe-9a42-346ad5060e30",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Renan preparou a infraestrutura técnica na empresa de robótica para substituir a transmissão do vídeo adulterado pela do vídeo original."
+   },
+   {
+    "id": "9a9ac9a5-0890-46c7-baf2-6491f34895e7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Renan informa a Fábio na empresa de robótica que a infraestrutura técnica está pronta para a troca dos vídeos durante a exibição pública."
+   },
+   {
+    "id": "c8b557b0-bb80-4ae6-88a8-7bee6e23ca7f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Fábio entrega a Renan na empresa de robótica o dispositivo com a cópia do vídeo original do testamento para carregá-la no sistema de transmissão."
+   },
+   {
+    "id": "2d4c227a-9750-43de-811f-f3f529abdd97",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Fábio entregou a cópia do vídeo original do testamento a Renan para que seja inserida no sistema de transmissão da empresa de robótica."
+   },
+   {
+    "id": "0fad9f03-563d-4acd-a2d2-290097e459ce",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Renan insere a cópia do vídeo original do testamento no sistema de transmissão da empresa de robótica para substituir o vídeo adulterado."
+   },
+   {
+    "id": "9ed2eb7d-354b-4946-b2c9-ee214ce8f339",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Renan carregou com sucesso o arquivo do vídeo original do testamento no sistema de transmissão da empresa de robótica, programado para sobrepor o vídeo adulterado durante a exibição pública."
+   },
+   {
+    "id": "f0d1bb65-7b3c-428e-95ba-f16edf9ed6c1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Renan confirma a Fábio na empresa de robótica que o arquivo do vídeo original foi integrado à fila de exibição e está pronto para ir ao ar no dia do testamento"
+   },
+   {
+    "id": "41278c36-2f11-4927-8313-af700a73b99e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Renan e Fábio ajustaram os últimos parâmetros técnicos para garantir que a exibição do vídeo original ocorra de forma automática e irreversível durante a cerimônia oficial na empresa de robótica."
+   }
+  ],
+  "edges": [
+   {
+    "source": "85479964-6a5e-448a-9e9f-e0959c9483db",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "85479964-6a5e-448a-9e9f-e0959c9483db",
+    "target": "dabbb4cf-f926-4f04-826e-1ef1110c4dd5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "grandchild_of",
+    "axis": "kinship",
+    "reason_event": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "85479964-6a5e-448a-9e9f-e0959c9483db",
+    "target": "29536a89-50ea-498e-9c70-a9ee19d59710",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "target": "85479964-6a5e-448a-9e9f-e0959c9483db",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "target": "85479964-6a5e-448a-9e9f-e0959c9483db",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "time_index": 4,
+    "basis_facts": [
+     "58035417-7b44-4aa4-b2c9-48c6831650ab",
+     "b67c99d3-49bc-4a93-96e8-f1e14eea6c51"
+    ]
+   },
+   {
+    "source": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "target": "85479964-6a5e-448a-9e9f-e0959c9483db",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "time_index": 4,
+    "basis_facts": [
+     "58035417-7b44-4aa4-b2c9-48c6831650ab",
+     "b67c99d3-49bc-4a93-96e8-f1e14eea6c51"
+    ]
+   },
+   {
+    "source": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "target": "dabbb4cf-f926-4f04-826e-1ef1110c4dd5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "grandchild_of",
+    "axis": "kinship",
+    "reason_event": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "time_index": 1,
+    "basis_facts": [
+     "8204b004-781e-4047-a2af-5bc50578a5ec",
+     "4a70c178-4049-4821-9a76-f78efab64515"
+    ]
+   },
+   {
+    "source": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "106d5cc0-380c-4967-a013-998594874199",
+    "time_index": 2,
+    "basis_facts": [
+     "4a70c178-4049-4821-9a76-f78efab64515",
+     "c393af9a-0557-49c6-ad22-a4fcc6603070"
+    ]
+   },
+   {
+    "source": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "target": "dabbb4cf-f926-4f04-826e-1ef1110c4dd5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loyal_to",
+    "axis": "affection",
+    "reason_event": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "target": "1b86a3fd-f45f-46c1-abd8-8a14176eaa39",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "time_index": 1,
+    "basis_facts": [
+     "8204b004-781e-4047-a2af-5bc50578a5ec",
+     "4a70c178-4049-4821-9a76-f78efab64515"
+    ]
+   },
+   {
+    "source": "29536a89-50ea-498e-9c70-a9ee19d59710",
+    "target": "85479964-6a5e-448a-9e9f-e0959c9483db",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dabbb4cf-f926-4f04-826e-1ef1110c4dd5",
+    "target": "85479964-6a5e-448a-9e9f-e0959c9483db",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "grandmother_of",
+    "axis": "kinship",
+    "reason_event": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dabbb4cf-f926-4f04-826e-1ef1110c4dd5",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "grandmother_of",
+    "axis": "kinship",
+    "reason_event": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5d44c3f2-19a5-4b1e-8a8a-10de0bb104cf",
+    "target": "85479964-6a5e-448a-9e9f-e0959c9483db",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9ef39d5d-1569-4aaa-8658-448cf24cf90d",
+    "target": "f7d3b84a-8a8e-4ac1-be15-a2f024aadbad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ef39d5d-1569-4aaa-8658-448cf24cf90d",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8204b004-781e-4047-a2af-5bc50578a5ec",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8204b004-781e-4047-a2af-5bc50578a5ec",
+    "target": "1b013096-1677-486e-b3bf-7cd097ff7761",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5cd27f55-6adc-43e0-b532-b4387dc2409a",
+    "target": "f7d3b84a-8a8e-4ac1-be15-a2f024aadbad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5cd27f55-6adc-43e0-b532-b4387dc2409a",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5cd27f55-6adc-43e0-b532-b4387dc2409a",
+    "target": "dabbb4cf-f926-4f04-826e-1ef1110c4dd5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ce1b54e9-e8de-4d9b-9be1-ebb778db3e31",
+    "target": "f7d3b84a-8a8e-4ac1-be15-a2f024aadbad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "74af50c4-b738-4299-bf7e-fa633228052f",
+    "target": "85479964-6a5e-448a-9e9f-e0959c9483db",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "74af50c4-b738-4299-bf7e-fa633228052f",
+    "target": "9ef39d5d-1569-4aaa-8658-448cf24cf90d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "74af50c4-b738-4299-bf7e-fa633228052f",
+    "target": "5cd27f55-6adc-43e0-b532-b4387dc2409a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "74af50c4-b738-4299-bf7e-fa633228052f",
+    "target": "ce1b54e9-e8de-4d9b-9be1-ebb778db3e31",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d834120c-0268-4155-a3d4-58b62eb6e51b",
+    "target": "29536a89-50ea-498e-9c70-a9ee19d59710",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "d834120c-0268-4155-a3d4-58b62eb6e51b",
+    "target": "9ef39d5d-1569-4aaa-8658-448cf24cf90d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d834120c-0268-4155-a3d4-58b62eb6e51b",
+    "target": "5cd27f55-6adc-43e0-b532-b4387dc2409a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d834120c-0268-4155-a3d4-58b62eb6e51b",
+    "target": "ce1b54e9-e8de-4d9b-9be1-ebb778db3e31",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "8204b004-781e-4047-a2af-5bc50578a5ec",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "5cd27f55-6adc-43e0-b532-b4387dc2409a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "ce1b54e9-e8de-4d9b-9be1-ebb778db3e31",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "4a70c178-4049-4821-9a76-f78efab64515",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "c393af9a-0557-49c6-ad22-a4fcc6603070",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "b67c99d3-49bc-4a93-96e8-f1e14eea6c51",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "58035417-7b44-4aa4-b2c9-48c6831650ab",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "8c7115c2-1946-4dfe-9a42-346ad5060e30",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "2d4c227a-9750-43de-811f-f3f529abdd97",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "9ed2eb7d-354b-4946-b2c9-ee214ce8f339",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "7f021bff-1416-4ae1-9533-9234ef8ee881",
+    "target": "41278c36-2f11-4927-8313-af700a73b99e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "5cd27f55-6adc-43e0-b532-b4387dc2409a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "ce1b54e9-e8de-4d9b-9be1-ebb778db3e31",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "4a70c178-4049-4821-9a76-f78efab64515",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "8204b004-781e-4047-a2af-5bc50578a5ec",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "c393af9a-0557-49c6-ad22-a4fcc6603070",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "58035417-7b44-4aa4-b2c9-48c6831650ab",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "b67c99d3-49bc-4a93-96e8-f1e14eea6c51",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "8c7115c2-1946-4dfe-9a42-346ad5060e30",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "2d4c227a-9750-43de-811f-f3f529abdd97",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "9ed2eb7d-354b-4946-b2c9-ee214ce8f339",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "f503beb7-c4b2-4226-8902-4610c6f8cff5",
+    "target": "41278c36-2f11-4927-8313-af700a73b99e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "target": "1b013096-1677-486e-b3bf-7cd097ff7761",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "target": "5cd27f55-6adc-43e0-b532-b4387dc2409a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "target": "8204b004-781e-4047-a2af-5bc50578a5ec",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "target": "8204b004-781e-4047-a2af-5bc50578a5ec",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "target": "ce1b54e9-e8de-4d9b-9be1-ebb778db3e31",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "target": "4a70c178-4049-4821-9a76-f78efab64515",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "df0b3645-2e30-448e-9ba4-1b1da9c7d30d",
+    "target": "106d5cc0-380c-4967-a013-998594874199",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Renan revelou a Fábio a localização do vídeo original no servidor de backup."
+   },
+   {
+    "source": "4a70c178-4049-4821-9a76-f78efab64515",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4a70c178-4049-4821-9a76-f78efab64515",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "106d5cc0-380c-4967-a013-998594874199",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "106d5cc0-380c-4967-a013-998594874199",
+    "target": "1b013096-1677-486e-b3bf-7cd097ff7761",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "106d5cc0-380c-4967-a013-998594874199",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "106d5cc0-380c-4967-a013-998594874199",
+    "target": "8204b004-781e-4047-a2af-5bc50578a5ec",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "106d5cc0-380c-4967-a013-998594874199",
+    "target": "4a70c178-4049-4821-9a76-f78efab64515",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "106d5cc0-380c-4967-a013-998594874199",
+    "target": "c393af9a-0557-49c6-ad22-a4fcc6603070",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "106d5cc0-380c-4967-a013-998594874199",
+    "target": "88d52904-af68-4a26-a8d2-58ce4a47d79d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Fábio só pode assistir ao vídeo original porque obteve uma cópia do arquivo no servidor de backup."
+   },
+   {
+    "source": "c393af9a-0557-49c6-ad22-a4fcc6603070",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c393af9a-0557-49c6-ad22-a4fcc6603070",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "88d52904-af68-4a26-a8d2-58ce4a47d79d",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "88d52904-af68-4a26-a8d2-58ce4a47d79d",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "88d52904-af68-4a26-a8d2-58ce4a47d79d",
+    "target": "c393af9a-0557-49c6-ad22-a4fcc6603070",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "88d52904-af68-4a26-a8d2-58ce4a47d79d",
+    "target": "58035417-7b44-4aa4-b2c9-48c6831650ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "88d52904-af68-4a26-a8d2-58ce4a47d79d",
+    "target": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Fábio assistiu ao vídeo original e agora procura Renan para discutir a prova de seu direito à herança."
+   },
+   {
+    "source": "58035417-7b44-4aa4-b2c9-48c6831650ab",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "58035417-7b44-4aa4-b2c9-48c6831650ab",
+    "target": "dabbb4cf-f926-4f04-826e-1ef1110c4dd5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "58035417-7b44-4aa4-b2c9-48c6831650ab",
+    "target": "1b86a3fd-f45f-46c1-abd8-8a14176eaa39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "58035417-7b44-4aa4-b2c9-48c6831650ab",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "target": "58035417-7b44-4aa4-b2c9-48c6831650ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "target": "58035417-7b44-4aa4-b2c9-48c6831650ab",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "target": "c393af9a-0557-49c6-ad22-a4fcc6603070",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "target": "4a70c178-4049-4821-9a76-f78efab64515",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "target": "b67c99d3-49bc-4a93-96e8-f1e14eea6c51",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c04db52f-ce45-42ce-8b11-d06101f725fc",
+    "target": "9c7c991c-738e-4309-853d-61118e2169a5",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após confrontarem a fraude e concordarem em impedir a exibição do vídeo adulterado, Fábio e Renan definem como sabotar a transmissão oficial."
+   },
+   {
+    "source": "b67c99d3-49bc-4a93-96e8-f1e14eea6c51",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b67c99d3-49bc-4a93-96e8-f1e14eea6c51",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b67c99d3-49bc-4a93-96e8-f1e14eea6c51",
+    "target": "85479964-6a5e-448a-9e9f-e0959c9483db",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9c7c991c-738e-4309-853d-61118e2169a5",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9c7c991c-738e-4309-853d-61118e2169a5",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9c7c991c-738e-4309-853d-61118e2169a5",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9c7c991c-738e-4309-853d-61118e2169a5",
+    "target": "f7d3b84a-8a8e-4ac1-be15-a2f024aadbad",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9c7c991c-738e-4309-853d-61118e2169a5",
+    "target": "b67c99d3-49bc-4a93-96e8-f1e14eea6c51",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9c7c991c-738e-4309-853d-61118e2169a5",
+    "target": "c393af9a-0557-49c6-ad22-a4fcc6603070",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9c7c991c-738e-4309-853d-61118e2169a5",
+    "target": "ce1b54e9-e8de-4d9b-9be1-ebb778db3e31",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9c7c991c-738e-4309-853d-61118e2169a5",
+    "target": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9c7c991c-738e-4309-853d-61118e2169a5",
+    "target": "c626a2ab-f4f7-43c6-8632-2a842cbdef58",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O plano combinado entre Renan e Fábio levou Renan a configurar o sistema de transmissão para a troca dos arquivos."
+   },
+   {
+    "source": "9c7c991c-738e-4309-853d-61118e2169a5",
+    "target": "c8b557b0-bb80-4ae6-88a8-7bee6e23ca7f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O plano combinado entre Fábio e Renan exige o carregamento do arquivo original na transmissão pública."
+   },
+   {
+    "source": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "target": "1b86a3fd-f45f-46c1-abd8-8a14176eaa39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "target": "f7d3b84a-8a8e-4ac1-be15-a2f024aadbad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c626a2ab-f4f7-43c6-8632-2a842cbdef58",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c626a2ab-f4f7-43c6-8632-2a842cbdef58",
+    "target": "1b86a3fd-f45f-46c1-abd8-8a14176eaa39",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c626a2ab-f4f7-43c6-8632-2a842cbdef58",
+    "target": "f7d3b84a-8a8e-4ac1-be15-a2f024aadbad",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c626a2ab-f4f7-43c6-8632-2a842cbdef58",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c626a2ab-f4f7-43c6-8632-2a842cbdef58",
+    "target": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c626a2ab-f4f7-43c6-8632-2a842cbdef58",
+    "target": "4a70c178-4049-4821-9a76-f78efab64515",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c626a2ab-f4f7-43c6-8632-2a842cbdef58",
+    "target": "8c7115c2-1946-4dfe-9a42-346ad5060e30",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c626a2ab-f4f7-43c6-8632-2a842cbdef58",
+    "target": "9a9ac9a5-0890-46c7-baf2-6491f34895e7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Renan preparou a infraestrutura técnica e agora comunica a Fábio a prontidão do sistema."
+   },
+   {
+    "source": "c626a2ab-f4f7-43c6-8632-2a842cbdef58",
+    "target": "0fad9f03-563d-4acd-a2d2-290097e459ce",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A preparação técnica anterior da infraestrutura permitiu a inserção direta do arquivo original no fluxo de exibição."
+   },
+   {
+    "source": "8c7115c2-1946-4dfe-9a42-346ad5060e30",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8c7115c2-1946-4dfe-9a42-346ad5060e30",
+    "target": "1b86a3fd-f45f-46c1-abd8-8a14176eaa39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8c7115c2-1946-4dfe-9a42-346ad5060e30",
+    "target": "f7d3b84a-8a8e-4ac1-be15-a2f024aadbad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8c7115c2-1946-4dfe-9a42-346ad5060e30",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9a9ac9a5-0890-46c7-baf2-6491f34895e7",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9a9ac9a5-0890-46c7-baf2-6491f34895e7",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9a9ac9a5-0890-46c7-baf2-6491f34895e7",
+    "target": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9a9ac9a5-0890-46c7-baf2-6491f34895e7",
+    "target": "8c7115c2-1946-4dfe-9a42-346ad5060e30",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9a9ac9a5-0890-46c7-baf2-6491f34895e7",
+    "target": "8c7115c2-1946-4dfe-9a42-346ad5060e30",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9a9ac9a5-0890-46c7-baf2-6491f34895e7",
+    "target": "c8b557b0-bb80-4ae6-88a8-7bee6e23ca7f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A confirmação de Renan de que o sistema está preparado permite que Fábio forneça a cópia do vídeo para inserção na infraestrutura de transmissão."
+   },
+   {
+    "source": "c8b557b0-bb80-4ae6-88a8-7bee6e23ca7f",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c8b557b0-bb80-4ae6-88a8-7bee6e23ca7f",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c8b557b0-bb80-4ae6-88a8-7bee6e23ca7f",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c8b557b0-bb80-4ae6-88a8-7bee6e23ca7f",
+    "target": "c393af9a-0557-49c6-ad22-a4fcc6603070",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c8b557b0-bb80-4ae6-88a8-7bee6e23ca7f",
+    "target": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c8b557b0-bb80-4ae6-88a8-7bee6e23ca7f",
+    "target": "8c7115c2-1946-4dfe-9a42-346ad5060e30",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c8b557b0-bb80-4ae6-88a8-7bee6e23ca7f",
+    "target": "2d4c227a-9750-43de-811f-f3f529abdd97",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c8b557b0-bb80-4ae6-88a8-7bee6e23ca7f",
+    "target": "0fad9f03-563d-4acd-a2d2-290097e459ce",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Fábio entregou o dispositivo com a cópia original a Renan justamente para que ele o carregasse no sistema."
+   },
+   {
+    "source": "2d4c227a-9750-43de-811f-f3f529abdd97",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2d4c227a-9750-43de-811f-f3f529abdd97",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2d4c227a-9750-43de-811f-f3f529abdd97",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2d4c227a-9750-43de-811f-f3f529abdd97",
+    "target": "1b86a3fd-f45f-46c1-abd8-8a14176eaa39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0fad9f03-563d-4acd-a2d2-290097e459ce",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0fad9f03-563d-4acd-a2d2-290097e459ce",
+    "target": "1b86a3fd-f45f-46c1-abd8-8a14176eaa39",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0fad9f03-563d-4acd-a2d2-290097e459ce",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0fad9f03-563d-4acd-a2d2-290097e459ce",
+    "target": "2d4c227a-9750-43de-811f-f3f529abdd97",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0fad9f03-563d-4acd-a2d2-290097e459ce",
+    "target": "8c7115c2-1946-4dfe-9a42-346ad5060e30",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0fad9f03-563d-4acd-a2d2-290097e459ce",
+    "target": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0fad9f03-563d-4acd-a2d2-290097e459ce",
+    "target": "9ed2eb7d-354b-4946-b2c9-ee214ce8f339",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0fad9f03-563d-4acd-a2d2-290097e459ce",
+    "target": "f0d1bb65-7b3c-428e-95ba-f16edf9ed6c1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A inserção do vídeo original no sistema permitiu a Renan confirmar a prontidão da substituição a Fábio."
+   },
+   {
+    "source": "9ed2eb7d-354b-4946-b2c9-ee214ce8f339",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ed2eb7d-354b-4946-b2c9-ee214ce8f339",
+    "target": "1b86a3fd-f45f-46c1-abd8-8a14176eaa39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ed2eb7d-354b-4946-b2c9-ee214ce8f339",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ed2eb7d-354b-4946-b2c9-ee214ce8f339",
+    "target": "f7d3b84a-8a8e-4ac1-be15-a2f024aadbad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f0d1bb65-7b3c-428e-95ba-f16edf9ed6c1",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f0d1bb65-7b3c-428e-95ba-f16edf9ed6c1",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f0d1bb65-7b3c-428e-95ba-f16edf9ed6c1",
+    "target": "9ed2eb7d-354b-4946-b2c9-ee214ce8f339",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f0d1bb65-7b3c-428e-95ba-f16edf9ed6c1",
+    "target": "68c3a9b3-4cdb-4076-9a05-f43d7cb5f88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f0d1bb65-7b3c-428e-95ba-f16edf9ed6c1",
+    "target": "4a70c178-4049-4821-9a76-f78efab64515",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f0d1bb65-7b3c-428e-95ba-f16edf9ed6c1",
+    "target": "41278c36-2f11-4927-8313-af700a73b99e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "41278c36-2f11-4927-8313-af700a73b99e",
+    "target": "629314dd-4251-49a8-ae74-5c9e3dd18441",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "41278c36-2f11-4927-8313-af700a73b99e",
+    "target": "62a28a07-30be-434a-bbfa-0af72bf4ea07",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "41278c36-2f11-4927-8313-af700a73b99e",
+    "target": "1b86a3fd-f45f-46c1-abd8-8a14176eaa39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "41278c36-2f11-4927-8313-af700a73b99e",
+    "target": "84104f85-0e6b-4f12-bdc4-6d494d9cb90f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

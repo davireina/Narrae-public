@@ -1,0 +1,814 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c06-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na Academia de Lumiar, a prova de ascensão a mago pleno será em dois dias, e só um candidato passa: Heitor ou sua rival Lucinda. Heitor e o bibliotecário Amadeu sabem que Heitor recebeu de Amadeu as questões da prova. O zelador Bento sabe que Amadeu vende às escondidas cópias dos tomos proibidos da biblioteca. A arquimaga Filomena, que aplica a prova, sabe que as questões vazaram, mas não para quem. Lucinda quer denunciar qualquer irregularidade, mas ainda não sabe de nada.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "36132866-5ed9-4457-85a0-023f74a47d21",
+   "name": "Heitor",
+   "entity_type": "character"
+  },
+  {
+   "id": "75973a00-98f1-4050-94c5-c075532e84d2",
+   "name": "Lucinda",
+   "entity_type": "character"
+  },
+  {
+   "id": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+   "name": "Amadeu",
+   "entity_type": "character"
+  },
+  {
+   "id": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+   "name": "Bento",
+   "entity_type": "character"
+  },
+  {
+   "id": "f0f1884c-085f-40e6-8150-0498e5eb9036",
+   "name": "Filomena",
+   "entity_type": "character"
+  },
+  {
+   "id": "ae170878-8a06-43b2-b151-4690e0b047ff",
+   "name": "Academia de Lumiar",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "a4b370d8-a5bb-4629-82fc-89a7122a81a1",
+   "name": "Biblioteca de Lumiar",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "d65e9dba-479d-4824-9f54-3a53e35f2e78",
+   "name": "Prova de ascensão",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "48be3b69-dd21-4e48-b024-9c3402497d88",
+   "name": "Tomos proibidos",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+ "events": [
+  {
+   "event_id": "47c6c310-f5c7-492b-bfd3-2acf3cf1e117",
+   "prose": "Bento aproximou-se de Amadeu entre as estantes da Biblioteca de Lumiar, encurralando o bibliotecário com passos firmes. Sem rodeios, encarou o homem e desferiu a chantagem com voz contida.\n— Eu sei da venda dos tomos proibidos a Filomena, e todos saberão se você não fizer exatamente o que eu mandar — ameaçou Bento, sustentando o olhar.\nAmadeu empalideceu diante das palavras, sentindo o peso daquela dívida forçada recair sobre seus ombros. A partir daquele instante, qualquer réstia de confiança se desfez, restando ao bibliotecário apenas a desconfiança e a certeza de que estava nas mãos de Bento."
+  },
+  {
+   "event_id": "62f6dfed-a190-4fd2-a988-78ab3df9509f",
+   "prose": "Perturbado com a ameaça recente, Amadeu dirigiu-se à Academia de Lumiar para encontrar Heitor, seu cúmplice. Ao ficar diante dele, o bibliotecário não conteve o desespero e cobrou uma postura imediata do aliado.\n— Você precisa intervir agora e me ajudar contra a chantagem de Bento, ou estaremos os dois arruinados — exigiu Amadeu, com a voz tomada pela urgência.\nA cobrança repentina impôs a Heitor o peso de uma dívida para com o parceiro, deixando-o atado àquela obrigação indesejada. Diante daquela pressão, a confiança mútua que sustentava a aliança ruiu, e Heitor passou a encarar Amadeu com desconfiança."
+  },
+  {
+   "event_id": "b948b73b-90ee-4715-a6db-9899d10a310b",
+   "prose": "Heitor foi até a Biblioteca de Lumiar e interceptou Bento entre os corredores silenciosos. Sem perder tempo com cortesias, ele deu um passo à frente e tentou suborná-lo para que a chantagem contra Amadeu chegasse ao fim.\n— Diga o seu preço e esqueça essa história de uma vez por todas — propôs Heitor, encarando o chantagista com firmeza.\nBento recuou ligeiramente, medindo o homem diante de si com frieza, sem demonstrar qualquer intenção de aceitar a oferta de pronto. O confronto velado fez ruir qualquer possibilidade de entendimento, instalando uma desconfiança imediata e mútua entre Heitor e Bento."
+  },
+  {
+   "event_id": "b1723e0b-0401-4a2f-ab4b-588668df5bd0",
+   "prose": "Bento soltou um riso seco e desdenhou da proposta que acabara de ouvir. Sustentando uma expressão implacável diante de Heitor, ele elevou as apostas sem hesitar.\n— Essa ninharia não compra o meu silêncio; quero o dobro desse valor, ou revelarei agora mesmo o esquema da prova a Filomena — exigiu Bento, com a voz carregada de veneno.\nA recusa e a nova chantagem atingiram Heitor em cheio, fazendo com que a desconfiança que sentia se transformasse em um ressentimento profundo contra o homem à sua frente. Encurralado pelas novas exigências, Heitor viu-se atado a uma dívida forçada com Bento, ciente de que estava sob o domínio do chantagista."
+  },
+  {
+   "event_id": "c47363e6-2867-4b41-a46d-fd6ea821519e",
+   "prose": "Ainda na Biblioteca de Lumiar, Heitor foi ao encontro de Amadeu para prestar contas do fracasso com o chantagista. Diante do cúmplice, ele não disfarçou a tensão acumulada ao expor a nova realidade que os cercava.\n— Bento dobrou o valor exigido e ameaçou contar tudo a Filomena se não receber o que quer; você precisa arranjar uma solução definitiva para isso agora mesmo — cobrou Heitor, encarando o bibliotecário com rigidez.\nA desconfiança que Heitor já alimentava em relação ao parceiro azedou por completo, transformando-se em um ressentimento amargo por se ver arrastado àquele beco sem saída. Apesar da animosidade crescente, os dois permaneciam atados pelo mesmo pacto secreto e pela dívida que ainda os prendia um ao outro."
+  },
+  {
+   "event_id": "117ab2f5-beb4-42db-8a28-f3e3367629f9",
+   "prose": "Amadeu absorveu a cobrança com o maxilar tenso, fitando Heitor antes de articular uma saída desesperada para os dois. Baixando o tom de voz para manter o segredo entre as estantes da Biblioteca de Lumiar, ele propôs um contra-ataque direto.\n— Nós podemos incriminar Bento pelo roubo dos tomos proibidos ou acusá-lo pelo vazamento diante de Filomena; só assim calaremos a boca dele de uma vez por todas — sugeriu Amadeu, com os olhos fixos no aliado.\nA manobra deliberada para destruir o chantagista selou uma ruptura definitiva, transformando Amadeu em rival declarado de Bento. Mesmo ressentido com a condução dos fatos, Heitor escutou o plano que pretendia livrá-los daquele cerco perigoso."
+  },
+  {
+   "event_id": "1cb5d773-9fb4-460d-a1f1-44314309dcff",
+   "prose": "Heitor assentiu com um gesto firme de cabeça, aceitando o plano arriscado para se livrar da armadilha que o sufocava. Carregando o peso do ressentimento contra o chantagista a quem ainda devia, ele cruzou as dependências da Academia de Lumiar até alcançar o armário de materiais de Bento. Com passos cautelosos, abriu a porta do compartimento e deslizou um dos tomos proibidos entre os frascos e ferramentas guardados. Ao fechar a tranca e selar a armação contra o homem que o chantageava e desconfiava dele, Heitor consolidou de vez sua rivalidade com Bento. Aquele volume oculto seria a prova fabricada para aniquilar o adversário antes que ele cumprisse suas ameaças."
+  },
+  {
+   "event_id": "10e270cf-e1f5-4ac1-95fe-2f504f49a146",
+   "prose": "Lucinda avistou Heitor no momento exato em que ele deixava a área de materiais de Bento com passos apressados e uma atitude visivelmente suspeita. A postura furtiva do homem despertou de imediato a desconfiança de Lucinda, que passou a duvidar de cada movimento dele. Determinada a não deixar escapar nenhum deslize, ela decidiu vigiá-lo de perto para desmascarar qualquer trapaça que estivesse em andamento. Entre os corredores da Academia de Lumiar, a tensão que já alimentava a mútua rivalidade entre os dois ganhou um novo foco de vigilância severa."
+  },
+  {
+   "event_id": "d81546aa-1097-4100-8786-dabd42c9c0ea",
+   "prose": "Movida pela desconfiança recente, Lucinda aproximou-se do armário de materiais de Bento na Academia de Lumiar para averiguar o que havia atraído o rival até ali. Ao abrir as portas do compartimento e examinar o espaço entre os frascos, ela deparou com o tomo proibido recém-escondido no fundo da prateleira. Seus dedos tocaram a encadernação vedada, confirmando a gravidade daquele achado inesperado no armário pessoal do colega. Diante da presença daquele volume ilícito guardado em segredo, Lucinda passou a desconfiar de Bento, julgando-o responsável pela posse do material proibido. Com o semblante endurecido, ela fechou lentamente o móvel, certa de que Bento ocultava segredos perigosos na academia."
+  },
+  {
+   "event_id": "9aade8a5-a28c-48e0-98b6-477e603856a9",
+   "prose": "Com o volume ilícito firme sob o braço, Lucinda dirigiu-se aos aposentos da arquimaga Filomena na Academia de Lumiar, decidida a expor as irregularidades antes do início da prova. Ao ser recebida pela superiora, pousou o tomo proibido sobre a mesa e declarou com firmeza: — Encontrei isto guardado no armário de materiais de Bento. Naquele instante de denúncia formal, Lucinda assumiu Bento abertamente como seu rival. Diante da postura da arquimaga ao receber a grave acusação, Lucinda passou a confiar em Filomena para conduzir a punição devida."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "75973a00-98f1-4050-94c5-c075532e84d2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "f0f1884c-085f-40e6-8150-0498e5eb9036",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ae170878-8a06-43b2-b151-4690e0b047ff",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "a4b370d8-a5bb-4629-82fc-89a7122a81a1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "d65e9dba-479d-4824-9f54-3a53e35f2e78",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "48be3b69-dd21-4e48-b024-9c3402497d88",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "47c6c310-f5c7-492b-bfd3-2acf3cf1e117",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Bento aborda Amadeu na Biblioteca de Lumiar e chantageia o bibliotecário, ameaçando revelar a venda de tomos proibidos a Filomena."
+   },
+   {
+    "id": "62f6dfed-a190-4fd2-a988-78ab3df9509f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Amadeu procura Heitor na Academia de Lumiar para exigir ajuda contra a chantagem de Bento, abalando a confiança entre os dois cúmplices."
+   },
+   {
+    "id": "b948b73b-90ee-4715-a6db-9899d10a310b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Heitor aborda Bento na Biblioteca de Lumiar e tenta suborná-lo para cessar a chantagem contra Amadeu."
+   },
+   {
+    "id": "b1723e0b-0401-4a2f-ab4b-588668df5bd0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Bento rejeita o suborno de Heitor e exige uma quantia ainda maior sob ameaça de delatar o esquema da prova a Filomena."
+   },
+   {
+    "id": "c47363e6-2867-4b41-a46d-fd6ea821519e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Heitor procura Amadeu na Biblioteca de Lumiar para relatar que Bento aumentou a chantagem e cobrar uma solução definitiva do bibliotecário."
+   },
+   {
+    "id": "117ab2f5-beb4-42db-8a28-f3e3367629f9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Amadeu sugere a Heitor incriminar Bento pelo roubo dos tomos proibidos ou pelo vazamento perante Filomena, para silenciar o chantagista."
+   },
+   {
+    "id": "1cb5d773-9fb4-460d-a1f1-44314309dcff",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Heitor concorda com o plano de Amadeu e esconde um dos tomos proibidos no armário de materiais de Bento para incriminá-lo."
+   },
+   {
+    "id": "10e270cf-e1f5-4ac1-95fe-2f504f49a146",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Lucinda flagra Heitor saindo apressado da área de materiais de Bento com atitude suspeita e decide vigiá-lo de perto para desmascarar qualquer trapaça."
+   },
+   {
+    "id": "d81546aa-1097-4100-8786-dabd42c9c0ea",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Lucinda investiga o armário de materiais de Bento na Academia de Lumiar e encontra o tomo proibido recém-escondido por Heitor."
+   },
+   {
+    "id": "9aade8a5-a28c-48e0-98b6-477e603856a9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Lucinda leva o tomo proibido encontrado no armário de Bento até a arquimaga Filomena na Academia de Lumiar para denunciar irregularidades antes da prova."
+   }
+  ],
+  "edges": [
+   {
+    "source": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "target": "75973a00-98f1-4050-94c5-c075532e84d2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "target": "f0f1884c-085f-40e6-8150-0498e5eb9036",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "target": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "target": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "62f6dfed-a190-4fd2-a988-78ab3df9509f",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "target": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "62f6dfed-a190-4fd2-a988-78ab3df9509f",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "target": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "c47363e6-2867-4b41-a46d-fd6ea821519e",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b948b73b-90ee-4715-a6db-9899d10a310b",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "b1723e0b-0401-4a2f-ab4b-588668df5bd0",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "b1723e0b-0401-4a2f-ab4b-588668df5bd0",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "1cb5d773-9fb4-460d-a1f1-44314309dcff",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "75973a00-98f1-4050-94c5-c075532e84d2",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "75973a00-98f1-4050-94c5-c075532e84d2",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "10e270cf-e1f5-4ac1-95fe-2f504f49a146",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "75973a00-98f1-4050-94c5-c075532e84d2",
+    "target": "f0f1884c-085f-40e6-8150-0498e5eb9036",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "75973a00-98f1-4050-94c5-c075532e84d2",
+    "target": "f0f1884c-085f-40e6-8150-0498e5eb9036",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "9aade8a5-a28c-48e0-98b6-477e603856a9",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "75973a00-98f1-4050-94c5-c075532e84d2",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d81546aa-1097-4100-8786-dabd42c9c0ea",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "75973a00-98f1-4050-94c5-c075532e84d2",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9aade8a5-a28c-48e0-98b6-477e603856a9",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "target": "f0f1884c-085f-40e6-8150-0498e5eb9036",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "47c6c310-f5c7-492b-bfd3-2acf3cf1e117",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "47c6c310-f5c7-492b-bfd3-2acf3cf1e117",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "117ab2f5-beb4-42db-8a28-f3e3367629f9",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "target": "f0f1884c-085f-40e6-8150-0498e5eb9036",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b948b73b-90ee-4715-a6db-9899d10a310b",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "f0f1884c-085f-40e6-8150-0498e5eb9036",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f0f1884c-085f-40e6-8150-0498e5eb9036",
+    "target": "75973a00-98f1-4050-94c5-c075532e84d2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f0f1884c-085f-40e6-8150-0498e5eb9036",
+    "target": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f0f1884c-085f-40e6-8150-0498e5eb9036",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4b7415fd-2ade-4434-a9c1-0544e8d81d19",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "47c6c310-f5c7-492b-bfd3-2acf3cf1e117",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "47c6c310-f5c7-492b-bfd3-2acf3cf1e117",
+    "target": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "47c6c310-f5c7-492b-bfd3-2acf3cf1e117",
+    "target": "48be3b69-dd21-4e48-b024-9c3402497d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "47c6c310-f5c7-492b-bfd3-2acf3cf1e117",
+    "target": "62f6dfed-a190-4fd2-a988-78ab3df9509f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A chantagem de Bento força Amadeu a recorrer urgentemente a Heitor para salvar sua posição."
+   },
+   {
+    "source": "62f6dfed-a190-4fd2-a988-78ab3df9509f",
+    "target": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "62f6dfed-a190-4fd2-a988-78ab3df9509f",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "62f6dfed-a190-4fd2-a988-78ab3df9509f",
+    "target": "b948b73b-90ee-4715-a6db-9899d10a310b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Amadeu exigiu a ajuda de Heitor para conter a chantagem de Bento."
+   },
+   {
+    "source": "b948b73b-90ee-4715-a6db-9899d10a310b",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b948b73b-90ee-4715-a6db-9899d10a310b",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b948b73b-90ee-4715-a6db-9899d10a310b",
+    "target": "b1723e0b-0401-4a2f-ab4b-588668df5bd0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A tentativa de suborno de Heitor dá a Bento a certeza do desespero de Heitor, ampliando sua chantagem."
+   },
+   {
+    "source": "b1723e0b-0401-4a2f-ab4b-588668df5bd0",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b1723e0b-0401-4a2f-ab4b-588668df5bd0",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b1723e0b-0401-4a2f-ab4b-588668df5bd0",
+    "target": "c47363e6-2867-4b41-a46d-fd6ea821519e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa de Bento e a exigência de quantia maior forçam Heitor a confrontar Amadeu novamente."
+   },
+   {
+    "source": "b1723e0b-0401-4a2f-ab4b-588668df5bd0",
+    "target": "1cb5d773-9fb4-460d-a1f1-44314309dcff",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A escalada da chantagem de Bento força Heitor a agir ativamente contra ele."
+   },
+   {
+    "source": "c47363e6-2867-4b41-a46d-fd6ea821519e",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c47363e6-2867-4b41-a46d-fd6ea821519e",
+    "target": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c47363e6-2867-4b41-a46d-fd6ea821519e",
+    "target": "117ab2f5-beb4-42db-8a28-f3e3367629f9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A cobrança desesperada de Heitor força Amadeu a planejar uma contraofensiva contra Bento."
+   },
+   {
+    "source": "117ab2f5-beb4-42db-8a28-f3e3367629f9",
+    "target": "9ebf19c4-9423-403c-b9f8-610af8c7cfed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "117ab2f5-beb4-42db-8a28-f3e3367629f9",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "117ab2f5-beb4-42db-8a28-f3e3367629f9",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "117ab2f5-beb4-42db-8a28-f3e3367629f9",
+    "target": "1cb5d773-9fb4-460d-a1f1-44314309dcff",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A proposta de Amadeu fornece a Heitor o plano para incriminar o chantagista."
+   },
+   {
+    "source": "1cb5d773-9fb4-460d-a1f1-44314309dcff",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1cb5d773-9fb4-460d-a1f1-44314309dcff",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1cb5d773-9fb4-460d-a1f1-44314309dcff",
+    "target": "48be3b69-dd21-4e48-b024-9c3402497d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1cb5d773-9fb4-460d-a1f1-44314309dcff",
+    "target": "10e270cf-e1f5-4ac1-95fe-2f504f49a146",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Heitor precisou ir ao armário de Bento para plantar o tomo proibido, expondo-se aos olhos de Lucinda na Academia."
+   },
+   {
+    "source": "1cb5d773-9fb4-460d-a1f1-44314309dcff",
+    "target": "d81546aa-1097-4100-8786-dabd42c9c0ea",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Heitor havia acabado de esconder o tomo proibido no armário de Bento."
+   },
+   {
+    "source": "10e270cf-e1f5-4ac1-95fe-2f504f49a146",
+    "target": "75973a00-98f1-4050-94c5-c075532e84d2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "10e270cf-e1f5-4ac1-95fe-2f504f49a146",
+    "target": "36132866-5ed9-4457-85a0-023f74a47d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "10e270cf-e1f5-4ac1-95fe-2f504f49a146",
+    "target": "d81546aa-1097-4100-8786-dabd42c9c0ea",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após flagrar Heitor saindo apressado da área de Bento, Lucinda decide averiguar o local."
+   },
+   {
+    "source": "10e270cf-e1f5-4ac1-95fe-2f504f49a146",
+    "target": "9aade8a5-a28c-48e0-98b6-477e603856a9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Lucinda vigiava a área após flagrar Heitor em atitude suspeita."
+   },
+   {
+    "source": "d81546aa-1097-4100-8786-dabd42c9c0ea",
+    "target": "75973a00-98f1-4050-94c5-c075532e84d2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d81546aa-1097-4100-8786-dabd42c9c0ea",
+    "target": "a949b8d2-0f1a-492c-88a3-910b0b29e3a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d81546aa-1097-4100-8786-dabd42c9c0ea",
+    "target": "48be3b69-dd21-4e48-b024-9c3402497d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d81546aa-1097-4100-8786-dabd42c9c0ea",
+    "target": "9aade8a5-a28c-48e0-98b6-477e603856a9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Lucinda encontrou o tomo proibido no armário de Bento e decide formalizar a denúncia a Filomena."
+   },
+   {
+    "source": "9aade8a5-a28c-48e0-98b6-477e603856a9",
+    "target": "75973a00-98f1-4050-94c5-c075532e84d2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9aade8a5-a28c-48e0-98b6-477e603856a9",
+    "target": "f0f1884c-085f-40e6-8150-0498e5eb9036",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9aade8a5-a28c-48e0-98b6-477e603856a9",
+    "target": "48be3b69-dd21-4e48-b024-9c3402497d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

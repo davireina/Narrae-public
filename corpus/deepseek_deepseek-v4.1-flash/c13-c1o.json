@@ -1,0 +1,23 @@
+{
+ "format": "narrae-baseline",
+ "version": 1,
+ "narrative_id": "c13-c1o",
+ "condition": "C1",
+ "mode": "oneshot",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "Na cidade de Pedrafria, o rei Evaristo deve presidir em quatro dias o torneio diante dos embaixadores dos reinos vizinhos. O físico Abílio e a guarda Natália sabem que o rei está cego há um mês e governa apenas pelas aparências. O embaixador Félix, aliado de Pedrafria, sabe que o anel que deu ao rei no último inverno causa a cegueira. A princesa Ludmila percebeu que o pai esconde uma fraqueza, mas não sabe qual, e só ela pode tomar o lugar dele no torneio.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "paragraphs": [
+  "Naquela manhã, o físico Abílio foi conduzido por Natália até os aposentos do rei Evaristo, onde examinou os olhos do monarca à luz de uma vela. O rei mantinha o rosto firme e perguntava se os embaixadores já haviam chegado. Abílio respondeu que não, mas que a cegueira não vinha de velhice nem de ferida. — Vossa Majestade precisa tirar o anel — disse ele. Evaristo fechou a mão sobre a joia e ordenou que ninguém tocasse nela.",
+  "Natália procurou o embaixador Félix no salão de pedra e notou que ele observava o anel do rei de longe. Félix sorriu e perguntou se o monarca dormia bem. A guarda respondeu que o rei dormia pouco e que a joia nunca saía de sua mão. — Um presente tão valioso deve permanecer onde está — declarou Félix. Natália percebeu o temor disfarçado na voz dele e decidiu vigiá-lo.",
+  "A princesa Ludmila ouviu a conversa atrás de uma coluna e, mais tarde, confrontou Natália no pátio. — Meu pai esconde uma fraqueza, e você sabe qual é — afirmou Ludmila. Natália hesitou, mas não negou. Abílio apareceu então e contou que o anel envenenava os olhos do rei. Ludmila cerrou os punhos e disse que somente ela poderia substituí-lo no torneio.",
+  "Abílio levou Ludmila e Natália ao laboratório e mostrou uma pequena lente queimada pelo metal do anel. Ele explicou que a cegueira era lenta e que, sem a joia, o rei talvez recuperasse parte da visão. Ludmila quis arrancar o anel imediatamente, mas Abílio avisou que o rei não permitiria. — Se ele continuar usando isso, não verá nem o próprio torneio — disse o físico. Natália prometeu encontrar um modo de trocar a joia sem que Evaristo percebesse.",
+  "Félix enviou um criado para vigiar o laboratório e soube da lente queimada. Ele procurou Ludmila e ofereceu ajuda para cuidar do rei durante os jogos. — Pedrafria precisa de um governante forte, não de uma princesa impulsiva — disse Félix com falsa doçura. Ludmila agradeceu friamente e recusou. O embaixador retirou-se, mas deixou claro que esperava o rei no trono no dia do torneio.",
+  "Na terceira noite, Natália conseguiu entrar nos aposentos reais enquanto Abílio preparava uma réplica de bronze. O rei dormia profundamente, com o anel ainda no dedo. Ludmila segurou a mão do pai e sussurrou que precisava daquela joia. — Faça rápido, antes que ele acorde — pediu Natália. Abílio trocou o anel verdadeiro pela réplica e guardou o original num lenço.",
+  "Ao amanhecer, Evaristo acordou e afirmou que via sombras onde antes havia apenas escuridão. Abílio examinou-o e percebeu que a vista retornava aos poucos. O rei, porém, sentiu falta do peso do anel e ordenou uma busca. Natália escondeu o lenço com a joia sob as tábuas do estábulo. Ludmila manteve-se calma e disse que o ourives poderia fazer outro anel para a cerimônia.",
+  "Félix descobriu a réplica no dedo do rei e exigiu explicações diante da corte. — Esse anel não é meu presente, e alguém aqui quer cegar Pedrafria para os aliados — acusou ele. Evaristo não entendia o alvoroço, mas reconheceu que enxergava melhor. Ludmila deu um passo à frente e revelou que mandara trocar a joia. Félix empalideceu quando ela ordenou que trouxessem o anel verdadeiro para ser examinado.",
+  "Abílio apresentou o anel envolto em panos e mostrou que o metal escurecia qualquer superfície viva. Os embaixadores dos reinos vizinhos murmuravam entre si. Félix tentou negar, mas Natália trouxe o criado que o vira comprar o veneno. — O presente era uma corrente, não uma aliança — declarou Ludmila diante de todos. Evaristo, ainda fraco, ordenou que Félix fosse preso até o fim do torneio.",
+  "No quarto dia, o rei Evaristo apareceu na tribuna, mas não conseguia enxergar bem o campo. Ludmila tomou o estandarte real e anunciou que lutaria em nome do pai. — Que os embaixadores vejam que Pedrafria não se governa por sombras — disse ela. Natália ficou ao lado da princesa, e Abílio guardou o anel envenenado como prova. Os reinos vizinhos aplaudiram, e Félix assistiu à derrota de seus planos atrás das grades."
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c30-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 2,
+   "type": "E",
+   "justification": "Dário está ciente das suspeitas levantadas por Hilda, mas o confronto do §1 ocorreu com Edson e o texto não mostra Dário sabendo dele."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Hilda passa a ser rival de Edson por causa da sabotagem, mas o texto não mostra que ela soube do ato cometido por ele nesse parágrafo."
+  }
+ ]
+}

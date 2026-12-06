@@ -1,0 +1,1833 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c25-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Manaus, a cantora Simone faz o show de lançamento do disco em quatro dias e lá assina o contrato da turnê. Seu empresário, Abelardo, e a produtora Viviane sabem que venderam os direitos das músicas dela a uma gravadora sem avisá-la. O guitarrista Ronaldo, ex-namorado de Simone, compôs metade dessas músicas sem nunca ser creditado e guarda as gravações das composições; só ele sabe que elas existem. Elaine, irmã de Simone, viu na mesa de Abelardo um contrato com o nome de uma gravadora, mas não o leu.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+   "name": "Simone",
+   "entity_type": "character"
+  },
+  {
+   "id": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+   "name": "Abelardo",
+   "entity_type": "character"
+  },
+  {
+   "id": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+   "name": "Viviane",
+   "entity_type": "character"
+  },
+  {
+   "id": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+   "name": "Ronaldo",
+   "entity_type": "character"
+  },
+  {
+   "id": "455eedbc-912e-48ea-8411-55ef33ba296e",
+   "name": "Elaine",
+   "entity_type": "character"
+  },
+  {
+   "id": "c066c5ad-cce9-4580-a97b-e31d393d63c1",
+   "name": "Manaus",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "73ccb216-e2dd-49fb-ba91-8ca00c8afac0",
+   "name": "gravadora",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "65258e07-eae6-4b2d-8bc2-4e9304c7398b",
+   "name": "disco de Simone",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "1934593e-b639-4ff2-84ab-638b50408c95",
+   "name": "contrato da turnê",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "0733b423-9ca3-4fd9-87b9-35053c1cffe0",
+   "name": "contrato de cessão de direitos",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "8ad156f3-dce5-4b1c-b41c-c3fad9ad6e54",
+   "name": "gravações originais",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+ "events": [
+  {
+   "event_id": "a84a0a91-6f07-4571-bb59-a2e8df0262c3",
+   "prose": "Elaine aproximou-se da irmã com passos cautelosos, aproveitando o momento a sós para lhe dar o recado em Manaus. Ela tocou o braço de Simone e manteve a voz baixa para que apenas ela ouvisse o alerta.\n— Vi um contrato com o nome de uma gravadora em cima da mesa de trabalho do Abelardo — avisou Elaine, séria.\nSimone encarou a irmã em silêncio enquanto processava a informação sobre o empresário. Naquele instante, a certeza que tinha a respeito de Abelardo ruiu, dando lugar a uma profunda desconfiança sobre o que ele vinha fazendo pelas suas costas."
+  },
+  {
+   "event_id": "5ee9b026-0581-4d10-b75c-630fbff4e83d",
+   "prose": "Determinada a tirar a história a limpo, Simone procurou o empresário e o encarou com firmeza, sem disfarçar a tensão que pairava entre os dois. Ela não hesitou em colocar as cartas na mesa diante do homem que cuidava de sua carreira.\n— Que contrato de gravadora é esse em cima da sua mesa de trabalho, Abelardo? — cobrou ela, exigindo explicações imediatas sobre o papel.\nSurpreendido pela acusação direta, Abelardo sentiu o peso do questionamento e fitou a cantora com frieza, perdendo a confiança que mantinha nela ao perceber que seus passos estavam sendo vigiados. Diante do olhar incisivo de Simone, o empresário manteve a compostura, embora o clima no ambiente se tornasse subitamente hostil."
+  },
+  {
+   "event_id": "0b964862-954a-4010-b057-9abd2a371fed",
+   "prose": "Abelardo sustentou o olhar de Simone e esboçou um gesto de desdém com a mão para disfarçar o incômodo.\n— Você está se preocupando à toa, Simone — disse ele, mantendo a voz firme e controlada. — Aquele papel é apenas uma proposta preliminar de distribuição para a turnê aqui em Manaus, nada além disso.\nEle ajeitou a postura para reforçar a autoridade de empresário, ocultando qualquer menção à negociação definitiva das faixas do disco. Simone continuou a encará-lo, enquanto a desconfiança mútua pesava no ar entre os dois."
+  },
+  {
+   "event_id": "97ec634f-58db-4d0d-8539-3e5547c750c8",
+   "prose": "Ainda inquieta com a conversa, Simone foi ao encontro de Ronaldo para desabafar sobre o que acabara de presenciar. Ela sentiu que podia confiar no ex-parceiro de banda e decidiu compartilhar a inquietação que a consumia desde o confronto com o empresário.\n— Enfrontei o Abelardo por causa de um contrato de gravadora na mesa dele, mas ele jurou que é só uma proposta preliminar de divulgação para a turnê aqui em Manaus — relatou ela, desconfiada.\nSimone olhou nos olhos de Ronaldo, buscando algum respaldo diante da frieza com que fora tratada momentos antes.\n— Preciso que você avalie a postura dele com isso tudo, Ronaldo, porque não consigo afastar a suspeita de que ele está escondendo as verdadeiras intenções dele com esse documento."
+  },
+  {
+   "event_id": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+   "prose": "Ronaldo respirou fundo diante da inquietação de Simone e decidiu que não podia mais esconder a verdade que guardava. Ele fitou a cantora com seriedade antes de fazer a confissão que mudaria a relação entre os dois.\n— Fui eu quem compôs metade das músicas do seu disco, Simone, mesmo sem receber os créditos por nenhuma delas — revelou ele, sustentando o olhar atônito da parceira. — E eu guardo as gravações originais que comprovam a minha autoria de cada uma dessas faixas.\nA revelação selou uma aliança imediata entre eles, unindo-os diante da ameaça representada pelos passos de Abelardo."
+  },
+  {
+   "event_id": "aef20626-9af3-4df4-9b82-5085add32b68",
+   "prose": "Simone absorveu o impacto da revelação e encarou Ronaldo com uma determinação renovada. Diante da prova que ele mantinha guardada, ela percebeu que tinham em mãos o instrumento necessário para desarmar as manobras do empresário.\n— Nós vamos usar essas gravações originais para confrontar o Abelardo — propôs ela, com a voz firme. — Não vou assinar o contrato da turnê sem que ele esclareça tudo e garanta os seus créditos de autoria no disco.\nRonaldo assentiu com a cabeça, selando o acordo entre os dois para encurralar Abelardo antes de qualquer novo passo."
+  },
+  {
+   "event_id": "6677b16a-f596-4fdd-ba35-e1e4e56d97f0",
+   "prose": "Determinada a agir, Simone foi direto ao encontro de Viviane com um novo sentimento de desconfiança estampado no olhar. Sem rodeios, a cantora encarou a produtora para deixar clara sua posição irrevogável antes de qualquer novo passo nos palcos.\n— Eu exijo ver o contrato da gravadora agora mesmo, Viviane — declarou Simone, em tom inflexível. — Não vou assinar o contrato da turnê de Manaus até que esse contrato com a gravadora e os direitos de composição das faixas sejam plenamente esclarecidos e auditados.\nViviane sustentou a firmeza da artista, que cruzou os braços indicando que não recuaria daquela exigência."
+  },
+  {
+   "event_id": "5da2c787-ed08-432d-9690-56085728b4a0",
+   "prose": "Viviane procurou Abelardo imediatamente, tomada por uma desconfiança crescente em relação aos passos de Simone. Ao encontrar o aliado a sós, a produtora expôs a gravidade da postura adotada pela cantora.\n— A Simone me avisou que não vai assinar o contrato da turnê de Manaus até que a questão com a gravadora e os direitos de composição sejam esclarecidos e auditados — relatou Viviane, em tom urgente. — Ela está desconfiada da transação, e nós precisamos acelerar e pressioná-la a assinar o contrato da turnê agora mesmo, antes do show.\nAbelardo ouviu a proposta com atenção sombria, ciente do perigo iminente caso a manobra com as faixas fosse descoberta antes do palco de Manaus."
+  },
+  {
+   "event_id": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+   "prose": "Abelardo foi ao encontro de Simone disposto a liquidar qualquer resistência e colocou o contrato da turnê diante dela com rispidez. Sob o peso da mútua desconfiança, o empresário encarou a cantora com frieza para enquadrá-la de vez.\n— Você vai assinar o contrato da turnê agora mesmo, Simone — intimou Abelardo, em tom categórico. — Se recusar, eu cancelo a apresentação de lançamento em Manaus imediatamente.\nDiante da chantagem declarada, os laços profissionais se romperam em definitivo, transformando os dois em rivais abertos. Simone sustentou o olhar afrontoso do empresário, absorvendo o ultimato que selava a hostilidade irremediável entre eles."
+  },
+  {
+   "event_id": "d01aa774-2529-4ab5-a154-7f98379c8952",
+   "prose": "Logo após o confronto, Simone foi ao encontro de Ronaldo em Manaus, buscando o apoio de seu parceiro de banda e aliado de confiança. Com o semblante tenso, a cantora relatou a intimidação que acabara de sofrer nas mãos do empresário.\n— O Abelardo me encurralou e exigiu que eu assine o contrato da turnê agora mesmo, ameaçando cancelar a apresentação de lançamento aqui em Manaus se eu recusar — contou ela, com firmeza na voz. — Traga as gravações originais para confrontarmos o Abelardo juntos, Ronaldo.\nA cantora deixou claro que os dois usariam as fitas para fazer o empresário recuar no cancelamento e formalizar os créditos autorais de vez. Diante da gravidade da chantagem, Ronaldo assentiu, pronto para agir ao lado da artista."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "455eedbc-912e-48ea-8411-55ef33ba296e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "c066c5ad-cce9-4580-a97b-e31d393d63c1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "73ccb216-e2dd-49fb-ba91-8ca00c8afac0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "65258e07-eae6-4b2d-8bc2-4e9304c7398b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "1934593e-b639-4ff2-84ab-638b50408c95",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "0733b423-9ca3-4fd9-87b9-35053c1cffe0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "8ad156f3-dce5-4b1c-b41c-c3fad9ad6e54",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O show de lançamento do disco de Simone acontecerá em Manaus em quatro dias, ocasião em que o contrato da turnê será assinado."
+   },
+   {
+    "id": "0a9b10a0-35a1-48c5-96fc-0e11654724d2",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Abelardo e Viviane venderam os direitos autorais das músicas do disco de Simone para uma gravadora por meio de um contrato de cessão de direitos, sem o conhecimento de Simone."
+   },
+   {
+    "id": "9d20d628-6e6c-48be-acb6-e467dd7c8c88",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ronaldo compôs metade das músicas do disco de Simone sem receber créditos de autoria."
+   },
+   {
+    "id": "7f4c4062-525d-44c6-8c31-1531d3b11fe9",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ronaldo guarda as gravações originais que comprovam a autoria de suas composições."
+   },
+   {
+    "id": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Um contrato com o nome de uma gravadora está sobre a mesa de trabalho de Abelardo."
+   },
+   {
+    "id": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "224f2cad-3720-4d0e-b1fc-cde1721676c3",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "09fb0943-1a59-453d-9ad8-a11ddecf3b6b",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "2895d3ed-8ebd-4766-b6fa-6e7e229561b5",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "cc76ab43-bc65-43ec-a565-8299884aae0a",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "a84a0a91-6f07-4571-bb59-a2e8df0262c3",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Elaine avisa Simone que viu um contrato com o nome de uma gravadora na mesa de Abelardo"
+   },
+   {
+    "id": "1cbb8302-fbd5-476e-aaa7-68ba11507599",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Elaine alertou Simone sobre o documento suspeito envolvendo a gravadora na mesa de Abelardo"
+   },
+   {
+    "id": "5ee9b026-0581-4d10-b75c-630fbff4e83d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Simone confronta Abelardo sobre o contrato com a gravadora visto em sua mesa"
+   },
+   {
+    "id": "852fc8ee-a834-4c2e-a9fd-daa5c808db8c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Simone confrontou Abelardo exigindo explicações sobre o contrato com a gravadora encontrado em sua mesa."
+   },
+   {
+    "id": "0b964862-954a-4010-b057-9abd2a371fed",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Abelardo mente para Simone afirmando que o contrato com a gravadora é apenas uma proposta preliminar de distribuição para a turnê em Manaus."
+   },
+   {
+    "id": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Abelardo alegou a Simone que o documento da gravadora em sua mesa é somente uma minuta de parceria para divulgação da turnê de Manaus, ocultando a venda definitiva dos direitos das músicas."
+   },
+   {
+    "id": "97ec634f-58db-4d0d-8539-3e5547c750c8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Simone procura Ronaldo para desabafar sobre a conversa com Abelardo e pedir que ele avalie a postura do empresário."
+   },
+   {
+    "id": "07b6d76e-66a5-4594-ba4b-60012a5da378",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Simone relatou a Ronaldo suas suspeitas sobre as intenções de Abelardo em relação ao contrato da turnê e à gravadora."
+   },
+   {
+    "id": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Ronaldo revela a Simone que é o autor de metade das músicas do disco e que guarda gravações originais que comprovam a autoria."
+   },
+   {
+    "id": "f41997ec-d54d-49f2-8fa7-ba80821783ae",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ronaldo confessou a Simone sua autoria secreta sobre o repertório e a posse das gravações originais."
+   },
+   {
+    "id": "aef20626-9af3-4df4-9b82-5085add32b68",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Simone combina com Ronaldo usar as gravações originais para confrontar Abelardo e exigir os créditos e esclarecimentos antes de assinar o contrato da turnê."
+   },
+   {
+    "id": "70aa5395-e17b-4c68-8d5c-8e93be1f59d6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Simone e Ronaldo concordam em utilizar as gravações originais para encurralar Abelardo e condicionar a assinatura do contrato da turnê à regularização dos direitos autorais."
+   },
+   {
+    "id": "6677b16a-f596-4fdd-ba35-e1e4e56d97f0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Simone procura Viviane e exige ver o contrato da gravadora, avisando que não assinará o contrato da turnê sem antes auditar a autoria das faixas."
+   },
+   {
+    "id": "ae36c83e-cf91-4ad0-978b-30c26665ae3a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Simone informou a Viviane que não assinará o contrato da turnê de Manaus até que a questão do contrato com a gravadora e os direitos de composição sejam plenamente esclarecidos."
+   },
+   {
+    "id": "5da2c787-ed08-432d-9690-56085728b4a0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Viviane procura Abelardo para relatar a ameaça de Simone sobre a auditoria autoral e propor que acelerem a assinatura do contrato antes do show."
+   },
+   {
+    "id": "ecd5b58a-53de-432c-a6fc-0d6d0851a018",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Viviane alertou Abelardo de que Simone desconfia da transação com a gravadora e propôs pressionar a cantora a assinar o contrato da turnê imediatamente antes que ela descubra a venda das faixas."
+   },
+   {
+    "id": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Abelardo procura Simone para pressioná-la a assinar o contrato da turnê imediatamente, ameaçando cancelar a apresentação de lançamento em Manaus caso ela recuse."
+   },
+   {
+    "id": "2838c176-8a8a-403c-9616-9ce39c728abc",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Abelardo exigiu a assinatura imediata de Simone no contrato da turnê sob ameaça de cancelar o show de lançamento em Manaus."
+   },
+   {
+    "id": "d01aa774-2529-4ab5-a154-7f98379c8952",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Simone relata a Ronaldo a chantagem de Abelardo sobre o cancelamento do show e pede que ele traga as gravações originais para confrontarem o empresário juntos."
+   },
+   {
+    "id": "15ccdac9-e22e-4624-83eb-77ebc0adebaa",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Simone convocou Ronaldo para irem juntos com as gravações originais exigir que Abelardo recue na chantagem e formalize os créditos autorais."
+   }
+  ],
+  "edges": [
+   {
+    "source": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "target": "455eedbc-912e-48ea-8411-55ef33ba296e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sister_of",
+    "axis": "kinship",
+    "reason_event": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "ex_partner_of",
+    "axis": "bond",
+    "reason_event": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "97ec634f-58db-4d0d-8539-3e5547c750c8",
+    "time_index": 4,
+    "basis_facts": [
+     "07b6d76e-66a5-4594-ba4b-60012a5da378"
+    ]
+   },
+   {
+    "source": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "time_index": 5,
+    "basis_facts": [
+     "f41997ec-d54d-49f2-8fa7-ba80821783ae",
+     "07b6d76e-66a5-4594-ba4b-60012a5da378"
+    ]
+   },
+   {
+    "source": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "managed_by",
+    "axis": "hierarchy",
+    "reason_event": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a84a0a91-6f07-4571-bb59-a2e8df0262c3",
+    "time_index": 1,
+    "basis_facts": [
+     "148f1c2a-31bb-49df-b60e-f8134155f1ca"
+    ]
+   },
+   {
+    "source": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+    "time_index": 9,
+    "basis_facts": [
+     "2838c176-8a8a-403c-9616-9ce39c728abc"
+    ]
+   },
+   {
+    "source": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "target": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "6677b16a-f596-4fdd-ba35-e1e4e56d97f0",
+    "time_index": 7,
+    "basis_facts": [
+     "70aa5395-e17b-4c68-8d5c-8e93be1f59d6"
+    ]
+   },
+   {
+    "source": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "manages",
+    "axis": "hierarchy",
+    "reason_event": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "5ee9b026-0581-4d10-b75c-630fbff4e83d",
+    "time_index": 2,
+    "basis_facts": [
+     "852fc8ee-a834-4c2e-a9fd-daa5c808db8c"
+    ]
+   },
+   {
+    "source": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+    "time_index": 9,
+    "basis_facts": [
+     "2838c176-8a8a-403c-9616-9ce39c728abc"
+    ]
+   },
+   {
+    "source": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "target": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "produces_for",
+    "axis": "hierarchy",
+    "reason_event": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "5da2c787-ed08-432d-9690-56085728b4a0",
+    "time_index": 8,
+    "basis_facts": [
+     "ae36c83e-cf91-4ad0-978b-30c26665ae3a"
+    ]
+   },
+   {
+    "source": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "ex_partner_of",
+    "axis": "bond",
+    "reason_event": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "bandmate_of",
+    "axis": "hierarchy",
+    "reason_event": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "time_index": 5,
+    "basis_facts": [
+     "f41997ec-d54d-49f2-8fa7-ba80821783ae",
+     "07b6d76e-66a5-4594-ba4b-60012a5da378"
+    ]
+   },
+   {
+    "source": "455eedbc-912e-48ea-8411-55ef33ba296e",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sister_of",
+    "axis": "kinship",
+    "reason_event": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7174fe5a-a548-4b0c-9ab5-da76aa04bc12",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "target": "65258e07-eae6-4b2d-8bc2-4e9304c7398b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "target": "1934593e-b639-4ff2-84ab-638b50408c95",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "target": "c066c5ad-cce9-4580-a97b-e31d393d63c1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0a9b10a0-35a1-48c5-96fc-0e11654724d2",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0a9b10a0-35a1-48c5-96fc-0e11654724d2",
+    "target": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0a9b10a0-35a1-48c5-96fc-0e11654724d2",
+    "target": "73ccb216-e2dd-49fb-ba91-8ca00c8afac0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0a9b10a0-35a1-48c5-96fc-0e11654724d2",
+    "target": "0733b423-9ca3-4fd9-87b9-35053c1cffe0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0a9b10a0-35a1-48c5-96fc-0e11654724d2",
+    "target": "65258e07-eae6-4b2d-8bc2-4e9304c7398b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9d20d628-6e6c-48be-acb6-e467dd7c8c88",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9d20d628-6e6c-48be-acb6-e467dd7c8c88",
+    "target": "65258e07-eae6-4b2d-8bc2-4e9304c7398b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7f4c4062-525d-44c6-8c31-1531d3b11fe9",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7f4c4062-525d-44c6-8c31-1531d3b11fe9",
+    "target": "8ad156f3-dce5-4b1c-b41c-c3fad9ad6e54",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "target": "0733b423-9ca3-4fd9-87b9-35053c1cffe0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "target": "73ccb216-e2dd-49fb-ba91-8ca00c8afac0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "1cbb8302-fbd5-476e-aaa7-68ba11507599",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "852fc8ee-a834-4c2e-a9fd-daa5c808db8c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "07b6d76e-66a5-4594-ba4b-60012a5da378",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "f41997ec-d54d-49f2-8fa7-ba80821783ae",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "9d20d628-6e6c-48be-acb6-e467dd7c8c88",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "7f4c4062-525d-44c6-8c31-1531d3b11fe9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "70aa5395-e17b-4c68-8d5c-8e93be1f59d6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "ae36c83e-cf91-4ad0-978b-30c26665ae3a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "2838c176-8a8a-403c-9616-9ce39c728abc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "77dc5b77-edff-434a-85ce-fe13800febec",
+    "target": "15ccdac9-e22e-4624-83eb-77ebc0adebaa",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "224f2cad-3720-4d0e-b1fc-cde1721676c3",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "224f2cad-3720-4d0e-b1fc-cde1721676c3",
+    "target": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "224f2cad-3720-4d0e-b1fc-cde1721676c3",
+    "target": "0a9b10a0-35a1-48c5-96fc-0e11654724d2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "224f2cad-3720-4d0e-b1fc-cde1721676c3",
+    "target": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "224f2cad-3720-4d0e-b1fc-cde1721676c3",
+    "target": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "224f2cad-3720-4d0e-b1fc-cde1721676c3",
+    "target": "852fc8ee-a834-4c2e-a9fd-daa5c808db8c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "224f2cad-3720-4d0e-b1fc-cde1721676c3",
+    "target": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "224f2cad-3720-4d0e-b1fc-cde1721676c3",
+    "target": "ecd5b58a-53de-432c-a6fc-0d6d0851a018",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "224f2cad-3720-4d0e-b1fc-cde1721676c3",
+    "target": "ae36c83e-cf91-4ad0-978b-30c26665ae3a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "224f2cad-3720-4d0e-b1fc-cde1721676c3",
+    "target": "2838c176-8a8a-403c-9616-9ce39c728abc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "09fb0943-1a59-453d-9ad8-a11ddecf3b6b",
+    "target": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "09fb0943-1a59-453d-9ad8-a11ddecf3b6b",
+    "target": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "09fb0943-1a59-453d-9ad8-a11ddecf3b6b",
+    "target": "0a9b10a0-35a1-48c5-96fc-0e11654724d2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "09fb0943-1a59-453d-9ad8-a11ddecf3b6b",
+    "target": "ae36c83e-cf91-4ad0-978b-30c26665ae3a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "09fb0943-1a59-453d-9ad8-a11ddecf3b6b",
+    "target": "ecd5b58a-53de-432c-a6fc-0d6d0851a018",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "2895d3ed-8ebd-4766-b6fa-6e7e229561b5",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "2895d3ed-8ebd-4766-b6fa-6e7e229561b5",
+    "target": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "2895d3ed-8ebd-4766-b6fa-6e7e229561b5",
+    "target": "9d20d628-6e6c-48be-acb6-e467dd7c8c88",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "2895d3ed-8ebd-4766-b6fa-6e7e229561b5",
+    "target": "7f4c4062-525d-44c6-8c31-1531d3b11fe9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "2895d3ed-8ebd-4766-b6fa-6e7e229561b5",
+    "target": "07b6d76e-66a5-4594-ba4b-60012a5da378",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "2895d3ed-8ebd-4766-b6fa-6e7e229561b5",
+    "target": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "2895d3ed-8ebd-4766-b6fa-6e7e229561b5",
+    "target": "f41997ec-d54d-49f2-8fa7-ba80821783ae",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "2895d3ed-8ebd-4766-b6fa-6e7e229561b5",
+    "target": "70aa5395-e17b-4c68-8d5c-8e93be1f59d6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "2895d3ed-8ebd-4766-b6fa-6e7e229561b5",
+    "target": "15ccdac9-e22e-4624-83eb-77ebc0adebaa",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "2895d3ed-8ebd-4766-b6fa-6e7e229561b5",
+    "target": "2838c176-8a8a-403c-9616-9ce39c728abc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "cc76ab43-bc65-43ec-a565-8299884aae0a",
+    "target": "455eedbc-912e-48ea-8411-55ef33ba296e",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "cc76ab43-bc65-43ec-a565-8299884aae0a",
+    "target": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "cc76ab43-bc65-43ec-a565-8299884aae0a",
+    "target": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "cc76ab43-bc65-43ec-a565-8299884aae0a",
+    "target": "1cbb8302-fbd5-476e-aaa7-68ba11507599",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "a84a0a91-6f07-4571-bb59-a2e8df0262c3",
+    "target": "455eedbc-912e-48ea-8411-55ef33ba296e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a84a0a91-6f07-4571-bb59-a2e8df0262c3",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a84a0a91-6f07-4571-bb59-a2e8df0262c3",
+    "target": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a84a0a91-6f07-4571-bb59-a2e8df0262c3",
+    "target": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "a84a0a91-6f07-4571-bb59-a2e8df0262c3",
+    "target": "1cbb8302-fbd5-476e-aaa7-68ba11507599",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a84a0a91-6f07-4571-bb59-a2e8df0262c3",
+    "target": "5ee9b026-0581-4d10-b75c-630fbff4e83d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O aviso de Elaine faz Simone questionar Abelardo sobre o documento suspeito."
+   },
+   {
+    "source": "1cbb8302-fbd5-476e-aaa7-68ba11507599",
+    "target": "455eedbc-912e-48ea-8411-55ef33ba296e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1cbb8302-fbd5-476e-aaa7-68ba11507599",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1cbb8302-fbd5-476e-aaa7-68ba11507599",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5ee9b026-0581-4d10-b75c-630fbff4e83d",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5ee9b026-0581-4d10-b75c-630fbff4e83d",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5ee9b026-0581-4d10-b75c-630fbff4e83d",
+    "target": "1cbb8302-fbd5-476e-aaa7-68ba11507599",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5ee9b026-0581-4d10-b75c-630fbff4e83d",
+    "target": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5ee9b026-0581-4d10-b75c-630fbff4e83d",
+    "target": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "5ee9b026-0581-4d10-b75c-630fbff4e83d",
+    "target": "852fc8ee-a834-4c2e-a9fd-daa5c808db8c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "5ee9b026-0581-4d10-b75c-630fbff4e83d",
+    "target": "0b964862-954a-4010-b057-9abd2a371fed",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Simone confrontou Abelardo sobre o contrato, forçando-o a dar uma explicação imediata para acobertar a venda dos direitos."
+   },
+   {
+    "source": "852fc8ee-a834-4c2e-a9fd-daa5c808db8c",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "852fc8ee-a834-4c2e-a9fd-daa5c808db8c",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "852fc8ee-a834-4c2e-a9fd-daa5c808db8c",
+    "target": "0733b423-9ca3-4fd9-87b9-35053c1cffe0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0b964862-954a-4010-b057-9abd2a371fed",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0b964862-954a-4010-b057-9abd2a371fed",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0b964862-954a-4010-b057-9abd2a371fed",
+    "target": "852fc8ee-a834-4c2e-a9fd-daa5c808db8c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0b964862-954a-4010-b057-9abd2a371fed",
+    "target": "0a9b10a0-35a1-48c5-96fc-0e11654724d2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0b964862-954a-4010-b057-9abd2a371fed",
+    "target": "148f1c2a-31bb-49df-b60e-f8134155f1ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0b964862-954a-4010-b057-9abd2a371fed",
+    "target": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0b964862-954a-4010-b057-9abd2a371fed",
+    "target": "97ec634f-58db-4d0d-8539-3e5547c750c8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A justificativa evasiva de Abelardo deixou Simone inquieta, levando-a a buscar Ronaldo para desabafar."
+   },
+   {
+    "source": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "target": "0733b423-9ca3-4fd9-87b9-35053c1cffe0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "target": "73ccb216-e2dd-49fb-ba91-8ca00c8afac0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "97ec634f-58db-4d0d-8539-3e5547c750c8",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "97ec634f-58db-4d0d-8539-3e5547c750c8",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "97ec634f-58db-4d0d-8539-3e5547c750c8",
+    "target": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "97ec634f-58db-4d0d-8539-3e5547c750c8",
+    "target": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "97ec634f-58db-4d0d-8539-3e5547c750c8",
+    "target": "852fc8ee-a834-4c2e-a9fd-daa5c808db8c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "97ec634f-58db-4d0d-8539-3e5547c750c8",
+    "target": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "97ec634f-58db-4d0d-8539-3e5547c750c8",
+    "target": "07b6d76e-66a5-4594-ba4b-60012a5da378",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "97ec634f-58db-4d0d-8539-3e5547c750c8",
+    "target": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O desabafo de Simone sobre a negociação de Abelardo com a gravadora motivou Ronaldo a abrir o segredo sobre a autoria das músicas."
+   },
+   {
+    "source": "07b6d76e-66a5-4594-ba4b-60012a5da378",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "07b6d76e-66a5-4594-ba4b-60012a5da378",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "07b6d76e-66a5-4594-ba4b-60012a5da378",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "target": "9d20d628-6e6c-48be-acb6-e467dd7c8c88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "target": "9d20d628-6e6c-48be-acb6-e467dd7c8c88",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "target": "7f4c4062-525d-44c6-8c31-1531d3b11fe9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "target": "7f4c4062-525d-44c6-8c31-1531d3b11fe9",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "target": "07b6d76e-66a5-4594-ba4b-60012a5da378",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "target": "f41997ec-d54d-49f2-8fa7-ba80821783ae",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "27d60406-8fe6-4cfb-b0d9-f3003a4fa76f",
+    "target": "aef20626-9af3-4df4-9b82-5085add32b68",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Ronaldo sobre a autoria e as gravações leva Simone a propor uma ação conjunta contra Abelardo."
+   },
+   {
+    "source": "f41997ec-d54d-49f2-8fa7-ba80821783ae",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f41997ec-d54d-49f2-8fa7-ba80821783ae",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f41997ec-d54d-49f2-8fa7-ba80821783ae",
+    "target": "8ad156f3-dce5-4b1c-b41c-c3fad9ad6e54",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "aef20626-9af3-4df4-9b82-5085add32b68",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "aef20626-9af3-4df4-9b82-5085add32b68",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "aef20626-9af3-4df4-9b82-5085add32b68",
+    "target": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "aef20626-9af3-4df4-9b82-5085add32b68",
+    "target": "9d20d628-6e6c-48be-acb6-e467dd7c8c88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "aef20626-9af3-4df4-9b82-5085add32b68",
+    "target": "7f4c4062-525d-44c6-8c31-1531d3b11fe9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "aef20626-9af3-4df4-9b82-5085add32b68",
+    "target": "f41997ec-d54d-49f2-8fa7-ba80821783ae",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "aef20626-9af3-4df4-9b82-5085add32b68",
+    "target": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "aef20626-9af3-4df4-9b82-5085add32b68",
+    "target": "70aa5395-e17b-4c68-8d5c-8e93be1f59d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "aef20626-9af3-4df4-9b82-5085add32b68",
+    "target": "6677b16a-f596-4fdd-ba35-e1e4e56d97f0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O plano traçado com Ronaldo leva Simone a confrontar a produção antes de assinar o contrato da turnê."
+   },
+   {
+    "source": "aef20626-9af3-4df4-9b82-5085add32b68",
+    "target": "d01aa774-2529-4ab5-a154-7f98379c8952",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Simone e Ronaldo já haviam combinado usar as gravações para enquadrar Abelardo."
+   },
+   {
+    "source": "70aa5395-e17b-4c68-8d5c-8e93be1f59d6",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "70aa5395-e17b-4c68-8d5c-8e93be1f59d6",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "70aa5395-e17b-4c68-8d5c-8e93be1f59d6",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "70aa5395-e17b-4c68-8d5c-8e93be1f59d6",
+    "target": "1934593e-b639-4ff2-84ab-638b50408c95",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "70aa5395-e17b-4c68-8d5c-8e93be1f59d6",
+    "target": "8ad156f3-dce5-4b1c-b41c-c3fad9ad6e54",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6677b16a-f596-4fdd-ba35-e1e4e56d97f0",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6677b16a-f596-4fdd-ba35-e1e4e56d97f0",
+    "target": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6677b16a-f596-4fdd-ba35-e1e4e56d97f0",
+    "target": "70aa5395-e17b-4c68-8d5c-8e93be1f59d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6677b16a-f596-4fdd-ba35-e1e4e56d97f0",
+    "target": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6677b16a-f596-4fdd-ba35-e1e4e56d97f0",
+    "target": "1c64d6e5-6289-488e-88a0-87b080fdf16e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6677b16a-f596-4fdd-ba35-e1e4e56d97f0",
+    "target": "ae36c83e-cf91-4ad0-978b-30c26665ae3a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6677b16a-f596-4fdd-ba35-e1e4e56d97f0",
+    "target": "5da2c787-ed08-432d-9690-56085728b4a0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência de Simone e a recusa em assinar o contrato da turnê sem auditar a autoria faz com que Viviane alerte seu cúmplice Abelardo."
+   },
+   {
+    "source": "ae36c83e-cf91-4ad0-978b-30c26665ae3a",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ae36c83e-cf91-4ad0-978b-30c26665ae3a",
+    "target": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ae36c83e-cf91-4ad0-978b-30c26665ae3a",
+    "target": "1934593e-b639-4ff2-84ab-638b50408c95",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ae36c83e-cf91-4ad0-978b-30c26665ae3a",
+    "target": "0733b423-9ca3-4fd9-87b9-35053c1cffe0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5da2c787-ed08-432d-9690-56085728b4a0",
+    "target": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5da2c787-ed08-432d-9690-56085728b4a0",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5da2c787-ed08-432d-9690-56085728b4a0",
+    "target": "0a9b10a0-35a1-48c5-96fc-0e11654724d2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5da2c787-ed08-432d-9690-56085728b4a0",
+    "target": "ae36c83e-cf91-4ad0-978b-30c26665ae3a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5da2c787-ed08-432d-9690-56085728b4a0",
+    "target": "ae36c83e-cf91-4ad0-978b-30c26665ae3a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "5da2c787-ed08-432d-9690-56085728b4a0",
+    "target": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5da2c787-ed08-432d-9690-56085728b4a0",
+    "target": "ecd5b58a-53de-432c-a6fc-0d6d0851a018",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "5da2c787-ed08-432d-9690-56085728b4a0",
+    "target": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Viviane alertou Abelardo sobre as intenções de auditoria de Simone e sugeriu antecipar a assinatura do contrato antes do show."
+   },
+   {
+    "source": "ecd5b58a-53de-432c-a6fc-0d6d0851a018",
+    "target": "fa5fe61e-e6d2-4cfa-b2e4-f0c22d4b84f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ecd5b58a-53de-432c-a6fc-0d6d0851a018",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ecd5b58a-53de-432c-a6fc-0d6d0851a018",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ecd5b58a-53de-432c-a6fc-0d6d0851a018",
+    "target": "1934593e-b639-4ff2-84ab-638b50408c95",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+    "target": "1934593e-b639-4ff2-84ab-638b50408c95",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+    "target": "b11643ae-58ec-41ad-a860-dc42cee9a128",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+    "target": "ae36c83e-cf91-4ad0-978b-30c26665ae3a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+    "target": "ecd5b58a-53de-432c-a6fc-0d6d0851a018",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+    "target": "2838c176-8a8a-403c-9616-9ce39c728abc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "fcd2e4b8-8126-47f0-9523-42dee3c3b116",
+    "target": "d01aa774-2529-4ab5-a154-7f98379c8952",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ameaçada por Abelardo com o cancelamento do show de lançamento em Manaus, Simone recorre imediatamente a Ronaldo para executar o plano combinado."
+   },
+   {
+    "source": "2838c176-8a8a-403c-9616-9ce39c728abc",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2838c176-8a8a-403c-9616-9ce39c728abc",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2838c176-8a8a-403c-9616-9ce39c728abc",
+    "target": "1934593e-b639-4ff2-84ab-638b50408c95",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2838c176-8a8a-403c-9616-9ce39c728abc",
+    "target": "c066c5ad-cce9-4580-a97b-e31d393d63c1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d01aa774-2529-4ab5-a154-7f98379c8952",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d01aa774-2529-4ab5-a154-7f98379c8952",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d01aa774-2529-4ab5-a154-7f98379c8952",
+    "target": "2838c176-8a8a-403c-9616-9ce39c728abc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d01aa774-2529-4ab5-a154-7f98379c8952",
+    "target": "2838c176-8a8a-403c-9616-9ce39c728abc",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "d01aa774-2529-4ab5-a154-7f98379c8952",
+    "target": "70aa5395-e17b-4c68-8d5c-8e93be1f59d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d01aa774-2529-4ab5-a154-7f98379c8952",
+    "target": "f41997ec-d54d-49f2-8fa7-ba80821783ae",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d01aa774-2529-4ab5-a154-7f98379c8952",
+    "target": "15ccdac9-e22e-4624-83eb-77ebc0adebaa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "15ccdac9-e22e-4624-83eb-77ebc0adebaa",
+    "target": "42d35760-ca26-436d-a21a-f845a5b5ceb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "15ccdac9-e22e-4624-83eb-77ebc0adebaa",
+    "target": "220f0906-73fb-4afa-b8c7-ed2213aefb6b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "15ccdac9-e22e-4624-83eb-77ebc0adebaa",
+    "target": "92f483b7-5439-4aaf-80e0-5e8eb0236b28",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "15ccdac9-e22e-4624-83eb-77ebc0adebaa",
+    "target": "8ad156f3-dce5-4b1c-b41c-c3fad9ad6e54",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

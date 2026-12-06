@@ -1,0 +1,1666 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c17-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Olinda, Bianca casa no domingo e quer que o pai, Norberto, separado da mãe, a leve ao altar. Sua mãe, Graziela, e a tia Odete sabem que o pai biológico de Bianca é Anísio, amigo de juventude de Graziela, que chega de Lisboa na véspera. Norberto sabe que não é o pai: fez um exame anos atrás e nunca contou a ninguém. Bianca achou cartas antigas de amor para a mãe, sem data e assinadas só com a inicial A., mas não sabe quem as escreveu.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+   "name": "Bianca",
+   "entity_type": "character"
+  },
+  {
+   "id": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+   "name": "Norberto",
+   "entity_type": "character"
+  },
+  {
+   "id": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+   "name": "Graziela",
+   "entity_type": "character"
+  },
+  {
+   "id": "72c8a2db-c4f9-4b5b-a104-50d1832d5b01",
+   "name": "Odete",
+   "entity_type": "character"
+  },
+  {
+   "id": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+   "name": "Anísio",
+   "entity_type": "character"
+  },
+  {
+   "id": "debde199-f429-482b-a73d-1b0f5df5c97d",
+   "name": "Olinda",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "1caf7880-0c2e-4cbb-81ca-67f701815757",
+   "name": "cartas de amor antigas",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "3ed487b6-f245-4f30-86ad-429cb5181cf9",
+   "name": "exame de paternidade",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "3516a454-c135-498a-a028-037834346b76",
+ "events": [
+  {
+   "event_id": "c344d9af-b195-4416-aeb9-29b8d5b0aa17",
+   "prose": "Em Olinda, Bianca aproximou-se de Norberto com o carinho que sempre lhe dedicava, tomada pela proximidade da cerimônia marcada para o domingo. Ela buscou as mãos dele e sustentou o olhar, deixando transparecer a importância daquele momento para a sua vida. Com a voz suave, fez o pedido formal que guardava no coração.\n— Norberto, eu quero pedir que você me conduza até o altar e me entregue no dia do meu casamento.\nEle a encarou em silêncio após ouvir o pedido solene, sentindo o peso daquela súplica no ar tranquilo da cidade. Bianca aguardou uma resposta, mantendo o toque afetuoso que unia os dois naquele instante."
+  },
+  {
+   "event_id": "df9542b5-c818-4c0c-937b-f837d5832d92",
+   "prose": "Norberto apertou com firmeza as mãos que o seguravam, deixando que uma comoção profunda desarmasse qualquer hesitação que guardava consigo. O afeto que sentia por Bianca transbordou no olhar cúmplice que dirigiu a ela naquele instante em Olinda. Ele respirou fundo, acolhendo a honra do convite com um aceno comovido de cabeça.\n— Eu aceito, Bianca; vai ser um orgulho conduzir você até o altar no domingo.\nO consentimento selou o compromisso entre os dois, desfazendo a tensão da espera em um abraço emocionado."
+  },
+  {
+   "event_id": "90b59355-cb32-4bf1-8b09-1054dab8b8f1",
+   "prose": "Mais tarde, em Olinda, Bianca procurou a mãe com o semblante fechado, segurando contra o peito os papéis amarelados que havia descoberto. Ela estendeu o maço diante dos olhos de Graziela, deixando transparecer a desconfiança que agora tomava o lugar da antiga certeza entre as duas. Com a voz firme e cortante, exigiu uma explicação sobre o segredo guardado naquelas páginas.\n— Eu encontrei estas cartas de amor antigas que mandaram para você, e quero saber quem é o autor que assina apenas com a letra A.\nGraziela fitou os papéis revelados, surpresa com o confronto repentino a poucos dias da cerimônia marcada para o domingo. O silêncio que se seguiu pesou entre mãe e filha, marcado pela suspeita que se instalara irremediavelmente no olhar de Bianca."
+  },
+  {
+   "event_id": "83889d4d-2843-4c26-a4c1-53e31c93e9c9",
+   "prose": "Graziela desviou os olhos dos papéis e procurou disfarçar o impacto daquela cobrança, recompondo a postura diante da filha. Em vez de aplacar as dúvidas que se desenhavam no rosto de Bianca, ela tratou o assunto com aparente desdém e esquivou-se das perguntas.\n— Isso não tem a menor importância, são apenas lembranças tolas de um antigo amor que ficou no passado — disse ela, sem admitir quem havia escrito aquelas linhas.\nA recusa em revelar a identidade do autor ergueu uma barreira intransponível entre as duas naquele cômodo em Olinda. Diante da evasiva da mãe, a desconfiança de Bianca apenas se aprofundou, deixando a verdade sepultada sob a insistente negação de Graziela."
+  },
+  {
+   "event_id": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+   "prose": "Abalada pelo confronto, Graziela procurou a irmã em Olinda para desabafar sobre a cobrança que acabara de enfrentar. Ela relatou a Odete que Bianca havia questionado a identidade de quem assinava as cartas com a letra A e que se recusara a responder, afirmando apenas que eram lembranças sem valor de um amor passado. Em seguida, alertou a irmã sobre a chegada iminente de Anísio, compartilhando o pavor de que o retorno dele levasse Bianca a descobrir toda a verdade às vésperas do casamento.\n— Bianca me pressionou por causa daquelas cartas e eu desconversei, mas Anísio está para chegar e tenho medo de que ela descubra tudo antes de domingo — confessou Graziela, buscando apoio diante da ameaça que pairava sobre a cerimônia.\nOdete acolheu a aflição da irmã com seriedade, unindo-se prontamente a ela diante daquele segredo compartilhado. O pacto tácito que se firmou entre as duas selou uma nova aliança para proteger o passado e manter as dúvidas de Bianca contidas."
+  },
+  {
+   "event_id": "6e0688af-fba0-4415-b9f8-eb6e3b87b1fa",
+   "prose": "Odete sustentou o olhar aflito da irmã e assumiu uma postura resoluta diante do dilema que as cercava. Sem hesitar, ela aconselhou Graziela sobre o rumo que ambas deveriam tomar para evitar o escândalo iminente.\n— Você precisa manter esse segredo guardado e não contar nada a Bianca, além de afastar Anísio dela durante o casamento — orientou Odete com firmeza.\nA advertência assentou um plano claro para conter qualquer aproximação perigosa antes ou durante a celebração de domingo. Graziela absorveu as palavras da irmã, ciente de que a cautela agora determinaria a preservação daquele silêncio."
+  },
+  {
+   "event_id": "9568c526-be01-438f-872f-03c9c8444857",
+   "prose": "Recém-chegado de Lisboa na véspera do casamento, Anísio desembarcou em Olinda e foi diretamente ao encontro de Graziela. Ao vê-la pessoalmente, ele não tardou a expor o motivo que o levara a procurá-la antes da cerimônia.\n— Acabei de chegar de viagem e vim falar com você sobre a minha presença no casamento de Bianca — declarou ele, buscando acertar os termos de sua participação.\nGraziela recebeu as palavras dele sob o peso do silêncio que se esforçava para sustentar, contendo qualquer gesto que pudesse trair suas apreensões. O retorno do homem colocava à prova as cautelas combinadas, inaugurando um reencontro marcado pela iminência da celebração."
+  },
+  {
+   "event_id": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+   "prose": "Graziela encarou o recém-chegado com rigidez, erguendo entre os dois uma barreira que sepultava qualquer possibilidade de acordo. Determinada a proteger o segredo e afastar o perigo que rondava a cerimônia, ela impôs sua vontade sem hesitar.\n— Você não vai comparecer ao casamento de Bianca e não vai se aproximar dela, nem dizer uma única palavra sobre ser o pai dela — exigiu com frieza categórica.\nAnísio recebeu a ordem dura sob o impacto da recusa expressa, vendo ruírem suas intenções diante da postura irredutível da mulher. O choque marcou uma ruptura definitiva entre eles, transformando a conversa em uma clara declaração de rivalidade."
+  },
+  {
+   "event_id": "4899f7c2-0e8f-468a-a352-d2f74bade7cd",
+   "prose": "Contrariado com a recusa irrevogável de Graziela, Anísio decidiu procurar Norberto em Olinda para resolver a questão diretamente com ele. Diante do ex-marido dela, ele não hesitou em expor a verdade que vinha sendo ocultada e confrontá-lo sobre o papel de destaque reservado a ele na celebração.\n— Eu fui amante de Graziela no passado e sou o verdadeiro pai biológico de Bianca — disparou Anísio, encarando o outro com desdém ao questionar sua posição no casamento.\nNorberto recebeu a revelação estarrecido, sentindo o peso daquela afronta direta abalar as certezas que mantinha sobre a família. O embate estabeleceu de imediato uma forte rivalidade entre os dois homens, colocando-os em rota de colisão às vésperas da cerimônia."
+  },
+  {
+   "event_id": "77b796d5-9fb3-4a2a-992e-25a31efeb8ec",
+   "prose": "Recobrando a compostura diante do rival, Norberto sustentou o olhar com firmeza inabalável. Ele não recuou diante da provocação e decidiu expor a verdade que guardava consigo.\n— Eu já sabia que não sou o pai biológico dela por causa de um exame de paternidade que fiz anos atrás, mas ainda assim Bianca é minha filha e eu vou levá-la ao altar — afirmou, com determinação irrevogável.\nA declaração desarmou a presunção de Anísio, consolidando a rivalidade mútua que agora os afastava em definitivo. Norberto selou sua postura protetora, impassível diante de qualquer pretensão do outro homem sobre a cerimônia."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "72c8a2db-c4f9-4b5b-a104-50d1832d5b01",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "debde199-f429-482b-a73d-1b0f5df5c97d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "1caf7880-0c2e-4cbb-81ca-67f701815757",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "3ed487b6-f245-4f30-86ad-429cb5181cf9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "3516a454-c135-498a-a028-037834346b76",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "4f16a279-1538-40dc-99e5-a06e59185006",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Anísio é o pai biológico de Bianca."
+   },
+   {
+    "id": "5cef0681-4ebe-4944-b668-7d359b4a41b9",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Norberto realizou um exame de paternidade anos atrás que comprovou que ele não é o pai biológico de Bianca."
+   },
+   {
+    "id": "35209334-f536-4224-b0c2-10e171f9d9e5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "As cartas de amor antigas guardadas por Graziela foram escritas por Anísio e são assinadas apenas com a inicial A."
+   },
+   {
+    "id": "4c61dca1-b073-4caf-a34f-1bb6ac11becc",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Bianca encontrou as cartas de amor antigas endereçadas a Graziela."
+   },
+   {
+    "id": "af00428f-3008-44c6-b430-eb8936a449a1",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O casamento de Bianca está marcado para acontecer no domingo em Olinda."
+   },
+   {
+    "id": "4c8fb53a-7041-4709-adc4-35d568416029",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Anísio está retornando de Lisboa para Olinda na véspera do casamento de Bianca."
+   },
+   {
+    "id": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "821b6920-3ab5-453c-98b0-166ac42b0695",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "5f31c52c-b829-4547-b261-882c2cae8231",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "27e36178-7ddb-4918-adb8-ee4eb71990da",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "cee7ead5-9585-42e8-91a5-331c3b2438cc",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "c344d9af-b195-4416-aeb9-29b8d5b0aa17",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Bianca pede a Norberto que a conduza até o altar no seu casamento"
+   },
+   {
+    "id": "7b234501-4dce-453d-b4ac-e873f8ed24c5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Bianca pediu formalmente a Norberto que a acompanhe e a entregue no altar no dia do seu casamento"
+   },
+   {
+    "id": "df9542b5-c818-4c0c-937b-f837d5832d92",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Norberto aceita o pedido de Bianca e confirma que a conduzirá até o altar."
+   },
+   {
+    "id": "70613e42-000d-43d8-9c8f-07d5a955747c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Norberto concordou em levar Bianca até o altar no dia do seu casamento."
+   },
+   {
+    "id": "90b59355-cb32-4bf1-8b09-1054dab8b8f1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Bianca confronta Graziela mostrando as cartas de amor antigas assinadas com a letra A."
+   },
+   {
+    "id": "ef7bc5b8-3d9a-4951-b8b2-0eb07c5d06d0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Bianca questionou Graziela sobre a identidade do autor das cartas de amor antigas assinadas com a letra A."
+   },
+   {
+    "id": "83889d4d-2843-4c26-a4c1-53e31c93e9c9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Graziela esquiva-se das perguntas de Bianca, afirmando que as cartas são apenas recordações de um antigo amor sem importância e recusando-se a revelar a identidade do autor."
+   },
+   {
+    "id": "585decd8-14d2-4732-85cd-81b4e8c8189b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Graziela recusou-se a revelar a Bianca quem escreveu as cartas de amor antigas, alegando que pertencem a um passado irrelevante."
+   },
+   {
+    "id": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Graziela procura Odete para desabafar sobre as perguntas de Bianca a respeito das cartas antigas e alertar sobre o retorno iminente de Anísio."
+   },
+   {
+    "id": "b2ae2a5f-3ba6-4e93-a047-8d4812afcafd",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Graziela expressou a Odete seu temor de que Bianca descubra a verdade sobre Anísio às vésperas da cerimônia."
+   },
+   {
+    "id": "6e0688af-fba0-4415-b9f8-eb6e3b87b1fa",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Odete aconselha Graziela a manter o segredo e a afastar Anísio de Bianca durante o casamento."
+   },
+   {
+    "id": "3a6a819b-0b81-4b31-ab4f-fea7bca1ac3c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Odete aconselhou Graziela a não contar a verdade a Bianca e a impedir que Anísio se aproxime da noiva antes ou durante a cerimônia."
+   },
+   {
+    "id": "9568c526-be01-438f-872f-03c9c8444857",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Anísio chega a Olinda vindo de Lisboa e procura Graziela para conversar sobre sua presença no casamento de Bianca."
+   },
+   {
+    "id": "3f3cfd79-b5dc-470b-966e-17ff1f95b27a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Anísio chegou a Olinda vindo de Lisboa na véspera do casamento e encontrou Graziela pessoalmente."
+   },
+   {
+    "id": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Graziela exige que Anísio não compareça à cerimônia de casamento de Bianca e não revele sua paternidade a ela."
+   },
+   {
+    "id": "9332d911-0ae5-416c-ac7b-c8047355704e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Graziela proibiu expressamente Anísio de comparecer ao casamento de Bianca e de se aproximar da filha."
+   },
+   {
+    "id": "4899f7c2-0e8f-468a-a352-d2f74bade7cd",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Anísio procura Norberto em Olinda e revela que foi amante de Graziela e que é o verdadeiro pai biológico de Bianca."
+   },
+   {
+    "id": "2776c7af-b463-44f0-af79-28a08196c502",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Anísio declarou a Norberto que é o pai biológico de Bianca e confrontou-o sobre o papel na cerimônia."
+   },
+   {
+    "id": "77b796d5-9fb3-4a2a-992e-25a31efeb8ec",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Norberto revela a Anísio que já sabia que não é o pai biológico de Bianca devido ao exame de paternidade feito anos atrás e afirma que ainda assim a levará ao altar."
+   },
+   {
+    "id": "1f7bcc25-6146-459c-99ad-67b7120868c7",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Norberto afirmou a Anísio que, apesar de saber da ausência de laço biológico, considera Bianca sua filha e manterá sua decisão de conduzi-la ao altar no casamento."
+   }
+  ],
+  "edges": [
+   {
+    "source": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "3516a454-c135-498a-a028-037834346b76",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "90b59355-cb32-4bf1-8b09-1054dab8b8f1",
+    "time_index": 3,
+    "basis_facts": [
+     "4c61dca1-b073-4caf-a34f-1bb6ac11becc"
+    ]
+   },
+   {
+    "source": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "3516a454-c135-498a-a028-037834346b76",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "3516a454-c135-498a-a028-037834346b76",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "divorced_from",
+    "axis": "bond",
+    "reason_event": "3516a454-c135-498a-a028-037834346b76",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "df9542b5-c818-4c0c-937b-f837d5832d92",
+    "time_index": 2,
+    "basis_facts": [
+     "7b234501-4dce-453d-b4ac-e873f8ed24c5"
+    ]
+   },
+   {
+    "source": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "77b796d5-9fb3-4a2a-992e-25a31efeb8ec",
+    "time_index": 10,
+    "basis_facts": [
+     "2776c7af-b463-44f0-af79-28a08196c502",
+     "5cef0681-4ebe-4944-b668-7d359b4a41b9"
+    ]
+   },
+   {
+    "source": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "3516a454-c135-498a-a028-037834346b76",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "target": "72c8a2db-c4f9-4b5b-a104-50d1832d5b01",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "3516a454-c135-498a-a028-037834346b76",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "target": "72c8a2db-c4f9-4b5b-a104-50d1832d5b01",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "time_index": 5,
+    "basis_facts": [
+     "4f16a279-1538-40dc-99e5-a06e59185006",
+     "b2ae2a5f-3ba6-4e93-a047-8d4812afcafd"
+    ]
+   },
+   {
+    "source": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "divorced_from",
+    "axis": "bond",
+    "reason_event": "3516a454-c135-498a-a028-037834346b76",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+    "time_index": 8,
+    "basis_facts": [
+     "9332d911-0ae5-416c-ac7b-c8047355704e"
+    ]
+   },
+   {
+    "source": "72c8a2db-c4f9-4b5b-a104-50d1832d5b01",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "3516a454-c135-498a-a028-037834346b76",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "72c8a2db-c4f9-4b5b-a104-50d1832d5b01",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "time_index": 5,
+    "basis_facts": [
+     "4f16a279-1538-40dc-99e5-a06e59185006",
+     "b2ae2a5f-3ba6-4e93-a047-8d4812afcafd"
+    ]
+   },
+   {
+    "source": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "3516a454-c135-498a-a028-037834346b76",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4899f7c2-0e8f-468a-a352-d2f74bade7cd",
+    "time_index": 9,
+    "basis_facts": [
+     "2776c7af-b463-44f0-af79-28a08196c502"
+    ]
+   },
+   {
+    "source": "3516a454-c135-498a-a028-037834346b76",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4f16a279-1538-40dc-99e5-a06e59185006",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4f16a279-1538-40dc-99e5-a06e59185006",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5cef0681-4ebe-4944-b668-7d359b4a41b9",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5cef0681-4ebe-4944-b668-7d359b4a41b9",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5cef0681-4ebe-4944-b668-7d359b4a41b9",
+    "target": "3ed487b6-f245-4f30-86ad-429cb5181cf9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "35209334-f536-4224-b0c2-10e171f9d9e5",
+    "target": "1caf7880-0c2e-4cbb-81ca-67f701815757",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "35209334-f536-4224-b0c2-10e171f9d9e5",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "35209334-f536-4224-b0c2-10e171f9d9e5",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4c61dca1-b073-4caf-a34f-1bb6ac11becc",
+    "target": "1caf7880-0c2e-4cbb-81ca-67f701815757",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4c61dca1-b073-4caf-a34f-1bb6ac11becc",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "af00428f-3008-44c6-b430-eb8936a449a1",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "af00428f-3008-44c6-b430-eb8936a449a1",
+    "target": "debde199-f429-482b-a73d-1b0f5df5c97d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4c8fb53a-7041-4709-adc4-35d568416029",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "target": "4f16a279-1538-40dc-99e5-a06e59185006",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "target": "35209334-f536-4224-b0c2-10e171f9d9e5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "target": "af00428f-3008-44c6-b430-eb8936a449a1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "target": "4c8fb53a-7041-4709-adc4-35d568416029",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "target": "ef7bc5b8-3d9a-4951-b8b2-0eb07c5d06d0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "target": "4c61dca1-b073-4caf-a34f-1bb6ac11becc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "target": "585decd8-14d2-4732-85cd-81b4e8c8189b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "target": "b2ae2a5f-3ba6-4e93-a047-8d4812afcafd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "target": "3a6a819b-0b81-4b31-ab4f-fea7bca1ac3c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "target": "3f3cfd79-b5dc-470b-966e-17ff1f95b27a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "c044a1ec-6e7a-4515-aedd-84aa33ac7bef",
+    "target": "9332d911-0ae5-416c-ac7b-c8047355704e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "821b6920-3ab5-453c-98b0-166ac42b0695",
+    "target": "72c8a2db-c4f9-4b5b-a104-50d1832d5b01",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "821b6920-3ab5-453c-98b0-166ac42b0695",
+    "target": "4f16a279-1538-40dc-99e5-a06e59185006",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "821b6920-3ab5-453c-98b0-166ac42b0695",
+    "target": "af00428f-3008-44c6-b430-eb8936a449a1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "821b6920-3ab5-453c-98b0-166ac42b0695",
+    "target": "4c8fb53a-7041-4709-adc4-35d568416029",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "821b6920-3ab5-453c-98b0-166ac42b0695",
+    "target": "b2ae2a5f-3ba6-4e93-a047-8d4812afcafd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "821b6920-3ab5-453c-98b0-166ac42b0695",
+    "target": "ef7bc5b8-3d9a-4951-b8b2-0eb07c5d06d0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "821b6920-3ab5-453c-98b0-166ac42b0695",
+    "target": "585decd8-14d2-4732-85cd-81b4e8c8189b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "821b6920-3ab5-453c-98b0-166ac42b0695",
+    "target": "3a6a819b-0b81-4b31-ab4f-fea7bca1ac3c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "5f31c52c-b829-4547-b261-882c2cae8231",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "5f31c52c-b829-4547-b261-882c2cae8231",
+    "target": "5cef0681-4ebe-4944-b668-7d359b4a41b9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "5f31c52c-b829-4547-b261-882c2cae8231",
+    "target": "af00428f-3008-44c6-b430-eb8936a449a1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "5f31c52c-b829-4547-b261-882c2cae8231",
+    "target": "7b234501-4dce-453d-b4ac-e873f8ed24c5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "5f31c52c-b829-4547-b261-882c2cae8231",
+    "target": "70613e42-000d-43d8-9c8f-07d5a955747c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "5f31c52c-b829-4547-b261-882c2cae8231",
+    "target": "2776c7af-b463-44f0-af79-28a08196c502",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "5f31c52c-b829-4547-b261-882c2cae8231",
+    "target": "1f7bcc25-6146-459c-99ad-67b7120868c7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "27e36178-7ddb-4918-adb8-ee4eb71990da",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "27e36178-7ddb-4918-adb8-ee4eb71990da",
+    "target": "35209334-f536-4224-b0c2-10e171f9d9e5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "27e36178-7ddb-4918-adb8-ee4eb71990da",
+    "target": "4c8fb53a-7041-4709-adc4-35d568416029",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "27e36178-7ddb-4918-adb8-ee4eb71990da",
+    "target": "3f3cfd79-b5dc-470b-966e-17ff1f95b27a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "27e36178-7ddb-4918-adb8-ee4eb71990da",
+    "target": "9332d911-0ae5-416c-ac7b-c8047355704e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "27e36178-7ddb-4918-adb8-ee4eb71990da",
+    "target": "2776c7af-b463-44f0-af79-28a08196c502",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "27e36178-7ddb-4918-adb8-ee4eb71990da",
+    "target": "1f7bcc25-6146-459c-99ad-67b7120868c7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "27e36178-7ddb-4918-adb8-ee4eb71990da",
+    "target": "5cef0681-4ebe-4944-b668-7d359b4a41b9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "cee7ead5-9585-42e8-91a5-331c3b2438cc",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "cee7ead5-9585-42e8-91a5-331c3b2438cc",
+    "target": "4c61dca1-b073-4caf-a34f-1bb6ac11becc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "cee7ead5-9585-42e8-91a5-331c3b2438cc",
+    "target": "af00428f-3008-44c6-b430-eb8936a449a1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "cee7ead5-9585-42e8-91a5-331c3b2438cc",
+    "target": "7b234501-4dce-453d-b4ac-e873f8ed24c5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "cee7ead5-9585-42e8-91a5-331c3b2438cc",
+    "target": "70613e42-000d-43d8-9c8f-07d5a955747c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "cee7ead5-9585-42e8-91a5-331c3b2438cc",
+    "target": "ef7bc5b8-3d9a-4951-b8b2-0eb07c5d06d0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "cee7ead5-9585-42e8-91a5-331c3b2438cc",
+    "target": "585decd8-14d2-4732-85cd-81b4e8c8189b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "c344d9af-b195-4416-aeb9-29b8d5b0aa17",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c344d9af-b195-4416-aeb9-29b8d5b0aa17",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c344d9af-b195-4416-aeb9-29b8d5b0aa17",
+    "target": "af00428f-3008-44c6-b430-eb8936a449a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c344d9af-b195-4416-aeb9-29b8d5b0aa17",
+    "target": "7b234501-4dce-453d-b4ac-e873f8ed24c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c344d9af-b195-4416-aeb9-29b8d5b0aa17",
+    "target": "df9542b5-c818-4c0c-937b-f837d5832d92",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Bianca pediu a Norberto que a levasse ao altar."
+   },
+   {
+    "source": "7b234501-4dce-453d-b4ac-e873f8ed24c5",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7b234501-4dce-453d-b4ac-e873f8ed24c5",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "df9542b5-c818-4c0c-937b-f837d5832d92",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "df9542b5-c818-4c0c-937b-f837d5832d92",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "df9542b5-c818-4c0c-937b-f837d5832d92",
+    "target": "7b234501-4dce-453d-b4ac-e873f8ed24c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "df9542b5-c818-4c0c-937b-f837d5832d92",
+    "target": "5cef0681-4ebe-4944-b668-7d359b4a41b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "df9542b5-c818-4c0c-937b-f837d5832d92",
+    "target": "af00428f-3008-44c6-b430-eb8936a449a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "df9542b5-c818-4c0c-937b-f837d5832d92",
+    "target": "70613e42-000d-43d8-9c8f-07d5a955747c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "df9542b5-c818-4c0c-937b-f837d5832d92",
+    "target": "90b59355-cb32-4bf1-8b09-1054dab8b8f1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Com a confirmação de Norberto para o casamento, Bianca busca esclarecer o passado amoroso da mãe antes da cerimônia."
+   },
+   {
+    "source": "df9542b5-c818-4c0c-937b-f837d5832d92",
+    "target": "77b796d5-9fb3-4a2a-992e-25a31efeb8ec",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Norberto já havia se comprometido a levar Bianca até o altar."
+   },
+   {
+    "source": "70613e42-000d-43d8-9c8f-07d5a955747c",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "70613e42-000d-43d8-9c8f-07d5a955747c",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "90b59355-cb32-4bf1-8b09-1054dab8b8f1",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "90b59355-cb32-4bf1-8b09-1054dab8b8f1",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "90b59355-cb32-4bf1-8b09-1054dab8b8f1",
+    "target": "1caf7880-0c2e-4cbb-81ca-67f701815757",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "90b59355-cb32-4bf1-8b09-1054dab8b8f1",
+    "target": "4c61dca1-b073-4caf-a34f-1bb6ac11becc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "90b59355-cb32-4bf1-8b09-1054dab8b8f1",
+    "target": "4c61dca1-b073-4caf-a34f-1bb6ac11becc",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "90b59355-cb32-4bf1-8b09-1054dab8b8f1",
+    "target": "af00428f-3008-44c6-b430-eb8936a449a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "90b59355-cb32-4bf1-8b09-1054dab8b8f1",
+    "target": "ef7bc5b8-3d9a-4951-b8b2-0eb07c5d06d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "90b59355-cb32-4bf1-8b09-1054dab8b8f1",
+    "target": "83889d4d-2843-4c26-a4c1-53e31c93e9c9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Bianca com as cartas exige uma resposta ou reação imediata de Graziela."
+   },
+   {
+    "source": "ef7bc5b8-3d9a-4951-b8b2-0eb07c5d06d0",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ef7bc5b8-3d9a-4951-b8b2-0eb07c5d06d0",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ef7bc5b8-3d9a-4951-b8b2-0eb07c5d06d0",
+    "target": "1caf7880-0c2e-4cbb-81ca-67f701815757",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "83889d4d-2843-4c26-a4c1-53e31c93e9c9",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "83889d4d-2843-4c26-a4c1-53e31c93e9c9",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "83889d4d-2843-4c26-a4c1-53e31c93e9c9",
+    "target": "1caf7880-0c2e-4cbb-81ca-67f701815757",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "83889d4d-2843-4c26-a4c1-53e31c93e9c9",
+    "target": "4c61dca1-b073-4caf-a34f-1bb6ac11becc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "83889d4d-2843-4c26-a4c1-53e31c93e9c9",
+    "target": "ef7bc5b8-3d9a-4951-b8b2-0eb07c5d06d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "83889d4d-2843-4c26-a4c1-53e31c93e9c9",
+    "target": "35209334-f536-4224-b0c2-10e171f9d9e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "83889d4d-2843-4c26-a4c1-53e31c93e9c9",
+    "target": "585decd8-14d2-4732-85cd-81b4e8c8189b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "83889d4d-2843-4c26-a4c1-53e31c93e9c9",
+    "target": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Graziela busca o apoio de Odete após ser confrontada por Bianca sobre as cartas."
+   },
+   {
+    "source": "585decd8-14d2-4732-85cd-81b4e8c8189b",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "585decd8-14d2-4732-85cd-81b4e8c8189b",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "585decd8-14d2-4732-85cd-81b4e8c8189b",
+    "target": "1caf7880-0c2e-4cbb-81ca-67f701815757",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "target": "72c8a2db-c4f9-4b5b-a104-50d1832d5b01",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "target": "4c8fb53a-7041-4709-adc4-35d568416029",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "target": "4f16a279-1538-40dc-99e5-a06e59185006",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "target": "ef7bc5b8-3d9a-4951-b8b2-0eb07c5d06d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "target": "ef7bc5b8-3d9a-4951-b8b2-0eb07c5d06d0",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "target": "585decd8-14d2-4732-85cd-81b4e8c8189b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "target": "585decd8-14d2-4732-85cd-81b4e8c8189b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "target": "b2ae2a5f-3ba6-4e93-a047-8d4812afcafd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "206743e2-c13c-41cb-98d8-5ec8c26497f2",
+    "target": "6e0688af-fba0-4415-b9f8-eb6e3b87b1fa",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O desabafo de Graziela motiva Odete a intervir com conselhos práticos para proteger a estabilidade do casamento."
+   },
+   {
+    "source": "b2ae2a5f-3ba6-4e93-a047-8d4812afcafd",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b2ae2a5f-3ba6-4e93-a047-8d4812afcafd",
+    "target": "72c8a2db-c4f9-4b5b-a104-50d1832d5b01",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b2ae2a5f-3ba6-4e93-a047-8d4812afcafd",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6e0688af-fba0-4415-b9f8-eb6e3b87b1fa",
+    "target": "72c8a2db-c4f9-4b5b-a104-50d1832d5b01",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6e0688af-fba0-4415-b9f8-eb6e3b87b1fa",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6e0688af-fba0-4415-b9f8-eb6e3b87b1fa",
+    "target": "4c8fb53a-7041-4709-adc4-35d568416029",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6e0688af-fba0-4415-b9f8-eb6e3b87b1fa",
+    "target": "4f16a279-1538-40dc-99e5-a06e59185006",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6e0688af-fba0-4415-b9f8-eb6e3b87b1fa",
+    "target": "b2ae2a5f-3ba6-4e93-a047-8d4812afcafd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6e0688af-fba0-4415-b9f8-eb6e3b87b1fa",
+    "target": "af00428f-3008-44c6-b430-eb8936a449a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6e0688af-fba0-4415-b9f8-eb6e3b87b1fa",
+    "target": "3a6a819b-0b81-4b31-ab4f-fea7bca1ac3c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6e0688af-fba0-4415-b9f8-eb6e3b87b1fa",
+    "target": "9568c526-be01-438f-872f-03c9c8444857",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Odete e Graziela conversaram sobre a chegada iminente de Anísio, que agora desembarca e procura Graziela."
+   },
+   {
+    "source": "6e0688af-fba0-4415-b9f8-eb6e3b87b1fa",
+    "target": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Seguindo o conselho de Odete, Graziela age para afastar Anísio de Bianca."
+   },
+   {
+    "source": "3a6a819b-0b81-4b31-ab4f-fea7bca1ac3c",
+    "target": "72c8a2db-c4f9-4b5b-a104-50d1832d5b01",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3a6a819b-0b81-4b31-ab4f-fea7bca1ac3c",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3a6a819b-0b81-4b31-ab4f-fea7bca1ac3c",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3a6a819b-0b81-4b31-ab4f-fea7bca1ac3c",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9568c526-be01-438f-872f-03c9c8444857",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9568c526-be01-438f-872f-03c9c8444857",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9568c526-be01-438f-872f-03c9c8444857",
+    "target": "4c8fb53a-7041-4709-adc4-35d568416029",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9568c526-be01-438f-872f-03c9c8444857",
+    "target": "3f3cfd79-b5dc-470b-966e-17ff1f95b27a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9568c526-be01-438f-872f-03c9c8444857",
+    "target": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O encontro pessoal entre Anísio e Graziela possibilita a discussão direta sobre a presença dele no casamento."
+   },
+   {
+    "source": "3f3cfd79-b5dc-470b-966e-17ff1f95b27a",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3f3cfd79-b5dc-470b-966e-17ff1f95b27a",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3f3cfd79-b5dc-470b-966e-17ff1f95b27a",
+    "target": "debde199-f429-482b-a73d-1b0f5df5c97d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+    "target": "3f3cfd79-b5dc-470b-966e-17ff1f95b27a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+    "target": "3a6a819b-0b81-4b31-ab4f-fea7bca1ac3c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+    "target": "4f16a279-1538-40dc-99e5-a06e59185006",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+    "target": "af00428f-3008-44c6-b430-eb8936a449a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+    "target": "9332d911-0ae5-416c-ac7b-c8047355704e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e7c7597b-c522-4dd0-b0c6-64a6ee627b9c",
+    "target": "4899f7c2-0e8f-468a-a352-d2f74bade7cd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa de Graziela em deixá-lo participar do casamento leva Anísio a procurar Norberto diretamente."
+   },
+   {
+    "source": "9332d911-0ae5-416c-ac7b-c8047355704e",
+    "target": "2adea9bc-6443-4d96-a4f0-238d33cb3cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9332d911-0ae5-416c-ac7b-c8047355704e",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9332d911-0ae5-416c-ac7b-c8047355704e",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4899f7c2-0e8f-468a-a352-d2f74bade7cd",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4899f7c2-0e8f-468a-a352-d2f74bade7cd",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4899f7c2-0e8f-468a-a352-d2f74bade7cd",
+    "target": "9332d911-0ae5-416c-ac7b-c8047355704e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4899f7c2-0e8f-468a-a352-d2f74bade7cd",
+    "target": "3f3cfd79-b5dc-470b-966e-17ff1f95b27a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4899f7c2-0e8f-468a-a352-d2f74bade7cd",
+    "target": "2776c7af-b463-44f0-af79-28a08196c502",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "4899f7c2-0e8f-468a-a352-d2f74bade7cd",
+    "target": "77b796d5-9fb3-4a2a-992e-25a31efeb8ec",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação e o confronto de Anísio levam Norberto a contrapor com seu próprio segredo mantido por anos."
+   },
+   {
+    "source": "2776c7af-b463-44f0-af79-28a08196c502",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2776c7af-b463-44f0-af79-28a08196c502",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2776c7af-b463-44f0-af79-28a08196c502",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "77b796d5-9fb3-4a2a-992e-25a31efeb8ec",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "77b796d5-9fb3-4a2a-992e-25a31efeb8ec",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "77b796d5-9fb3-4a2a-992e-25a31efeb8ec",
+    "target": "2776c7af-b463-44f0-af79-28a08196c502",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "77b796d5-9fb3-4a2a-992e-25a31efeb8ec",
+    "target": "5cef0681-4ebe-4944-b668-7d359b4a41b9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "77b796d5-9fb3-4a2a-992e-25a31efeb8ec",
+    "target": "5cef0681-4ebe-4944-b668-7d359b4a41b9",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "77b796d5-9fb3-4a2a-992e-25a31efeb8ec",
+    "target": "70613e42-000d-43d8-9c8f-07d5a955747c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "77b796d5-9fb3-4a2a-992e-25a31efeb8ec",
+    "target": "1f7bcc25-6146-459c-99ad-67b7120868c7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "1f7bcc25-6146-459c-99ad-67b7120868c7",
+    "target": "b842e397-2b99-4bb3-9452-cf08c9a89c98",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1f7bcc25-6146-459c-99ad-67b7120868c7",
+    "target": "5cc7667f-efe4-439b-9b04-aafaab3b2d27",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1f7bcc25-6146-459c-99ad-67b7120868c7",
+    "target": "f1380c74-eae3-4b25-bf55-ec86732b3c35",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

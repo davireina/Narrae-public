@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c37-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Alessandra afirma saber que o pedido concorrente veio do projeto financiado por Aurino, mas a premissa diz que ela não sabia de quem era o pedido, e nada antes mostra que ela descobriu sua origem."
+  }
+ ]
+}

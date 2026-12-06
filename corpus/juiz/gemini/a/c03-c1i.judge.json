@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c03-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "C",
+   "justification": "A porta do scriptorium é descrita como de madeira, embora no §3 fosse de ferro."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Rosália afirma que a profecia é uma mentira escrita pela mão de Leopoldo, mas a premissa reserva esse segredo a ele e Severina, e nada mostra como ela o descobriu."
+  },
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "A porta aparece entreaberta, embora Rosália a tenha fechado no §4 e ela estivesse trancada no §5, sem que se mostre sua abertura."
+  }
+ ]
+}

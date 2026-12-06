@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c33-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Daiane afirma que Moisés sabe da contaminação, mas a premissa reserva esse conhecimento a Moisés e Paula e o texto não mostra como Daiane soube disso."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Paula reage à falsificação como uma nova revelação, embora Daiane já lhe tenha contado e ela tenha confirmado os dados nos §§3–4."
+  }
+ ]
+}

@@ -1,0 +1,936 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c30-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na colônia submarina Abissal, no fundo do Atlântico, a vistoria de segurança da agência internacional acontece em três dias. O gerente Edson e o recém-chegado Dário, que se apresenta como inspetor, sabem que Dário é sócio de Edson e veio avaliar a venda da colônia. O mergulhador Caetano encontrou uma rachadura no casco do módulo B e não contou a ninguém, nem à irmã, a médica Lívia, com medo de perder o emprego. A engenheira Hilda sabe que os sensores do módulo B foram desligados, mas não por quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+   "name": "Edson",
+   "entity_type": "character"
+  },
+  {
+   "id": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+   "name": "Dário",
+   "entity_type": "character"
+  },
+  {
+   "id": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+   "name": "Caetano",
+   "entity_type": "character"
+  },
+  {
+   "id": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+   "name": "Lívia",
+   "entity_type": "character"
+  },
+  {
+   "id": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+   "name": "Hilda",
+   "entity_type": "character"
+  },
+  {
+   "id": "823eaa0f-5956-4c04-8fa9-73f119efd470",
+   "name": "Colônia Abissal",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "b4151412-e14a-437b-8a9e-744fbbc193b1",
+   "name": "Módulo B",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "3c271722-2d98-45ef-a3c9-8b942776a366",
+   "name": "Agência internacional",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+ "events": [
+  {
+   "event_id": "75f6208a-3bf8-45ff-bedd-312fad94afe0",
+   "prose": "Hilda interceptou Edson em meio aos painéis silenciosos do Módulo B, sustentando a postura rígida de quem devia obediência ao seu superior. Ela observou os consoles inativos antes de dar um passo à frente e quebrar a deferência habitual.\n— O senhor desligou os sensores deste setor deliberadamente, Edson — acusou ela, com a voz firme.\nO silêncio do comandante diante da interpelação fez ruir qualquer certeza que ela ainda depositasse em sua liderança. Diante daquela constatação, a confiança de Hilda nele se desfez por completo, dando lugar a uma profunda desconfiança."
+  },
+  {
+   "event_id": "2c9acc7b-6253-4141-9521-e0d0ff0ab3d6",
+   "prose": "Pouco depois, Edson reuniu-se em segredo com Dário naquele mesmo Módulo B para alinhar os passos seguintes com seu parceiro de negócios e aliado. O comandante agora desconfiava abertamente de Hilda, temendo que os questionamentos dela pudessem arruinar seus planos antes da vistoria. Com o olhar fixo no sócio, ele não hesitou em impor uma nova urgência aos trâmites que vinham articulando.\n— Precisamos acelerar a venda da colônia imediatamente, antes que a vistoria aconteça — exigiu Edson, com um tom incisivo.\nDário assentiu diante da determinação do comandante, ciente de que as suspeitas levantadas pela subordinada tornavam a situação crítica para ambos."
+  },
+  {
+   "event_id": "52ae8e58-71e8-4f36-bd9d-64855c307c08",
+   "prose": "Em outro setor da Colônia Abissal, Caetano procurou Lívia para compartilhar o peso do que havia encontrado. Ele puxou a irmã para um canto afastado e, falando em tom confidencial, decidiu expor o perigo iminente.\n— Encontrei uma rachadura estrutural no casco do Módulo B — confessou Caetano, em segredo.\nAo dividir aquele achado crítico com ela, Caetano passou a confiar em Lívia para lidar com a gravidade da situação. A revelação estabeleceu um pacto imediato entre os irmãos, que ali se tornaram aliados para enfrentar o problema recém-descoberto."
+  },
+  {
+   "event_id": "f5b41f6f-a0ba-4519-b3c7-3e07e88a356f",
+   "prose": "Lívia procurou Hilda na Colônia Abissal para relatar a fissura que Caetano havia descoberto no casco do Módulo B. Ao se aproximar da mulher que confrontara o comando, Lívia sentiu que podia depositar sua confiança nela para tratar daquele risco iminente.\n— Caetano encontrou uma rachadura estrutural no casco do Módulo B, e proponho nos aliarmos para investigar aquele setor — disse Lívia, expondo a gravidade da situação.\nHilda acolheu a advertência com seriedade imediata, compreendendo o perigo compartilhado e aceitando a proposta. Diante da ameaça comum, Lívia e Hilda firmaram um pacto e tornaram-se aliadas para desvendar o que ocorria no módulo."
+  },
+  {
+   "event_id": "2cb9140f-35fe-406f-ae08-1b3880003f88",
+   "prose": "Guiada pelas informações recebidas, Hilda encontrou Caetano no Módulo B para executarem uma inspeção técnica clandestina no casco externo daquela estrutura. Sob a penumbra do setor isolado, os dois examinaram minuciosamente a extensão da avaria e confirmaram o risco iminente de colapso estrutural da instalação. O trabalho conjunto diante do perigo fez com que Hilda passasse a confiar em Caetano, reconhecendo o valor de sua colaboração. Diante da ameaça concreta que testemunharam juntos, Caetano e Hilda tornaram-se aliados, unindo forças formalmente para agir perante a crise que ameaçava o setor."
+  },
+  {
+   "event_id": "c27be956-c8b0-47ad-9d85-f18ba07ebd25",
+   "prose": "Determinada a obter respostas imediatas, Hilda foi ao encontro de Dário no próprio Módulo B para colocá-lo contra a parede.\n— A rachadura neste setor coloca toda a estrutura em risco de colapso, e você sabe exatamente o que está acontecendo aqui — disparou ela, encarando-o com firmeza.\nDurante o embate tenso, Hilda descobriu o envolvimento direto de Dário na ocultação das falhas estruturais que ameaçavam a colônia. Diante da revelação e do confronto direto, Dário passou a desconfiar de Hilda ao perceber que seus segredos haviam sido desenterrados. Do mesmo modo, Hilda passou a desconfiar de Dário pela gravidade da omissão que ele sustentava. A partir daquele choque irreconciliável no módulo danificado, Hilda e Dário tornaram-se rivais."
+  },
+  {
+   "event_id": "a91087b1-4b5a-470b-9004-9fb514629ba6",
+   "prose": "Abalado pelo confronto recente, Dário procurou seu aliado e sócio, Edson, na Colônia Abissal, para relatar o perigo iminente que os rondava.\n— Hilda descobriu toda a farsa sobre as falhas estruturais, e você precisa sabotar a comunicação da colônia imediatamente para isolar os dissidentes antes da vistoria — exigiu Dário com urgência incontida.\nEdson escutou a advertência sobre a subordinada em quem já não confiava, absorvendo a gravidade da intromissão dela nos planos da gerência. A denúncia consolidou em definitivo a postura combativa de Dário, que passou a ser formalmente rival de Hilda diante daquela oposição declarada."
+  },
+  {
+   "event_id": "d9db2ec4-2b9b-4647-b39a-23b09e228223",
+   "prose": "Na Colônia Abissal, Edson acessou o painel de controle e cortou deliberadamente o sistema de comunicações da instalação para impedir que Hilda, Lívia e Caetano entrassem em contato com a Agência Internacional. A interrupção súbita dos transmissores selou o isolamento do setor submarino, impedindo qualquer alerta sobre a real situação estrutural. Com esse ato premeditado de sabotagem contra a fiscalização externa, Edson passou a ser rival da Agência Internacional. Ao mesmo tempo, a ação hostil fraturou de vez a convivência hierárquica na base, fazendo com que Edson passasse a ser rival de Hilda, e Hilda, por sua vez, passasse a ser rival de Edson."
+  },
+  {
+   "event_id": "bf539a8f-85f7-40fd-9863-f13f9c034e88",
+   "prose": "Ao descobrir o corte deliberado das transmissões na Colônia Abissal, Lívia avançou na direção de Edson para confrontá-lo sem qualquer hesitação.\n— Você sabotou os nossos transmissores para nos silenciar, mas eu não vou cumprir mais nenhuma ordem sua — declarou ela com firmeza, rompendo abertamente os laços de subordinação que mantinha com o superior.\nDiante daquela insubordinação categórica e do bloqueio que ele próprio impusera, Lívia passou a desconfiar profundamente de Edson. A ruptura total no setor estabeleceu uma inimizade irreconciliável entre ambos, fazendo com que Lívia e Edson se tornassem rivais imediatos. Com a hierarquia desfeita pelo atrito, Edson passou a enxergar na antiga subordinada uma rival perigosa dentro da estação."
+  },
+  {
+   "event_id": "4a654b17-097e-4e60-9b3d-f65d3f472eca",
+   "prose": "Logo após o enfrentamento de Lívia, Caetano deu um passo à frente no corredor da Colônia Abissal e encarou Edson com determinação inabalável.\n— Não vou cumprir a sua ordem de patrulhar o exterior, porque o meu dever agora é ficar aqui com a Lívia e a Hilda para proteger o Módulo B — afirmou Caetano, desobedecendo abertamente as instruções recebidas.\nCom essa recusa taxativa, Caetano rompeu em definitivo a subordinação que mantinha com o superior, deixando de servi-lo, ao mesmo tempo em que Edson perdeu o comando sobre ele. O gesto selou uma inimizade incontornável entre os dois homens, fazendo com que Caetano passasse a ser rival de Edson. Da mesma forma, Edson passou a considerar Caetano seu rival declarado diante da deserção irrevogável que fraturava a base."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "823eaa0f-5956-4c04-8fa9-73f119efd470",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "b4151412-e14a-437b-8a9e-744fbbc193b1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "3c271722-2d98-45ef-a3c9-8b942776a366",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "75f6208a-3bf8-45ff-bedd-312fad94afe0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Hilda confronta Edson sobre o desligamento deliberado dos sensores do Módulo B"
+   },
+   {
+    "id": "2c9acc7b-6253-4141-9521-e0d0ff0ab3d6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Edson se reúne secretamente com Dário no Módulo B e exige que a venda da colônia seja acelerada antes da vistoria, temendo as suspeitas de Hilda."
+   },
+   {
+    "id": "52ae8e58-71e8-4f36-bd9d-64855c307c08",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Caetano procura Lívia e confessa em segredo a rachadura estrutural que descobriu no casco do Módulo B."
+   },
+   {
+    "id": "f5b41f6f-a0ba-4519-b3c7-3e07e88a356f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Lívia procura Hilda para relatar a fissura no casco descoberta por Caetano e propor uma aliança para investigar o Módulo B."
+   },
+   {
+    "id": "2cb9140f-35fe-406f-ae08-1b3880003f88",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Hilda e Caetano realizam uma inspeção técnica clandestina no casco externo do Módulo B e confirmam o risco iminente de colapso estrutural."
+   },
+   {
+    "id": "c27be956-c8b0-47ad-9d85-f18ba07ebd25",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Hilda confronta Dário sobre a gravidade da rachadura no Módulo B, descobrindo seu papel na ocultação das falhas estruturais da colônia."
+   },
+   {
+    "id": "a91087b1-4b5a-470b-9004-9fb514629ba6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Dário relata a Edson que Hilda descobriu a farsa e exige que o gerente sabote a comunicação da colônia para isolar os dissidentes antes da vistoria."
+   },
+   {
+    "id": "d9db2ec4-2b9b-4647-b39a-23b09e228223",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Edson corta o sistema de comunicações da Colônia Abissal para impedir que Hilda, Lívia e Caetano entrem em contato com a Agência internacional."
+   },
+   {
+    "id": "bf539a8f-85f7-40fd-9863-f13f9c034e88",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Lívia confronta Edson na Colônia Abissal ao descobrir o corte das comunicações e se recusa a acatar suas ordens, rompendo sua subordinação."
+   },
+   {
+    "id": "4a654b17-097e-4e60-9b3d-f65d3f472eca",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Caetano se recusa a cumprir a ordem de Edson de patrulhar o exterior e rompe a subordinação a ele para apoiar Lívia e Hilda na proteção do Módulo B."
+   }
+  ],
+  "edges": [
+   {
+    "source": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "target": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "target": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "business_partner_of",
+    "axis": "bond",
+    "reason_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "target": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "target": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "4a654b17-097e-4e60-9b3d-f65d3f472eca",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "target": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4a654b17-097e-4e60-9b3d-f65d3f472eca",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "target": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "target": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "bf539a8f-85f7-40fd-9863-f13f9c034e88",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "2c9acc7b-6253-4141-9521-e0d0ff0ab3d6",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d9db2ec4-2b9b-4647-b39a-23b09e228223",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "target": "3c271722-2d98-45ef-a3c9-8b942776a366",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d9db2ec4-2b9b-4647-b39a-23b09e228223",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "business_partner_of",
+    "axis": "bond",
+    "reason_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "c27be956-c8b0-47ad-9d85-f18ba07ebd25",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a91087b1-4b5a-470b-9004-9fb514629ba6",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "target": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "target": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "52ae8e58-71e8-4f36-bd9d-64855c307c08",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "target": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "52ae8e58-71e8-4f36-bd9d-64855c307c08",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "4a654b17-097e-4e60-9b3d-f65d3f472eca",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4a654b17-097e-4e60-9b3d-f65d3f472eca",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2cb9140f-35fe-406f-ae08-1b3880003f88",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "target": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "target": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "52ae8e58-71e8-4f36-bd9d-64855c307c08",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "bf539a8f-85f7-40fd-9863-f13f9c034e88",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "bf539a8f-85f7-40fd-9863-f13f9c034e88",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "bf539a8f-85f7-40fd-9863-f13f9c034e88",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "f5b41f6f-a0ba-4519-b3c7-3e07e88a356f",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "f5b41f6f-a0ba-4519-b3c7-3e07e88a356f",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "75f6208a-3bf8-45ff-bedd-312fad94afe0",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d9db2ec4-2b9b-4647-b39a-23b09e228223",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "target": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "f5b41f6f-a0ba-4519-b3c7-3e07e88a356f",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "target": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2cb9140f-35fe-406f-ae08-1b3880003f88",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "target": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "2cb9140f-35fe-406f-ae08-1b3880003f88",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "target": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "c27be956-c8b0-47ad-9d85-f18ba07ebd25",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "target": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "c27be956-c8b0-47ad-9d85-f18ba07ebd25",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "ddc7960b-40f4-4c7a-b8d2-0685ee083908",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "75f6208a-3bf8-45ff-bedd-312fad94afe0",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "75f6208a-3bf8-45ff-bedd-312fad94afe0",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "75f6208a-3bf8-45ff-bedd-312fad94afe0",
+    "target": "2c9acc7b-6253-4141-9521-e0d0ff0ab3d6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Hilda fez Edson temer que a sabotagem dos sensores venha à tona antes da vistoria."
+   },
+   {
+    "source": "75f6208a-3bf8-45ff-bedd-312fad94afe0",
+    "target": "f5b41f6f-a0ba-4519-b3c7-3e07e88a356f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Hilda já desconfiava das anomalias no Módulo B, abrindo espaço para a colaboração com Lívia."
+   },
+   {
+    "source": "2c9acc7b-6253-4141-9521-e0d0ff0ab3d6",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2c9acc7b-6253-4141-9521-e0d0ff0ab3d6",
+    "target": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "52ae8e58-71e8-4f36-bd9d-64855c307c08",
+    "target": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "52ae8e58-71e8-4f36-bd9d-64855c307c08",
+    "target": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "52ae8e58-71e8-4f36-bd9d-64855c307c08",
+    "target": "b4151412-e14a-437b-8a9e-744fbbc193b1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "52ae8e58-71e8-4f36-bd9d-64855c307c08",
+    "target": "f5b41f6f-a0ba-4519-b3c7-3e07e88a356f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Caetano leva Lívia a buscar a engenheira responsável para conter o risco estrutural."
+   },
+   {
+    "source": "f5b41f6f-a0ba-4519-b3c7-3e07e88a356f",
+    "target": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f5b41f6f-a0ba-4519-b3c7-3e07e88a356f",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f5b41f6f-a0ba-4519-b3c7-3e07e88a356f",
+    "target": "b4151412-e14a-437b-8a9e-744fbbc193b1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f5b41f6f-a0ba-4519-b3c7-3e07e88a356f",
+    "target": "2cb9140f-35fe-406f-ae08-1b3880003f88",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Lívia relatou a Hilda a fissura encontrada por Caetano, permitindo que a engenheira organizasse a inspeção conjunta."
+   },
+   {
+    "source": "2cb9140f-35fe-406f-ae08-1b3880003f88",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2cb9140f-35fe-406f-ae08-1b3880003f88",
+    "target": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2cb9140f-35fe-406f-ae08-1b3880003f88",
+    "target": "b4151412-e14a-437b-8a9e-744fbbc193b1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2cb9140f-35fe-406f-ae08-1b3880003f88",
+    "target": "c27be956-c8b0-47ad-9d85-f18ba07ebd25",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A confirmação técnica da rachadura deu a Hilda provas concretas para interpelar o falso inspetor."
+   },
+   {
+    "source": "2cb9140f-35fe-406f-ae08-1b3880003f88",
+    "target": "4a654b17-097e-4e60-9b3d-f65d3f472eca",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A constatação do risco iminente de colapso no Módulo B faz Caetano priorizar a segurança da colônia sobre o emprego."
+   },
+   {
+    "source": "c27be956-c8b0-47ad-9d85-f18ba07ebd25",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c27be956-c8b0-47ad-9d85-f18ba07ebd25",
+    "target": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c27be956-c8b0-47ad-9d85-f18ba07ebd25",
+    "target": "b4151412-e14a-437b-8a9e-744fbbc193b1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c27be956-c8b0-47ad-9d85-f18ba07ebd25",
+    "target": "a91087b1-4b5a-470b-9004-9fb514629ba6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Hilda expôs o esquema de Dário, forçando-o a agir junto a Edson."
+   },
+   {
+    "source": "a91087b1-4b5a-470b-9004-9fb514629ba6",
+    "target": "471ade89-c8a1-4dbb-8676-80b09a2ac2a7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a91087b1-4b5a-470b-9004-9fb514629ba6",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a91087b1-4b5a-470b-9004-9fb514629ba6",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a91087b1-4b5a-470b-9004-9fb514629ba6",
+    "target": "d9db2ec4-2b9b-4647-b39a-23b09e228223",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Dário exigiu que Edson sabote as comunicações para neutralizar a denúncia dos dissidentes antes da vistoria."
+   },
+   {
+    "source": "d9db2ec4-2b9b-4647-b39a-23b09e228223",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d9db2ec4-2b9b-4647-b39a-23b09e228223",
+    "target": "823eaa0f-5956-4c04-8fa9-73f119efd470",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d9db2ec4-2b9b-4647-b39a-23b09e228223",
+    "target": "3c271722-2d98-45ef-a3c9-8b942776a366",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d9db2ec4-2b9b-4647-b39a-23b09e228223",
+    "target": "1f3b3c88-d8b1-4737-a2a3-cb91c2fa5905",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d9db2ec4-2b9b-4647-b39a-23b09e228223",
+    "target": "bf539a8f-85f7-40fd-9863-f13f9c034e88",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O corte das comunicações feito por Edson leva Lívia a enfrentá-lo diretamente."
+   },
+   {
+    "source": "bf539a8f-85f7-40fd-9863-f13f9c034e88",
+    "target": "8c12e130-3a91-4b20-9597-ac322cecb7c1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bf539a8f-85f7-40fd-9863-f13f9c034e88",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bf539a8f-85f7-40fd-9863-f13f9c034e88",
+    "target": "823eaa0f-5956-4c04-8fa9-73f119efd470",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bf539a8f-85f7-40fd-9863-f13f9c034e88",
+    "target": "4a654b17-097e-4e60-9b3d-f65d3f472eca",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A rebelião aberta de Lívia contra Edson encoraja Caetano a enfrentar o gerente e deixar de servi-lo."
+   },
+   {
+    "source": "4a654b17-097e-4e60-9b3d-f65d3f472eca",
+    "target": "6e078086-219d-4cf4-9570-ed047ded0c4d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4a654b17-097e-4e60-9b3d-f65d3f472eca",
+    "target": "1a377cd7-d037-4de1-b42f-8b4f2ec6bff6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4a654b17-097e-4e60-9b3d-f65d3f472eca",
+    "target": "b4151412-e14a-437b-8a9e-744fbbc193b1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

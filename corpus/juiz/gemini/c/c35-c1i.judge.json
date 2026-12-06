@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c35-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "C",
+   "justification": "O parágrafo situa o depoimento de Carla em poucas horas, mas a premissa diz que o inquérito, no qual ela depõe primeiro, começa em três dias."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Ezequiel age como se soubesse que os explosivos causaram o desabamento, segredo que a premissa atribui a Gilberto e Olga e que ainda não lhe foi revelado."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c04-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Tereza identifica o documento como contrato de penhor, mas, no §6, Zuleica contou apenas que viu Anselmo entregar um contrato, sem informar sua natureza."
+  }
+ ]
+}

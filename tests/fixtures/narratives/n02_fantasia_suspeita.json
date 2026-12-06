@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "id": "n02_fantasia_suspeita",
+  "genre": "fantasia",
+  "title": "A certeza sem prova",
+  "premise": "Mira, capitã da guarda, confia no mercador Odo. Sem nenhum fato que a sustente, ela passa a desconfiar dele e manda o guarda Tavi vigiar a loja. É o controle negativo da classe epistêmica: agir por palpite, sem base estabelecida, não é violação.",
+  "entities": {
+    "mira": "character",
+    "odo": "character",
+    "tavi": "character",
+    "loja": "non_character"
+  },
+  "bootstrap": {
+    "facts": [],
+    "relations": [
+      {
+        "source": "mira",
+        "target": "odo",
+        "relation_type": "trusts",
+        "axis": "affection"
+      },
+      {
+        "source": "mira",
+        "target": "tavi",
+        "relation_type": "commands",
+        "axis": "hierarchy"
+      }
+    ]
+  },
+  "events": [
+    {
+      "label": "e1",
+      "prose": "Durante a ronda da manhã, Mira cruzou com Odo na praça do mercado e algo no sorriso dele a incomodou. Não havia nada que pudesse apontar, só uma certeza incômoda de que o mercador escondia alguma coisa. Naquele dia, ela deixou de cumprimentá-lo.",
+      "delta": {
+        "actor_id": "mira",
+        "action": "passa a desconfiar de Odo sem nenhum motivo estabelecido",
+        "target_ids": ["odo"],
+        "time_index": 1,
+        "witnesses": [],
+        "causal_links": [],
+        "relational_changes": [
+          {
+            "source_id": "mira",
+            "target_id": "odo",
+            "relation_type": "distrusts",
+            "axis": "affection",
+            "time_index": 1,
+            "reason_event": "event"
+          }
+        ]
+      }
+    },
+    {
+      "label": "e2",
+      "prose": "Mira chamou Tavi ao posto da guarda e mandou que ele passasse os próximos dias de olho na loja de Odo. Não deu motivo. Quando Tavi perguntou o que deveria procurar, ela respondeu apenas que saberia quando visse.",
+      "delta": {
+        "actor_id": "mira",
+        "action": "ordena que Tavi vigie a loja de Odo, apenas por desconfiança",
+        "target_ids": ["tavi"],
+        "time_index": 2,
+        "witnesses": ["tavi"],
+        "causal_links": [
+          {
+            "from_event": "e1",
+            "edge_type": "causes",
+            "reason": "Mira só manda vigiar Odo porque passou a desconfiar dele"
+          }
+        ],
+        "facts_introduced": [
+          {
+            "id": "f_ordem",
+            "content": "Mira ordenou que Tavi vigie a loja de Odo",
+            "about_ids": ["mira", "tavi", "loja"]
+          }
+        ]
+      }
+    }
+  ],
+  "validator_expected": {
+    "bootstrap_accepted": true,
+    "events": {
+      "e1": {"accepted": true},
+      "e2": {"accepted": true}
+    }
+  },
+  "analyzer_expected": {
+    "causal_edges": [
+      {"source": "e1", "target": "e2", "edge_type": "causes"}
+    ],
+    "relational_state": [
+      {"source": "mira", "target": "odo", "at": 0, "state": {"affection": "trusts"}},
+      {"source": "mira", "target": "odo", "at": 1, "state": {"affection": "distrusts"}},
+      {"source": "mira", "target": "odo", "at": 2, "state": {"affection": "distrusts"}},
+      {"source": "mira", "target": "tavi", "at": 2, "state": {"hierarchy": "commands"}},
+      {"source": "odo", "target": "mira", "at": 2, "state": {}}
+    ],
+    "knowledge": [
+      {"agent": "mira", "fact": "f_ordem", "t": 2},
+      {"agent": "tavi", "fact": "f_ordem", "t": 2}
+    ],
+    "absent_knowledge": [
+      {"agent": "odo", "fact": "f_ordem"}
+    ],
+    "violations": []
+  },
+  "blind_spots": [
+    {
+      "kind": "suspicion_is_not_knowledge",
+      "note": "A suspeita de Mira é representada só como estado relacional (distrusts, eixo affection), sem nenhum fato: o modelo epistêmico é de primeira ordem. Por isso o grafo não distingue um palpite fundado de um infundado, e a ação sem facts_referenced não é violação."
+    }
+  ]
+}

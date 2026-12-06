@@ -1,0 +1,1801 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c12-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No arquipélago de Sargaço, o conselho da frota escolhe em três dias o sucessor do velho almirante Prudêncio entre suas sobrinhas, Constança e Marília. Constança e o cartógrafo Raimundo sabem que o mapa que ela apresentará como prova de suas viagens foi copiado das cartas de Marília. Prudêncio já escolheu Marília e escreveu isso num documento lacrado que só será aberto no conselho; ninguém mais sabe. O timoneiro Jacinto sabe que um mapa foi copiado, mas não de quem.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+   "name": "Prudêncio",
+   "entity_type": "character"
+  },
+  {
+   "id": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+   "name": "Constança",
+   "entity_type": "character"
+  },
+  {
+   "id": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+   "name": "Marília",
+   "entity_type": "character"
+  },
+  {
+   "id": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+   "name": "Raimundo",
+   "entity_type": "character"
+  },
+  {
+   "id": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+   "name": "Jacinto",
+   "entity_type": "character"
+  },
+  {
+   "id": "b0b7cac4-6bba-4e6e-b86e-4eb3eb1c9757",
+   "name": "Conselho da Frota",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "264b0bb3-5014-41d4-b0a6-91593e5ee224",
+   "name": "Arquipélago de Sargaço",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "8216c031-d69b-4d5c-9e51-4f37f06ff536",
+   "name": "Documento lacrado de Prudêncio",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "ac808f04-0e69-455e-b4ee-4a3bf7ddb261",
+   "name": "Mapa de navegação de Constança",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4f23a586-353b-4f28-9fe4-47899b65fd76",
+   "name": "Cartas de navegação de Marília",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+ "events": [
+  {
+   "event_id": "5bcfd658-d599-45e7-a2fa-afb380011e7d",
+   "prose": "No Arquipélago de Sargaço, Jacinto aproveitou um momento a sós para encurralar Raimundo, fitando-o com evidente desconfiança. O servo do almirante Prudêncio não hesitou em questionar abertamente a autenticidade do documento que envolvia a disputa.\n— Esse mapa de navegação de Constança não passa de uma cópia fraudulenta — disparou Jacinto, em tom ríspido e acusatório. — Quero saber agora mesmo qual é a verdadeira origem dessa cópia!\nRaimundo sustentou o olhar, surpreso com a investida direta do homem que passava a encará-lo sob absoluta suspeita. Diante da cobrança veemente, o silêncio pesado entre os dois apenas confirmou que qualquer resto de certeza havia se desfeito."
+  },
+  {
+   "event_id": "6b7070a3-b155-492f-a5e9-be13b2ba8f8d",
+   "prose": "Logo após se desvencilhar daquela abordagem no Arquipélago de Sargaço, Raimundo procurou Constança para relatar o ocorrido em sigilo. O cartógrafo não escondeu a gravidade da situação diante de sua aliada e revelou os detalhes da conversa recente.\n— Jacinto me confrontou diretamente sobre a cópia fraudulenta do mapa de navegação e exigiu saber a origem dela — alertou Raimundo, expondo a ameaça iminente que o interrogatório representava para a farsa.\nAo escutar a advertência, Constança absorveu o impacto da revelação com feições tensas. Diante daquela intromissão perigosa, a mulher passou a encarar Jacinto com profunda desconfiança."
+  },
+  {
+   "event_id": "2cd169c7-de3a-43a6-acf1-afff13340f7e",
+   "prose": "Determinada a conter o perigo no Arquipélago de Sargaço, Constança procurou Jacinto para resolver a questão sem intermediários. Ao encontrá-lo a sós, a sobrinha de Prudêncio aproximou-se com passos firmes e fez uma proposta direta para sepultar qualquer questionamento.\n— Garanto a você privilégios, regalias e postos de comando na futura frota, desde que guarde silêncio absoluto sobre a origem do mapa de navegação — declarou ela, medindo cada palavra com frieza calculada.\nJacinto ouviu a oferta em silêncio, mas a tentativa de suborno apenas confirmou suas suspeitas sobre a conduta da mulher. Diante daquela barganha descarada, o servo do almirante passou a encará-la com profunda desconfiança."
+  },
+  {
+   "event_id": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+   "prose": "Sem hesitar diante do que acabara de presenciar no Arquipélago de Sargaço, Jacinto procurou Marília para expor a manobra de sua rival. Diante da sobrinha do almirante, o servo relatou a abordagem que acabara de sofrer e as promessas que recebera para se calar sobre as dúvidas que cercavam o documento.\n— Constança tentou comprar o meu silêncio sobre a legitimidade do mapa de navegação, oferecendo-me regalias e postos de comando na futura frota — revelou ele com firmeza.\nMarília ouviu com atenção cada detalhe da denúncia, assimilando a gravidade da artimanha empregada por sua adversária na disputa pela sucessão. A partir daquela revelação partilhada, os dois firmaram uma aliança contra as investidas de Constança."
+  },
+  {
+   "event_id": "a6610023-1e00-4f00-af2a-2b1d056bde40",
+   "prose": "Impelida pelo relato recente de Jacinto, Marília dirigiu-se até o cartógrafo Raimundo no Arquipélago de Sargaço para tirar a limpo as suspeitas que pairavam sobre o documento da rival. Ao encurralar o homem de ofício, a navegadora adotou uma postura incisiva e fez valer sua autoridade diante dele.\n— Exijo examinar imediatamente as matrizes do mapa apresentado por Constança para compará-las com as minhas próprias cartas de navegação — cobrou ela, com a voz carregada de firmeza.\nRaimundo sustentou a abordagem sob o peso daquela intimação direta, enquanto Marília observava cada reação do cartógrafo com crescente desconfiança. Diante daquela resistência velada, a mulher consolidou a certeza de que não podia confiar nas intenções do artesão."
+  },
+  {
+   "event_id": "572a5a5b-b6e1-48a9-a096-1932f0bf75ad",
+   "prose": "Incapaz de sustentar a farsa diante da cobrança imposta por Marília, o cartógrafo curvou os ombros e cedeu à pressão.\n— Fui eu quem copiou as suas cartas de navegação a mando de Constança para forjar o mapa que ela apresentou — confessou Raimundo em voz baixa, rompendo de vez qualquer vínculo com a mandante do estratagema.\nAo ouvir a admissão da fraude, Marília sentiu um profundo ressentimento instalar-se contra a rival, vendo confirmada a traição que ameaçava seus direitos. Diante daquela verdade incontestável, a navegadora permaneceu em silêncio, gravando cada detalhe da admissão do artesão."
+  },
+  {
+   "event_id": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+   "prose": "De posse da confissão do artesão, Marília procurou o tio no Arquipélago de Sargaço para formalizar a acusação contra a rival. Ao ficar a sós com o almirante Prudêncio, a navegadora expôs a fraude sem rodeios, sustentando o olhar diante do líder da frota.\n— O mapa de navegação apresentado por Constança é uma farsa, copiado das minhas próprias cartas pelo cartógrafo Raimundo, que confessou ter agido sob ordens dela — declarou Marília com veemência.\nPrudêncio recebeu a revelação em silêncio pesado, assimilando a gravidade do estratagema urdido por sua outra sobrinha. Diante daquela denúncia consumada, a confiança do almirante em relação a Constança ruiu, dando lugar a uma profunda desconfiança."
+  },
+  {
+   "event_id": "6837b20a-b71e-4db0-95c8-acc37c8283ea",
+   "prose": "Sem tardar, Prudêncio convocou o cartógrafo aos seus aposentos no Arquipélago de Sargaço para confrontar o artifício relatado por sua sobrinha. Fitando o homem com evidente desconfiança, o almirante impôs sua autoridade sobre o subordinado de forma categórica e severa.\n— Entregue imediatamente as matrizes originais dessas cartas e confirme o plágio que cometeu sob as ordens de Constança — ordenou Prudêncio, com a voz firme que não admitia evasivas.\nRaimundo estremeceu diante do comando formal do líder da frota, sentindo o cerco se fechar sobre a sua conduta. Perante a imposição inflexível do almirante, o artesão viu ruir qualquer tentativa de esquiva durante a inquirição oficial."
+  },
+  {
+   "event_id": "25ba8b37-485d-424a-b360-f8288fced83e",
+   "prose": "Com as mãos trêmulas, Raimundo retirou os pergaminhos de sua pasta e estendeu as matrizes originais sobre a mesa diante do líder da frota. O cartógrafo baixou a cabeça, incapaz de sustentar o olhar severo que recaía sobre si naquele aposento do Arquipélago de Sargaço.\n— Confirmo formalmente que copiei as cartas de navegação de Marília sob instruções expressas de Constança, tal como já havia admitido à própria Marília — declarou Raimundo em tom submisso, oficializando a denúncia.\nPrudêncio recebeu os documentos com rigidez, examinando os traços que comprovavam sem equívoco a falsificação do mapa de sua sobrinha. O silêncio que se seguiu selou o testemunho do artesão, deixando evidente a fraude que maculava a disputa."
+  },
+  {
+   "event_id": "fd752d18-c1f0-4b2b-8ee4-3d7f4145268c",
+   "prose": "A sós com Constança no Arquipélago de Sargaço, Prudêncio lançou sobre a mesa os pergaminhos confiscados do cartógrafo. O almirante fitou a sobrinha com severidade incontornável e fez valer sua autoridade irrestrita sobre ela.\n— Raimundo entregou-me as matrizes originais que comprovam a falsificação do seu mapa de navegação, e você responderá formalmente por fraude perante o Conselho da Frota — anunciou Prudêncio, com o tom implacável de quem comanda.\nAo ver as provas irrefutáveis de sua trapaça expostas pelo tio, Constança sentiu um profundo ressentimento brotar contra ele. O peso daquela acusação oficial selou o confronto silencioso entre os dois, rompendo qualquer condescendência familiar que ainda restasse."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b0b7cac4-6bba-4e6e-b86e-4eb3eb1c9757",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "264b0bb3-5014-41d4-b0a6-91593e5ee224",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "8216c031-d69b-4d5c-9e51-4f37f06ff536",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "ac808f04-0e69-455e-b4ee-4a3bf7ddb261",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4f23a586-353b-4f28-9fe4-47899b65fd76",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "e55c4444-408d-4fa4-b2ee-e8752c68820e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Prudêncio escolheu Marília como sua sucessora e registrou sua decisão no documento lacrado que será aberto perante o Conselho da Frota."
+   },
+   {
+    "id": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O mapa de navegação de Constança foi copiado a partir das cartas de navegação de Marília pelo cartógrafo Raimundo."
+   },
+   {
+    "id": "e640d791-7cb5-49c8-9e52-a29f6852f0c9",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Um mapa de navegação apresentado à disputa da sucessão foi produzido mediante cópia ilegítima de outra fonte."
+   },
+   {
+    "id": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O Conselho da Frota escolherá o sucessor do almirante Prudêncio entre Constança e Marília no prazo de três dias."
+   },
+   {
+    "id": "53e17983-585e-432c-bc21-6f64692592dd",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "9829a333-5b5d-4c70-b6fe-d6b5dbd6420d",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "2e456337-16e2-4b18-8331-a6e49e7cc515",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "0c585da6-38ea-468b-ae9f-dad7ce67d3ff",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "58fe00e4-5148-44c0-981d-e0250fe6f4de",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "5bcfd658-d599-45e7-a2fa-afb380011e7d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Jacinto confronta Raimundo em particular sobre a autenticidade do mapa de navegação de Constança e exige saber a verdadeira origem da cópia."
+   },
+   {
+    "id": "006ab441-5b57-49ad-88ee-eb9df2c8b943",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Jacinto confrontou Raimundo diretamente a respeito da cópia fraudulenta do mapa de navegação de Constança."
+   },
+   {
+    "id": "6b7070a3-b155-492f-a5e9-be13b2ba8f8d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Raimundo confidencia a Constança que foi confrontado por Jacinto sobre a falsificação do mapa de navegação."
+   },
+   {
+    "id": "eb65b7e0-e821-494c-b5a0-ef9c5b2bddb1",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Raimundo alertou Constança sobre a ameaça que o interrogatório de Jacinto representa para a fraude do mapa de navegação."
+   },
+   {
+    "id": "2cd169c7-de3a-43a6-acf1-afff13340f7e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Constança procura Jacinto e oferece-lhe privilégios na futura frota em troca de seu silêncio sobre a origem do mapa de navegação."
+   },
+   {
+    "id": "49aceccd-56f1-476c-9134-a2fcf6413071",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Constança ofereceu regalias e postos de comando a Jacinto na futura frota para comprar o seu silêncio sobre as dúvidas acerca da legitimidade do mapa de navegação."
+   },
+   {
+    "id": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Jacinto procura Marília e relata a tentativa de suborno feita por Constança para ocultar as suspeitas de fraude no mapa de navegação."
+   },
+   {
+    "id": "46dcd4cb-0789-4074-b932-d3a02c965750",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Jacinto informou Marília sobre a tentativa de Constança de comprar seu silêncio a respeito do mapa fraudulento."
+   },
+   {
+    "id": "a6610023-1e00-4f00-af2a-2b1d056bde40",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Marília confronta o cartógrafo Raimundo e exige examinar as matrizes do mapa de Constança para verificar a cópia de suas próprias cartas."
+   },
+   {
+    "id": "210d316a-70ae-422d-8c36-b8077c4378c3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Marília confrontou Raimundo exigindo a checagem das matrizes do mapa de Constança frente às suas cartas de navegação."
+   },
+   {
+    "id": "572a5a5b-b6e1-48a9-a096-1932f0bf75ad",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Raimundo confessa a Marília que copiou as cartas dela a mando de Constança para forjar o mapa de navegação."
+   },
+   {
+    "id": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Raimundo confessou a Marília ter copiado suas cartas de navegação sob ordens de Constança."
+   },
+   {
+    "id": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Marília procura o almirante Prudêncio e denuncia que o mapa de Constança foi copiado de suas cartas com a cumplicidade de Raimundo."
+   },
+   {
+    "id": "58be903f-cc34-47fa-b26e-b13acd86a78c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Marília denunciou formalmente a fraude do mapa de Constança perante o almirante Prudêncio."
+   },
+   {
+    "id": "6837b20a-b71e-4db0-95c8-acc37c8283ea",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Prudêncio convoca Raimundo e exige que ele entregue as matrizes originais das cartas e confirme o plágio ordenado por Constança."
+   },
+   {
+    "id": "fa6db0e1-7923-4160-9364-696b3629fb32",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Prudêncio interrogou formalmente Raimundo sobre a falsificação do mapa de navegação de Constança e ordenou a entrega das matrizes."
+   },
+   {
+    "id": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Raimundo entrega as matrizes originais do mapa a Prudêncio e confirma formally que copiou as cartas de Marília sob instruções de Constança."
+   },
+   {
+    "id": "4d050674-b21c-47b9-8eef-b06512970582",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Raimundo entregou a Prudêncio as matrizes originais comprovando a falsificação do mapa de navegação de Constança."
+   },
+   {
+    "id": "fd752d18-c1f0-4b2b-8ee4-3d7f4145268c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Prudêncio confronta Constança a sós com as matrizes confiscadas de Raimundo e anuncia que ela responderá por fraude perante o Conselho da Frota."
+   },
+   {
+    "id": "7ebc1a2b-716d-4c09-8c71-fba484e912f5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Prudêncio confrontou Constança diretamente com as provas da cópia fraudulenta e declarou que levará a acusação formal contra ela perante o Conselho da Frota."
+   }
+  ],
+  "edges": [
+   {
+    "source": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "uncle_of",
+    "axis": "kinship",
+    "reason_event": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+    "time_index": 7,
+    "basis_facts": [
+     "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+     "58be903f-cc34-47fa-b26e-b13acd86a78c"
+    ]
+   },
+   {
+    "source": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "fd752d18-c1f0-4b2b-8ee4-3d7f4145268c",
+    "time_index": 10,
+    "basis_facts": [
+     "7ebc1a2b-716d-4c09-8c71-fba484e912f5"
+    ]
+   },
+   {
+    "source": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "uncle_of",
+    "axis": "kinship",
+    "reason_event": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "target": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "6837b20a-b71e-4db0-95c8-acc37c8283ea",
+    "time_index": 8,
+    "basis_facts": [
+     "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+     "9d7ff0dd-8f2c-4fde-96fb-745c3601746b"
+    ]
+   },
+   {
+    "source": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "6837b20a-b71e-4db0-95c8-acc37c8283ea",
+    "time_index": 8,
+    "basis_facts": [
+     "fa6db0e1-7923-4160-9364-696b3629fb32"
+    ]
+   },
+   {
+    "source": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "niece_of",
+    "axis": "kinship",
+    "reason_event": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "fd752d18-c1f0-4b2b-8ee4-3d7f4145268c",
+    "time_index": 10,
+    "basis_facts": [
+     "7ebc1a2b-716d-4c09-8c71-fba484e912f5",
+     "4d050674-b21c-47b9-8eef-b06512970582"
+    ]
+   },
+   {
+    "source": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "target": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "6b7070a3-b155-492f-a5e9-be13b2ba8f8d",
+    "time_index": 2,
+    "basis_facts": [
+     "006ab441-5b57-49ad-88ee-eb9df2c8b943"
+    ]
+   },
+   {
+    "source": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "niece_of",
+    "axis": "kinship",
+    "reason_event": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "572a5a5b-b6e1-48a9-a096-1932f0bf75ad",
+    "time_index": 6,
+    "basis_facts": [
+     "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+     "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6"
+    ]
+   },
+   {
+    "source": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "target": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+    "time_index": 4,
+    "basis_facts": [
+     "49aceccd-56f1-476c-9134-a2fcf6413071",
+     "46dcd4cb-0789-4074-b932-d3a02c965750"
+    ]
+   },
+   {
+    "source": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a6610023-1e00-4f00-af2a-2b1d056bde40",
+    "time_index": 5,
+    "basis_facts": [
+     "46dcd4cb-0789-4074-b932-d3a02c965750"
+    ]
+   },
+   {
+    "source": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "572a5a5b-b6e1-48a9-a096-1932f0bf75ad",
+    "time_index": 6,
+    "basis_facts": [
+     "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6"
+    ]
+   },
+   {
+    "source": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "time_index": 9,
+    "basis_facts": [
+     "fa6db0e1-7923-4160-9364-696b3629fb32",
+     "4d050674-b21c-47b9-8eef-b06512970582"
+    ]
+   },
+   {
+    "source": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "5bcfd658-d599-45e7-a2fa-afb380011e7d",
+    "time_index": 1,
+    "basis_facts": [
+     "e640d791-7cb5-49c8-9e52-a29f6852f0c9"
+    ]
+   },
+   {
+    "source": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "2cd169c7-de3a-43a6-acf1-afff13340f7e",
+    "time_index": 3,
+    "basis_facts": [
+     "49aceccd-56f1-476c-9134-a2fcf6413071"
+    ]
+   },
+   {
+    "source": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+    "time_index": 4,
+    "basis_facts": [
+     "49aceccd-56f1-476c-9134-a2fcf6413071",
+     "46dcd4cb-0789-4074-b932-d3a02c965750"
+    ]
+   },
+   {
+    "source": "a9cedefb-cc5c-4ab4-8cf3-f39008c75d47",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e55c4444-408d-4fa4-b2ee-e8752c68820e",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e55c4444-408d-4fa4-b2ee-e8752c68820e",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e55c4444-408d-4fa4-b2ee-e8752c68820e",
+    "target": "8216c031-d69b-4d5c-9e51-4f37f06ff536",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e55c4444-408d-4fa4-b2ee-e8752c68820e",
+    "target": "b0b7cac4-6bba-4e6e-b86e-4eb3eb1c9757",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "target": "ac808f04-0e69-455e-b4ee-4a3bf7ddb261",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "target": "4f23a586-353b-4f28-9fe4-47899b65fd76",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e640d791-7cb5-49c8-9e52-a29f6852f0c9",
+    "target": "ac808f04-0e69-455e-b4ee-4a3bf7ddb261",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "target": "b0b7cac4-6bba-4e6e-b86e-4eb3eb1c9757",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "53e17983-585e-432c-bc21-6f64692592dd",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "53e17983-585e-432c-bc21-6f64692592dd",
+    "target": "e55c4444-408d-4fa4-b2ee-e8752c68820e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "53e17983-585e-432c-bc21-6f64692592dd",
+    "target": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "53e17983-585e-432c-bc21-6f64692592dd",
+    "target": "58be903f-cc34-47fa-b26e-b13acd86a78c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "53e17983-585e-432c-bc21-6f64692592dd",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "53e17983-585e-432c-bc21-6f64692592dd",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "53e17983-585e-432c-bc21-6f64692592dd",
+    "target": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "53e17983-585e-432c-bc21-6f64692592dd",
+    "target": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "53e17983-585e-432c-bc21-6f64692592dd",
+    "target": "fa6db0e1-7923-4160-9364-696b3629fb32",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "53e17983-585e-432c-bc21-6f64692592dd",
+    "target": "4d050674-b21c-47b9-8eef-b06512970582",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "53e17983-585e-432c-bc21-6f64692592dd",
+    "target": "7ebc1a2b-716d-4c09-8c71-fba484e912f5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "9829a333-5b5d-4c70-b6fe-d6b5dbd6420d",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "9829a333-5b5d-4c70-b6fe-d6b5dbd6420d",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9829a333-5b5d-4c70-b6fe-d6b5dbd6420d",
+    "target": "e640d791-7cb5-49c8-9e52-a29f6852f0c9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9829a333-5b5d-4c70-b6fe-d6b5dbd6420d",
+    "target": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9829a333-5b5d-4c70-b6fe-d6b5dbd6420d",
+    "target": "eb65b7e0-e821-494c-b5a0-ef9c5b2bddb1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "9829a333-5b5d-4c70-b6fe-d6b5dbd6420d",
+    "target": "006ab441-5b57-49ad-88ee-eb9df2c8b943",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "9829a333-5b5d-4c70-b6fe-d6b5dbd6420d",
+    "target": "49aceccd-56f1-476c-9134-a2fcf6413071",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "9829a333-5b5d-4c70-b6fe-d6b5dbd6420d",
+    "target": "7ebc1a2b-716d-4c09-8c71-fba484e912f5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "9829a333-5b5d-4c70-b6fe-d6b5dbd6420d",
+    "target": "4d050674-b21c-47b9-8eef-b06512970582",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "2e456337-16e2-4b18-8331-a6e49e7cc515",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "2e456337-16e2-4b18-8331-a6e49e7cc515",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "2e456337-16e2-4b18-8331-a6e49e7cc515",
+    "target": "e640d791-7cb5-49c8-9e52-a29f6852f0c9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "2e456337-16e2-4b18-8331-a6e49e7cc515",
+    "target": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "2e456337-16e2-4b18-8331-a6e49e7cc515",
+    "target": "006ab441-5b57-49ad-88ee-eb9df2c8b943",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "2e456337-16e2-4b18-8331-a6e49e7cc515",
+    "target": "eb65b7e0-e821-494c-b5a0-ef9c5b2bddb1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "2e456337-16e2-4b18-8331-a6e49e7cc515",
+    "target": "210d316a-70ae-422d-8c36-b8077c4378c3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "2e456337-16e2-4b18-8331-a6e49e7cc515",
+    "target": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "2e456337-16e2-4b18-8331-a6e49e7cc515",
+    "target": "fa6db0e1-7923-4160-9364-696b3629fb32",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "2e456337-16e2-4b18-8331-a6e49e7cc515",
+    "target": "4d050674-b21c-47b9-8eef-b06512970582",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "0c585da6-38ea-468b-ae9f-dad7ce67d3ff",
+    "target": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "0c585da6-38ea-468b-ae9f-dad7ce67d3ff",
+    "target": "e640d791-7cb5-49c8-9e52-a29f6852f0c9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "0c585da6-38ea-468b-ae9f-dad7ce67d3ff",
+    "target": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "0c585da6-38ea-468b-ae9f-dad7ce67d3ff",
+    "target": "006ab441-5b57-49ad-88ee-eb9df2c8b943",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "0c585da6-38ea-468b-ae9f-dad7ce67d3ff",
+    "target": "49aceccd-56f1-476c-9134-a2fcf6413071",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "0c585da6-38ea-468b-ae9f-dad7ce67d3ff",
+    "target": "46dcd4cb-0789-4074-b932-d3a02c965750",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "58fe00e4-5148-44c0-981d-e0250fe6f4de",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "58fe00e4-5148-44c0-981d-e0250fe6f4de",
+    "target": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "58fe00e4-5148-44c0-981d-e0250fe6f4de",
+    "target": "46dcd4cb-0789-4074-b932-d3a02c965750",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "58fe00e4-5148-44c0-981d-e0250fe6f4de",
+    "target": "49aceccd-56f1-476c-9134-a2fcf6413071",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "58fe00e4-5148-44c0-981d-e0250fe6f4de",
+    "target": "210d316a-70ae-422d-8c36-b8077c4378c3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "58fe00e4-5148-44c0-981d-e0250fe6f4de",
+    "target": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "58fe00e4-5148-44c0-981d-e0250fe6f4de",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "58fe00e4-5148-44c0-981d-e0250fe6f4de",
+    "target": "58be903f-cc34-47fa-b26e-b13acd86a78c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "5bcfd658-d599-45e7-a2fa-afb380011e7d",
+    "target": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5bcfd658-d599-45e7-a2fa-afb380011e7d",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5bcfd658-d599-45e7-a2fa-afb380011e7d",
+    "target": "e640d791-7cb5-49c8-9e52-a29f6852f0c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5bcfd658-d599-45e7-a2fa-afb380011e7d",
+    "target": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5bcfd658-d599-45e7-a2fa-afb380011e7d",
+    "target": "006ab441-5b57-49ad-88ee-eb9df2c8b943",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "5bcfd658-d599-45e7-a2fa-afb380011e7d",
+    "target": "6b7070a3-b155-492f-a5e9-be13b2ba8f8d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto prévio de Jacinto impele Raimundo a alertar sua aliada Constança sobre o perigo iminente de desmascaramento."
+   },
+   {
+    "source": "006ab441-5b57-49ad-88ee-eb9df2c8b943",
+    "target": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "006ab441-5b57-49ad-88ee-eb9df2c8b943",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "006ab441-5b57-49ad-88ee-eb9df2c8b943",
+    "target": "ac808f04-0e69-455e-b4ee-4a3bf7ddb261",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6b7070a3-b155-492f-a5e9-be13b2ba8f8d",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6b7070a3-b155-492f-a5e9-be13b2ba8f8d",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6b7070a3-b155-492f-a5e9-be13b2ba8f8d",
+    "target": "006ab441-5b57-49ad-88ee-eb9df2c8b943",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6b7070a3-b155-492f-a5e9-be13b2ba8f8d",
+    "target": "006ab441-5b57-49ad-88ee-eb9df2c8b943",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "6b7070a3-b155-492f-a5e9-be13b2ba8f8d",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6b7070a3-b155-492f-a5e9-be13b2ba8f8d",
+    "target": "eb65b7e0-e821-494c-b5a0-ef9c5b2bddb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6b7070a3-b155-492f-a5e9-be13b2ba8f8d",
+    "target": "2cd169c7-de3a-43a6-acf1-afff13340f7e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Raimundo leva Constança a tentar neutralizar a ameaça representada por Jacinto."
+   },
+   {
+    "source": "eb65b7e0-e821-494c-b5a0-ef9c5b2bddb1",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "eb65b7e0-e821-494c-b5a0-ef9c5b2bddb1",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2cd169c7-de3a-43a6-acf1-afff13340f7e",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2cd169c7-de3a-43a6-acf1-afff13340f7e",
+    "target": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2cd169c7-de3a-43a6-acf1-afff13340f7e",
+    "target": "eb65b7e0-e821-494c-b5a0-ef9c5b2bddb1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2cd169c7-de3a-43a6-acf1-afff13340f7e",
+    "target": "006ab441-5b57-49ad-88ee-eb9df2c8b943",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2cd169c7-de3a-43a6-acf1-afff13340f7e",
+    "target": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2cd169c7-de3a-43a6-acf1-afff13340f7e",
+    "target": "49aceccd-56f1-476c-9134-a2fcf6413071",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "2cd169c7-de3a-43a6-acf1-afff13340f7e",
+    "target": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A tentativa de suborno de Constança leva Jacinto a buscar a rival dela para relatar a suspeita."
+   },
+   {
+    "source": "49aceccd-56f1-476c-9134-a2fcf6413071",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "49aceccd-56f1-476c-9134-a2fcf6413071",
+    "target": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "49aceccd-56f1-476c-9134-a2fcf6413071",
+    "target": "ac808f04-0e69-455e-b4ee-4a3bf7ddb261",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+    "target": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+    "target": "49aceccd-56f1-476c-9134-a2fcf6413071",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+    "target": "49aceccd-56f1-476c-9134-a2fcf6413071",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+    "target": "e640d791-7cb5-49c8-9e52-a29f6852f0c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+    "target": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+    "target": "46dcd4cb-0789-4074-b932-d3a02c965750",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "d7f945e8-74d9-4b0a-b5b2-33ff60176ebd",
+    "target": "a6610023-1e00-4f00-af2a-2b1d056bde40",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O relato de Jacinto sobre a tentativa de suborno de Constança levou Marília a agir diretamente contra Raimundo."
+   },
+   {
+    "source": "46dcd4cb-0789-4074-b932-d3a02c965750",
+    "target": "5ce15b36-05bd-4bfd-8e3d-09cbedfb3380",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "46dcd4cb-0789-4074-b932-d3a02c965750",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "46dcd4cb-0789-4074-b932-d3a02c965750",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a6610023-1e00-4f00-af2a-2b1d056bde40",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a6610023-1e00-4f00-af2a-2b1d056bde40",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a6610023-1e00-4f00-af2a-2b1d056bde40",
+    "target": "46dcd4cb-0789-4074-b932-d3a02c965750",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a6610023-1e00-4f00-af2a-2b1d056bde40",
+    "target": "49aceccd-56f1-476c-9134-a2fcf6413071",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a6610023-1e00-4f00-af2a-2b1d056bde40",
+    "target": "210d316a-70ae-422d-8c36-b8077c4378c3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a6610023-1e00-4f00-af2a-2b1d056bde40",
+    "target": "572a5a5b-b6e1-48a9-a096-1932f0bf75ad",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto direto e a exigência de exame das matrizes levaram Raimundo a ceder e confessar a fraude."
+   },
+   {
+    "source": "210d316a-70ae-422d-8c36-b8077c4378c3",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "210d316a-70ae-422d-8c36-b8077c4378c3",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "210d316a-70ae-422d-8c36-b8077c4378c3",
+    "target": "ac808f04-0e69-455e-b4ee-4a3bf7ddb261",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "210d316a-70ae-422d-8c36-b8077c4378c3",
+    "target": "4f23a586-353b-4f28-9fe4-47899b65fd76",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "572a5a5b-b6e1-48a9-a096-1932f0bf75ad",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "572a5a5b-b6e1-48a9-a096-1932f0bf75ad",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "572a5a5b-b6e1-48a9-a096-1932f0bf75ad",
+    "target": "210d316a-70ae-422d-8c36-b8077c4378c3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "572a5a5b-b6e1-48a9-a096-1932f0bf75ad",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "572a5a5b-b6e1-48a9-a096-1932f0bf75ad",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "572a5a5b-b6e1-48a9-a096-1932f0bf75ad",
+    "target": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "572a5a5b-b6e1-48a9-a096-1932f0bf75ad",
+    "target": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Raimundo dá a Marília a certeza necessária para denunciar a fraude de Constança a Prudêncio."
+   },
+   {
+    "source": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+    "target": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+    "target": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+    "target": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+    "target": "58be903f-cc34-47fa-b26e-b13acd86a78c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "cf743bd0-6786-4d12-85b1-dfd0ffc1d6f2",
+    "target": "6837b20a-b71e-4db0-95c8-acc37c8283ea",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A denúncia formal feita por Marília leva Prudêncio a interrogar diretamente o cartógrafo envolvido na fraude."
+   },
+   {
+    "source": "58be903f-cc34-47fa-b26e-b13acd86a78c",
+    "target": "1db1c64f-4627-4170-8f7c-9fd5c5222d88",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "58be903f-cc34-47fa-b26e-b13acd86a78c",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "58be903f-cc34-47fa-b26e-b13acd86a78c",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6837b20a-b71e-4db0-95c8-acc37c8283ea",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6837b20a-b71e-4db0-95c8-acc37c8283ea",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6837b20a-b71e-4db0-95c8-acc37c8283ea",
+    "target": "58be903f-cc34-47fa-b26e-b13acd86a78c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6837b20a-b71e-4db0-95c8-acc37c8283ea",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6837b20a-b71e-4db0-95c8-acc37c8283ea",
+    "target": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6837b20a-b71e-4db0-95c8-acc37c8283ea",
+    "target": "fa6db0e1-7923-4160-9364-696b3629fb32",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6837b20a-b71e-4db0-95c8-acc37c8283ea",
+    "target": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Prudêncio exigiu a entrega das matrizes e a confissão formal de Raimundo."
+   },
+   {
+    "source": "fa6db0e1-7923-4160-9364-696b3629fb32",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fa6db0e1-7923-4160-9364-696b3629fb32",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fa6db0e1-7923-4160-9364-696b3629fb32",
+    "target": "ac808f04-0e69-455e-b4ee-4a3bf7ddb261",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "target": "ac808f04-0e69-455e-b4ee-4a3bf7ddb261",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "target": "fa6db0e1-7923-4160-9364-696b3629fb32",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "target": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "target": "d11b1fb8-5e7b-480d-9fa0-2400d86fb7d6",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "target": "4d050674-b21c-47b9-8eef-b06512970582",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "25ba8b37-485d-424a-b360-f8288fced83e",
+    "target": "fd752d18-c1f0-4b2b-8ee4-3d7f4145268c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A entrega das matrizes e a confissão de Raimundo deram a Prudêncio a prova cabal para enquadrar Constança diretamente."
+   },
+   {
+    "source": "4d050674-b21c-47b9-8eef-b06512970582",
+    "target": "88bedd64-26ea-40b6-abb0-261bc1ac8e95",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4d050674-b21c-47b9-8eef-b06512970582",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4d050674-b21c-47b9-8eef-b06512970582",
+    "target": "ac808f04-0e69-455e-b4ee-4a3bf7ddb261",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fd752d18-c1f0-4b2b-8ee4-3d7f4145268c",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fd752d18-c1f0-4b2b-8ee4-3d7f4145268c",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fd752d18-c1f0-4b2b-8ee4-3d7f4145268c",
+    "target": "4d050674-b21c-47b9-8eef-b06512970582",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fd752d18-c1f0-4b2b-8ee4-3d7f4145268c",
+    "target": "4d050674-b21c-47b9-8eef-b06512970582",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "fd752d18-c1f0-4b2b-8ee4-3d7f4145268c",
+    "target": "9d7ff0dd-8f2c-4fde-96fb-745c3601746b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fd752d18-c1f0-4b2b-8ee4-3d7f4145268c",
+    "target": "f5278e31-622b-4f3a-ab48-f87f77d1065a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fd752d18-c1f0-4b2b-8ee4-3d7f4145268c",
+    "target": "7ebc1a2b-716d-4c09-8c71-fba484e912f5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "7ebc1a2b-716d-4c09-8c71-fba484e912f5",
+    "target": "4b1bc57a-71da-4414-91e4-84d258e28dfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7ebc1a2b-716d-4c09-8c71-fba484e912f5",
+    "target": "f2b3ecbc-1f8c-4541-82dc-31418f7fed45",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7ebc1a2b-716d-4c09-8c71-fba484e912f5",
+    "target": "b0b7cac4-6bba-4e6e-b86e-4eb3eb1c9757",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

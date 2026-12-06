@@ -1,0 +1,1496 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c10-c3",
+ "condition": "C3",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "Na torre de Vigiamar, o senhor Afonso proclama seu herdeiro em três dias. Sua esposa Leonor e a ama Clementina sabem que o jovem Martim não é filho de Afonso, mas do capelão Vicente, que não sabe disso. Afonso, por razões próprias, decidiu deserdar Martim e nomear o sobrinho Rogério; ainda não contou a ninguém. Martim sabe que a mãe esconde algo sobre seu nascimento, mas não o quê, e confia em Rogério como num irmão.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+   "name": "Martim",
+   "entity_type": "character"
+  },
+  {
+   "id": "9231efab-210f-46ea-9929-347c0951db52",
+   "name": "Afonso",
+   "entity_type": "character"
+  },
+  {
+   "id": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+   "name": "Leonor",
+   "entity_type": "character"
+  },
+  {
+   "id": "6f561445-cd2b-4073-bb00-68b2c8ccc807",
+   "name": "Clementina",
+   "entity_type": "character"
+  },
+  {
+   "id": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+   "name": "Vicente",
+   "entity_type": "character"
+  },
+  {
+   "id": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+   "name": "Rogério",
+   "entity_type": "character"
+  },
+  {
+   "id": "964f48e1-72cc-4bd0-bf32-465cbc005143",
+   "name": "Torre de Vigiamar",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "5611974e-5746-4cc0-b86c-ccd6b914a015",
+ "events": [
+  {
+   "event_id": "0e6c0087-ec31-4f21-82d5-221400bf171c",
+   "prose": "Na torre de Vigiamar, Afonso mandou chamar Rogério e o recebeu longe dos corredores e das vozes do castelo. Quando os dois ficaram sozinhos, encarou o sobrinho e falou baixo, como quem confia um segredo pesado. —Decidi deserdar Martim e nomear você como meu herdeiro. —A proclamação será feita aqui, nesta torre, dentro de três dias. Rogério permaneceu imóvel, sentindo o peso daquelas palavras, e por um instante nada disse. Afonso sustentou o olhar nele, à espera de que o sobrinho compreendesse o que acabara de lhe ser entregue."
+  },
+  {
+   "event_id": "29223d4b-4e33-47ee-8c59-db3c717436ca",
+   "prose": "Martim subiu à torre de Vigiamar e encontrou Leonor junto à janela. Sem rodeios, encarou-a e exigiu: —Diga o que você esconde sobre o meu nascimento. Leonor baixou os olhos e respondeu com voz contida: —Não é hora de remexer o passado, Martim. Há coisas que só trazem dor. —Não me venha com isso — ele retrucou, a voz mais dura. —Quero a verdade, não conselhos. Leonor desviou o rosto para a escada e murmurou algo sobre o vento frio que entrava pelas frestas, recusando-se a responder. Martim apertou os punhos e passou a olhá-la como quem já não confiava nela."
+  },
+  {
+   "event_id": "51b475b7-a593-443e-be83-bfa938fd724d",
+   "prose": "Martim encontrou Rogério ainda na torre de Vigiamar, junto à escada que descia para os corredores, e o encarou sem disfarçar a urgência. —Preciso que você me ajude — disse ele, a voz baixa e tensa. —Leonor esconde a verdade sobre o meu nascimento, e eu não vou descansar até saber o que é. Rogério sustentou o olhar dele por um instante, como se pesasse as palavras, e então estendeu a mão. —Está bem. Vou ajudar você a descobrir o que Leonor esconde. Martim apertou-lhe a mão, e ali, longe das vozes do castelo, os dois firmaram um acordo silencioso."
+  },
+  {
+   "event_id": "d1bbee29-5d81-49b9-afba-7fd5b0677045",
+   "prose": "Rogério subiu à torre de Vigiamar e encontrou Clementina junto à amurada. Aproximou-se sem preâmbulo e, em voz baixa, perguntou: —O que a senhora sabe sobre o nascimento de Martim? Clementina sustentou o olhar nele por um instante e respondeu: —Nada. Não sei de nada que sirva ao que procura. Rogério insistiu com o olhar, mas ela não acrescentou palavra, e o silêncio entre os dois pareceu mais fechado que a própria torre. Clementina então desviou o rosto e passou a mirá-lo de esguelha, como se a pergunta tivesse semeado nela uma desconfiança nova."
+  },
+  {
+   "event_id": "94b0c8db-d7ee-40b1-87e4-3db1621bf6c3",
+   "prose": "Clementina subiu à torre de Vigiamar e encontrou Leonor junto à amurada. —Rogério me perguntou o que eu sabia sobre o nascimento de Martim — disse ela, baixando a voz. —Neguei saber de qualquer coisa. O vento passou entre as pedras antes que Clementina acrescentasse: —Mas o segredo corre risco. Leonor ficou em silêncio, os dedos crispados na pedra fria, e quando o nome de Rogério ainda parecia pairar entre elas, seu olhar endureceu; desde então, passou a vê-lo com desconfiança."
+  },
+  {
+   "event_id": "313c1d8e-b153-44f2-8975-fa35b5f23d80",
+   "prose": "Leonor encontrou Rogério junto à amurada da torre de Vigiamar, e o vento frio levou para longe qualquer voz que pudesse subir dos corredores. Ela o fitou por um instante antes de falar, sem rodeios. —Pare de investigar o nascimento de Martim — disse, baixo e firme. Rogério não respondeu de imediato; sentiu o peso da advertência e, no silêncio que se seguiu, algo nele se fechou contra ela. Desde então, passou a olhá-la com desconfiança, como se cada palavra de Leonor escondesse uma intenção."
+  },
+  {
+   "event_id": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+   "prose": "Na torre de Vigiamar, Martim encontrou o capelão Vicente a sós e, sem rodeios, desabafou que desconfiava de que Leonor escondia a verdade sobre seu nascimento. —Minha mãe se recusa a me contar o que sabe e desvia do assunto sempre que pergunto — disse ele, baixando a voz. —Preciso de seu conselho e de suas orações. Vicente ouviu-o em silêncio, sem interrompê-lo nem apressá-lo a sair. Algo naquela escuta mansa fez Martim sentir que podia confiar nele, e desde então passou a confiar no capelão. Quando se retirou, a angústia que o apertava parecia ceder um pouco."
+  },
+  {
+   "event_id": "e9907f27-edfc-401d-acde-f379e816c7c4",
+   "prose": "Vicente subiu à torre de Vigiamar e encontrou Leonor a sós junto à amurada, com o vento passando entre as pedras. Sem preâmbulo, contou-lhe que Martim o procurara em particular e lhe confidenciara que desconfiava de que ela escondia a verdade sobre seu nascimento. —Ele me pediu conselho e orações — disse o capelão, baixando a voz. —Peço que lhe revele o que sabe; o segredo o faz sofrer. Leonor permaneceu imóvel, o olhar fixo no horizonte, e não respondeu de imediato. Quando enfim o fitou, algo nela se fechou contra ele, e desde então passou a olhar Vicente com desconfiança."
+  },
+  {
+   "event_id": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+   "prose": "Leonor subiu à torre de Vigiamar e encontrou Martim a sós junto à amurada, com o vento frio açoitando as pedras. Ela o fitou por um momento, como se pesasse cada palavra, e então falou sem desviar os olhos. —Você não é filho de Afonso. Foi gerado pelo capelão Vicente. Martim ficou imóvel; o mundo pareceu inclinar-se sob seus pés. A desconfiança que até então o afastava de Leonor endureceu-se em ressentimento, e ele já não via nela a mãe que o guardava, mas alguém que lhe escondera a verdade."
+  },
+  {
+   "event_id": "3e504c98-8651-478a-a385-86ea06412970",
+   "prose": "Martim subiu à torre de Vigiamar e encontrou Vicente a sós, junto à amurada. O vento frio passava entre as pedras, e por um instante ele ficou em silêncio, como se medisse o que diria. —Minha mãe me contou a verdade — disse por fim, sem desviar os olhos do capelão. —Você é meu pai. Vicente não respondeu de imediato; seu rosto permaneceu imóvel, mas algo em sua postura pareceu hesitar. Martim sustentou o olhar dele, e a confiança que antes o levara a procurá-lo encheu-se de um sentido novo."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "9231efab-210f-46ea-9929-347c0951db52",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6f561445-cd2b-4073-bb00-68b2c8ccc807",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "964f48e1-72cc-4bd0-bf32-465cbc005143",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "5611974e-5746-4cc0-b86c-ccd6b914a015",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "f188e889-01e4-443b-946a-236652d9617c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Martim não é filho biológico de Afonso; foi gerado pelo capelão Vicente."
+   },
+   {
+    "id": "30ea3a7b-7d84-46f9-9760-12caeeaf81da",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Vicente não sabe que é o pai biológico de Martim."
+   },
+   {
+    "id": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Leonor esconde de Martim a verdade sobre a paternidade dele."
+   },
+   {
+    "id": "f2be16e0-bd2e-49d5-805e-790494891923",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Afonso decidiu deserdar Martim e nomear seu sobrinho Rogério como herdeiro."
+   },
+   {
+    "id": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Afonso proclamará seu herdeiro dentro de três dias na torre de Vigiamar."
+   },
+   {
+    "id": "f0c93e53-ce42-4493-8b5c-2f4d62dda277",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "8491d252-ff03-4083-a3cc-c14a867dce61",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "a35f17b2-89d7-4dbf-b857-4d5a780eac98",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "0167d8c4-f302-4b1b-8f3e-9bcaf4f3f487",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "9b5fb5a7-e407-4fbd-a1b6-9239c87491ef",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "79ef086e-1b1a-4833-a3a1-e863d2de1db8",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "0e6c0087-ec31-4f21-82d5-221400bf171c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Afonso chama Rogério à torre de Vigiamar e, em segredo, revela que pretende deserdar Martim e nomeá-lo herdeiro em seu lugar."
+   },
+   {
+    "id": "29223d4b-4e33-47ee-8c59-db3c717436ca",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Martim procura Leonor na torre de Vigiamar e exige que ela lhe diga o que esconde sobre o nascimento dele."
+   },
+   {
+    "id": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Leonor se recusa a contar a Martim a verdade sobre o nascimento dele e desvia do assunto."
+   },
+   {
+    "id": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Martim procura Rogério na torre de Vigiamar e lhe pede que o ajude a descobrir o que Leonor esconde sobre seu nascimento; Rogério aceita ajudá-lo."
+   },
+   {
+    "id": "d1bbee29-5d81-49b9-afba-7fd5b0677045",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Rogério procura Clementina na torre de Vigiamar e, em particular, pergunta-lhe o que a ama sabe sobre o nascimento de Martim; Clementina nega saber de qualquer coisa."
+   },
+   {
+    "id": "901bec12-0c57-42c8-beba-3aeeba1e79e5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Clementina nega a Rogério saber qualquer coisa sobre o nascimento de Martim"
+   },
+   {
+    "id": "94b0c8db-d7ee-40b1-87e4-3db1621bf6c3",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Clementina procura Leonor na torre de Vigiamar e, em particular, avisa-a de que Rogério lhe fez perguntas sobre o nascimento de Martim e que ela negou saber de qualquer coisa; adverte-a de que o segredo corre risco."
+   },
+   {
+    "id": "313c1d8e-b153-44f2-8975-fa35b5f23d80",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Leonor procura Rogério na torre de Vigiamar e, em particular, adverte-o de que pare de investigar o nascimento de Martim."
+   },
+   {
+    "id": "8904c016-2d5f-4d3f-8684-41efab7c5c1d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Leonor adverte Rogério a parar de investigar o nascimento de Martim."
+   },
+   {
+    "id": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Martim procura o capelão Vicente na torre de Vigiamar e, a sós, desabafa que sua mãe esconde a verdade sobre seu nascimento e se recusa a contar, pedindo-lhe conselho e orações."
+   },
+   {
+    "id": "7b1fba60-0e79-487e-8227-3591b53a6578",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Martim procurou o capelão Vicente em particular e confidenciou-lhe que desconfia de que Leonor esconde a verdade sobre seu nascimento, pedindo-lhe conselho."
+   },
+   {
+    "id": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Vicente procura Leonor na torre de Vigiamar e, a sós, conta-lhe que Martim lhe confidenciou suas dúvidas e pede-lhe que revele ao jovem a verdade sobre seu nascimento, pois ele sofre com o segredo."
+   },
+   {
+    "id": "84a55069-4361-4604-bad4-52d5ec793344",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Vicente pede a Leonor que revele a Martim a verdade sobre o nascimento dele, contando-lhe que o jovem lhe confidenciou suas dúvidas."
+   },
+   {
+    "id": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Leonor procura Martim na torre de Vigiamar e, a sós, revela-lhe que ele não é filho de Afonso, tendo sido gerado pelo capelão Vicente."
+   },
+   {
+    "id": "3e504c98-8651-478a-a385-86ea06412970",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Martim procura o capelão Vicente na torre de Vigiamar e, a sós, revela-lhe que Leonor lhe contou que o verdadeiro pai dele é o próprio Vicente."
+   }
+  ],
+  "edges": [
+   {
+    "source": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "5611974e-5746-4cc0-b86c-ccd6b914a015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "time_index": 3,
+    "basis_facts": [
+     "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+     "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e"
+    ]
+   },
+   {
+    "source": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "29223d4b-4e33-47ee-8c59-db3c717436ca",
+    "time_index": 2,
+    "basis_facts": [
+     "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8"
+    ]
+   },
+   {
+    "source": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+    "time_index": 9,
+    "basis_facts": [
+     "f188e889-01e4-443b-946a-236652d9617c"
+    ]
+   },
+   {
+    "source": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "target": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "time_index": 7,
+    "basis_facts": [
+     "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+     "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e"
+    ]
+   },
+   {
+    "source": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "target": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "son_of",
+    "axis": "kinship",
+    "reason_event": "3e504c98-8651-478a-a385-86ea06412970",
+    "time_index": 10,
+    "basis_facts": [
+     "f188e889-01e4-443b-946a-236652d9617c"
+    ]
+   },
+   {
+    "source": "9231efab-210f-46ea-9929-347c0951db52",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "5611974e-5746-4cc0-b86c-ccd6b914a015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9231efab-210f-46ea-9929-347c0951db52",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "uncle_of",
+    "axis": "kinship",
+    "reason_event": "5611974e-5746-4cc0-b86c-ccd6b914a015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9231efab-210f-46ea-9929-347c0951db52",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "names_as_heir",
+    "axis": "hierarchy",
+    "reason_event": "0e6c0087-ec31-4f21-82d5-221400bf171c",
+    "time_index": 1,
+    "basis_facts": [
+     "f2be16e0-bd2e-49d5-805e-790494891923"
+    ]
+   },
+   {
+    "source": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "5611974e-5746-4cc0-b86c-ccd6b914a015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "94b0c8db-d7ee-40b1-87e4-3db1621bf6c3",
+    "time_index": 5,
+    "basis_facts": [
+     "901bec12-0c57-42c8-beba-3aeeba1e79e5"
+    ]
+   },
+   {
+    "source": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "target": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "time_index": 8,
+    "basis_facts": [
+     "7b1fba60-0e79-487e-8227-3591b53a6578"
+    ]
+   },
+   {
+    "source": "6f561445-cd2b-4073-bb00-68b2c8ccc807",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "5611974e-5746-4cc0-b86c-ccd6b914a015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6f561445-cd2b-4073-bb00-68b2c8ccc807",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d1bbee29-5d81-49b9-afba-7fd5b0677045",
+    "time_index": 4,
+    "basis_facts": [
+     "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8"
+    ]
+   },
+   {
+    "source": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "father_of",
+    "axis": "kinship",
+    "reason_event": "5611974e-5746-4cc0-b86c-ccd6b914a015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "target": "9231efab-210f-46ea-9929-347c0951db52",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "5611974e-5746-4cc0-b86c-ccd6b914a015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "time_index": 3,
+    "basis_facts": [
+     "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+     "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e"
+    ]
+   },
+   {
+    "source": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "313c1d8e-b153-44f2-8975-fa35b5f23d80",
+    "time_index": 6,
+    "basis_facts": [
+     "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+     "901bec12-0c57-42c8-beba-3aeeba1e79e5"
+    ]
+   },
+   {
+    "source": "5611974e-5746-4cc0-b86c-ccd6b914a015",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f188e889-01e4-443b-946a-236652d9617c",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f188e889-01e4-443b-946a-236652d9617c",
+    "target": "9231efab-210f-46ea-9929-347c0951db52",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f188e889-01e4-443b-946a-236652d9617c",
+    "target": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "30ea3a7b-7d84-46f9-9760-12caeeaf81da",
+    "target": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "30ea3a7b-7d84-46f9-9760-12caeeaf81da",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f2be16e0-bd2e-49d5-805e-790494891923",
+    "target": "9231efab-210f-46ea-9929-347c0951db52",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f2be16e0-bd2e-49d5-805e-790494891923",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f2be16e0-bd2e-49d5-805e-790494891923",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "target": "9231efab-210f-46ea-9929-347c0951db52",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f0c93e53-ce42-4493-8b5c-2f4d62dda277",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "f0c93e53-ce42-4493-8b5c-2f4d62dda277",
+    "target": "f188e889-01e4-443b-946a-236652d9617c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f0c93e53-ce42-4493-8b5c-2f4d62dda277",
+    "target": "30ea3a7b-7d84-46f9-9760-12caeeaf81da",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f0c93e53-ce42-4493-8b5c-2f4d62dda277",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f0c93e53-ce42-4493-8b5c-2f4d62dda277",
+    "target": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f0c93e53-ce42-4493-8b5c-2f4d62dda277",
+    "target": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "f0c93e53-ce42-4493-8b5c-2f4d62dda277",
+    "target": "901bec12-0c57-42c8-beba-3aeeba1e79e5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "f0c93e53-ce42-4493-8b5c-2f4d62dda277",
+    "target": "8904c016-2d5f-4d3f-8684-41efab7c5c1d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "f0c93e53-ce42-4493-8b5c-2f4d62dda277",
+    "target": "84a55069-4361-4604-bad4-52d5ec793344",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "f0c93e53-ce42-4493-8b5c-2f4d62dda277",
+    "target": "7b1fba60-0e79-487e-8227-3591b53a6578",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "8491d252-ff03-4083-a3cc-c14a867dce61",
+    "target": "6f561445-cd2b-4073-bb00-68b2c8ccc807",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "8491d252-ff03-4083-a3cc-c14a867dce61",
+    "target": "f188e889-01e4-443b-946a-236652d9617c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "8491d252-ff03-4083-a3cc-c14a867dce61",
+    "target": "30ea3a7b-7d84-46f9-9760-12caeeaf81da",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "8491d252-ff03-4083-a3cc-c14a867dce61",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "8491d252-ff03-4083-a3cc-c14a867dce61",
+    "target": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "8491d252-ff03-4083-a3cc-c14a867dce61",
+    "target": "901bec12-0c57-42c8-beba-3aeeba1e79e5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "a35f17b2-89d7-4dbf-b857-4d5a780eac98",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "a35f17b2-89d7-4dbf-b857-4d5a780eac98",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "a35f17b2-89d7-4dbf-b857-4d5a780eac98",
+    "target": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "a35f17b2-89d7-4dbf-b857-4d5a780eac98",
+    "target": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "a35f17b2-89d7-4dbf-b857-4d5a780eac98",
+    "target": "7b1fba60-0e79-487e-8227-3591b53a6578",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "a35f17b2-89d7-4dbf-b857-4d5a780eac98",
+    "target": "f188e889-01e4-443b-946a-236652d9617c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "0167d8c4-f302-4b1b-8f3e-9bcaf4f3f487",
+    "target": "9231efab-210f-46ea-9929-347c0951db52",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "0167d8c4-f302-4b1b-8f3e-9bcaf4f3f487",
+    "target": "f2be16e0-bd2e-49d5-805e-790494891923",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "0167d8c4-f302-4b1b-8f3e-9bcaf4f3f487",
+    "target": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9b5fb5a7-e407-4fbd-a1b6-9239c87491ef",
+    "target": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "9b5fb5a7-e407-4fbd-a1b6-9239c87491ef",
+    "target": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9b5fb5a7-e407-4fbd-a1b6-9239c87491ef",
+    "target": "7b1fba60-0e79-487e-8227-3591b53a6578",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "9b5fb5a7-e407-4fbd-a1b6-9239c87491ef",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "9b5fb5a7-e407-4fbd-a1b6-9239c87491ef",
+    "target": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "9b5fb5a7-e407-4fbd-a1b6-9239c87491ef",
+    "target": "84a55069-4361-4604-bad4-52d5ec793344",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "79ef086e-1b1a-4833-a3a1-e863d2de1db8",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "79ef086e-1b1a-4833-a3a1-e863d2de1db8",
+    "target": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "79ef086e-1b1a-4833-a3a1-e863d2de1db8",
+    "target": "f2be16e0-bd2e-49d5-805e-790494891923",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "79ef086e-1b1a-4833-a3a1-e863d2de1db8",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "79ef086e-1b1a-4833-a3a1-e863d2de1db8",
+    "target": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "79ef086e-1b1a-4833-a3a1-e863d2de1db8",
+    "target": "901bec12-0c57-42c8-beba-3aeeba1e79e5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "0e6c0087-ec31-4f21-82d5-221400bf171c",
+    "target": "9231efab-210f-46ea-9929-347c0951db52",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0e6c0087-ec31-4f21-82d5-221400bf171c",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0e6c0087-ec31-4f21-82d5-221400bf171c",
+    "target": "f2be16e0-bd2e-49d5-805e-790494891923",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0e6c0087-ec31-4f21-82d5-221400bf171c",
+    "target": "f2be16e0-bd2e-49d5-805e-790494891923",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "0e6c0087-ec31-4f21-82d5-221400bf171c",
+    "target": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "29223d4b-4e33-47ee-8c59-db3c717436ca",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "29223d4b-4e33-47ee-8c59-db3c717436ca",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "29223d4b-4e33-47ee-8c59-db3c717436ca",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "29223d4b-4e33-47ee-8c59-db3c717436ca",
+    "target": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "29223d4b-4e33-47ee-8c59-db3c717436ca",
+    "target": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Depois de Leonor recusar contar a verdade, Martim busca o único em quem confia para ajudá-lo a descobri-la."
+   },
+   {
+    "source": "29223d4b-4e33-47ee-8c59-db3c717436ca",
+    "target": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Leonor recusou-se a contar-lhe a verdade, e Martim busca conselho junto a quem julga poder ajudá-lo."
+   },
+   {
+    "source": "29223d4b-4e33-47ee-8c59-db3c717436ca",
+    "target": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A cobrança de Martim a Leonor sobre seu nascimento é o fundo da questão que Vicente agora retoma."
+   },
+   {
+    "source": "29223d4b-4e33-47ee-8c59-db3c717436ca",
+    "target": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A exigência anterior de Martim por saber o que se escondia sobre seu nascimento dá sentido à confissão de Leonor."
+   },
+   {
+    "source": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "target": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "target": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "target": "d1bbee29-5d81-49b9-afba-7fd5b0677045",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Rogério aceitara ajudar Martim a descobrir o que Leonor esconde sobre seu nascimento, e por isso vai interrogar quem conviveu com o parto, a ama Clementina."
+   },
+   {
+    "source": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "target": "313c1d8e-b153-44f2-8975-fa35b5f23d80",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Foi o pedido de Martim que pôs Rogério a investigar, tornando necessária a advertência de Leonor."
+   },
+   {
+    "source": "51b475b7-a593-443e-be83-bfa938fd724d",
+    "target": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A busca de Martim pela verdade não deu fruto, e ele continua a procurá-la por outros caminhos."
+   },
+   {
+    "source": "d1bbee29-5d81-49b9-afba-7fd5b0677045",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d1bbee29-5d81-49b9-afba-7fd5b0677045",
+    "target": "6f561445-cd2b-4073-bb00-68b2c8ccc807",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d1bbee29-5d81-49b9-afba-7fd5b0677045",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d1bbee29-5d81-49b9-afba-7fd5b0677045",
+    "target": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d1bbee29-5d81-49b9-afba-7fd5b0677045",
+    "target": "901bec12-0c57-42c8-beba-3aeeba1e79e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "d1bbee29-5d81-49b9-afba-7fd5b0677045",
+    "target": "94b0c8db-d7ee-40b1-87e4-3db1621bf6c3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Rogério pressionou Clementina sobre o nascimento de Martim, e ela agora leva o alerta a Leonor."
+   },
+   {
+    "source": "901bec12-0c57-42c8-beba-3aeeba1e79e5",
+    "target": "6f561445-cd2b-4073-bb00-68b2c8ccc807",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "901bec12-0c57-42c8-beba-3aeeba1e79e5",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "94b0c8db-d7ee-40b1-87e4-3db1621bf6c3",
+    "target": "6f561445-cd2b-4073-bb00-68b2c8ccc807",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "94b0c8db-d7ee-40b1-87e4-3db1621bf6c3",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "94b0c8db-d7ee-40b1-87e4-3db1621bf6c3",
+    "target": "901bec12-0c57-42c8-beba-3aeeba1e79e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "94b0c8db-d7ee-40b1-87e4-3db1621bf6c3",
+    "target": "901bec12-0c57-42c8-beba-3aeeba1e79e5",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "94b0c8db-d7ee-40b1-87e4-3db1621bf6c3",
+    "target": "f188e889-01e4-443b-946a-236652d9617c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "94b0c8db-d7ee-40b1-87e4-3db1621bf6c3",
+    "target": "30ea3a7b-7d84-46f9-9760-12caeeaf81da",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "94b0c8db-d7ee-40b1-87e4-3db1621bf6c3",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "94b0c8db-d7ee-40b1-87e4-3db1621bf6c3",
+    "target": "313c1d8e-b153-44f2-8975-fa35b5f23d80",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O aviso de Clementina de que o segredo corre risco leva Leonor a intervir junto a Rogério."
+   },
+   {
+    "source": "313c1d8e-b153-44f2-8975-fa35b5f23d80",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "313c1d8e-b153-44f2-8975-fa35b5f23d80",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "313c1d8e-b153-44f2-8975-fa35b5f23d80",
+    "target": "901bec12-0c57-42c8-beba-3aeeba1e79e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "313c1d8e-b153-44f2-8975-fa35b5f23d80",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "313c1d8e-b153-44f2-8975-fa35b5f23d80",
+    "target": "f188e889-01e4-443b-946a-236652d9617c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "313c1d8e-b153-44f2-8975-fa35b5f23d80",
+    "target": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "313c1d8e-b153-44f2-8975-fa35b5f23d80",
+    "target": "8904c016-2d5f-4d3f-8684-41efab7c5c1d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "8904c016-2d5f-4d3f-8684-41efab7c5c1d",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8904c016-2d5f-4d3f-8684-41efab7c5c1d",
+    "target": "a25263b7-dee9-4ab0-9de3-8f3a66e9f0a2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "target": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "target": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "target": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "target": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "target": "7b1fba60-0e79-487e-8227-3591b53a6578",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "target": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confidência de Martim leva Vicente a interceder junto de Leonor em favor do jovem."
+   },
+   {
+    "source": "e26386bc-c43e-4f3c-8206-b93110a1a2c4",
+    "target": "3e504c98-8651-478a-a385-86ea06412970",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A confidência anterior de Martim a Vicente fez dele o confidente natural para este segredo."
+   },
+   {
+    "source": "7b1fba60-0e79-487e-8227-3591b53a6578",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7b1fba60-0e79-487e-8227-3591b53a6578",
+    "target": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "target": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "target": "7b1fba60-0e79-487e-8227-3591b53a6578",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "target": "7b1fba60-0e79-487e-8227-3591b53a6578",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "target": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "target": "7aa4fa03-252d-4a88-a4c2-cb5fa14b2eb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "target": "84a55069-4361-4604-bad4-52d5ec793344",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e9907f27-edfc-401d-acde-f379e816c7c4",
+    "target": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O pedido insistente de Vicente, que revelou o sofrimento de Martim com o segredo, moveu Leonor a contar a verdade ao jovem."
+   },
+   {
+    "source": "84a55069-4361-4604-bad4-52d5ec793344",
+    "target": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "84a55069-4361-4604-bad4-52d5ec793344",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "84a55069-4361-4604-bad4-52d5ec793344",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+    "target": "9c81bd2d-087c-40dd-9f04-a34011156de1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+    "target": "f188e889-01e4-443b-946a-236652d9617c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+    "target": "f188e889-01e4-443b-946a-236652d9617c",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+    "target": "84a55069-4361-4604-bad4-52d5ec793344",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+    "target": "f4d081de-8d36-4d1f-bb3a-9ebb39ed843e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+    "target": "c79dcb0b-24ea-4e0a-b9e0-36ae761825c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8abdca8d-609c-4fb7-bf8b-d10f3288d954",
+    "target": "3e504c98-8651-478a-a385-86ea06412970",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Leonor é o que impele Martim a buscar Vicente e contar-lhe a verdade."
+   },
+   {
+    "source": "3e504c98-8651-478a-a385-86ea06412970",
+    "target": "e9c8b04b-fc67-4009-ab2c-abfeadfba5fe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3e504c98-8651-478a-a385-86ea06412970",
+    "target": "d23788fa-3496-4d90-8dbe-2424d0037edb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3e504c98-8651-478a-a385-86ea06412970",
+    "target": "f188e889-01e4-443b-946a-236652d9617c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3e504c98-8651-478a-a385-86ea06412970",
+    "target": "f188e889-01e4-443b-946a-236652d9617c",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   }
+  ]
+ }
+}

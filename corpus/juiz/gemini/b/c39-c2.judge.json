@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c39-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "C",
+   "justification": "Romeu aparece junto de Jonas no corredor, embora no §3 estivesse no compartimento e só Bárbara tenha sido mostrada indo ao encontro do pai no §4."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "O texto diz que Jonas e Romeu passaram de mera detenção à prisão, mas Ester já lhes dera voz de prisão e os colocara sob custódia no §8."
+  }
+ ]
+}

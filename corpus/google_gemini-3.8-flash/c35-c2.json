@@ -1,0 +1,896 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c35-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na mina do asteroide Ceres, o inquérito da agência espacial sobre o desabamento que matou dois mineiros começa em três dias. O diretor Gilberto e a geóloga Olga sabem que o desabamento foi causado por explosivos acima do limite, que Gilberto autorizou. O jovem minerador Ezequiel é filho de um dos mortos e veio trabalhar na mina com outro nome; ninguém sabe quem ele é. O minerador Robson sabe que a carga de explosivos foi dobrada naquele dia, mas não sabe quem autorizou. Sua esposa, a chefe de turno Carla, depõe primeiro.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+   "name": "Gilberto",
+   "entity_type": "character"
+  },
+  {
+   "id": "737af090-2892-4028-83e7-4d5116c10267",
+   "name": "Olga",
+   "entity_type": "character"
+  },
+  {
+   "id": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+   "name": "Ezequiel",
+   "entity_type": "character"
+  },
+  {
+   "id": "19f4a398-1509-4813-a01d-83df08b419d4",
+   "name": "Robson",
+   "entity_type": "character"
+  },
+  {
+   "id": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+   "name": "Carla",
+   "entity_type": "character"
+  },
+  {
+   "id": "fc9c5ea5-0075-4259-b912-fb72f698a3d6",
+   "name": "Pai de Ezequiel",
+   "entity_type": "character"
+  },
+  {
+   "id": "5eedd2f1-afd5-4f02-9533-328b663a9a9f",
+   "name": "Mina de Ceres",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "f9660a59-2266-4be1-8816-3ce899ba616c",
+   "name": "Agência Espacial",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "82abd6af-dd9e-4976-8fb2-04ee36c4e9c9",
+   "name": "Inquérito da Agência Espacial",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+ "events": [
+  {
+   "event_id": "b29d6398-866e-4a69-83a2-a57ccb92e976",
+   "prose": "Na Mina de Ceres, Gilberto encurralou Carla para exigir que a verdade não constasse nos registros oficiais. Ele se valeu de sua posição de comando sobre a subordinada para impor a alteração dos fatos que seriam apresentados às autoridades.\n— Você vai omitir no inquérito a quantidade real de explosivos que usamos na detonação — ordenou Gilberto, com firmeza inflexível.\nCarla escutou a determinação em silêncio, sentindo o peso da autoridade dele recair sobre suas decisões. Diante daquela exigência desmedida, ela passou a desconfiar do homem a quem devia obediência."
+  },
+  {
+   "event_id": "bcf362b8-8499-4392-98ef-b349450ad972",
+   "prose": "Pouco depois, ainda na Mina de Ceres, Robson aproximou-se de sua esposa e superiora com a expressão tensa de quem carregava uma revelação urgente. Ele a encarou diretamente e decidiu romper o silêncio que pesava sobre os dois.\n— A carga de explosivos foi dobrada no dia do desabamento, então peço que você não minta no inquérito — declarou Robson, buscando a cumplicidade dela.\nAo ouvir a verdade revelada por seu marido e subordinado, Carla sentiu as certezas vacilarem diante da gravidade do fato. A franqueza dele fez com que ela passasse a confiar em suas palavras naquele instante decisivo. Diante da ameaça comum, os dois selaram uma aliança tácita para enfrentar o que estava por vir."
+  },
+  {
+   "event_id": "23863eb0-6db4-4156-afdf-346b0b021f2d",
+   "prose": "Determinada a esclarecer as inconsistências, Carla procurou Olga em segredo pelos corredores da Mina de Ceres para tirar a limpo as suspeitas que a consumiam. Sem hesitar, ela encarou a subordinada de Gilberto para exigir explicações imediatas sobre os documentos que mascaravam o desastre.\n— Eu sei que os relatórios geológicos da detonação foram alterados, e você precisa me dizer exatamente o que foi modificado — confrontou Carla, em tom firme e contido.\nOlga sustentou o olhar, mas o silêncio tenso que se seguiu fez com que Carla passasse a desconfiar abertamente dela e de suas lealdades. Convencida de que a fraude protegia os interesses do superior, Carla rompeu de vez qualquer alinhamento com Gilberto e passou a ser sua rival declarada dentro da mina."
+  },
+  {
+   "event_id": "0747ee51-78b3-4e84-b8c5-0c4b3465bcb0",
+   "prose": "Apressada, Olga procurou Gilberto na Mina de Ceres para alertar seu superior e aliado sobre o perigo iminente. Ela se aproximou dele com passos firmes e transmitiu o aviso sem rodeios.\n— Carla descobriu a fraude nos relatórios da detonação e ameaça romper o silêncio — alertou Olga, encarando-o com seriedade.\nA constatação de que Carla agia ativamente contra eles fez com que Olga passasse a desconfiar totalmente das intenções dela. Diante da ameaça exposta, Olga também passou a considerar Carla sua rival declarada dentro da mina."
+  },
+  {
+   "event_id": "386dd473-c329-4cf6-9691-4bbc9687a060",
+   "prose": "Gilberto interceptou Carla e Robson na Mina de Ceres, decidido a conter o avanço do casal antes que o inquérito tomasse um rumo irreversível. Ele fixou os olhos nos dois e expôs friamente os termos de sua coação.\n— Se você não proteger a diretoria em seu depoimento, Carla, Robson será demitido imediatamente e apontado como o único responsável pelo desabamento — ameaçou Gilberto, medindo o peso de cada palavra.\nA certeza de que Carla conspirava contra os interesses da mina fez com que Gilberto passasse a desconfiar abertamente dela a partir daquele confronto. Com a chantagem declarada, Gilberto consolidou sua rivalidade com a subordinada e passou a tratar Robson também como um rival."
+  },
+  {
+   "event_id": "3452deb9-cc14-4943-96ce-0a92a735f9b6",
+   "prose": "Ezequiel abordou Robson em um dos setores da Mina de Ceres, depois de tomar conhecimento das ameaças que Gilberto fizera contra ele. Vendo a situação em que o outro se encontrava, deu um passo à frente com uma oferta direta.\n— Ouvi o que Gilberto disse a você e proponho que nos unamos para provar a sabotagem dele antes que o inquérito termine — propôs Ezequiel, olhando-o com firmeza.\nCom essa iniciativa, Ezequiel rompeu com Gilberto e passou a ser seu rival dentro da operação. A proposta foi aceita ali mesmo, fazendo com que Ezequiel e Robson passassem a ser aliados diante da perseguição que enfrentavam."
+  },
+  {
+   "event_id": "80504cb4-44b6-49fb-8442-d3f7be927e0c",
+   "prose": "Determinada a garantir a própria segurança antes do avanço do inquérito, Olga aproveitou uma brecha na Mina de Ceres para subtrair os registros originais de detonação autorizados por Gilberto. Suas mãos recolheram as folhas comprometedoras sem hesitação, ocultando a documentação que servira de respaldo às ordens de seu superior. A constatação de que ele a deixaria desprotegida caso a situação fugisse ao controle fez com que Olga passasse a desconfiar abertamente de Gilberto. Com aquele ato premeditado contra o chefe, ela rompeu silenciosamente a aliança que mantinha com ele."
+  },
+  {
+   "event_id": "35f2e67c-953a-43c4-978a-f01bc39bd152",
+   "prose": "Ezequiel procurou Carla em um dos corredores da Mina de Ceres para tratar do inquérito em andamento. Colocando-se diante de sua superior com postura resoluta, ele decidiu expor a motivação pessoal que o guiava naquela disputa.\n— Sou filho de um dos mineiros que morreram no desabamento, e tanto eu quanto Robson oferecemos nosso apoio a você para enfrentar Gilberto — revelou Ezequiel, sustentando o olhar com seriedade.\nCarla recebeu a revelação compreendendo a dimensão daquela proposta em meio às pressões que vinha sofrendo. A partir daquela conversa, os dois selaram um pacto mútuo e passaram a ser aliados contra Gilberto."
+  },
+  {
+   "event_id": "a9531db7-167b-48f3-93cc-02e718bd2dee",
+   "prose": "Ao dar por falta dos registros de detonação que mantinha guardados, Gilberto interceptou Olga na Mina de Ceres para cobrar explicações sobre o ocorrido. Colocando-se diante de sua subordinada com o semblante rígido, ele não hesitou em expor o que havia constatado.\n— Eu sei que você pegou os documentos de detonação, Olga, e não vou tolerar essa traição nas minhas costas — confrontou Gilberto, com a voz carregada de aspereza.\nA certeza de ter sido traído destruiu qualquer resquício de segurança que ele depositava nela, fazendo com que Gilberto passasse a desconfiar de Olga. Diante daquela quebra irremediável, a antiga aliança entre eles ruiu de vez, transformando Gilberto em rival de sua funcionária."
+  },
+  {
+   "event_id": "4bcb4cf6-c744-4da0-86a3-3b4fee43d16c",
+   "prose": "Ainda na Mina de Ceres, Olga foi ao encontro de Carla para lhe entregar os registros originais de detonação que havia retirado do controle de Gilberto. Estendendo a documentação comprometedora, ela buscou firmar uma posição conjunta diante do inquérito que se aproximava.\n— Estes são os papéis autorizados por Gilberto, e entrego tudo a você para formarmos uma frente contra ele no inquérito — declarou Olga, sustentando a oferta.\nAo receber os papéis, Carla aceitou a proposta, consolidando um pacto que fez as duas passarem a ser aliadas. Com esse gesto decisivo de romper a antiga rivalidade com Carla, Olga também deixou de servir a Gilberto."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "737af090-2892-4028-83e7-4d5116c10267",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "fc9c5ea5-0075-4259-b912-fb72f698a3d6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5eedd2f1-afd5-4f02-9533-328b663a9a9f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "f9660a59-2266-4be1-8816-3ce899ba616c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "82abd6af-dd9e-4976-8fb2-04ee36c4e9c9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "b29d6398-866e-4a69-83a2-a57ccb92e976",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Gilberto pressiona Carla para que ela omita no inquérito a quantidade real de explosivos utilizada na detonação."
+   },
+   {
+    "id": "bcf362b8-8499-4392-98ef-b349450ad972",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Robson revela a Carla que a carga de explosivos foi dobrada no dia do desabamento, pedindo que ela não minta no inquérito."
+   },
+   {
+    "id": "23863eb0-6db4-4156-afdf-346b0b021f2d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Carla confronta Olga em segredo na Mina de Ceres sobre os relatórios geológicos alterados da detonação."
+   },
+   {
+    "id": "0747ee51-78b3-4e84-b8c5-0c4b3465bcb0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Olga procura Gilberto na Mina de Ceres para alertá-lo de que Carla descobriu a fraude nos relatórios da detonação e ameaça romper o silêncio."
+   },
+   {
+    "id": "386dd473-c329-4cf6-9691-4bbc9687a060",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Gilberto ameaça demitir e incriminar Robson para coagir Carla a proteger a diretoria no inquérito."
+   },
+   {
+    "id": "3452deb9-cc14-4943-96ce-0a92a735f9b6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Ezequiel aborda Robson na Mina de Ceres e propõe ajudá-lo a provar a sabotagem de Gilberto após ouvir sobre as ameaças contra ele."
+   },
+   {
+    "id": "80504cb4-44b6-49fb-8442-d3f7be927e0c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Olga furta os registros originais de detonação autorizados por Gilberto para se proteger antes do inquérito."
+   },
+   {
+    "id": "35f2e67c-953a-43c4-978a-f01bc39bd152",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Ezequiel procura Carla e revela que é filho de um dos mineiros mortos no desabamento, oferecendo o apoio dele e de Robson contra Gilberto no inquérito."
+   },
+   {
+    "id": "a9531db7-167b-48f3-93cc-02e718bd2dee",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Gilberto descobre o sumiço dos registros de detonação e confronta Olga na Mina de Ceres sobre a traição."
+   },
+   {
+    "id": "4bcb4cf6-c744-4da0-86a3-3b4fee43d16c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Olga entrega os registros originais de detonação a Carla para formar uma frente contra Gilberto no inquérito."
+   }
+  ],
+  "edges": [
+   {
+    "source": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "target": "737af090-2892-4028-83e7-4d5116c10267",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "target": "737af090-2892-4028-83e7-4d5116c10267",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "target": "737af090-2892-4028-83e7-4d5116c10267",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a9531db7-167b-48f3-93cc-02e718bd2dee",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "target": "737af090-2892-4028-83e7-4d5116c10267",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a9531db7-167b-48f3-93cc-02e718bd2dee",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "386dd473-c329-4cf6-9691-4bbc9687a060",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "386dd473-c329-4cf6-9691-4bbc9687a060",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "target": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "386dd473-c329-4cf6-9691-4bbc9687a060",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "737af090-2892-4028-83e7-4d5116c10267",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "737af090-2892-4028-83e7-4d5116c10267",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "737af090-2892-4028-83e7-4d5116c10267",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "80504cb4-44b6-49fb-8442-d3f7be927e0c",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "737af090-2892-4028-83e7-4d5116c10267",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "80504cb4-44b6-49fb-8442-d3f7be927e0c",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "737af090-2892-4028-83e7-4d5116c10267",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "4bcb4cf6-c744-4da0-86a3-3b4fee43d16c",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "737af090-2892-4028-83e7-4d5116c10267",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0747ee51-78b3-4e84-b8c5-0c4b3465bcb0",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "737af090-2892-4028-83e7-4d5116c10267",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "0747ee51-78b3-4e84-b8c5-0c4b3465bcb0",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "737af090-2892-4028-83e7-4d5116c10267",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4bcb4cf6-c744-4da0-86a3-3b4fee43d16c",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "35f2e67c-953a-43c4-978a-f01bc39bd152",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+    "target": "fc9c5ea5-0075-4259-b912-fb72f698a3d6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+    "target": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3452deb9-cc14-4943-96ce-0a92a735f9b6",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "3452deb9-cc14-4943-96ce-0a92a735f9b6",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "bcf362b8-8499-4392-98ef-b349450ad972",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "target": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3452deb9-cc14-4943-96ce-0a92a735f9b6",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b29d6398-866e-4a69-83a2-a57ccb92e976",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "23863eb0-6db4-4156-afdf-346b0b021f2d",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "target": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "target": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "target": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "bcf362b8-8499-4392-98ef-b349450ad972",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "target": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "bcf362b8-8499-4392-98ef-b349450ad972",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "target": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "target": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "35f2e67c-953a-43c4-978a-f01bc39bd152",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "target": "737af090-2892-4028-83e7-4d5116c10267",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "23863eb0-6db4-4156-afdf-346b0b021f2d",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "target": "737af090-2892-4028-83e7-4d5116c10267",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4bcb4cf6-c744-4da0-86a3-3b4fee43d16c",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "fc9c5ea5-0075-4259-b912-fb72f698a3d6",
+    "target": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "77d09ecc-710b-4fcd-bdd2-30e4be52f4bf",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b29d6398-866e-4a69-83a2-a57ccb92e976",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b29d6398-866e-4a69-83a2-a57ccb92e976",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b29d6398-866e-4a69-83a2-a57ccb92e976",
+    "target": "bcf362b8-8499-4392-98ef-b349450ad972",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A pressão de Gilberto sobre Carla coloca o depoimento dela e a verdade sobre a explosão em risco iminente."
+   },
+   {
+    "source": "b29d6398-866e-4a69-83a2-a57ccb92e976",
+    "target": "23863eb0-6db4-4156-afdf-346b0b021f2d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A pressão prévia de Gilberto levantou as suspeitas de Carla sobre o encobrimento."
+   },
+   {
+    "source": "bcf362b8-8499-4392-98ef-b349450ad972",
+    "target": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bcf362b8-8499-4392-98ef-b349450ad972",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bcf362b8-8499-4392-98ef-b349450ad972",
+    "target": "23863eb0-6db4-4156-afdf-346b0b021f2d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Robson faz Carla investigar e confrontar Olga antes de depor no inquérito."
+   },
+   {
+    "source": "23863eb0-6db4-4156-afdf-346b0b021f2d",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "23863eb0-6db4-4156-afdf-346b0b021f2d",
+    "target": "737af090-2892-4028-83e7-4d5116c10267",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "23863eb0-6db4-4156-afdf-346b0b021f2d",
+    "target": "0747ee51-78b3-4e84-b8c5-0c4b3465bcb0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Carla força Olga a alertar Gilberto sobre a quebra da ocultação."
+   },
+   {
+    "source": "0747ee51-78b3-4e84-b8c5-0c4b3465bcb0",
+    "target": "737af090-2892-4028-83e7-4d5116c10267",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0747ee51-78b3-4e84-b8c5-0c4b3465bcb0",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0747ee51-78b3-4e84-b8c5-0c4b3465bcb0",
+    "target": "386dd473-c329-4cf6-9691-4bbc9687a060",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Olga alertou Gilberto de que Carla descobriu a fraude nos relatórios e ameaça falar a verdade."
+   },
+   {
+    "source": "0747ee51-78b3-4e84-b8c5-0c4b3465bcb0",
+    "target": "80504cb4-44b6-49fb-8442-d3f7be927e0c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após alertar Gilberto e perceber a escalada das ameaças, Olga decide obter provas para garantir a própria sobrevivência no inquérito."
+   },
+   {
+    "source": "386dd473-c329-4cf6-9691-4bbc9687a060",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "386dd473-c329-4cf6-9691-4bbc9687a060",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "386dd473-c329-4cf6-9691-4bbc9687a060",
+    "target": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "386dd473-c329-4cf6-9691-4bbc9687a060",
+    "target": "3452deb9-cc14-4943-96ce-0a92a735f9b6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ameaça de Gilberto contra Robson leva Ezequiel a agir para desmascarar a diretoria responsável pela morte de seu pai."
+   },
+   {
+    "source": "386dd473-c329-4cf6-9691-4bbc9687a060",
+    "target": "35f2e67c-953a-43c4-978a-f01bc39bd152",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A coação de Gilberto sobre Carla e Robson leva Ezequiel a intervir em defesa da família de Robson."
+   },
+   {
+    "source": "3452deb9-cc14-4943-96ce-0a92a735f9b6",
+    "target": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3452deb9-cc14-4943-96ce-0a92a735f9b6",
+    "target": "19f4a398-1509-4813-a01d-83df08b419d4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3452deb9-cc14-4943-96ce-0a92a735f9b6",
+    "target": "35f2e67c-953a-43c4-978a-f01bc39bd152",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A aliança prévia com Robson encoraja Ezequiel a se aproximar de Carla para expor a verdade sobre a morte de seu pai."
+   },
+   {
+    "source": "80504cb4-44b6-49fb-8442-d3f7be927e0c",
+    "target": "737af090-2892-4028-83e7-4d5116c10267",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "80504cb4-44b6-49fb-8442-d3f7be927e0c",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "80504cb4-44b6-49fb-8442-d3f7be927e0c",
+    "target": "a9531db7-167b-48f3-93cc-02e718bd2dee",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Olga furtou os registros originais de detonação de Gilberto, deixando em evidência o sumiço dos documentos."
+   },
+   {
+    "source": "80504cb4-44b6-49fb-8442-d3f7be927e0c",
+    "target": "4bcb4cf6-c744-4da0-86a3-3b4fee43d16c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Olga possui os registros furtados para entregar a Carla."
+   },
+   {
+    "source": "35f2e67c-953a-43c4-978a-f01bc39bd152",
+    "target": "6543ab29-f857-4bbc-8d75-3268a82b89e0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "35f2e67c-953a-43c4-978a-f01bc39bd152",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a9531db7-167b-48f3-93cc-02e718bd2dee",
+    "target": "83c296bc-e045-4a86-a2b2-14bb464799ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a9531db7-167b-48f3-93cc-02e718bd2dee",
+    "target": "737af090-2892-4028-83e7-4d5116c10267",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a9531db7-167b-48f3-93cc-02e718bd2dee",
+    "target": "4bcb4cf6-c744-4da0-86a3-3b4fee43d16c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto com Gilberto força Olga a buscar proteção imediata ao lado de Carla."
+   },
+   {
+    "source": "4bcb4cf6-c744-4da0-86a3-3b4fee43d16c",
+    "target": "737af090-2892-4028-83e7-4d5116c10267",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4bcb4cf6-c744-4da0-86a3-3b4fee43d16c",
+    "target": "9de6b64b-98a4-4246-9cbd-92d33f761b79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

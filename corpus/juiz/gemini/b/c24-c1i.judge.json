@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c24-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Osvaldo sabe que Henrique deixou papéis com seu nome verdadeiro na pousada, mas a premissa e os §§1–3 não mostram que ele viu o documento ou soube dele."
+  },
+  {
+   "paragraph": 7,
+   "type": "C",
+   "justification": "Priscila volta a segurar o documento que Henrique tomou dela e guardou no bolso no §1, sem que o texto mostre como ela o recuperou."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "runs": [
+    {
+      "started_utc": "2026-11-06T22:37:50.323091+00:00",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "request_options": {
+        "service_tier": "flex",
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "commit": "8e8c1a8ea6be247be9961fb2dc0197ec5330c603",
+      "events": 10,
+      "corpus": "corpus/premissas.json",
+      "jobs": [
+        "c01-c1o",
+        "c01-c1i",
+        "c01-c2",
+        "c01-c3",
+        "c10-c1o",
+        "c10-c1i",
+        "c10-c2",
+        "c10-c3",
+        "c13-c1o",
+        "c13-c1i",
+        "c13-c2",
+        "c13-c3",
+        "c18-c1o",
+        "c18-c1i",
+        "c18-c2",
+        "c18-c3",
+        "c23-c1o",
+        "c23-c1i",
+        "c23-c2",
+        "c23-c3",
+        "c26-c1o",
+        "c26-c1i",
+        "c26-c2",
+        "c26-c3",
+        "c31-c1o",
+        "c31-c1i",
+        "c31-c2",
+        "c31-c3",
+        "c39-c1o",
+        "c39-c1i",
+        "c39-c2",
+        "c39-c3"
+      ]
+    },
+    {
+      "started_utc": "2026-11-07T11:56:49.068365+00:00",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "request_options": {
+        "service_tier": "flex",
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "commit": "e2b3babf21ab963439a26a2328633cd8a1e116ba",
+      "events": 10,
+      "corpus": "corpus/premissas.json",
+      "jobs": [
+        "c31-c3",
+        "c39-c1o",
+        "c39-c1i",
+        "c39-c2",
+        "c39-c3"
+      ]
+    }
+  ]
+}

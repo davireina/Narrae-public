@@ -1,0 +1,862 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c01-c2",
+ "condition": "C2",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "Na cidadela de Arvoredo, o regente Bastião será confirmado como regente perpétuo daqui a quatro dias, e sua sobrinha, a princesa Iolanda, confia nele. Bastião e a curandeira Brígida sabem que o velho rei não morreu de febre: Brígida lhe deu, a pedido de Bastião, uma dose de sonífero muito acima do normal. O mestre de armas Garcia, leal a Iolanda, sabe apenas que alguém entrou no quarto do rei naquela noite, mas não quem. Só o pajem Fausto viu o último decreto do rei, que declara Iolanda maior de idade e herdeira imediata; ele o escondeu e tem medo de falar.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+   "name": "Bastião",
+   "entity_type": "character"
+  },
+  {
+   "id": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+   "name": "Iolanda",
+   "entity_type": "character"
+  },
+  {
+   "id": "c0b0816f-fb21-4ac9-b157-979a8e34518d",
+   "name": "Brígida",
+   "entity_type": "character"
+  },
+  {
+   "id": "f2f87359-c635-49d0-9494-e60539381174",
+   "name": "Garcia",
+   "entity_type": "character"
+  },
+  {
+   "id": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+   "name": "Fausto",
+   "entity_type": "character"
+  },
+  {
+   "id": "4e422625-c51d-4653-acd2-85123947442e",
+   "name": "o velho rei",
+   "entity_type": "character"
+  },
+  {
+   "id": "89594009-b86d-484e-9a1b-eb4c9d4eb590",
+   "name": "Arvoredo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "944748b9-f3c4-4e62-b4a6-063e328cfdcc",
+   "name": "o quarto do rei",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "89604cd6-61d9-41ea-9cd8-9a3e2ecaf1b1",
+   "name": "o último decreto do rei",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "0524ced9-236f-4215-a2fd-21ab57ee52ae",
+   "name": "o sonífero",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "656d8833-65f4-4a6b-a024-a8155847b07e",
+ "events": [
+  {
+   "event_id": "906e2400-2203-40fe-bac7-8ebe9647f4a9",
+   "prose": "Bastião encontrou Brígida junto à janela e, sem rodeios, baixou a voz. — Preciso que você jure que nunca repetirá uma palavra sobre o sonífero que matou o velho rei. — A pressa em seus olhos não combinava com a aliança que os unia, e Brígida sentiu o peso da exigência antes de responder. — Juro — disse ela, mas as mãos frias e o olhar desviado negavam a calma que tentava aparentar. A partir daquele instante, a lealdade que antes lhe dedicava passou a dividir espaço com a desconfiança, e cada nova palavra de Bastião soou como ameaça velada."
+  },
+  {
+   "event_id": "53188b81-3caa-4248-bee9-19a1a1828679",
+   "prose": "Bastião encurralou Fausto contra a parede do corredor da cidadela, em Arvoredo, e a luz das tochas fez sua sombra crescer sobre o outro. — Diga o que o velho rei decretou antes de morrer — ordenou, sem espaço para recusa. Fausto engoliu seco, e o afeto que antes sentia por Bastião já se desfazia em desconfiança, cada palavra agora medida como quem teme uma armadilha. — Não sei se devo... — começou. — Não pedi sua opinião. Fale — cortou Bastião. A partir dali, a voz de Bastião passou a soar como ordem que Fausto não podia ignorar, e a desconfiança dele endureceu em silêncio."
+  },
+  {
+   "event_id": "b9e89c5d-5ced-4afc-8742-a64337f1477f",
+   "prose": "Ainda apavorado, Fausto procurou Garcia em Arvoredo e o encontrou junto a uma arcada, com a voz presa na garganta. — Vi o último decreto do velho rei — confessou, baixando os olhos. — Escondi. Não contei a ninguém. Garcia ficou imóvel, o rosto sombrio sob a luz fria, e a partir daquela confissão Fausto passou a confiar nele, entregando-lhe o que antes teria calado. — Se Bastião perguntar, negue — disse Garcia, e a desconfiança que passou a nutrir por Bastião endureceu sua voz. Naquele instante, os dois se mediram em silêncio, e o peso do segredo mudou de mãos."
+  },
+  {
+   "event_id": "4c09fe6d-24bd-4aed-8887-97446e725027",
+   "prose": "Garcia segurou o braço de Fausto e falou baixo, com os olhos fixos nos dele. — Leve-me até o esconderijo. Quero ver o decreto com meus próprios olhos. — Fausto hesitou por um instante, mas a confiança que depositava nele venceu o medo, e conduziu-o pelo corredor até o quarto do rei. Lá, entre móveis cobertos de poeira e o silêncio pesado, Fausto recuperou o pergaminho do esconderijo e o entregou a Garcia. Garcia leu as linhas em silêncio e, ao terminar, guardou o decreto junto ao peito, decidido a entregá-lo a Iolanda. Naquele gesto, sua lealdade passou a se alinhar à dela, e Garcia passou a confiar em Fausto."
+  },
+  {
+   "event_id": "adb3e6f5-9cd3-4aae-8a2c-e477352519ba",
+   "prose": "Garcia aproximou-se de Iolanda em Arvoredo e tirou o pergaminho de junto ao peito. — Leia, senhora. É o último decreto do velho rei — disse ele, entregando-lhe o documento. Iolanda desenrolou o pergaminho e percorreu as linhas em silêncio; ao chegar ao fim, sua expressão fechou-se, pois o texto a declarava maior de idade e herdeira imediata. A confiança que antes votava a Bastião foi cedendo lugar à desconfiança, e ela ergueu os olhos para Garcia como quem reconhece um aliado. — Fique comigo — falou Iolanda, e entre os dois firmou-se uma aliança."
+  },
+  {
+   "event_id": "af7a6f71-7907-4cce-b027-c9eddd8c59e8",
+   "prose": "No salão de Arvoredo, Iolanda aproximou-se de Bastião e desenrolou o último decreto do velho rei diante dele. — Este documento me declara maior de idade e herdeira imediata — disse ela, a voz firme. — Renuncie à regência perpétua. Bastião olhou o pergaminho, e o afeto que sentia pela sobrinha foi substituído por desconfiança. A aliança que Iolanda mantinha com ele cedeu lugar à rivalidade, e ela sustentou o olhar dele sem recuar. O salão pareceu estreitar-se em torno dos dois, enquanto o silêncio esperava a resposta."
+  },
+  {
+   "event_id": "95891371-29d9-48ba-bea0-3f7ae8b687b9",
+   "prose": "Bastião ergueu o queixo, deixou o pergaminho sobre a mesa e falou com voz cortante. — Este decreto é falso. Iolanda não é maior de idade, e não renunciarei a nada. — Guardas, prendam Garcia por traição! — ordenou, e o eco de sua voz pareceu ocupar o salão de Arvoredo. Iolanda deu um passo à frente, mas Bastião já não via nela a sobrinha aliada, e sim uma rival que o desafiava. Quanto a Garcia, o afeto que Bastião lhe dedicara transformou-se em rancor, e ele deixou de tratá-lo como subordinado. Garcia manteve-se ao lado de Iolanda, fiel à aliança entre os dois, enquanto os guardas avançavam e o salão, antes suspenso no silêncio, enchia-se do rumor de passos e do peso da ruptura."
+  },
+  {
+   "event_id": "dfd116c9-d330-4589-81c1-8386a0b5a15a",
+   "prose": "Iolanda afastou-se do rumor de passos e encontrou Fausto junto a uma coluna de Arvoredo. — Fausto, preciso que confirme publicamente que viu e guardou o último decreto do velho rei — disse ela, baixando a voz sem perder a firmeza. — Se o fizer, prometo-lhe proteção. Ela o encarou, e o pedido pairava entre ambos com o peso de uma escolha. Naquele momento, Iolanda passou a confiar em Fausto, e entre os dois firmou-se uma aliança."
+  },
+  {
+   "event_id": "7e8de5c1-6e5b-4fcd-a4c5-34cccc4e0039",
+   "prose": "Fausto encostou-se à coluna, os olhos ainda presos ao rumor de passos que vinha do salão. — Eu confirmo que vi e escondi o decreto — disse, a voz baixa e trêmula. — Mas primeiro me tire daqui, antes que os guardas de Bastião me encontrem. — Só depois falarei diante de quem for preciso. Iolanda assentiu, e o medo dele pareceu ceder lugar a uma aliança nova entre os dois. Ela então o puxou para a sombra dos arcos, calculando o caminho que os levaria para longe das passadas que se aproximavam."
+  },
+  {
+   "event_id": "01c84533-df24-4bdb-825f-21c12ca1fb85",
+   "prose": "Iolanda puxou Fausto pela passagem estreita atrás dos arcos, desviando-o das passadas que ecoavam no salão. Subiu com ele por uma escada de serviço, abriu uma porta baixa e o fez entrar num aposento esquecido, onde o cheiro de poeira e madeira úmida abafava os ruídos de Arvoredo. — Fique aqui e não saia até eu voltar — disse ela, fechando a porta depois de conferir o corredor. Fausto encostou-se à parede, o coração ainda forte, e sentiu que podia confiar em Iolanda para mantê-lo oculto. Ela permaneceu do lado de fora por um instante, ouvindo os guardas passarem longe, e só então seguiu adiante, deixando-o escondido como ele exigira."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "c0b0816f-fb21-4ac9-b157-979a8e34518d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "f2f87359-c635-49d0-9494-e60539381174",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "4e422625-c51d-4653-acd2-85123947442e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "89594009-b86d-484e-9a1b-eb4c9d4eb590",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "944748b9-f3c4-4e62-b4a6-063e328cfdcc",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "89604cd6-61d9-41ea-9cd8-9a3e2ecaf1b1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "0524ced9-236f-4215-a2fd-21ab57ee52ae",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "656d8833-65f4-4a6b-a024-a8155847b07e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "906e2400-2203-40fe-bac7-8ebe9647f4a9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Bastião procura Brígida e a pressiona a jurar silêncio sobre o sonífero que matou o velho rei"
+   },
+   {
+    "id": "53188b81-3caa-4248-bee9-19a1a1828679",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Bastião encurrala Fausto num corredor da cidadela e o pressiona a revelar o que o velho rei decretou antes de morrer."
+   },
+   {
+    "id": "b9e89c5d-5ced-4afc-8742-a64337f1477f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Fausto, apavorado depois de Bastião o encurralar no corredor, procura Garcia e lhe confessa que viu e escondeu o último decreto do velho rei."
+   },
+   {
+    "id": "4c09fe6d-24bd-4aed-8887-97446e725027",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Garcia convence Fausto a levá-lo até o esconderijo e recupera o último decreto do velho rei, decidido a entregá-lo a Iolanda."
+   },
+   {
+    "id": "adb3e6f5-9cd3-4aae-8a2c-e477352519ba",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Garcia entrega a Iolanda o último decreto do velho rei, que a declara maior de idade e herdeira imediata."
+   },
+   {
+    "id": "af7a6f71-7907-4cce-b027-c9eddd8c59e8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Iolanda confronta Bastião no salão de Arvoredo, exibe o último decreto do velho rei e exige que ele renuncie à regência perpétua."
+   },
+   {
+    "id": "95891371-29d9-48ba-bea0-3f7ae8b687b9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Bastião declara falso o decreto do velho rei, nega a maioridade de Iolanda e ordena que os guardas prendam Garcia por traição."
+   },
+   {
+    "id": "dfd116c9-d330-4589-81c1-8386a0b5a15a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Iolanda procura Fausto e lhe pede que confirme publicamente que viu e guardou o último decreto do velho rei, prometendo-lhe proteção em troca."
+   },
+   {
+    "id": "7e8de5c1-6e5b-4fcd-a4c5-34cccc4e0039",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Fausto aceita testemunhar que viu e escondeu o último decreto do velho rei, mas exige que Iolanda o esconda dos guardas de Bastião antes de falar."
+   },
+   {
+    "id": "01c84533-df24-4bdb-825f-21c12ca1fb85",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Iolanda conduz Fausto a um aposento escondido de Arvoredo e o oculta dos guardas de Bastião, como ele exigiu antes de testemunhar."
+   }
+  ],
+  "edges": [
+   {
+    "source": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "uncle_of",
+    "axis": "kinship",
+    "reason_event": "656d8833-65f4-4a6b-a024-a8155847b07e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "af7a6f71-7907-4cce-b027-c9eddd8c59e8",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "95891371-29d9-48ba-bea0-3f7ae8b687b9",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "target": "c0b0816f-fb21-4ac9-b157-979a8e34518d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "656d8833-65f4-4a6b-a024-a8155847b07e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "target": "f2f87359-c635-49d0-9494-e60539381174",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "656d8833-65f4-4a6b-a024-a8155847b07e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "target": "f2f87359-c635-49d0-9494-e60539381174",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "95891371-29d9-48ba-bea0-3f7ae8b687b9",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "target": "f2f87359-c635-49d0-9494-e60539381174",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "95891371-29d9-48ba-bea0-3f7ae8b687b9",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "target": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "53188b81-3caa-4248-bee9-19a1a1828679",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "niece_of",
+    "axis": "kinship",
+    "reason_event": "656d8833-65f4-4a6b-a024-a8155847b07e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "656d8833-65f4-4a6b-a024-a8155847b07e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "adb3e6f5-9cd3-4aae-8a2c-e477352519ba",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "af7a6f71-7907-4cce-b027-c9eddd8c59e8",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "target": "4e422625-c51d-4653-acd2-85123947442e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "daughter_of",
+    "axis": "kinship",
+    "reason_event": "656d8833-65f4-4a6b-a024-a8155847b07e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "target": "f2f87359-c635-49d0-9494-e60539381174",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "adb3e6f5-9cd3-4aae-8a2c-e477352519ba",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "target": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "dfd116c9-d330-4589-81c1-8386a0b5a15a",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "target": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "dfd116c9-d330-4589-81c1-8386a0b5a15a",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "c0b0816f-fb21-4ac9-b157-979a8e34518d",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "656d8833-65f4-4a6b-a024-a8155847b07e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c0b0816f-fb21-4ac9-b157-979a8e34518d",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "906e2400-2203-40fe-bac7-8ebe9647f4a9",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "f2f87359-c635-49d0-9494-e60539381174",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "656d8833-65f4-4a6b-a024-a8155847b07e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f2f87359-c635-49d0-9494-e60539381174",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4c09fe6d-24bd-4aed-8887-97446e725027",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "f2f87359-c635-49d0-9494-e60539381174",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b9e89c5d-5ced-4afc-8742-a64337f1477f",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "f2f87359-c635-49d0-9494-e60539381174",
+    "target": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "4c09fe6d-24bd-4aed-8887-97446e725027",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "target": "4e422625-c51d-4653-acd2-85123947442e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "656d8833-65f4-4a6b-a024-a8155847b07e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "53188b81-3caa-4248-bee9-19a1a1828679",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "target": "f2f87359-c635-49d0-9494-e60539381174",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "b9e89c5d-5ced-4afc-8742-a64337f1477f",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "7e8de5c1-6e5b-4fcd-a4c5-34cccc4e0039",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "01c84533-df24-4bdb-825f-21c12ca1fb85",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "4e422625-c51d-4653-acd2-85123947442e",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "father_of",
+    "axis": "kinship",
+    "reason_event": "656d8833-65f4-4a6b-a024-a8155847b07e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "656d8833-65f4-4a6b-a024-a8155847b07e",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "906e2400-2203-40fe-bac7-8ebe9647f4a9",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "906e2400-2203-40fe-bac7-8ebe9647f4a9",
+    "target": "c0b0816f-fb21-4ac9-b157-979a8e34518d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "906e2400-2203-40fe-bac7-8ebe9647f4a9",
+    "target": "53188b81-3caa-4248-bee9-19a1a1828679",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Tendo calado Brígida, Bastião se sente seguro para caçar o único outro risco: o que o pajem viu no quarto do rei."
+   },
+   {
+    "source": "906e2400-2203-40fe-bac7-8ebe9647f4a9",
+    "target": "af7a6f71-7907-4cce-b027-c9eddd8c59e8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "O crime de Bastião contra o velho rei é o que torna o confronto necessário."
+   },
+   {
+    "source": "53188b81-3caa-4248-bee9-19a1a1828679",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "53188b81-3caa-4248-bee9-19a1a1828679",
+    "target": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "53188b81-3caa-4248-bee9-19a1a1828679",
+    "target": "b9e89c5d-5ced-4afc-8742-a64337f1477f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A pressão de Bastião aterrorizou Fausto e o levou a buscar proteção em Garcia."
+   },
+   {
+    "source": "53188b81-3caa-4248-bee9-19a1a1828679",
+    "target": "4c09fe6d-24bd-4aed-8887-97446e725027",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A pressão de Bastião sobre Fausto foi o que o apavorou e o levou a procurar Garcia."
+   },
+   {
+    "source": "b9e89c5d-5ced-4afc-8742-a64337f1477f",
+    "target": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b9e89c5d-5ced-4afc-8742-a64337f1477f",
+    "target": "f2f87359-c635-49d0-9494-e60539381174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b9e89c5d-5ced-4afc-8742-a64337f1477f",
+    "target": "4c09fe6d-24bd-4aed-8887-97446e725027",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Fausto é o que dá a Garcia a notícia do decreto escondido e o move a recuperá-lo."
+   },
+   {
+    "source": "b9e89c5d-5ced-4afc-8742-a64337f1477f",
+    "target": "adb3e6f5-9cd3-4aae-8a2c-e477352519ba",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A confissão de Fausto foi o que pôs o decreto nas mãos de Garcia."
+   },
+   {
+    "source": "b9e89c5d-5ced-4afc-8742-a64337f1477f",
+    "target": "7e8de5c1-6e5b-4fcd-a4c5-34cccc4e0039",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Foi ter contado a Garcia que escondera o decreto que tornou Fausto capaz de admitir diante de Iolanda que o guardara."
+   },
+   {
+    "source": "4c09fe6d-24bd-4aed-8887-97446e725027",
+    "target": "f2f87359-c635-49d0-9494-e60539381174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4c09fe6d-24bd-4aed-8887-97446e725027",
+    "target": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4c09fe6d-24bd-4aed-8887-97446e725027",
+    "target": "89604cd6-61d9-41ea-9cd8-9a3e2ecaf1b1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4c09fe6d-24bd-4aed-8887-97446e725027",
+    "target": "adb3e6f5-9cd3-4aae-8a2c-e477352519ba",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Foi Garcia recuperar o decreto com Fausto justamente para entregá-lo a Iolanda."
+   },
+   {
+    "source": "4c09fe6d-24bd-4aed-8887-97446e725027",
+    "target": "af7a6f71-7907-4cce-b027-c9eddd8c59e8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Sem o decreto recuperado por Garcia, Iolanda não teria prova para confrontá-lo."
+   },
+   {
+    "source": "4c09fe6d-24bd-4aed-8887-97446e725027",
+    "target": "95891371-29d9-48ba-bea0-3f7ae8b687b9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Sem o decreto recuperado por Garcia, não haveria o que Bastião precisasse declarar falso."
+   },
+   {
+    "source": "adb3e6f5-9cd3-4aae-8a2c-e477352519ba",
+    "target": "f2f87359-c635-49d0-9494-e60539381174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "adb3e6f5-9cd3-4aae-8a2c-e477352519ba",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "adb3e6f5-9cd3-4aae-8a2c-e477352519ba",
+    "target": "89604cd6-61d9-41ea-9cd8-9a3e2ecaf1b1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "adb3e6f5-9cd3-4aae-8a2c-e477352519ba",
+    "target": "af7a6f71-7907-4cce-b027-c9eddd8c59e8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "De posse do decreto que a declara herdeira imediata, Iolanda decide enfrentar o tio."
+   },
+   {
+    "source": "adb3e6f5-9cd3-4aae-8a2c-e477352519ba",
+    "target": "dfd116c9-d330-4589-81c1-8386a0b5a15a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Só porque Iolanda tem o decreto em mãos pode exigir de Fausto o testemunho que o valida."
+   },
+   {
+    "source": "af7a6f71-7907-4cce-b027-c9eddd8c59e8",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "af7a6f71-7907-4cce-b027-c9eddd8c59e8",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "af7a6f71-7907-4cce-b027-c9eddd8c59e8",
+    "target": "95891371-29d9-48ba-bea0-3f7ae8b687b9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Iolanda com o decreto força Bastião a reagir para não perder a regência."
+   },
+   {
+    "source": "95891371-29d9-48ba-bea0-3f7ae8b687b9",
+    "target": "5e4a25b8-8324-4540-bf52-dd938f40587d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "95891371-29d9-48ba-bea0-3f7ae8b687b9",
+    "target": "f2f87359-c635-49d0-9494-e60539381174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "95891371-29d9-48ba-bea0-3f7ae8b687b9",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "95891371-29d9-48ba-bea0-3f7ae8b687b9",
+    "target": "dfd116c9-d330-4589-81c1-8386a0b5a15a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Como Bastião declarou falso o decreto e mandou prender Garcia, Iolanda precisa de uma testemunha que sustente a autenticidade do documento."
+   },
+   {
+    "source": "95891371-29d9-48ba-bea0-3f7ae8b687b9",
+    "target": "01c84533-df24-4bdb-825f-21c12ca1fb85",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A ordem de Bastião para prender Garcia mostrou a Iolanda o perigo que corre Fausto como testemunha."
+   },
+   {
+    "source": "dfd116c9-d330-4589-81c1-8386a0b5a15a",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "dfd116c9-d330-4589-81c1-8386a0b5a15a",
+    "target": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "dfd116c9-d330-4589-81c1-8386a0b5a15a",
+    "target": "7e8de5c1-6e5b-4fcd-a4c5-34cccc4e0039",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O pedido de proteção de Iolanda em troca do testemunho leva Fausto a aceitar, condicionando-o à sua própria segurança."
+   },
+   {
+    "source": "7e8de5c1-6e5b-4fcd-a4c5-34cccc4e0039",
+    "target": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7e8de5c1-6e5b-4fcd-a4c5-34cccc4e0039",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7e8de5c1-6e5b-4fcd-a4c5-34cccc4e0039",
+    "target": "01c84533-df24-4bdb-825f-21c12ca1fb85",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Fausto só aceitou testemunhar com a condição de ser escondido antes de falar."
+   },
+   {
+    "source": "01c84533-df24-4bdb-825f-21c12ca1fb85",
+    "target": "3b2e04e4-18c9-4c65-8d13-91892d438e53",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "01c84533-df24-4bdb-825f-21c12ca1fb85",
+    "target": "08053e82-aa6d-4bee-81e9-63440ab68b0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

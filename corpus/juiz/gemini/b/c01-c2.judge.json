@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c01-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 2,
+   "type": "E",
+   "justification": "Garcia afirma que o decreto torna Iolanda herdeira imediata, mas §1 só mostra Fausto contando sobre sua existência e seu peso, sem explicitar o conteúdo; há dúvida sobre se essa revelação incluiu os termos do decreto."
+  },
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Iolanda exige o decreto de Fausto, mas §2 não mostra Garcia contando a ela que Fausto o escondeu, como estabelecido na premissa."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Bastião passa a considerar Brígida rival, mas o texto não mostra que ele soube de sua recusa ou de sua confissão a Iolanda e Garcia."
+  }
+ ]
+}

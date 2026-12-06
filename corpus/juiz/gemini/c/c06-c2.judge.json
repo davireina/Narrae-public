@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c06-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "C",
+   "justification": "Bento exige o dobro de um valor, mas Heitor não ofereceu nenhum valor no §3 nem havia quantia estabelecida antes."
+  },
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Bento ameaça revelar o esquema da prova, mas a premissa só lhe atribui conhecimento da venda dos tomos e nada mostra que ele soube do vazamento para Heitor."
+  }
+ ]
+}

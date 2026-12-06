@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c24-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Priscila afirma que o antigo dono era pai de Henrique, mas a premissa e os parágrafos anteriores não mostram que ela descobriu essa identidade."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Priscila fica chocada com a revelação de que Henrique é filho do antigo dono, embora já tenha afirmado isso no §5."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Henrique viaja até Florianópolis, embora estivesse na pousada em Florianópolis no §9, sem que sua saída da cidade tenha sido mostrada."
+  }
+ ]
+}

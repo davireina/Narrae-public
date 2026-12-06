@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c40-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Flávia afirma que alguém está vendendo a defesa, mas a promessa de Hugo é conhecida apenas por ele e Magda na premissa; há dúvida se a fala é apenas uma inferência a partir da cópia dos códigos."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Flávia afirma que há relatórios de prontidão adulterados, mas a premissa diz que Nestor escondeu as falhas dos relatórios, e ele ainda não lhe revelou a fraude."
+  }
+ ]
+}

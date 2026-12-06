@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c08-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 2,
+   "type": "E",
+   "justification": "Joana ordena interceptar tapetes com mensagens cifradas, embora Simeão só lhe tenha relatado a entrega de um tapete e, pela premissa, o conteúdo seja segredo de Cirilo e Amélia."
+  },
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Cirilo procura Inácio para contornar a perda do tapete, mas o §4 não mostra que ele soube que Amélia o destruiu."
+  },
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Joana exige de Amélia as mensagens enviadas ao inimigo, mas nenhum trecho mostra que ela descobriu o envolvimento da tecelã nas comunicações secretas da premissa."
+  }
+ ]
+}

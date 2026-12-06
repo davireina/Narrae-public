@@ -1,0 +1,32 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c37-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Rosana decide romper com Wilmar por fraude, mas até então não foi mostrado que ela descobriu que ele registrou a patente em seu nome; os cadernos do §4 comprovam a autoria, não a identidade do titular."
+  },
+  {
+   "paragraph": 6,
+   "type": "C",
+   "justification": "A manobra é apresentada como formalmente anulada, mas até então os cadernos apenas foram exibidos e não houve ato que anulasse o registro; a retificação só é protocolada no §9."
+  },
+  {
+   "paragraph": 7,
+   "type": "C",
+   "justification": "A retirada do apoio financeiro é apresentada como extinção da dívida de Wilmar com Aurino, embora nada indique que essa dívida tenha sido paga ou perdoada."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Rosana destitui Wilmar também com base no abandono do investidor, mas o §7 não mostra que ela estava presente ou que soube da ruptura entre Aurino e Wilmar."
+  }
+ ]
+}

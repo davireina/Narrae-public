@@ -1,0 +1,1747 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c03-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No mosteiro de Pedra Alta, a profecia que aponta o capitão Teodoro como traidor será lida ao povo em dois dias, e ele será exilado. A oráculo Severina e o abade Leopoldo sabem que a profecia não foi revelada: Leopoldo a escreveu, e Severina aceitou anunciá-la. O noviço Abel, discípulo de Leopoldo, percebeu que a tinta do pergaminho ainda estava fresca, mas não sabe quem o escreveu. A peregrina Rosália, recém-chegada, é a filha que Leopoldo abandonou antes de entrar no mosteiro; só ela sabe disso, e veio cobrá-lo.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "63a2905f-3d08-4edf-a065-72a550c53507",
+   "name": "Leopoldo",
+   "entity_type": "character"
+  },
+  {
+   "id": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+   "name": "Severina",
+   "entity_type": "character"
+  },
+  {
+   "id": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+   "name": "Abel",
+   "entity_type": "character"
+  },
+  {
+   "id": "547e5439-57fc-4299-bed8-0e709777b8a3",
+   "name": "Teodoro",
+   "entity_type": "character"
+  },
+  {
+   "id": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+   "name": "Rosália",
+   "entity_type": "character"
+  },
+  {
+   "id": "ce2b6db3-2bc7-4cd5-9220-bda4ae9d7a01",
+   "name": "Mosteiro de Pedra Alta",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "6de4091d-922b-424a-972c-1a83639587f1",
+   "name": "Pergaminho da profecia",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "c0eeffb3-00f9-40a4-98f0-edd105eb6976",
+ "events": [
+  {
+   "event_id": "b3e57a44-f77b-4738-b2e0-359d9e9b26d1",
+   "prose": "Rosália encurralou Leopoldo em um corredor deserto do Mosteiro de Pedra Alta, fixando nele um olhar carregado de mágoa. Diante do homem que a deixara para trás antes de abraçar a vida monástica, ela quebrou o silêncio que os separava desde a infância. — Você me abandonou para vestir esse hábito, meu pai, mas agora terá que reparar o passado e me reconhecer — disse ela, sem vacilar. O eco de suas palavras fez o monge empalidecer entre as paredes frias de pedra. — Se recusar a reparar o que me deve, contarei a todos os monges quem você realmente é e o que fez comigo — ameaçou Rosália, consolidando um ressentimento que já não podia mais esconder."
+  },
+  {
+   "event_id": "0c354f88-4304-4478-822d-cd2b748df0f4",
+   "prose": "Abalado pelo confronto, Leopoldo apressou o passo pelos corredores até encontrar Severina em uma das salas do mosteiro. O monge aproximou-se com urgência nos gestos, impondo sua vontade à aliada sem hesitar. — Você precisa antecipar a proclamação da profecia contra Teodoro imediatamente — ordenou ele, sem admitir réplicas. Severina sustentou o olhar dele, percebendo a autoridade com que a determinação fora lançada. A ordem foi dada com clareza para apressar a expulsão de Teodoro, enquanto Leopoldo tentava conter a inquietação que as ameaças de Rosália lhe haviam provocado."
+  },
+  {
+   "event_id": "65cc07d5-6031-461c-8525-d854d27d50c1",
+   "prose": "Abel procurou Teodoro em uma das alas do Mosteiro de Pedra Alta, aproximando-se com passos rápidos para lhe falar em segredo. — A tinta no pergaminho da profecia ainda estava fresca quando a vi, capitão, e isso pode significar uma fraude contra você — alertou ele, expondo a suspeita que trazia consigo. Teodoro ouviu a advertência com atenção sombria, acolhendo o aviso inesperado diante da ameaça que pesava sobre si. A revelação selou uma aliança entre os dois homens naquele instante, enquanto o capitão passava a depositar sua confiança em Abel. Juntos no silêncio do mosteiro, ambos compreenderam a gravidade do que estava em jogo antes que o texto fosse proclamado."
+  },
+  {
+   "event_id": "6a9d4e78-65b9-4e0b-ab54-6b44b0dd53dd",
+   "prose": "Movido pelo aviso recebido, Teodoro foi ao encontro de Severina no Mosteiro de Pedra Alta e barrou seu caminho, fitando-a com dureza. — Exijo saber a verdade sobre essa profecia, pois sei que você conspira para forjar o texto que decreta o meu exílio — acusou o capitão, com a voz firme cortando o silêncio da galeria. Severina estacou sob a investida repentina, medindo o peso das palavras que a colocavam diretamente sob suspeita. A desconfiança que agora tomava Teodoro quebrou de vez qualquer entendimento entre os dois, transformando-a abertamente em sua rival. Diante da postura inflexível do militar, restou a Severina sustentar o confronto enquanto a tensão se instalava de forma irrevogável entre eles."
+  },
+  {
+   "event_id": "9d138047-2534-4432-b904-e277276217c4",
+   "prose": "Pressionada pela exigência do capitão, Severina cedeu e decidiu romper o compromisso que havia firmado com o monge. — O pergaminho não veio de nenhuma revelação divina; foi o próprio Leopoldo quem o escreveu para acusar você de traição, e ele me ordenou que antecipasse a proclamação para expulsá-lo de Pedra Alta — confessou ela, revelando a farsa que ameaçava o militar. Ao ouvir a verdade que desmascarava a conspiração, Teodoro desfez a postura rígida, e a desconfiança que nutria contra a mulher dissipou-se naquele instante. Com o pacto desfeito entre ela e Leopoldo, os dois deixaram para trás a rivalidade recente e uniram forças contra a maquinação do religioso."
+  },
+  {
+   "event_id": "918c794f-3c06-4421-a89d-48148dcf40ae",
+   "prose": "Teodoro marchou com determinação pelo Mosteiro de Pedra Alta até encontrar Leopoldo, interrompendo o caminho do abade para confrontá-lo sem rodeios. — O senhor forjou essa profecia com as próprias mãos para me acusar de traição e justificar o meu exílio, sem que houvesse qualquer revelação divina por trás dela — disparou o capitão, encarando o religioso com severidade. Leopoldo recebeu a acusação direta em choque, sustentando o olhar fulminante do capitão enquanto o silêncio se adensava entre eles. Naquele momento, a desconfiança de Teodoro em relação ao clérigo se consolidou em definitivo, transformando o abade abertamente em seu novo rival."
+  },
+  {
+   "event_id": "a0202460-aa2c-4e48-8c38-0e30ec00b0b7",
+   "prose": "Leopoldo empertigou-se diante de Teodoro, recusando com veemência cada uma das palavras proferidas contra ele. — Não admito semelhante calúnia sobre a autenticidade dos desígnios sagrados; você irá se submeter à autoridade eclesiástica e aguardar o julgamento sob a ordem deste mosteiro — determinou o abade, erguendo a voz em tom solene. O capitão sustentou a postura altiva perante o clérigo, sem vacilar ante a tentativa de imposição. Diante da insubmissão evidente do militar, a desconfiança de Leopoldo em relação a Teodoro estabeleceu-se de forma irreversível. A rivalidade entre os dois inflamou-se ainda mais no claustro, consolidando o abismo intransponível que agora os separava."
+  },
+  {
+   "event_id": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+   "prose": "Afastando-se do claustro, Teodoro procurou Rosália pelas dependências do Mosteiro de Pedra Alta para relatar o embate recente. — Leopoldo escreveu com o próprio punho o pergaminho da profecia sem nenhuma revelação divina, apenas para me acusar de traição e justificar o meu exílio — declarou o militar, expondo a fraude do abade. O capitão fitou a mulher com seriedade ao relatar o desfecho da conversa anterior. — Quando o confrontei, ele negou ter falsificado o texto e reafirmou a ordem para que eu me submeta à autoridade eclesiástica até o julgamento. Diante da intransigência do clérigo, Teodoro estendeu-lhe a proposta com firmeza: — Proponho que unamos forças contra Leopoldo para desmascará-lo e derrubá-lo de vez. Rosália aceitou o chamado, selando entre os dois uma nova aliança contra o religioso."
+  },
+  {
+   "event_id": "3bcc1b7b-d5f0-4588-b60b-dd8f3ed4ebf7",
+   "prose": "Rosália sustentou o olhar do capitão e assentiu formalmente com a proposta. — Eu aceito me aliar a você contra Leopoldo, pois também tenho contas a acertar com aquele homem — declarou ela, dando um passo adiante com determinação. Antes que Teodoro pudesse responder, a mulher decidiu expor o segredo que guardava consigo. — Eu sou filha de Leopoldo, a criança que ele abandonou no passado antes de ingressar na vida monástica — revelou com firmeza, expondo a verdadeira face do abade. O impacto da confissão desarmou qualquer reserva remanescente no militar, fazendo com que Teodoro passasse a confiar em Rosália enquanto a aliança entre ambos se consolidava no Mosteiro de Pedra Alta."
+  },
+  {
+   "event_id": "d3064267-cec1-4641-bd91-1d691901db09",
+   "prose": "Severina procurou Abel pelas dependências do Mosteiro de Pedra Alta decidida a romper o silêncio. — O pergaminho da profecia foi escrito por Leopoldo para acusar Teodoro de traição e justificar o exílio dele, sem que houvesse qualquer revelação divina — revelou a mulher, encarando o interlocutor sem hesitação. Ao ouvir a verdade sobre a farsa tramada pelo clérigo, Abel desfez de imediato qualquer laço de servidão que mantinha em relação a Leopoldo. Diante da denúncia, ambos uniram propósitos e firmaram uma aliança mútua entre as paredes daquele mosteiro."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ce2b6db3-2bc7-4cd5-9220-bda4ae9d7a01",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "6de4091d-922b-424a-972c-1a83639587f1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c0eeffb3-00f9-40a4-98f0-edd105eb6976",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O pergaminho da profecia foi escrito por Leopoldo para acusar Teodoro de traição e justificar seu exílio, sem ter sido fruto de revelação divina."
+   },
+   {
+    "id": "9544d0bd-d24d-40b4-9547-0fb5fda2fe93",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Severina concordou em proclamar publicamente a profecia escrita por Leopoldo como se fosse autêntica."
+   },
+   {
+    "id": "65a7b56c-7cee-4c7b-9434-decb4d2965a1",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A tinta no pergaminho da profecia ainda estava fresca recentemente."
+   },
+   {
+    "id": "1b108908-7aa6-425f-8974-6e575e9e75af",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rosália é a filha que Leopoldo abandonou no passado antes de ingressar na vida monástica."
+   },
+   {
+    "id": "6fcc508c-b6bb-416a-afa6-f65bd086a83d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A profecia que condena Teodoro ao exílio está agendada para ser lida ao povo em dois dias no Mosteiro de Pedra Alta."
+   },
+   {
+    "id": "28c97522-24dc-4597-b538-ffc9048bc270",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "d8c00eb0-9ca6-44ab-88e5-67f75be40496",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "27430431-d361-413f-ac91-1cc528a4ddc4",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "3cb6d50b-69b0-42bf-9774-2f8942f50ac5",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "b3e57a44-f77b-4738-b2e0-359d9e9b26d1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Rosália confronta Leopoldo a sós no Mosteiro de Pedra Alta, exigindo reparação pelo abandono passado e ameaçando desmascará-lo."
+   },
+   {
+    "id": "e79f424e-c5e7-4193-adf1-79959b4e9672",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rosália exige reconhecimento e reparação de Leopoldo sob ameaça de expor o abandono aos monges de Pedra Alta"
+   },
+   {
+    "id": "0c354f88-4304-4478-822d-cd2b748df0f4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Leopoldo procura Severina no Mosteiro de Pedra Alta e exige que ela antecipe a proclamação da profecia contra Teodoro, temendo as ameaças de Rosália."
+   },
+   {
+    "id": "44103021-ebe0-4b0b-9588-790a007d4a42",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Leopoldo ordenou a Severina que antecipe a leitura pública da profecia para expulsar Teodoro o quanto antes."
+   },
+   {
+    "id": "65cc07d5-6031-461c-8525-d854d27d50c1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Abel procura Teodoro no Mosteiro de Pedra Alta e revela que a tinta do pergaminho da profecia ainda estava fresca quando ele o viu, alertando o capitão sobre uma possível fraude."
+   },
+   {
+    "id": "50752430-7b02-4dd3-8bc6-30127553cc48",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Abel advertiu Teodoro de que a profecia contra ele pode ter sido forjada recentemente."
+   },
+   {
+    "id": "6a9d4e78-65b9-4e0b-ab54-6b44b0dd53dd",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Teodoro confronta Severina no Mosteiro de Pedra Alta, exigindo a verdade sobre a profecia após o aviso de Abel."
+   },
+   {
+    "id": "49935bb1-f986-4bfb-bcc7-0e6ae3a0c9fa",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Teodoro confrontou Severina acusando-a de conspirar para forjar a profecia que decreta seu exílio."
+   },
+   {
+    "id": "9d138047-2534-4432-b904-e277276217c4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Severina confessa a Teodoro que Leopoldo forjou a profecia e que lhe ordenou antecipar sua proclamação para expulsá-lo de Pedra Alta."
+   },
+   {
+    "id": "f074bd94-cf7a-441b-bd9f-6bc37de1730d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Severina confessou a Teodoro a conspiração de Leopoldo e rompeu seu compromisso de proclamar a falsa profecia."
+   },
+   {
+    "id": "918c794f-3c06-4421-a89d-48148dcf40ae",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Teodoro confronta Leopoldo no Mosteiro de Pedra Alta, acusando o abade de ter forjado a profecia para expulsá-lo."
+   },
+   {
+    "id": "f2dc219c-e691-46dd-8e7e-18eb2147ce40",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Teodoro confrontou Leopoldo diretamente sobre a autoria fraudulenta da profecia de exílio."
+   },
+   {
+    "id": "a0202460-aa2c-4e48-8c38-0e30ec00b0b7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Leopoldo recusa as acusações de Teodoro no Mosteiro de Pedra Alta e exige que ele se submeta à autoridade eclesiástica até o julgamento."
+   },
+   {
+    "id": "abd22c27-8fc3-4b0b-8f83-8eedfb237000",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Leopoldo negou a falsificação da profecia perante Teodoro e reafirmou a ordem de que o capitão aguarde seu destino sob a autoridade do mosteiro."
+   },
+   {
+    "id": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Teodoro procura Rosália no Mosteiro de Pedra Alta e propõe unirem forças contra Leopoldo após o abade recusar suas acusações."
+   },
+   {
+    "id": "12972754-9dd5-4ac2-bc72-e5d3c4779879",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Teodoro propôs uma aliança a Rosália para desmascarar e derrubar o abade Leopoldo."
+   },
+   {
+    "id": "3bcc1b7b-d5f0-4588-b60b-dd8f3ed4ebf7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Rosália aceita a proposta de aliança com Teodoro no Mosteiro de Pedra Alta e revela ao capitão que é filha de Leopoldo, abandonada por ele no passado."
+   },
+   {
+    "id": "37a5b763-c0aa-48f2-beff-5f39ccbf44e6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rosália concordou formalmente em aliar-se a Teodoro contra o abade Leopoldo."
+   },
+   {
+    "id": "d3064267-cec1-4641-bd91-1d691901db09",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Severina procura Abel no Mosteiro de Pedra Alta e revela que Leopoldo forjou a profecia contra Teodoro."
+   },
+   {
+    "id": "2b5305a2-df58-4224-a514-3b9894292612",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Severina revelou a Abel que Leopoldo foi quem escreveu a falsa profecia contra Teodoro."
+   }
+  ],
+  "edges": [
+   {
+    "source": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "target": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "c0eeffb3-00f9-40a4-98f0-edd105eb6976",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c0eeffb3-00f9-40a4-98f0-edd105eb6976",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "0c354f88-4304-4478-822d-cd2b748df0f4",
+    "time_index": 2,
+    "basis_facts": [
+     "9544d0bd-d24d-40b4-9547-0fb5fda2fe93",
+     "44103021-ebe0-4b0b-9588-790a007d4a42"
+    ]
+   },
+   {
+    "source": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "target": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "father_of",
+    "axis": "kinship",
+    "reason_event": "c0eeffb3-00f9-40a4-98f0-edd105eb6976",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "c0eeffb3-00f9-40a4-98f0-edd105eb6976",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a0202460-aa2c-4e48-8c38-0e30ec00b0b7",
+    "time_index": 7,
+    "basis_facts": [
+     "f2dc219c-e691-46dd-8e7e-18eb2147ce40"
+    ]
+   },
+   {
+    "source": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c0eeffb3-00f9-40a4-98f0-edd105eb6976",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "9d138047-2534-4432-b904-e277276217c4",
+    "time_index": 5,
+    "basis_facts": [
+     "49935bb1-f986-4bfb-bcc7-0e6ae3a0c9fa",
+     "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176"
+    ]
+   },
+   {
+    "source": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "9d138047-2534-4432-b904-e277276217c4",
+    "time_index": 5,
+    "basis_facts": [
+     "f074bd94-cf7a-441b-bd9f-6bc37de1730d"
+    ]
+   },
+   {
+    "source": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "target": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d3064267-cec1-4641-bd91-1d691901db09",
+    "time_index": 10,
+    "basis_facts": [
+     "2b5305a2-df58-4224-a514-3b9894292612"
+    ]
+   },
+   {
+    "source": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "c0eeffb3-00f9-40a4-98f0-edd105eb6976",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "d3064267-cec1-4641-bd91-1d691901db09",
+    "time_index": 10,
+    "basis_facts": [
+     "2b5305a2-df58-4224-a514-3b9894292612",
+     "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176"
+    ]
+   },
+   {
+    "source": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "65cc07d5-6031-461c-8525-d854d27d50c1",
+    "time_index": 3,
+    "basis_facts": [
+     "50752430-7b02-4dd3-8bc6-30127553cc48"
+    ]
+   },
+   {
+    "source": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d3064267-cec1-4641-bd91-1d691901db09",
+    "time_index": 10,
+    "basis_facts": [
+     "2b5305a2-df58-4224-a514-3b9894292612"
+    ]
+   },
+   {
+    "source": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "target": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "65cc07d5-6031-461c-8525-d854d27d50c1",
+    "time_index": 3,
+    "basis_facts": [
+     "65a7b56c-7cee-4c7b-9434-decb4d2965a1",
+     "50752430-7b02-4dd3-8bc6-30127553cc48"
+    ]
+   },
+   {
+    "source": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "6a9d4e78-65b9-4e0b-ab54-6b44b0dd53dd",
+    "time_index": 4,
+    "basis_facts": [
+     "50752430-7b02-4dd3-8bc6-30127553cc48",
+     "65a7b56c-7cee-4c7b-9434-decb4d2965a1"
+    ]
+   },
+   {
+    "source": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "6a9d4e78-65b9-4e0b-ab54-6b44b0dd53dd",
+    "time_index": 4,
+    "basis_facts": [
+     "50752430-7b02-4dd3-8bc6-30127553cc48",
+     "65a7b56c-7cee-4c7b-9434-decb4d2965a1"
+    ]
+   },
+   {
+    "source": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "9d138047-2534-4432-b904-e277276217c4",
+    "time_index": 5,
+    "basis_facts": [
+     "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+     "f074bd94-cf7a-441b-bd9f-6bc37de1730d"
+    ]
+   },
+   {
+    "source": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "affection",
+    "reason_event": "9d138047-2534-4432-b904-e277276217c4",
+    "time_index": 5,
+    "basis_facts": [
+     "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+     "f074bd94-cf7a-441b-bd9f-6bc37de1730d"
+    ]
+   },
+   {
+    "source": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "918c794f-3c06-4421-a89d-48148dcf40ae",
+    "time_index": 6,
+    "basis_facts": [
+     "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176"
+    ]
+   },
+   {
+    "source": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "918c794f-3c06-4421-a89d-48148dcf40ae",
+    "time_index": 6,
+    "basis_facts": [
+     "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176"
+    ]
+   },
+   {
+    "source": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "target": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+    "time_index": 8,
+    "basis_facts": [
+     "abd22c27-8fc3-4b0b-8f83-8eedfb237000",
+     "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176"
+    ]
+   },
+   {
+    "source": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "target": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "3bcc1b7b-d5f0-4588-b60b-dd8f3ed4ebf7",
+    "time_index": 9,
+    "basis_facts": [
+     "12972754-9dd5-4ac2-bc72-e5d3c4779879",
+     "1b108908-7aa6-425f-8974-6e575e9e75af"
+    ]
+   },
+   {
+    "source": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "c0eeffb3-00f9-40a4-98f0-edd105eb6976",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "b3e57a44-f77b-4738-b2e0-359d9e9b26d1",
+    "time_index": 1,
+    "basis_facts": [
+     "1b108908-7aa6-425f-8974-6e575e9e75af"
+    ]
+   },
+   {
+    "source": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3bcc1b7b-d5f0-4588-b60b-dd8f3ed4ebf7",
+    "time_index": 9,
+    "basis_facts": [
+     "12972754-9dd5-4ac2-bc72-e5d3c4779879",
+     "37a5b763-c0aa-48f2-beff-5f39ccbf44e6"
+    ]
+   },
+   {
+    "source": "c0eeffb3-00f9-40a4-98f0-edd105eb6976",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "target": "6de4091d-922b-424a-972c-1a83639587f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9544d0bd-d24d-40b4-9547-0fb5fda2fe93",
+    "target": "6de4091d-922b-424a-972c-1a83639587f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9544d0bd-d24d-40b4-9547-0fb5fda2fe93",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "65a7b56c-7cee-4c7b-9434-decb4d2965a1",
+    "target": "6de4091d-922b-424a-972c-1a83639587f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1b108908-7aa6-425f-8974-6e575e9e75af",
+    "target": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1b108908-7aa6-425f-8974-6e575e9e75af",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6fcc508c-b6bb-416a-afa6-f65bd086a83d",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6fcc508c-b6bb-416a-afa6-f65bd086a83d",
+    "target": "6de4091d-922b-424a-972c-1a83639587f1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6fcc508c-b6bb-416a-afa6-f65bd086a83d",
+    "target": "ce2b6db3-2bc7-4cd5-9220-bda4ae9d7a01",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "28c97522-24dc-4597-b538-ffc9048bc270",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "28c97522-24dc-4597-b538-ffc9048bc270",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "28c97522-24dc-4597-b538-ffc9048bc270",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "28c97522-24dc-4597-b538-ffc9048bc270",
+    "target": "9544d0bd-d24d-40b4-9547-0fb5fda2fe93",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "28c97522-24dc-4597-b538-ffc9048bc270",
+    "target": "65a7b56c-7cee-4c7b-9434-decb4d2965a1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "28c97522-24dc-4597-b538-ffc9048bc270",
+    "target": "6fcc508c-b6bb-416a-afa6-f65bd086a83d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "28c97522-24dc-4597-b538-ffc9048bc270",
+    "target": "e79f424e-c5e7-4193-adf1-79959b4e9672",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "28c97522-24dc-4597-b538-ffc9048bc270",
+    "target": "1b108908-7aa6-425f-8974-6e575e9e75af",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "28c97522-24dc-4597-b538-ffc9048bc270",
+    "target": "44103021-ebe0-4b0b-9588-790a007d4a42",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "28c97522-24dc-4597-b538-ffc9048bc270",
+    "target": "f2dc219c-e691-46dd-8e7e-18eb2147ce40",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "28c97522-24dc-4597-b538-ffc9048bc270",
+    "target": "abd22c27-8fc3-4b0b-8f83-8eedfb237000",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "d8c00eb0-9ca6-44ab-88e5-67f75be40496",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "d8c00eb0-9ca6-44ab-88e5-67f75be40496",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d8c00eb0-9ca6-44ab-88e5-67f75be40496",
+    "target": "9544d0bd-d24d-40b4-9547-0fb5fda2fe93",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d8c00eb0-9ca6-44ab-88e5-67f75be40496",
+    "target": "6fcc508c-b6bb-416a-afa6-f65bd086a83d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d8c00eb0-9ca6-44ab-88e5-67f75be40496",
+    "target": "44103021-ebe0-4b0b-9588-790a007d4a42",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "d8c00eb0-9ca6-44ab-88e5-67f75be40496",
+    "target": "49935bb1-f986-4bfb-bcc7-0e6ae3a0c9fa",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "d8c00eb0-9ca6-44ab-88e5-67f75be40496",
+    "target": "f074bd94-cf7a-441b-bd9f-6bc37de1730d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "d8c00eb0-9ca6-44ab-88e5-67f75be40496",
+    "target": "2b5305a2-df58-4224-a514-3b9894292612",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "27430431-d361-413f-ac91-1cc528a4ddc4",
+    "target": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "27430431-d361-413f-ac91-1cc528a4ddc4",
+    "target": "65a7b56c-7cee-4c7b-9434-decb4d2965a1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "27430431-d361-413f-ac91-1cc528a4ddc4",
+    "target": "6fcc508c-b6bb-416a-afa6-f65bd086a83d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "27430431-d361-413f-ac91-1cc528a4ddc4",
+    "target": "50752430-7b02-4dd3-8bc6-30127553cc48",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "27430431-d361-413f-ac91-1cc528a4ddc4",
+    "target": "2b5305a2-df58-4224-a514-3b9894292612",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "27430431-d361-413f-ac91-1cc528a4ddc4",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "3cb6d50b-69b0-42bf-9774-2f8942f50ac5",
+    "target": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "3cb6d50b-69b0-42bf-9774-2f8942f50ac5",
+    "target": "1b108908-7aa6-425f-8974-6e575e9e75af",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "3cb6d50b-69b0-42bf-9774-2f8942f50ac5",
+    "target": "e79f424e-c5e7-4193-adf1-79959b4e9672",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "3cb6d50b-69b0-42bf-9774-2f8942f50ac5",
+    "target": "12972754-9dd5-4ac2-bc72-e5d3c4779879",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "3cb6d50b-69b0-42bf-9774-2f8942f50ac5",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "3cb6d50b-69b0-42bf-9774-2f8942f50ac5",
+    "target": "abd22c27-8fc3-4b0b-8f83-8eedfb237000",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "3cb6d50b-69b0-42bf-9774-2f8942f50ac5",
+    "target": "37a5b763-c0aa-48f2-beff-5f39ccbf44e6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "6fcc508c-b6bb-416a-afa6-f65bd086a83d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "50752430-7b02-4dd3-8bc6-30127553cc48",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "65a7b56c-7cee-4c7b-9434-decb4d2965a1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "49935bb1-f986-4bfb-bcc7-0e6ae3a0c9fa",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "f074bd94-cf7a-441b-bd9f-6bc37de1730d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "44103021-ebe0-4b0b-9588-790a007d4a42",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "f2dc219c-e691-46dd-8e7e-18eb2147ce40",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "abd22c27-8fc3-4b0b-8f83-8eedfb237000",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "12972754-9dd5-4ac2-bc72-e5d3c4779879",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "37a5b763-c0aa-48f2-beff-5f39ccbf44e6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "6f4b8f75-a80a-4410-98f2-e8b2320ef95c",
+    "target": "1b108908-7aa6-425f-8974-6e575e9e75af",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "b3e57a44-f77b-4738-b2e0-359d9e9b26d1",
+    "target": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b3e57a44-f77b-4738-b2e0-359d9e9b26d1",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b3e57a44-f77b-4738-b2e0-359d9e9b26d1",
+    "target": "1b108908-7aa6-425f-8974-6e575e9e75af",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b3e57a44-f77b-4738-b2e0-359d9e9b26d1",
+    "target": "1b108908-7aa6-425f-8974-6e575e9e75af",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b3e57a44-f77b-4738-b2e0-359d9e9b26d1",
+    "target": "e79f424e-c5e7-4193-adf1-79959b4e9672",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "b3e57a44-f77b-4738-b2e0-359d9e9b26d1",
+    "target": "0c354f88-4304-4478-822d-cd2b748df0f4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A chantagem de Rosália pressiona Leopoldo a consolidar rapidamente o exílio de Teodoro para proteger sua autoridade."
+   },
+   {
+    "source": "e79f424e-c5e7-4193-adf1-79959b4e9672",
+    "target": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e79f424e-c5e7-4193-adf1-79959b4e9672",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0c354f88-4304-4478-822d-cd2b748df0f4",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0c354f88-4304-4478-822d-cd2b748df0f4",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0c354f88-4304-4478-822d-cd2b748df0f4",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0c354f88-4304-4478-822d-cd2b748df0f4",
+    "target": "9544d0bd-d24d-40b4-9547-0fb5fda2fe93",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0c354f88-4304-4478-822d-cd2b748df0f4",
+    "target": "e79f424e-c5e7-4193-adf1-79959b4e9672",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0c354f88-4304-4478-822d-cd2b748df0f4",
+    "target": "44103021-ebe0-4b0b-9588-790a007d4a42",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0c354f88-4304-4478-822d-cd2b748df0f4",
+    "target": "65cc07d5-6031-461c-8525-d854d27d50c1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A iminência da proclamação da profecia e a agitação no mosteiro motivam Abel a procurar Teodoro."
+   },
+   {
+    "source": "44103021-ebe0-4b0b-9588-790a007d4a42",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "44103021-ebe0-4b0b-9588-790a007d4a42",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "44103021-ebe0-4b0b-9588-790a007d4a42",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "65cc07d5-6031-461c-8525-d854d27d50c1",
+    "target": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "65cc07d5-6031-461c-8525-d854d27d50c1",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "65cc07d5-6031-461c-8525-d854d27d50c1",
+    "target": "65a7b56c-7cee-4c7b-9434-decb4d2965a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "65cc07d5-6031-461c-8525-d854d27d50c1",
+    "target": "65a7b56c-7cee-4c7b-9434-decb4d2965a1",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "65cc07d5-6031-461c-8525-d854d27d50c1",
+    "target": "6fcc508c-b6bb-416a-afa6-f65bd086a83d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "65cc07d5-6031-461c-8525-d854d27d50c1",
+    "target": "50752430-7b02-4dd3-8bc6-30127553cc48",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "65cc07d5-6031-461c-8525-d854d27d50c1",
+    "target": "6a9d4e78-65b9-4e0b-ab54-6b44b0dd53dd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O aviso de Abel faz Teodoro tirar satisfações com Severina antes de ser exilado."
+   },
+   {
+    "source": "50752430-7b02-4dd3-8bc6-30127553cc48",
+    "target": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "50752430-7b02-4dd3-8bc6-30127553cc48",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6a9d4e78-65b9-4e0b-ab54-6b44b0dd53dd",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6a9d4e78-65b9-4e0b-ab54-6b44b0dd53dd",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6a9d4e78-65b9-4e0b-ab54-6b44b0dd53dd",
+    "target": "50752430-7b02-4dd3-8bc6-30127553cc48",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6a9d4e78-65b9-4e0b-ab54-6b44b0dd53dd",
+    "target": "65a7b56c-7cee-4c7b-9434-decb4d2965a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6a9d4e78-65b9-4e0b-ab54-6b44b0dd53dd",
+    "target": "6fcc508c-b6bb-416a-afa6-f65bd086a83d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6a9d4e78-65b9-4e0b-ab54-6b44b0dd53dd",
+    "target": "49935bb1-f986-4bfb-bcc7-0e6ae3a0c9fa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6a9d4e78-65b9-4e0b-ab54-6b44b0dd53dd",
+    "target": "9d138047-2534-4432-b904-e277276217c4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto direto de Teodoro pressiona Severina a admitir a farsa da profecia."
+   },
+   {
+    "source": "49935bb1-f986-4bfb-bcc7-0e6ae3a0c9fa",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "49935bb1-f986-4bfb-bcc7-0e6ae3a0c9fa",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9d138047-2534-4432-b904-e277276217c4",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9d138047-2534-4432-b904-e277276217c4",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9d138047-2534-4432-b904-e277276217c4",
+    "target": "49935bb1-f986-4bfb-bcc7-0e6ae3a0c9fa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9d138047-2534-4432-b904-e277276217c4",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9d138047-2534-4432-b904-e277276217c4",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9d138047-2534-4432-b904-e277276217c4",
+    "target": "44103021-ebe0-4b0b-9588-790a007d4a42",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9d138047-2534-4432-b904-e277276217c4",
+    "target": "44103021-ebe0-4b0b-9588-790a007d4a42",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9d138047-2534-4432-b904-e277276217c4",
+    "target": "f074bd94-cf7a-441b-bd9f-6bc37de1730d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9d138047-2534-4432-b904-e277276217c4",
+    "target": "918c794f-3c06-4421-a89d-48148dcf40ae",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Severina revelou a Teodoro que Leopoldo escreveu a falsa profecia contra ele."
+   },
+   {
+    "source": "9d138047-2534-4432-b904-e277276217c4",
+    "target": "d3064267-cec1-4641-bd91-1d691901db09",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Severina já rompeu com Leopoldo e confessou a fraude a Teodoro, buscando agora o apoio do discípulo que notou a tinta fresca."
+   },
+   {
+    "source": "f074bd94-cf7a-441b-bd9f-6bc37de1730d",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f074bd94-cf7a-441b-bd9f-6bc37de1730d",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f074bd94-cf7a-441b-bd9f-6bc37de1730d",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "918c794f-3c06-4421-a89d-48148dcf40ae",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "918c794f-3c06-4421-a89d-48148dcf40ae",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "918c794f-3c06-4421-a89d-48148dcf40ae",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "918c794f-3c06-4421-a89d-48148dcf40ae",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "918c794f-3c06-4421-a89d-48148dcf40ae",
+    "target": "f074bd94-cf7a-441b-bd9f-6bc37de1730d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "918c794f-3c06-4421-a89d-48148dcf40ae",
+    "target": "f2dc219c-e691-46dd-8e7e-18eb2147ce40",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "918c794f-3c06-4421-a89d-48148dcf40ae",
+    "target": "a0202460-aa2c-4e48-8c38-0e30ec00b0b7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto direto de Teodoro obriga Leopoldo a reagir para manter as aparências e sua autoridade."
+   },
+   {
+    "source": "f2dc219c-e691-46dd-8e7e-18eb2147ce40",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f2dc219c-e691-46dd-8e7e-18eb2147ce40",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a0202460-aa2c-4e48-8c38-0e30ec00b0b7",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a0202460-aa2c-4e48-8c38-0e30ec00b0b7",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a0202460-aa2c-4e48-8c38-0e30ec00b0b7",
+    "target": "f2dc219c-e691-46dd-8e7e-18eb2147ce40",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a0202460-aa2c-4e48-8c38-0e30ec00b0b7",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a0202460-aa2c-4e48-8c38-0e30ec00b0b7",
+    "target": "6fcc508c-b6bb-416a-afa6-f65bd086a83d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a0202460-aa2c-4e48-8c38-0e30ec00b0b7",
+    "target": "abd22c27-8fc3-4b0b-8f83-8eedfb237000",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a0202460-aa2c-4e48-8c38-0e30ec00b0b7",
+    "target": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa de Leopoldo em admitir a fraude leva Teodoro a buscar novos aliados contra o abade."
+   },
+   {
+    "source": "abd22c27-8fc3-4b0b-8f83-8eedfb237000",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "abd22c27-8fc3-4b0b-8f83-8eedfb237000",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+    "target": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+    "target": "abd22c27-8fc3-4b0b-8f83-8eedfb237000",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+    "target": "abd22c27-8fc3-4b0b-8f83-8eedfb237000",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+    "target": "f2dc219c-e691-46dd-8e7e-18eb2147ce40",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+    "target": "12972754-9dd5-4ac2-bc72-e5d3c4779879",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "eccc61ab-5c8d-4839-b1a4-3d9ba6f8fcd6",
+    "target": "3bcc1b7b-d5f0-4588-b60b-dd8f3ed4ebf7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A proposta de aliança feita por Teodoro leva Rosália a aceitar o pacto e a revelar sua verdadeira identidade como filha de Leopoldo para consolidar a união."
+   },
+   {
+    "source": "12972754-9dd5-4ac2-bc72-e5d3c4779879",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "12972754-9dd5-4ac2-bc72-e5d3c4779879",
+    "target": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "12972754-9dd5-4ac2-bc72-e5d3c4779879",
+    "target": "63a2905f-3d08-4edf-a065-72a550c53507",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3bcc1b7b-d5f0-4588-b60b-dd8f3ed4ebf7",
+    "target": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3bcc1b7b-d5f0-4588-b60b-dd8f3ed4ebf7",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3bcc1b7b-d5f0-4588-b60b-dd8f3ed4ebf7",
+    "target": "12972754-9dd5-4ac2-bc72-e5d3c4779879",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3bcc1b7b-d5f0-4588-b60b-dd8f3ed4ebf7",
+    "target": "1b108908-7aa6-425f-8974-6e575e9e75af",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3bcc1b7b-d5f0-4588-b60b-dd8f3ed4ebf7",
+    "target": "1b108908-7aa6-425f-8974-6e575e9e75af",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "3bcc1b7b-d5f0-4588-b60b-dd8f3ed4ebf7",
+    "target": "e79f424e-c5e7-4193-adf1-79959b4e9672",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3bcc1b7b-d5f0-4588-b60b-dd8f3ed4ebf7",
+    "target": "37a5b763-c0aa-48f2-beff-5f39ccbf44e6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "37a5b763-c0aa-48f2-beff-5f39ccbf44e6",
+    "target": "01ef131d-2b34-48b8-999a-899afc5dc5b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "37a5b763-c0aa-48f2-beff-5f39ccbf44e6",
+    "target": "547e5439-57fc-4299-bed8-0e709777b8a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d3064267-cec1-4641-bd91-1d691901db09",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d3064267-cec1-4641-bd91-1d691901db09",
+    "target": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d3064267-cec1-4641-bd91-1d691901db09",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d3064267-cec1-4641-bd91-1d691901db09",
+    "target": "c73fb55a-04fc-4d8b-ac3a-c1468bf9f176",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "d3064267-cec1-4641-bd91-1d691901db09",
+    "target": "f074bd94-cf7a-441b-bd9f-6bc37de1730d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d3064267-cec1-4641-bd91-1d691901db09",
+    "target": "2b5305a2-df58-4224-a514-3b9894292612",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "2b5305a2-df58-4224-a514-3b9894292612",
+    "target": "721ec516-a667-456e-a1a2-1fda54ee2c8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2b5305a2-df58-4224-a514-3b9894292612",
+    "target": "2c97013e-e79d-4a50-aba3-ba7afc63667b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

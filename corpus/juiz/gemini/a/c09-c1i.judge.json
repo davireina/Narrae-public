@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c09-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "Lourenço impede Aurélia de sair da choupana, mas no §8 ela já havia saído e disparado pelo caminho em direção à casa do noivo."
+  }
+ ]
+}

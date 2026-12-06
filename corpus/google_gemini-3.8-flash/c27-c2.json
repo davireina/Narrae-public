@@ -1,0 +1,870 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c27-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Campinas, Fernando toma posse como juiz em três dias. Ele e o irmão mais velho, Clóvis, sabem que, vinte anos atrás, era Fernando quem dirigia o carro que atropelou um homem na estrada, e que Clóvis assumiu a culpa. Leandro, motorista da família há um ano, é filho do homem atropelado e aceitou o emprego para descobrir a verdade; ninguém sabe quem ele é. Sandra, esposa de Clóvis, sabe que o marido assumiu algo no lugar do irmão, mas não sabe o quê.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+   "name": "Fernando",
+   "entity_type": "character"
+  },
+  {
+   "id": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+   "name": "Clóvis",
+   "entity_type": "character"
+  },
+  {
+   "id": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+   "name": "Leandro",
+   "entity_type": "character"
+  },
+  {
+   "id": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+   "name": "Sandra",
+   "entity_type": "character"
+  },
+  {
+   "id": "c00768bb-9027-4002-b355-6b7874e33d20",
+   "name": "Vítima do atropelamento",
+   "entity_type": "character"
+  },
+  {
+   "id": "a211f0ef-17a9-47bc-b4cb-00f1a846d9e1",
+   "name": "Campinas",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "513c90eb-c578-4d2b-a984-3218eb3e9494",
+   "name": "Tribunal de Justiça",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "dba86128-90e1-454c-9f34-a7e32112aa4c",
+   "name": "Carro do atropelamento",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+ "events": [
+  {
+   "event_id": "c1d75e03-bc50-4945-b1a3-7a704c688779",
+   "prose": "Clóvis procurou Fernando em Campinas, rompendo a cumplicidade que mantinham até então. Sabendo que o irmão lhe devia favores, ele se aproximou sem rodeios antes que a cerimônia oficial acontecesse. \n— Você vai me pagar agora, ou eu conto tudo antes da sua posse — exigiu Clóvis, encarando-o com firmeza. \nDiante da chantagem aberta, Fernando percebeu que não podia mais confiar no próprio irmão. A antiga aliança entre os dois desmoronou naquele instante, transformando-os em rivais declarados."
+  },
+  {
+   "event_id": "03b000b4-7ccd-4c6b-89fb-102a2d6396b2",
+   "prose": "Fernando sustentou o olhar do irmão e recusou a chantagem sem qualquer hesitação. A desconfiança que sentira deu lugar a um ressentimento profundo diante da audácia de Clóvis. Em vez de ceder às exigências, Fernando ergueu a cabeça e contra-atacou de imediato. \n— Eu não vou lhe dar um centavo sequer, e se você insistir, sou eu quem vai denunciar todas as suas extorsões antes de tomar posse — ameaçou Fernando com frieza. \nA resposta atingiu Clóvis em cheio, despertando nele um ressentimento amargo contra o próprio irmão. Diante da ameaça mútua, a rivalidade entre os dois selou-se de vez naquele canto de Campinas."
+  },
+  {
+   "event_id": "56b7adf5-7e3a-475e-8d9b-b40ccd4e98e1",
+   "prose": "Ainda em Campinas, Clóvis procurou Sandra para expor o segredo que guardara por tanto tempo. Ele contou à esposa que Fernando havia sido o verdadeiro autor do atropelamento fatal ocorrido no passado. Em seguida, buscou o apoio dela para atingir o rival:\n— Preciso que você me ajude a desestabilizar o meu irmão de uma vez por todas — pediu Clóvis, fitando-a com seriedade.\nDiante da revelação perturbadora, Sandra passou a desconfiar profundamente do cunhado, incapaz de vê-lo da mesma forma. Movida por essa certeza, ela uniu forças com o marido, selando uma aliança contra Fernando."
+  },
+  {
+   "event_id": "2e2a1ddd-ac10-4f5a-b444-041a2f7f72f7",
+   "prose": "Leandro escutou cada palavra da conversa entre Clóvis e Sandra, absorvendo a revelação sobre o atropelamento fatal cometido por Fernando. A descoberta fez com que ele passasse a desconfiar de Clóvis de imediato, enxergando as maquinações do patrão sob uma nova luz. Ao mesmo tempo, um ressentimento amargo contra Fernando tomou conta dele ao saber do crime acobertado. Determinado a não permanecer passivo diante do que ouvira, Leandro decidiu agir contra ambos os irmãos. Naquele instante em Campinas, ele rompeu qualquer lealdade que restava e tornou-se rival declarado de Fernando."
+  },
+  {
+   "event_id": "3c2426b0-a6fd-46e1-a06d-3b8b02d5993c",
+   "prose": "Movido pelo plano de atingir os dois irmãos, Leandro aproximou-se do veículo de Clóvis ali mesmo em Campinas. Aproveitando a desconfiança que agora guiava seus passos a serviço do patrão, ele vasculhou o interior do automóvel com rapidez calculada. Em meio aos pertences, encontrou e subtraiu os papéis amarelados do processo antigo referente ao atropelamento, ciente do peso daquelas provas. Ao guardar consigo o material que pretendia usar contra Fernando e Clóvis, ele cruzou uma linha definitiva. Com aquele furto consumado, Leandro rompeu de vez qualquer submissão e transformou-se em rival de Clóvis."
+  },
+  {
+   "event_id": "e13211df-3f62-415f-8147-3b04f4d2b0d2",
+   "prose": "De posse dos documentos subtraídos, Leandro dirigiu-se sem hesitar ao Tribunal de Justiça. No setor da corregedoria, ele depositou sobre o balcão as cópias dos autos do antigo atropelamento, decidido a impedir a posse de Fernando e a denunciar a cumplicidade de Clóvis no encobrimento do crime. O peso daquele protocolo oficial formalizou a denúncia direta contra ambos os irmãos perante as autoridades. Ao protocolar as provas e expor os patrões, Leandro desfez os últimos laços de subordinação que ainda mantinha com Clóvis. Do mesmo modo, aquele gesto irrevogável encerrou de vez qualquer sujeição que ele ainda prestava a Fernando."
+  },
+  {
+   "event_id": "e060bd61-f780-4cdb-81b0-0a18343503a2",
+   "prose": "A notícia sobre a denúncia recém-protocolada alcançou Fernando nos corredores do Tribunal de Justiça, fazendo sua postura desmoronar sob o choque da exposição. Ciente de que os antigos autos haviam chegado à corregedoria, ele marchou em direção a Clóvis e encurralou o irmão com passos pesados. Tomado por uma fúria desmedida, Fernando confrontou o rival sem conter a indignação: — Você deixou esses papéis escaparem e destruiu tudo o que tínhamos, Clóvis! O ressentimento mútuo inflamou-se diante daquela cobrança exasperada, expondo a rivalidade incontornável que os separava. Ao descarregar todo o seu desprezo sobre o irmão, Fernando desfez qualquer dívida moral que até então sentia em relação a ele."
+  },
+  {
+   "event_id": "57a3f1dc-5320-470b-80e7-57130ea5f14e",
+   "prose": "Em Campinas, Clóvis finalmente descobriu a verdadeira identidade de Leandro, compreendendo que ele era filho do homem vítima daquele atropelamento no passado. Movido pela revelação estarrecedora, ele foi ao encontro do rapaz e o encarou com rispidez imediata. Sem conter a exasperação que o dominava, Clóvis o confrontou diretamente: — Você roubou os papéis do meu carro e nos denunciou porque é filho daquele homem! As palavras selaram um ressentimento amargo que Clóvis passou a nutrir por Leandro a partir daquele instante. Diante da verdade e da audácia do ato consumado, Clóvis também passou a tê-lo definitivamente como seu rival."
+  },
+  {
+   "event_id": "7d7c04ea-206a-47a6-ba11-5e745befc762",
+   "prose": "Ainda em Campinas, Sandra descobriu que Clóvis havia chantageado Fernando para obter dinheiro. Tomada pela decepção com a baixeza do marido, ela o encarou sem qualquer complacência e o repreendeu com dureza imediata: — Você usou um crime apenas para extorquir o seu próprio irmão, Clóvis, e não para buscar justiça! A repreensão áspera marcou o rompimento definitivo da aliança que ela mantinha com o esposo. Diante daquela constatação degradante, Sandra deixou de confiar nele, afastando-se moralmente de suas maquinações."
+  },
+  {
+   "event_id": "2649b7df-6cac-4939-ab9f-47ab26f88ef7",
+   "prose": "Leandro procurou Sandra em Campinas, encontrando-a ainda abalada pelas recentes desavenças familiares. Decidido a levar o caso até o fim, ele se aproximou com determinação e fez sua proposta diretamente: — Nós precisamos testemunhar juntos no Tribunal de Justiça para confirmar os crimes de Clóvis e de Fernando. Sandra ouviu o apelo com seriedade, reconhecendo a gravidade da situação exposta pelo rapaz. Diante da necessidade mútua de expor as faltas cometidas pelos dois irmãos, ela assentiu ao plano apresentado. A partir daquele momento e do compromisso selado entre ambos, Leandro e Sandra tornaram-se aliados."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "c00768bb-9027-4002-b355-6b7874e33d20",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a211f0ef-17a9-47bc-b4cb-00f1a846d9e1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "513c90eb-c578-4d2b-a984-3218eb3e9494",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "dba86128-90e1-454c-9f34-a7e32112aa4c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "c1d75e03-bc50-4945-b1a3-7a704c688779",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Clóvis procura Fernando em Campinas e exige dinheiro em troca de manter silêncio antes da posse."
+   },
+   {
+    "id": "03b000b4-7ccd-4c6b-89fb-102a2d6396b2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Fernando recusa a chantagem de Clóvis e ameaça denunciar as extorsões do irmão antes da posse."
+   },
+   {
+    "id": "56b7adf5-7e3a-475e-8d9b-b40ccd4e98e1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Clóvis revela a Sandra que Fernando foi o verdadeiro autor do atropelamento fatal do passado e pede sua ajuda para desestabilizar o irmão."
+   },
+   {
+    "id": "2e2a1ddd-ac10-4f5a-b444-041a2f7f72f7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Leandro ouve a conversa entre Clóvis e Sandra sobre o atropelamento fatal cometido por Fernando e decide agir contra os irmãos."
+   },
+   {
+    "id": "3c2426b0-a6fd-46e1-a06d-3b8b02d5993c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Leandro furta do carro de Clóvis documentos antigos do processo do atropelamento para usá-los contra Fernando e Clóvis."
+   },
+   {
+    "id": "e13211df-3f62-415f-8147-3b04f4d2b0d2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Leandro entrega cópias dos autos do atropelamento à corregedoria no Tribunal de Justiça para impedir a posse de Fernando e denunciar a cumplicidade de Clóvis."
+   },
+   {
+    "id": "e060bd61-f780-4cdb-81b0-0a18343503a2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Fernando descobre a denúncia protocolada no Tribunal de Justiça e confronta Clóvis furiosamente, rompendo a dívida moral que sentia pelo irmão."
+   },
+   {
+    "id": "57a3f1dc-5320-470b-80e7-57130ea5f14e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Clóvis descobre que Leandro é filho do homem atropelado e o confronta sobre o furto dos documentos e a denúncia."
+   },
+   {
+    "id": "7d7c04ea-206a-47a6-ba11-5e745befc762",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Sandra descobre que Clóvis chantageou Fernando por dinheiro e o repreende asperamente, rompendo sua aliança com o marido."
+   },
+   {
+    "id": "2649b7df-6cac-4939-ab9f-47ab26f88ef7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Leandro procura Sandra em Campinas e propõe testemunharem juntos no Tribunal de Justiça para confirmar os crimes de Clóvis e Fernando."
+   }
+  ],
+  "edges": [
+   {
+    "source": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "brother_of",
+    "axis": "kinship",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "c1d75e03-bc50-4945-b1a3-7a704c688779",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "c1d75e03-bc50-4945-b1a3-7a704c688779",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 5,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "03b000b4-7ccd-4c6b-89fb-102a2d6396b2",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 6,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "e060bd61-f780-4cdb-81b0-0a18343503a2",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "target": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "brother_in_law_of",
+    "axis": "kinship",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "brother_of",
+    "axis": "kinship",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "c1d75e03-bc50-4945-b1a3-7a704c688779",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "03b000b4-7ccd-4c6b-89fb-102a2d6396b2",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "target": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "target": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "56b7adf5-7e3a-475e-8d9b-b40ccd4e98e1",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "target": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "7d7c04ea-206a-47a6-ba11-5e745befc762",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "target": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "57a3f1dc-5320-470b-80e7-57130ea5f14e",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "target": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "57a3f1dc-5320-470b-80e7-57130ea5f14e",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "target": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "57a3f1dc-5320-470b-80e7-57130ea5f14e",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "2e2a1ddd-ac10-4f5a-b444-041a2f7f72f7",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "2e2a1ddd-ac10-4f5a-b444-041a2f7f72f7",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "e13211df-3f62-415f-8147-3b04f4d2b0d2",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "2e2a1ddd-ac10-4f5a-b444-041a2f7f72f7",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "3c2426b0-a6fd-46e1-a06d-3b8b02d5993c",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "e13211df-3f62-415f-8147-3b04f4d2b0d2",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "target": "c00768bb-9027-4002-b355-6b7874e33d20",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "target": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2649b7df-6cac-4939-ab9f-47ab26f88ef7",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "7d7c04ea-206a-47a6-ba11-5e745befc762",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "7d7c04ea-206a-47a6-ba11-5e745befc762",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "brother_in_law_of",
+    "axis": "kinship",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "56b7adf5-7e3a-475e-8d9b-b40ccd4e98e1",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "target": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2649b7df-6cac-4939-ab9f-47ab26f88ef7",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "c00768bb-9027-4002-b355-6b7874e33d20",
+    "target": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "12c99fa0-3626-44fb-ac4b-1002330f1f0c",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c1d75e03-bc50-4945-b1a3-7a704c688779",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c1d75e03-bc50-4945-b1a3-7a704c688779",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c1d75e03-bc50-4945-b1a3-7a704c688779",
+    "target": "03b000b4-7ccd-4c6b-89fb-102a2d6396b2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência de dinheiro feita por Clóvis motiva Fernando a confrontá-lo diretamente e rejeitar o pagamento."
+   },
+   {
+    "source": "03b000b4-7ccd-4c6b-89fb-102a2d6396b2",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "03b000b4-7ccd-4c6b-89fb-102a2d6396b2",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "03b000b4-7ccd-4c6b-89fb-102a2d6396b2",
+    "target": "56b7adf5-7e3a-475e-8d9b-b40ccd4e98e1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa e a ameaça de Fernando forçam Clóvis a buscar apoio em Sandra contra o irmão."
+   },
+   {
+    "source": "56b7adf5-7e3a-475e-8d9b-b40ccd4e98e1",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "56b7adf5-7e3a-475e-8d9b-b40ccd4e98e1",
+    "target": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "56b7adf5-7e3a-475e-8d9b-b40ccd4e98e1",
+    "target": "2e2a1ddd-ac10-4f5a-b444-041a2f7f72f7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A conversa confidencial de Clóvis com Sandra expõe a verdade que Leandro buscava como motorista."
+   },
+   {
+    "source": "56b7adf5-7e3a-475e-8d9b-b40ccd4e98e1",
+    "target": "7d7c04ea-206a-47a6-ba11-5e745befc762",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Clóvis havia pedido ajuda a Sandra ocultando que usava o segredo para extorquir o irmão."
+   },
+   {
+    "source": "2e2a1ddd-ac10-4f5a-b444-041a2f7f72f7",
+    "target": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2e2a1ddd-ac10-4f5a-b444-041a2f7f72f7",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2e2a1ddd-ac10-4f5a-b444-041a2f7f72f7",
+    "target": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2e2a1ddd-ac10-4f5a-b444-041a2f7f72f7",
+    "target": "3c2426b0-a6fd-46e1-a06d-3b8b02d5993c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ao descobrir a verdade sobre a morte do pai, Leandro decide agir e busca provas materiais contra os irmãos."
+   },
+   {
+    "source": "3c2426b0-a6fd-46e1-a06d-3b8b02d5993c",
+    "target": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3c2426b0-a6fd-46e1-a06d-3b8b02d5993c",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3c2426b0-a6fd-46e1-a06d-3b8b02d5993c",
+    "target": "e13211df-3f62-415f-8147-3b04f4d2b0d2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A posse dos documentos furtados permite que Leandro faça a denúncia formal contra os irmãos."
+   },
+   {
+    "source": "3c2426b0-a6fd-46e1-a06d-3b8b02d5993c",
+    "target": "57a3f1dc-5320-470b-80e7-57130ea5f14e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O sumiço dos autos guardados no carro aponta para Leandro como o autor do furto"
+   },
+   {
+    "source": "e13211df-3f62-415f-8147-3b04f4d2b0d2",
+    "target": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e13211df-3f62-415f-8147-3b04f4d2b0d2",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e13211df-3f62-415f-8147-3b04f4d2b0d2",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e13211df-3f62-415f-8147-3b04f4d2b0d2",
+    "target": "e060bd61-f780-4cdb-81b0-0a18343503a2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A denúncia entregue à corregedoria atinge a posse de Fernando e faz com que ele responsabilize o irmão pelo vazamento dos autos."
+   },
+   {
+    "source": "e060bd61-f780-4cdb-81b0-0a18343503a2",
+    "target": "bdef9f52-2e97-4ae1-bd34-d403eef0e1bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e060bd61-f780-4cdb-81b0-0a18343503a2",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e060bd61-f780-4cdb-81b0-0a18343503a2",
+    "target": "57a3f1dc-5320-470b-80e7-57130ea5f14e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto violento com Fernando leva Clóvis a investigar como a denúncia chegou ao tribunal"
+   },
+   {
+    "source": "e060bd61-f780-4cdb-81b0-0a18343503a2",
+    "target": "7d7c04ea-206a-47a6-ba11-5e745befc762",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A briga furiosa entre Fernando e Clóvis revelou a Sandra os motivos torpes e as chantagens do marido."
+   },
+   {
+    "source": "57a3f1dc-5320-470b-80e7-57130ea5f14e",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "57a3f1dc-5320-470b-80e7-57130ea5f14e",
+    "target": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "57a3f1dc-5320-470b-80e7-57130ea5f14e",
+    "target": "2649b7df-6cac-4939-ab9f-47ab26f88ef7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Clóvis descobriu a identidade e a vingança de Leandro."
+   },
+   {
+    "source": "7d7c04ea-206a-47a6-ba11-5e745befc762",
+    "target": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7d7c04ea-206a-47a6-ba11-5e745befc762",
+    "target": "75bac300-3a01-469f-ac4f-cf5318bc48a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7d7c04ea-206a-47a6-ba11-5e745befc762",
+    "target": "2649b7df-6cac-4939-ab9f-47ab26f88ef7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Sandra rompeu com Clóvis ao descobrir sua chantagem contra Fernando."
+   },
+   {
+    "source": "2649b7df-6cac-4939-ab9f-47ab26f88ef7",
+    "target": "bb9063a4-9811-463c-b470-551e2eeb27cb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2649b7df-6cac-4939-ab9f-47ab26f88ef7",
+    "target": "9d5d24fd-59c2-45c2-93b8-2bdb90d73f08",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

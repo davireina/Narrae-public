@@ -1,0 +1,910 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c40-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na estação Anel, nos anéis de Saturno, a cúpula do consórcio das colônias se reúne em três dias. O almirante Hugo e a conselheira Magda sabem que Hugo prometeu entregar ao consórcio rival a frota da colônia governada por sua irmã, a embaixadora Lúcia. O piloto Nestor sabe que só metade das naves da frota está em condições de voar e escondeu isso dos relatórios. A técnica Flávia sabe que os códigos de comando da frota foram copiados, mas não sabe por quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+   "name": "Almirante Hugo",
+   "entity_type": "character"
+  },
+  {
+   "id": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+   "name": "Embaixadora Lúcia",
+   "entity_type": "character"
+  },
+  {
+   "id": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+   "name": "Conselheira Magda",
+   "entity_type": "character"
+  },
+  {
+   "id": "ff4b78ec-d769-452d-910e-ce8561d16894",
+   "name": "Piloto Nestor",
+   "entity_type": "character"
+  },
+  {
+   "id": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+   "name": "Técnica Flávia",
+   "entity_type": "character"
+  },
+  {
+   "id": "6793be91-9069-42e0-9dea-6b3f2b9627e6",
+   "name": "Estação Anel",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4213e520-8349-4d60-a2ea-5e493a0f3578",
+   "name": "Consórcio das Colônias",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "9f43cd38-9a8d-47e7-8c45-d3f0afd44754",
+   "name": "Consórcio Rival",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "9551c14b-ab77-413a-bf20-72843f82c4d0",
+   "name": "Frota da Colônia",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "3bd4f0c3-beab-474b-8927-b76a163dba8b",
+   "name": "Códigos de Comando da Frota",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+ "events": [
+  {
+   "event_id": "8b01f8b6-2196-45b2-a003-22383bdc13d4",
+   "prose": "Na Estação Anel, a Técnica Flávia aproximou-se do Piloto Nestor para compartilhar uma constatação urgente. Ela respirou fundo antes de expor a vulnerabilidade crítica que havia detectado nos sistemas.\n— Encontrei uma brecha de segurança nos Códigos de Comando da Frota — relatou ela em tom firme, dividindo o peso daquela informação sigilosa. Ao observar a reação sóbria de Nestor e entregar-lhe o controle dos dados, Flávia passou a confiar nele. O silêncio que se seguiu selou a cumplicidade necessária diante do perigo iminente."
+  },
+  {
+   "event_id": "4a98f4eb-df26-4206-a0fb-32186bee0faf",
+   "prose": "Com os dados em mãos, o Piloto Nestor procurou a Embaixadora Lúcia nos corredores da Estação Anel para deter o avanço do plano da frota. Ele se aproximou com determinação e expôs o perigo sem rodeios, buscando conter a manobra antes que fosse tarde demais.\n— Há uma brecha de segurança nos Códigos de Comando, e precisamos intervir imediatamente para impedir o avanço da frota — alertou ele com gravidade.\nDiante da precisão das palavras e da gravidade do momento, a diplomata passou a confiar em Nestor. Firmando um pacto silencioso de cooperação mútua, Nestor se aliou a Lúcia para enfrentar a crise que se desenhava."
+  },
+  {
+   "event_id": "02c009b4-4d26-41e7-8a66-cd6a7d710c72",
+   "prose": "Munida do alerta que acabara de receber, a Embaixadora Lúcia interceptou seu irmão, o Almirante Hugo, nas dependências da Estação Anel. Ela encarou o oficial com rigidez, decidida a obter respostas claras sobre a conduta das forças armadas.\n— Descobrimos brechas graves de segurança nos sistemas, e exijo saber por que a Frota da Colônia mantém o estado de prontidão sob essas condições — confrontou ela, sustentando o olhar diante de Hugo.\nO oficial manteve a postura impassível, mas a falta de justificativas convincentes pesou de imediato sobre o diálogo entre os dois irmãos. Diante daquela atitude evasiva, Lúcia passou a desconfiar de Hugo."
+  },
+  {
+   "event_id": "ac75b295-f937-4fa0-acf2-320f1bb08e5d",
+   "prose": "Logo após a saída de sua irmã, o Almirante Hugo voltou-se para a Conselheira Magda, sua aliada na Estação Anel. A postura questionadora de Lúcia deixou marcas imediatas, e Hugo passou a desconfiar da diplomata. Temendo que os questionamentos dela se transformassem em ações diretas, o comandante decidiu antecipar os movimentos das forças sob sua liderança.\n— Acelere a transferência da Frota da Colônia agora mesmo, antes que Lúcia intervenha — ordenou Hugo com rispidez a Magda.\nA conselheira assentiu de pronto, ciente da urgência imposta pela iminente interferência da embaixadora nos planos militares."
+  },
+  {
+   "event_id": "fc410f59-1f2e-47fb-a3d7-f60495e0ddaf",
+   "prose": "A Conselheira Magda dirigiu-se sem demora aos setores da Estação Anel até encontrar o Piloto Nestor, que servia à Frota da Colônia. Com expressão austera, ela se aproximou do oficial e cobrou o cumprimento imediato das novas instruções de voo.\n— Exijo a autorização de decolagem imediata da Frota da Colônia sem qualquer atraso — determinou Magda em tom imperativo.\nA cobrança repentina, desprovida de justificativas operacionais plausíveis, soou alarmante para o piloto. Diante daquela imposição precipitada, Nestor passou a desconfiar de Magda."
+  },
+  {
+   "event_id": "9c10099c-a5a5-4e63-9c9d-28cbe6d29d70",
+   "prose": "O Piloto Nestor fitou a autoridade com firmeza e negou com a cabeça diante da exigência que acabara de ouvir.\n— Não cumprirei essa ordem, Conselheira — declarou Nestor em tom resoluto. — A Frota da Colônia está avariada e totalmente incapaz de decolar.\nA recusa frontal e a revelação do estado das naves chocaram Magda, que imediatamente passou a desconfiar do piloto. Diante do confronto aberto sobre a situação das forças que servia, Nestor firmou sua posição e passou a ser rival de Magda na Estação Anel."
+  },
+  {
+   "event_id": "0f130b60-00b6-4fe4-9d74-ed30e9fcbdd7",
+   "prose": "A fúria de Magda transformou o impasse em hostilidade declarada, tornando-a rival de Nestor naquele mesmo instante. Dando um passo intimidador na direção do piloto, a conselheira não hesitou em elevar as consequências do desacato.\n— Se insistir nessa desobediência, você sairá daqui diretamente para uma cela sob voz de prisão — ameaçou Magda, voltando-se em seguida para a Técnica Flávia para assumir o comando sobre ela. — Force a ativação dos motores da Frota da Colônia imediatamente!\nFlávia recuou diante da imposição ríspida e da intimidação contra o colega, sentindo a incerteza tomar conta do ambiente. Diante daquela postura autoritária e perigosa, a técnica passou a desconfiar de Magda."
+  },
+  {
+   "event_id": "7e508384-77b6-46c1-ba3d-9ddb6fb23178",
+   "prose": "Flávia encarou a autoridade sem vacilar e deu um passo para trás em direção ao terminal da Estação Anel.\n— Não vou forçar os motores nem cumprir essa ordem — retrucou Flávia, rompendo o comando que a conselheira exercia sobre ela e tornando-se sua rival.\nEm seguida, seus dedos correram rapidamente pelo teclado para sabotar os Códigos de Comando da Frota, bloqueando qualquer possibilidade de decolagem da Frota da Colônia. Ao testemunhar o ato de insubordinação para conter a imposição de Magda, Nestor uniu-se a Flávia em uma aliança mútua, com a técnica igualmente aliando-se ao piloto naquele momento crítico."
+  },
+  {
+   "event_id": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+   "prose": "As portas da Estação Anel abriram-se bruscamente com a entrada da Embaixadora Lúcia, que avançou pelo compartimento escoltada pela guarda colonial.\n— Almirante Hugo, você está destituído de sua posição sobre a Frota da Colônia, e seus atos encerram-se aqui junto com os da Conselheira Magda — sentenciou Lúcia com firmeza, contendo os dois líderes de imediato.\nA intervenção direta rompeu qualquer possibilidade de conciliação, fazendo com que Hugo perdesse o comando da frota para sua irmã. Com a perda da autoridade do almirante e a contenção da conselheira, Hugo e Magda tornaram-se rivais declarados de Lúcia. Diante da desconfiança mútua que já nutria pelo irmão e do confronto com a conselheira, a embaixadora também passou a ser rival de ambos naquele mesmo instante."
+  },
+  {
+   "event_id": "3bbf428f-f57b-4622-9847-b15505edda80",
+   "prose": "Diante da contenção imposta pela guarda na Estação Anel, Hugo deu um passo à frente e baixou os braços em sinal de rendição para a Embaixadora Lúcia.\n— Reconheço a minha derrota e entrego a você o que exige — declarou o almirante, estendendo um dispositivo de dados que continha todos os seus registros de comunicação com o Consórcio Rival.\nAo entregar os arquivos e submeter-se à irmã, Hugo encerrou formalmente sua aliança com o grupo concorrente, rompendo os laços que mantinha com a organização externa. O gesto de capitulação não apagou a mútua desconfiança nem a rivalidade que marcavam a relação entre os irmãos, mas colocou o antigo comandante em uma posição de dívida perante a embaixadora."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6793be91-9069-42e0-9dea-6b3f2b9627e6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4213e520-8349-4d60-a2ea-5e493a0f3578",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "9f43cd38-9a8d-47e7-8c45-d3f0afd44754",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "9551c14b-ab77-413a-bf20-72843f82c4d0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "3bd4f0c3-beab-474b-8927-b76a163dba8b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "8b01f8b6-2196-45b2-a003-22383bdc13d4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Técnica Flávia relata ao Piloto Nestor a brecha de segurança nos Códigos de Comando da Frota."
+   },
+   {
+    "id": "4a98f4eb-df26-4206-a0fb-32186bee0faf",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Piloto Nestor procura a Embaixadora Lúcia na Estação Anel para alertar sobre a brecha de segurança e tentar conter o plano da frota."
+   },
+   {
+    "id": "02c009b4-4d26-41e7-8a66-cd6a7d710c72",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Embaixadora Lúcia confronta o Almirante Hugo sobre as brechas de segurança e a prontidão da Frota da Colônia na Estação Anel."
+   },
+   {
+    "id": "ac75b295-f937-4fa0-acf2-320f1bb08e5d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Almirante Hugo ordena a Conselheira Magda que acelere a transferência da Frota da Colônia antes que Embaixadora Lúcia intervenha."
+   },
+   {
+    "id": "fc410f59-1f2e-47fb-a3d7-f60495e0ddaf",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Conselheira Magda procura o Piloto Nestor na Estação Anel para exigir a autorização de decolagem imediata da Frota da Colônia."
+   },
+   {
+    "id": "9c10099c-a5a5-4e63-9c9d-28cbe6d29d70",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Piloto Nestor recusa a ordem de Conselheira Magda e revela que a Frota da Colônia está avariada e incapaz de decolar."
+   },
+   {
+    "id": "0f130b60-00b6-4fe4-9d74-ed30e9fcbdd7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Conselheira Magda ameaça o Piloto Nestor com prisão e ordena a Técnica Flávia que force a ativação dos motores da Frota da Colônia."
+   },
+   {
+    "id": "7e508384-77b6-46c1-ba3d-9ddb6fb23178",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Técnica Flávia recusa a ordem de Conselheira Magda e sabota os Códigos de Comando da Frota para impedir a decolagem da Frota da Colônia na Estação Anel."
+   },
+   {
+    "id": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Embaixadora Lúcia intervém na Estação Anel com a guarda colonial para destituir o Almirante Hugo e conter a Conselheira Magda."
+   },
+   {
+    "id": "3bbf428f-f57b-4622-9847-b15505edda80",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Almirante Hugo rende-se à Embaixadora Lúcia e entrega seus registros de comunicação com o Consórcio Rival na Estação Anel."
+   }
+  ],
+  "edges": [
+   {
+    "source": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "target": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "target": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "ac75b295-f937-4fa0-acf2-320f1bb08e5d",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "target": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "target": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "3bbf428f-f57b-4622-9847-b15505edda80",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "target": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "target": "9f43cd38-9a8d-47e7-8c45-d3f0afd44754",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "target": "9f43cd38-9a8d-47e7-8c45-d3f0afd44754",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "3bbf428f-f57b-4622-9847-b15505edda80",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "target": "9551c14b-ab77-413a-bf20-72843f82c4d0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "target": "9551c14b-ab77-413a-bf20-72843f82c4d0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "target": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "target": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "02c009b4-4d26-41e7-8a66-cd6a7d710c72",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "target": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "target": "9551c14b-ab77-413a-bf20-72843f82c4d0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "target": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "4a98f4eb-df26-4206-a0fb-32186bee0faf",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "target": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "target": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "target": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "9c10099c-a5a5-4e63-9c9d-28cbe6d29d70",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "target": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "0f130b60-00b6-4fe4-9d74-ed30e9fcbdd7",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "target": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "0f130b60-00b6-4fe4-9d74-ed30e9fcbdd7",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "target": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "7e508384-77b6-46c1-ba3d-9ddb6fb23178",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "target": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "target": "9551c14b-ab77-413a-bf20-72843f82c4d0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "target": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4a98f4eb-df26-4206-a0fb-32186bee0faf",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "target": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "fc410f59-1f2e-47fb-a3d7-f60495e0ddaf",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "target": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9c10099c-a5a5-4e63-9c9d-28cbe6d29d70",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "target": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "7e508384-77b6-46c1-ba3d-9ddb6fb23178",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+    "target": "9551c14b-ab77-413a-bf20-72843f82c4d0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+    "target": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "8b01f8b6-2196-45b2-a003-22383bdc13d4",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+    "target": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "7e508384-77b6-46c1-ba3d-9ddb6fb23178",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+    "target": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0f130b60-00b6-4fe4-9d74-ed30e9fcbdd7",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+    "target": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "7e508384-77b6-46c1-ba3d-9ddb6fb23178",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "4213e520-8349-4d60-a2ea-5e493a0f3578",
+    "target": "9f43cd38-9a8d-47e7-8c45-d3f0afd44754",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9f43cd38-9a8d-47e7-8c45-d3f0afd44754",
+    "target": "4213e520-8349-4d60-a2ea-5e493a0f3578",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4ab65143-1b08-4d85-98c0-29d1d6261fea",
+    "target": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8b01f8b6-2196-45b2-a003-22383bdc13d4",
+    "target": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8b01f8b6-2196-45b2-a003-22383bdc13d4",
+    "target": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8b01f8b6-2196-45b2-a003-22383bdc13d4",
+    "target": "3bd4f0c3-beab-474b-8927-b76a163dba8b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8b01f8b6-2196-45b2-a003-22383bdc13d4",
+    "target": "4a98f4eb-df26-4206-a0fb-32186bee0faf",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O aviso de Flávia sobre os códigos copiados motiva Nestor a procurar a liderança legítima da colônia."
+   },
+   {
+    "source": "4a98f4eb-df26-4206-a0fb-32186bee0faf",
+    "target": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4a98f4eb-df26-4206-a0fb-32186bee0faf",
+    "target": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4a98f4eb-df26-4206-a0fb-32186bee0faf",
+    "target": "02c009b4-4d26-41e7-8a66-cd6a7d710c72",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Nestor leva Lúcia a questionar diretamente seu irmão e comandante da frota."
+   },
+   {
+    "source": "4a98f4eb-df26-4206-a0fb-32186bee0faf",
+    "target": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O alerta prévio de Nestor permitiu que Lúcia preparasse a contenção da conspiração."
+   },
+   {
+    "source": "02c009b4-4d26-41e7-8a66-cd6a7d710c72",
+    "target": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "02c009b4-4d26-41e7-8a66-cd6a7d710c72",
+    "target": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "02c009b4-4d26-41e7-8a66-cd6a7d710c72",
+    "target": "ac75b295-f937-4fa0-acf2-320f1bb08e5d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto com Lúcia compele Hugo a adiantar os preparativos com Magda antes de ser desmascarado."
+   },
+   {
+    "source": "ac75b295-f937-4fa0-acf2-320f1bb08e5d",
+    "target": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ac75b295-f937-4fa0-acf2-320f1bb08e5d",
+    "target": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ac75b295-f937-4fa0-acf2-320f1bb08e5d",
+    "target": "9551c14b-ab77-413a-bf20-72843f82c4d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ac75b295-f937-4fa0-acf2-320f1bb08e5d",
+    "target": "fc410f59-1f2e-47fb-a3d7-f60495e0ddaf",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Hugo ordenou a Magda acelerar a transferência da frota antes da intervenção de Lúcia."
+   },
+   {
+    "source": "fc410f59-1f2e-47fb-a3d7-f60495e0ddaf",
+    "target": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fc410f59-1f2e-47fb-a3d7-f60495e0ddaf",
+    "target": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fc410f59-1f2e-47fb-a3d7-f60495e0ddaf",
+    "target": "9551c14b-ab77-413a-bf20-72843f82c4d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fc410f59-1f2e-47fb-a3d7-f60495e0ddaf",
+    "target": "9c10099c-a5a5-4e63-9c9d-28cbe6d29d70",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Conselheira Magda exigiu a decolagem imediata da Frota da Colônia ao confrontar Piloto Nestor."
+   },
+   {
+    "source": "9c10099c-a5a5-4e63-9c9d-28cbe6d29d70",
+    "target": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9c10099c-a5a5-4e63-9c9d-28cbe6d29d70",
+    "target": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9c10099c-a5a5-4e63-9c9d-28cbe6d29d70",
+    "target": "9551c14b-ab77-413a-bf20-72843f82c4d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9c10099c-a5a5-4e63-9c9d-28cbe6d29d70",
+    "target": "0f130b60-00b6-4fe4-9d74-ed30e9fcbdd7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa de Nestor e a revelação de que a frota está avariada fazem Magda recorrer à coação direta e a Flávia."
+   },
+   {
+    "source": "0f130b60-00b6-4fe4-9d74-ed30e9fcbdd7",
+    "target": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0f130b60-00b6-4fe4-9d74-ed30e9fcbdd7",
+    "target": "ff4b78ec-d769-452d-910e-ce8561d16894",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0f130b60-00b6-4fe4-9d74-ed30e9fcbdd7",
+    "target": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0f130b60-00b6-4fe4-9d74-ed30e9fcbdd7",
+    "target": "9551c14b-ab77-413a-bf20-72843f82c4d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0f130b60-00b6-4fe4-9d74-ed30e9fcbdd7",
+    "target": "7e508384-77b6-46c1-ba3d-9ddb6fb23178",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Conselheira Magda ordenou que Flávia forçasse a ativação dos motores e ameaçou prender Nestor."
+   },
+   {
+    "source": "7e508384-77b6-46c1-ba3d-9ddb6fb23178",
+    "target": "3ca8ab38-8b8d-4e4c-aef9-381f036b4ac2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7e508384-77b6-46c1-ba3d-9ddb6fb23178",
+    "target": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7e508384-77b6-46c1-ba3d-9ddb6fb23178",
+    "target": "3bd4f0c3-beab-474b-8927-b76a163dba8b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7e508384-77b6-46c1-ba3d-9ddb6fb23178",
+    "target": "9551c14b-ab77-413a-bf20-72843f82c4d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7e508384-77b6-46c1-ba3d-9ddb6fb23178",
+    "target": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A sabotagem dos códigos por Flávia e o confronto aberto com Magda deram o tempo e a justificativa necessários para Lúcia agir."
+   },
+   {
+    "source": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+    "target": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+    "target": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+    "target": "8e756d1c-1884-4678-8326-470f7c4bf4a7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e770d3cd-be2d-4e7e-879e-3904999fc6d3",
+    "target": "3bbf428f-f57b-4622-9847-b15505edda80",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A intervenção armada da Embaixadora Lúcia força a rendição do Almirante Hugo."
+   },
+   {
+    "source": "3bbf428f-f57b-4622-9847-b15505edda80",
+    "target": "279faf91-98f2-4ac3-9a26-7b49dc8d6eaa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3bbf428f-f57b-4622-9847-b15505edda80",
+    "target": "6b53a50a-4e38-4df9-a4b3-f56f9d4bc7af",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3bbf428f-f57b-4622-9847-b15505edda80",
+    "target": "9f43cd38-9a8d-47e7-8c45-d3f0afd44754",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

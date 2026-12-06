@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c05-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Dolores afirma que o dono do anel morreu por fraqueza na lama, mas nem a premissa nem os parágrafos anteriores mostram como ela soube das circunstâncias da morte."
+  }
+ ]
+}

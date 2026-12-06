@@ -1,0 +1,1811 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c18-c3",
+ "condition": "C3",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "Em Joinville, a câmara vota em três dias a renovação da licença da fábrica de tintas de Reinaldo. Reinaldo e a técnica de segurança Ivone sabem que o vazamento que tingiu o rio no mês passado saiu da fábrica, e que o laudo foi refeito para esconder isso. O operário Jair guardou uma amostra da água do dia do vazamento; não contou a ninguém, nem ao primo Murilo, jornalista que investiga o caso. A gerente Patrícia sabe que um laudo foi refeito, mas não o motivo.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+   "name": "Reinaldo",
+   "entity_type": "character"
+  },
+  {
+   "id": "aa4ed171-7db8-4f15-91d1-b518607df024",
+   "name": "Ivone",
+   "entity_type": "character"
+  },
+  {
+   "id": "2edaa6a7-7702-469d-8d4f-637837630e74",
+   "name": "Jair",
+   "entity_type": "character"
+  },
+  {
+   "id": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+   "name": "Murilo",
+   "entity_type": "character"
+  },
+  {
+   "id": "0f012801-11b2-4caa-aba8-763a6d456559",
+   "name": "Patrícia",
+   "entity_type": "character"
+  },
+  {
+   "id": "c0b4b05d-cd88-4159-a49a-2ab926091cbd",
+   "name": "Fábrica de tintas de Reinaldo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "eb6097c6-602e-48b5-8d37-564ad7411256",
+   "name": "Câmara municipal de Joinville",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "3526d086-a1fb-4939-9627-04557b989fb1",
+   "name": "Joinville",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "05e4d212-5727-4a76-ad44-cfff2a1a09ad",
+   "name": "O rio",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "705ba784-d341-4943-be85-559cb4c5cb90",
+   "name": "O laudo de segurança",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "053e531a-56ac-4352-8959-ed6f73e8efad",
+   "name": "A amostra de água",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "e5d6859a-70e8-4763-9f33-09936c93bb21",
+ "events": [
+  {
+   "event_id": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+   "prose": "Em Joinville, Jair procurou o primo Murilo, que investigava o caso do vazamento, e o encontrou sem rodeios. Tirou da mochila um frasco com água do rio e o colocou nas mãos do jornalista. — Recolhi isso no dia do vazamento — disse Jair. — Manda analisar, Murilo. Murilo ficou de posse da amostra, e naquele gesto Jair passou a confiar nele, entregando-lhe algo que guardara consigo sem contar a ninguém."
+  },
+  {
+   "event_id": "856a2345-3f94-4e51-b11f-6e15e39c1199",
+   "prose": "Murilo levou a amostra de água do rio a um laboratório independente em Joinville. Entregou o frasco com o material recolhido no dia do vazamento para que fosse analisado. Disse apenas que precisava de uma análise da água e deixou a amostra com os responsáveis. O laboratório ficou de realizar os exames e comunicar o resultado. Murilo retomou a investigação enquanto esperava, sabendo que o frasco que Jair lhe confiara agora estava nas mãos de quem poderia examiná-lo."
+  },
+  {
+   "event_id": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+   "prose": "O laboratório independente ligou naquela manhã para avisar que o laudo estava pronto, e Murilo foi buscá-lo ainda antes do meio-dia. Recebeu o envelope na recepção, agradeceu e só abriu quando já estava na rua, caminhando devagar até a praça. Leu as duas páginas de pé, sob a sombra de uma árvore, e a mão que segurava o papel perdeu a pressa. Os resíduos de tinta encontrados na água eram compatíveis com os da fábrica de Reinaldo. Murilo dobrou o laudo, guardou-o na pasta e respirou fundo, sentindo o peso da amostra que Jair guardara por todo aquele tempo sem contar a ninguém."
+  },
+  {
+   "event_id": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+   "prose": "Murilo chegou à fábrica de tintas de Reinaldo no fim da tarde e o encontrou sem rodeios. Abriu a pasta e pôs o laudo do laboratório independente sobre a mesa. — Esta é a análise da água recolhida no rio no dia do vazamento — disse. — Os resíduos de tinta são compatíveis com os da sua fábrica. Quero sua resposta antes de eu publicar a reportagem. Reinaldo fitou o papel sem dizer nada, e Murilo, diante daquele silêncio, passou a desconfiar dele."
+  },
+  {
+   "event_id": "c26ef938-197a-4ef3-b977-a664fedd279b",
+   "prose": "Reinaldo chamou Ivone à fábrica de tintas e a recebeu na sala. — Murilo tem um laudo independente que liga o vazamento à fábrica — disse, sem rodeios. — Preciso que você descubra quem recolheu a amostra de água antes da votação da câmara. Ivone permaneceu imóvel, e Reinaldo, ao vê-la ouvir sem responder, passou a encarar Murilo como adversário. — Não quero surpresas antes da votação — acrescentou, e a tarefa estava dada."
+  },
+  {
+   "event_id": "06b53527-79ec-4cc2-a354-1673b2819504",
+   "prose": "Ivone conduziu Patrícia até o corredor ao lado da sala e baixou a voz. — Murilo tem um laudo independente — disse. — A análise da água recolhida no rio no dia do vazamento apontou resíduos de tinta compatíveis com os da nossa fábrica. Patrícia arregalou os olhos, mas não teve tempo de perguntar nada, porque Ivone já continuava, segurando-a pelo braço. — Preciso que você descubra, entre os operários, quem recolheu essa água antes da votação da câmara. São três dias, e o Reinaldo não quer surpresas. Patrícia assentiu devagar, e as duas ficaram ali por um instante, alinhadas na mesma tarefa."
+  },
+  {
+   "event_id": "dbcd5be1-8c5c-42bb-b555-dac14301fc7e",
+   "prose": "Patrícia chamou Jair à parte, junto a uma pilha de latas vazias, e baixou a voz. — Há um laudo independente que liga o vazamento à fábrica — disse. — A análise da água recolhida no rio no dia do vazamento apontou resíduos de tinta compatíveis com os da fábrica. Preciso saber quem, entre os operários, recolheu essa água. Jair negou de imediato: — Não sei quem recolheu. Patrícia sustentou o olhar, mas Jair desviou, e desde aquele instante passou a desconfiar dela."
+  },
+  {
+   "event_id": "3069ded8-6744-4a25-9433-b9847c2404ac",
+   "prose": "Jair encontrou Murilo em Joinville e o puxou para o canto de uma calçada. — A Patrícia me chamou na fábrica e perguntou quem, entre os operários, recolheu a água do rio no dia do vazamento — disse. — A gerência está atrás disso, e ela falou de um laudo independente que liga o vazamento à fábrica; eu neguei saber. — Publica a reportagem antes da votação. Murilo ouviu sem desviar os olhos, e, quando o primo terminou, pareceu pesar cada palavra antes de esboçar qualquer resposta. Algo na franqueza de Jair o fez baixar a guarda, e Murilo passou a confiar no primo."
+  },
+  {
+   "event_id": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+   "prose": "Murilo entrou na Câmara municipal de Joinville com o laudo independente e o protocolou no setor competente. Em seguida, tornou pública a reportagem que trazia a análise da água recolhida no rio no dia do vazamento, com resíduos de tinta compatíveis com os da fábrica de Reinaldo. A matéria ligava diretamente o vazamento que tingira o rio no mês passado à fábrica de tintas. Reinaldo acompanhava a movimentação à distância, o rosto fechado e os ombros rígidos. Quando Murilo passou por ele, nenhum dos dois disse nada, mas o olhar que trocaram deixou claro que a rivalidade entre ambos se envenenara de ressentimento. Murilo seguiu em frente, sem recuar do que havia publicado."
+  },
+  {
+   "event_id": "56cc02fe-4da3-462c-b41c-d0cd2eb3c814",
+   "prose": "Reinaldo reuniu Ivone e Patrícia num canto da fábrica, longe do ruído das máquinas, e falou sem rodeios. — A câmara vota em três dias a renovação da nossa licença. O Murilo tornou pública uma reportagem com um laudo independente que liga o vazamento à fábrica. Vocês precisam encontrar um jeito de desacreditar esse laudo e essa reportagem antes da votação. Ivone e Patrícia ouviram em silêncio, uma ao lado da outra; Patrícia manteve os olhos fixos em Reinaldo, e Ivone assentiu de leve. Reinaldo não repetiu a ordem, apenas esperou que as duas saíssem dali com uma resposta."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "aa4ed171-7db8-4f15-91d1-b518607df024",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "c0b4b05d-cd88-4159-a49a-2ab926091cbd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "eb6097c6-602e-48b5-8d37-564ad7411256",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "3526d086-a1fb-4939-9627-04557b989fb1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "05e4d212-5727-4a76-ad44-cfff2a1a09ad",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "705ba784-d341-4943-be85-559cb4c5cb90",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "053e531a-56ac-4352-8959-ed6f73e8efad",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "e5d6859a-70e8-4763-9f33-09936c93bb21",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "bb2eb542-add6-4c91-b315-9a7ce7409017",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O vazamento ocorrido no mês passado tingiu o rio e saiu da fábrica de tintas de Reinaldo."
+   },
+   {
+    "id": "c5937222-1542-4dcd-b6d3-b1d2d469b498",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O laudo de segurança sobre o vazamento foi refeito."
+   },
+   {
+    "id": "c697d52f-29a0-4edb-b8cb-1db740a8eb60",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O laudo de segurança foi refeito para esconder que o vazamento saiu da fábrica de tintas de Reinaldo."
+   },
+   {
+    "id": "3a71dfb5-3859-45b1-9543-c775ab87eb4c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A câmara municipal de Joinville vota em três dias a renovação da licença de operação da fábrica de tintas de Reinaldo."
+   },
+   {
+    "id": "856ddc9d-0daa-4b64-8396-98ffea9a016e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Jair guardou uma amostra da água do rio recolhida no dia do vazamento."
+   },
+   {
+    "id": "a17cd621-983e-400c-8442-ea76b757e278",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Jair não contou a ninguém sobre a amostra de água que guardou."
+   },
+   {
+    "id": "46de3997-ae0f-4a03-877c-3c4939d7547a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Jair e Murilo são primos."
+   },
+   {
+    "id": "314f3c62-14cf-45bb-b8de-e6255c399e55",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Murilo é jornalista e investiga o caso do vazamento que tingiu o rio."
+   },
+   {
+    "id": "12796724-7560-4a7f-bded-bea2e909d402",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "e42170dc-28c6-4864-8e3b-6839ded98a05",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "2ac52a22-1409-4ae9-b24d-7f375aa5824b",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "ca6eb984-708d-437b-8801-1b4c812e73de",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "0c7207eb-a482-4917-8000-906245bc394a",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Jair procura o primo Murilo e lhe entrega a amostra de água que recolheu no rio no dia do vazamento, pedindo que o jornalista a mande analisar."
+   },
+   {
+    "id": "2e6e51ce-677a-483e-a2e4-75b32ecd82e3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Murilo está de posse da amostra de água do rio que Jair recolheu no dia do vazamento."
+   },
+   {
+    "id": "856a2345-3f94-4e51-b11f-6e15e39c1199",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Murilo leva a amostra de água do rio a um laboratório independente para que seja analisada."
+   },
+   {
+    "id": "e8a07891-baeb-472a-87cd-5b7f1ee68f8f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A amostra de água do rio recolhida no dia do vazamento foi entregue por Murilo a um laboratório independente para análise."
+   },
+   {
+    "id": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Murilo recebe do laboratório independente o laudo da análise da amostra de água, que aponta resíduos de tinta compatíveis com os da fábrica de Reinaldo."
+   },
+   {
+    "id": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A análise laboratorial da amostra de água recolhida no rio no dia do vazamento apontou resíduos de tinta compatíveis com os da fábrica de tintas de Reinaldo."
+   },
+   {
+    "id": "7ad74313-0fc6-4e9a-b5f7-104a5474f52b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O vazamento que tingiu o rio no mês passado saiu da fábrica de tintas de Reinaldo."
+   },
+   {
+    "id": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Murilo vai à fábrica de tintas e confronta Reinaldo, mostrando o laudo da análise independente da amostra de água e pedindo sua resposta antes de publicar a reportagem."
+   },
+   {
+    "id": "c26ef938-197a-4ef3-b977-a664fedd279b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Reinaldo chama Ivone à fábrica e lhe revela que Murilo tem um laudo independente ligando o vazamento à fábrica, ordenando que ela descubra quem recolheu a amostra de água antes da votação da câmara."
+   },
+   {
+    "id": "06b53527-79ec-4cc2-a354-1673b2819504",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Na fábrica, Ivone chama Patrícia à parte e lhe revela que Murilo tem um laudo independente ligando o vazamento à fábrica, ordenando que ela descubra, entre os operários, quem recolheu água do rio no dia do vazamento antes da votação da câmara."
+   },
+   {
+    "id": "dbcd5be1-8c5c-42bb-b555-dac14301fc7e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Patrícia chama Jair à parte na fábrica e o questiona sobre quem, entre os operários, recolheu água do rio no dia do vazamento, revelando que há um laudo independente ligando o vazamento à fábrica."
+   },
+   {
+    "id": "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Patrícia foi encarregada de descobrir, entre os operários da fábrica, quem recolheu água do rio no dia do vazamento."
+   },
+   {
+    "id": "57b800db-6a2f-4ce4-b1b5-2ec9fe701f67",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Questionado por Patrícia, Jair negou saber quem recolheu água do rio no dia do vazamento."
+   },
+   {
+    "id": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Jair procura o primo Murilo e o avisa que Patrícia o questionou na fábrica e que a gerência está atrás de quem recolheu água do rio no dia do vazamento; pede que Murilo publique a reportagem antes da votação da câmara."
+   },
+   {
+    "id": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Murilo protocola na Câmara municipal de Joinville o laudo independente da amostra de água e publica a reportagem que liga o vazamento do rio à fábrica de tintas de Reinaldo."
+   },
+   {
+    "id": "f0089aef-1876-438d-b2d2-302fcfde1071",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Murilo protocolou na Câmara municipal de Joinville e tornou pública uma reportagem com o laudo independente que liga o vazamento do rio à fábrica de tintas de Reinaldo."
+   },
+   {
+    "id": "56cc02fe-4da3-462c-b41c-d0cd2eb3c814",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Reinaldo convoca Ivone e Patrícia à fábrica e ordena que, antes da votação da câmara, encontrem uma forma de desacreditar o laudo independente e a reportagem de Murilo."
+   },
+   {
+    "id": "1d421e0f-cda7-457a-b9cf-88b1af34eed3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Reinaldo ordenou a Ivone e a Patrícia que desacreditassem o laudo independente e a reportagem de Murilo antes da votação da câmara municipal de Joinville."
+   }
+  ],
+  "edges": [
+   {
+    "source": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "target": "aa4ed171-7db8-4f15-91d1-b518607df024",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "e5d6859a-70e8-4763-9f33-09936c93bb21",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "target": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "e5d6859a-70e8-4763-9f33-09936c93bb21",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "target": "c0b4b05d-cd88-4159-a49a-2ab926091cbd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "owns",
+    "axis": "hierarchy",
+    "reason_event": "e5d6859a-70e8-4763-9f33-09936c93bb21",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "c26ef938-197a-4ef3-b977-a664fedd279b",
+    "time_index": 5,
+    "basis_facts": [
+     "38c2dd90-2d5c-4624-9fc5-2b94a9159349"
+    ]
+   },
+   {
+    "source": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "time_index": 9,
+    "basis_facts": [
+     "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+     "7ad74313-0fc6-4e9a-b5f7-104a5474f52b",
+     "f0089aef-1876-438d-b2d2-302fcfde1071"
+    ]
+   },
+   {
+    "source": "aa4ed171-7db8-4f15-91d1-b518607df024",
+    "target": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "06b53527-79ec-4cc2-a354-1673b2819504",
+    "time_index": 6,
+    "basis_facts": [
+     "38c2dd90-2d5c-4624-9fc5-2b94a9159349"
+    ]
+   },
+   {
+    "source": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "cousin_of",
+    "axis": "kinship",
+    "reason_event": "e5d6859a-70e8-4763-9f33-09936c93bb21",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+    "time_index": 1,
+    "basis_facts": [
+     "856ddc9d-0daa-4b64-8396-98ffea9a016e",
+     "314f3c62-14cf-45bb-b8de-e6255c399e55",
+     "46de3997-ae0f-4a03-877c-3c4939d7547a"
+    ]
+   },
+   {
+    "source": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "target": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "dbcd5be1-8c5c-42bb-b555-dac14301fc7e",
+    "time_index": 7,
+    "basis_facts": [
+     "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f"
+    ]
+   },
+   {
+    "source": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "target": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "cousin_of",
+    "axis": "kinship",
+    "reason_event": "e5d6859a-70e8-4763-9f33-09936c93bb21",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "target": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "time_index": 8,
+    "basis_facts": [
+     "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f",
+     "57b800db-6a2f-4ce4-b1b5-2ec9fe701f67"
+    ]
+   },
+   {
+    "source": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "target": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "time_index": 4,
+    "basis_facts": [
+     "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+     "7ad74313-0fc6-4e9a-b5f7-104a5474f52b"
+    ]
+   },
+   {
+    "source": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "target": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "e5d6859a-70e8-4763-9f33-09936c93bb21",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "target": "aa4ed171-7db8-4f15-91d1-b518607df024",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "06b53527-79ec-4cc2-a354-1673b2819504",
+    "time_index": 6,
+    "basis_facts": [
+     "38c2dd90-2d5c-4624-9fc5-2b94a9159349"
+    ]
+   },
+   {
+    "source": "e5d6859a-70e8-4763-9f33-09936c93bb21",
+    "target": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bb2eb542-add6-4c91-b315-9a7ce7409017",
+    "target": "c0b4b05d-cd88-4159-a49a-2ab926091cbd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bb2eb542-add6-4c91-b315-9a7ce7409017",
+    "target": "05e4d212-5727-4a76-ad44-cfff2a1a09ad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c5937222-1542-4dcd-b6d3-b1d2d469b498",
+    "target": "705ba784-d341-4943-be85-559cb4c5cb90",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c697d52f-29a0-4edb-b8cb-1db740a8eb60",
+    "target": "705ba784-d341-4943-be85-559cb4c5cb90",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c697d52f-29a0-4edb-b8cb-1db740a8eb60",
+    "target": "c0b4b05d-cd88-4159-a49a-2ab926091cbd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3a71dfb5-3859-45b1-9543-c775ab87eb4c",
+    "target": "eb6097c6-602e-48b5-8d37-564ad7411256",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3a71dfb5-3859-45b1-9543-c775ab87eb4c",
+    "target": "c0b4b05d-cd88-4159-a49a-2ab926091cbd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "856ddc9d-0daa-4b64-8396-98ffea9a016e",
+    "target": "053e531a-56ac-4352-8959-ed6f73e8efad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "856ddc9d-0daa-4b64-8396-98ffea9a016e",
+    "target": "05e4d212-5727-4a76-ad44-cfff2a1a09ad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a17cd621-983e-400c-8442-ea76b757e278",
+    "target": "053e531a-56ac-4352-8959-ed6f73e8efad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a17cd621-983e-400c-8442-ea76b757e278",
+    "target": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "46de3997-ae0f-4a03-877c-3c4939d7547a",
+    "target": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "46de3997-ae0f-4a03-877c-3c4939d7547a",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "314f3c62-14cf-45bb-b8de-e6255c399e55",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "314f3c62-14cf-45bb-b8de-e6255c399e55",
+    "target": "05e4d212-5727-4a76-ad44-cfff2a1a09ad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "12796724-7560-4a7f-bded-bea2e909d402",
+    "target": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "12796724-7560-4a7f-bded-bea2e909d402",
+    "target": "bb2eb542-add6-4c91-b315-9a7ce7409017",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "12796724-7560-4a7f-bded-bea2e909d402",
+    "target": "c5937222-1542-4dcd-b6d3-b1d2d469b498",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "12796724-7560-4a7f-bded-bea2e909d402",
+    "target": "c697d52f-29a0-4edb-b8cb-1db740a8eb60",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "12796724-7560-4a7f-bded-bea2e909d402",
+    "target": "3a71dfb5-3859-45b1-9543-c775ab87eb4c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "12796724-7560-4a7f-bded-bea2e909d402",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "12796724-7560-4a7f-bded-bea2e909d402",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "12796724-7560-4a7f-bded-bea2e909d402",
+    "target": "7ad74313-0fc6-4e9a-b5f7-104a5474f52b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "12796724-7560-4a7f-bded-bea2e909d402",
+    "target": "7ad74313-0fc6-4e9a-b5f7-104a5474f52b",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "12796724-7560-4a7f-bded-bea2e909d402",
+    "target": "f0089aef-1876-438d-b2d2-302fcfde1071",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "12796724-7560-4a7f-bded-bea2e909d402",
+    "target": "1d421e0f-cda7-457a-b9cf-88b1af34eed3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "e42170dc-28c6-4864-8e3b-6839ded98a05",
+    "target": "aa4ed171-7db8-4f15-91d1-b518607df024",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "e42170dc-28c6-4864-8e3b-6839ded98a05",
+    "target": "bb2eb542-add6-4c91-b315-9a7ce7409017",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e42170dc-28c6-4864-8e3b-6839ded98a05",
+    "target": "c5937222-1542-4dcd-b6d3-b1d2d469b498",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e42170dc-28c6-4864-8e3b-6839ded98a05",
+    "target": "c697d52f-29a0-4edb-b8cb-1db740a8eb60",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e42170dc-28c6-4864-8e3b-6839ded98a05",
+    "target": "3a71dfb5-3859-45b1-9543-c775ab87eb4c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e42170dc-28c6-4864-8e3b-6839ded98a05",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "e42170dc-28c6-4864-8e3b-6839ded98a05",
+    "target": "1d421e0f-cda7-457a-b9cf-88b1af34eed3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "2ac52a22-1409-4ae9-b24d-7f375aa5824b",
+    "target": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "2ac52a22-1409-4ae9-b24d-7f375aa5824b",
+    "target": "c5937222-1542-4dcd-b6d3-b1d2d469b498",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "2ac52a22-1409-4ae9-b24d-7f375aa5824b",
+    "target": "3a71dfb5-3859-45b1-9543-c775ab87eb4c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "2ac52a22-1409-4ae9-b24d-7f375aa5824b",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "2ac52a22-1409-4ae9-b24d-7f375aa5824b",
+    "target": "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "2ac52a22-1409-4ae9-b24d-7f375aa5824b",
+    "target": "57b800db-6a2f-4ce4-b1b5-2ec9fe701f67",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "2ac52a22-1409-4ae9-b24d-7f375aa5824b",
+    "target": "1d421e0f-cda7-457a-b9cf-88b1af34eed3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "ca6eb984-708d-437b-8801-1b4c812e73de",
+    "target": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "ca6eb984-708d-437b-8801-1b4c812e73de",
+    "target": "856ddc9d-0daa-4b64-8396-98ffea9a016e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ca6eb984-708d-437b-8801-1b4c812e73de",
+    "target": "a17cd621-983e-400c-8442-ea76b757e278",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ca6eb984-708d-437b-8801-1b4c812e73de",
+    "target": "46de3997-ae0f-4a03-877c-3c4939d7547a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ca6eb984-708d-437b-8801-1b4c812e73de",
+    "target": "314f3c62-14cf-45bb-b8de-e6255c399e55",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ca6eb984-708d-437b-8801-1b4c812e73de",
+    "target": "2e6e51ce-677a-483e-a2e4-75b32ecd82e3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "ca6eb984-708d-437b-8801-1b4c812e73de",
+    "target": "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "ca6eb984-708d-437b-8801-1b4c812e73de",
+    "target": "57b800db-6a2f-4ce4-b1b5-2ec9fe701f67",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "ca6eb984-708d-437b-8801-1b4c812e73de",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "0c7207eb-a482-4917-8000-906245bc394a",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "0c7207eb-a482-4917-8000-906245bc394a",
+    "target": "46de3997-ae0f-4a03-877c-3c4939d7547a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "0c7207eb-a482-4917-8000-906245bc394a",
+    "target": "314f3c62-14cf-45bb-b8de-e6255c399e55",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "0c7207eb-a482-4917-8000-906245bc394a",
+    "target": "2e6e51ce-677a-483e-a2e4-75b32ecd82e3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "0c7207eb-a482-4917-8000-906245bc394a",
+    "target": "856ddc9d-0daa-4b64-8396-98ffea9a016e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "0c7207eb-a482-4917-8000-906245bc394a",
+    "target": "e8a07891-baeb-472a-87cd-5b7f1ee68f8f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "0c7207eb-a482-4917-8000-906245bc394a",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "0c7207eb-a482-4917-8000-906245bc394a",
+    "target": "7ad74313-0fc6-4e9a-b5f7-104a5474f52b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "0c7207eb-a482-4917-8000-906245bc394a",
+    "target": "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "0c7207eb-a482-4917-8000-906245bc394a",
+    "target": "57b800db-6a2f-4ce4-b1b5-2ec9fe701f67",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "0c7207eb-a482-4917-8000-906245bc394a",
+    "target": "f0089aef-1876-438d-b2d2-302fcfde1071",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+    "target": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+    "target": "856ddc9d-0daa-4b64-8396-98ffea9a016e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+    "target": "856ddc9d-0daa-4b64-8396-98ffea9a016e",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+    "target": "314f3c62-14cf-45bb-b8de-e6255c399e55",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+    "target": "46de3997-ae0f-4a03-877c-3c4939d7547a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+    "target": "2e6e51ce-677a-483e-a2e4-75b32ecd82e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+    "target": "856a2345-3f94-4e51-b11f-6e15e39c1199",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Foi o primo Jair quem lhe entregou a amostra; sem ela Murilo não teria o que mandar analisar."
+   },
+   {
+    "source": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+    "target": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Sem a amostra que Jair lhe entregou, Murilo não teria o que mandar analisar."
+   },
+   {
+    "source": "ea7e6a90-8b95-4086-ba99-80d4bdf816bc",
+    "target": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "Foi a entrega da amostra por Jair que pôs Murilo no caminho da investigação."
+   },
+   {
+    "source": "2e6e51ce-677a-483e-a2e4-75b32ecd82e3",
+    "target": "053e531a-56ac-4352-8959-ed6f73e8efad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2e6e51ce-677a-483e-a2e4-75b32ecd82e3",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "856a2345-3f94-4e51-b11f-6e15e39c1199",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "856a2345-3f94-4e51-b11f-6e15e39c1199",
+    "target": "053e531a-56ac-4352-8959-ed6f73e8efad",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "856a2345-3f94-4e51-b11f-6e15e39c1199",
+    "target": "2e6e51ce-677a-483e-a2e4-75b32ecd82e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "856a2345-3f94-4e51-b11f-6e15e39c1199",
+    "target": "856ddc9d-0daa-4b64-8396-98ffea9a016e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "856a2345-3f94-4e51-b11f-6e15e39c1199",
+    "target": "314f3c62-14cf-45bb-b8de-e6255c399e55",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "856a2345-3f94-4e51-b11f-6e15e39c1199",
+    "target": "e8a07891-baeb-472a-87cd-5b7f1ee68f8f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "856a2345-3f94-4e51-b11f-6e15e39c1199",
+    "target": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Foi o envio da amostra ao laboratório que produziu a análise agora recebida."
+   },
+   {
+    "source": "856a2345-3f94-4e51-b11f-6e15e39c1199",
+    "target": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Sem a análise encomendada, não haveria laudo a apresentar."
+   },
+   {
+    "source": "e8a07891-baeb-472a-87cd-5b7f1ee68f8f",
+    "target": "053e531a-56ac-4352-8959-ed6f73e8efad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e8a07891-baeb-472a-87cd-5b7f1ee68f8f",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "target": "053e531a-56ac-4352-8959-ed6f73e8efad",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "target": "e8a07891-baeb-472a-87cd-5b7f1ee68f8f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "target": "2e6e51ce-677a-483e-a2e4-75b32ecd82e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "target": "856ddc9d-0daa-4b64-8396-98ffea9a016e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "target": "314f3c62-14cf-45bb-b8de-e6255c399e55",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "target": "7ad74313-0fc6-4e9a-b5f7-104a5474f52b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "target": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O laudo independente que aponta resíduos compatíveis com os da fábrica dá a Murilo a prova para confrontar Reinaldo."
+   },
+   {
+    "source": "9d8cb3d1-ef48-478e-8c18-e63c184d032a",
+    "target": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O laudo do laboratório independente é a prova que dá base à reportagem."
+   },
+   {
+    "source": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "target": "053e531a-56ac-4352-8959-ed6f73e8efad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "target": "05e4d212-5727-4a76-ad44-cfff2a1a09ad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "target": "c0b4b05d-cd88-4159-a49a-2ab926091cbd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7ad74313-0fc6-4e9a-b5f7-104a5474f52b",
+    "target": "c0b4b05d-cd88-4159-a49a-2ab926091cbd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7ad74313-0fc6-4e9a-b5f7-104a5474f52b",
+    "target": "05e4d212-5727-4a76-ad44-cfff2a1a09ad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "target": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "target": "7ad74313-0fc6-4e9a-b5f7-104a5474f52b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "target": "7ad74313-0fc6-4e9a-b5f7-104a5474f52b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "target": "314f3c62-14cf-45bb-b8de-e6255c399e55",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "target": "c26ef938-197a-4ef3-b977-a664fedd279b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Murilo com o laudo independente leva Reinaldo a convocar Ivone para reagir antes da votação."
+   },
+   {
+    "source": "edf40650-2ff0-447b-b1c8-c72dd9692ebc",
+    "target": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Murilo já havia dado a Reinaldo a chance de responder antes de publicar, o que agora abre caminho à publicação."
+   },
+   {
+    "source": "c26ef938-197a-4ef3-b977-a664fedd279b",
+    "target": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c26ef938-197a-4ef3-b977-a664fedd279b",
+    "target": "aa4ed171-7db8-4f15-91d1-b518607df024",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c26ef938-197a-4ef3-b977-a664fedd279b",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c26ef938-197a-4ef3-b977-a664fedd279b",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "c26ef938-197a-4ef3-b977-a664fedd279b",
+    "target": "7ad74313-0fc6-4e9a-b5f7-104a5474f52b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c26ef938-197a-4ef3-b977-a664fedd279b",
+    "target": "c697d52f-29a0-4edb-b8cb-1db740a8eb60",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c26ef938-197a-4ef3-b977-a664fedd279b",
+    "target": "bb2eb542-add6-4c91-b315-9a7ce7409017",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c26ef938-197a-4ef3-b977-a664fedd279b",
+    "target": "06b53527-79ec-4cc2-a354-1673b2819504",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem de Reinaldo em t=5 leva Ivone a agir para descobrir quem recolheu a amostra antes da votação."
+   },
+   {
+    "source": "06b53527-79ec-4cc2-a354-1673b2819504",
+    "target": "aa4ed171-7db8-4f15-91d1-b518607df024",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "06b53527-79ec-4cc2-a354-1673b2819504",
+    "target": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "06b53527-79ec-4cc2-a354-1673b2819504",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "06b53527-79ec-4cc2-a354-1673b2819504",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "06b53527-79ec-4cc2-a354-1673b2819504",
+    "target": "bb2eb542-add6-4c91-b315-9a7ce7409017",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "06b53527-79ec-4cc2-a354-1673b2819504",
+    "target": "c697d52f-29a0-4edb-b8cb-1db740a8eb60",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "06b53527-79ec-4cc2-a354-1673b2819504",
+    "target": "3a71dfb5-3859-45b1-9543-c775ab87eb4c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "06b53527-79ec-4cc2-a354-1673b2819504",
+    "target": "dbcd5be1-8c5c-42bb-b555-dac14301fc7e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Foi a ordem de Ivone a Patrícia que a levou a interrogar os operários antes da votação."
+   },
+   {
+    "source": "dbcd5be1-8c5c-42bb-b555-dac14301fc7e",
+    "target": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "dbcd5be1-8c5c-42bb-b555-dac14301fc7e",
+    "target": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "dbcd5be1-8c5c-42bb-b555-dac14301fc7e",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "dbcd5be1-8c5c-42bb-b555-dac14301fc7e",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "dbcd5be1-8c5c-42bb-b555-dac14301fc7e",
+    "target": "3a71dfb5-3859-45b1-9543-c775ab87eb4c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "dbcd5be1-8c5c-42bb-b555-dac14301fc7e",
+    "target": "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "dbcd5be1-8c5c-42bb-b555-dac14301fc7e",
+    "target": "57b800db-6a2f-4ce4-b1b5-2ec9fe701f67",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "dbcd5be1-8c5c-42bb-b555-dac14301fc7e",
+    "target": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Tendo sido questionado por Patrícia e sentindo-se encurralado, Jair decide avisar Murilo e pedir pressa na publicação."
+   },
+   {
+    "source": "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f",
+    "target": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f",
+    "target": "053e531a-56ac-4352-8959-ed6f73e8efad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f",
+    "target": "05e4d212-5727-4a76-ad44-cfff2a1a09ad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "57b800db-6a2f-4ce4-b1b5-2ec9fe701f67",
+    "target": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "57b800db-6a2f-4ce4-b1b5-2ec9fe701f67",
+    "target": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "2edaa6a7-7702-469d-8d4f-637837630e74",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "856ddc9d-0daa-4b64-8396-98ffea9a016e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "2e6e51ce-677a-483e-a2e4-75b32ecd82e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "314f3c62-14cf-45bb-b8de-e6255c399e55",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "57b800db-6a2f-4ce4-b1b5-2ec9fe701f67",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "57b800db-6a2f-4ce4-b1b5-2ec9fe701f67",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "46de3997-ae0f-4a03-877c-3c4939d7547a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "a17cd621-983e-400c-8442-ea76b757e278",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3069ded8-6744-4a25-9433-b9847c2404ac",
+    "target": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Jair pediu a Murilo que publicasse a reportagem antes da votação, diante da caça da gerência a quem recolheu a água."
+   },
+   {
+    "source": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "target": "eb6097c6-602e-48b5-8d37-564ad7411256",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "target": "c0b4b05d-cd88-4159-a49a-2ab926091cbd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "target": "38c2dd90-2d5c-4624-9fc5-2b94a9159349",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "target": "8a1b1cfa-2503-49f6-9f3f-1341d6b6936f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "target": "57b800db-6a2f-4ce4-b1b5-2ec9fe701f67",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "target": "314f3c62-14cf-45bb-b8de-e6255c399e55",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "target": "f0089aef-1876-438d-b2d2-302fcfde1071",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "target": "f0089aef-1876-438d-b2d2-302fcfde1071",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "target": "7ad74313-0fc6-4e9a-b5f7-104a5474f52b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "59c5419e-52ef-4492-a8b1-d481061e6a5c",
+    "target": "56cc02fe-4da3-462c-b41c-d0cd2eb3c814",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A publicação da reportagem e o protocolo do laudo na câmara expõem Reinaldo e exigem uma resposta antes da votação."
+   },
+   {
+    "source": "f0089aef-1876-438d-b2d2-302fcfde1071",
+    "target": "a0dfab69-ea51-4133-9c86-ced0bd7b0f19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f0089aef-1876-438d-b2d2-302fcfde1071",
+    "target": "eb6097c6-602e-48b5-8d37-564ad7411256",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f0089aef-1876-438d-b2d2-302fcfde1071",
+    "target": "c0b4b05d-cd88-4159-a49a-2ab926091cbd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f0089aef-1876-438d-b2d2-302fcfde1071",
+    "target": "053e531a-56ac-4352-8959-ed6f73e8efad",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "56cc02fe-4da3-462c-b41c-d0cd2eb3c814",
+    "target": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "56cc02fe-4da3-462c-b41c-d0cd2eb3c814",
+    "target": "aa4ed171-7db8-4f15-91d1-b518607df024",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "56cc02fe-4da3-462c-b41c-d0cd2eb3c814",
+    "target": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "56cc02fe-4da3-462c-b41c-d0cd2eb3c814",
+    "target": "f0089aef-1876-438d-b2d2-302fcfde1071",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "56cc02fe-4da3-462c-b41c-d0cd2eb3c814",
+    "target": "3a71dfb5-3859-45b1-9543-c775ab87eb4c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "56cc02fe-4da3-462c-b41c-d0cd2eb3c814",
+    "target": "c5937222-1542-4dcd-b6d3-b1d2d469b498",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "56cc02fe-4da3-462c-b41c-d0cd2eb3c814",
+    "target": "bb2eb542-add6-4c91-b315-9a7ce7409017",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "56cc02fe-4da3-462c-b41c-d0cd2eb3c814",
+    "target": "1d421e0f-cda7-457a-b9cf-88b1af34eed3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "1d421e0f-cda7-457a-b9cf-88b1af34eed3",
+    "target": "ee493edc-8109-4ef9-8fc7-c32616f57278",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1d421e0f-cda7-457a-b9cf-88b1af34eed3",
+    "target": "aa4ed171-7db8-4f15-91d1-b518607df024",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1d421e0f-cda7-457a-b9cf-88b1af34eed3",
+    "target": "0f012801-11b2-4caa-aba8-763a6d456559",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1d421e0f-cda7-457a-b9cf-88b1af34eed3",
+    "target": "eb6097c6-602e-48b5-8d37-564ad7411256",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

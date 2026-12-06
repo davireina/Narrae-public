@@ -1,0 +1,898 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c23-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Curitiba, a matrícula da escola técnica fecha na sexta-feira, em três dias, e só os aprovados no exame de seleção têm vaga. A diretora Silvana e a coordenadora Tânia sabem que as notas foram alteradas para aprovar o sobrinho de Silvana no lugar de outra candidata. O professor Márcio, ex-namorado de Tânia, guarda a folha original de notas e a usa para pressionar Tânia por uma promoção; só ele sabe que tem a folha. Rebeca sabe que a filha tirou nota maior do que a divulgada, mas não quem alterou.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "52177f73-d125-4ed0-8a66-27007c5a162d",
+   "name": "Tânia",
+   "entity_type": "character"
+  },
+  {
+   "id": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+   "name": "Silvana",
+   "entity_type": "character"
+  },
+  {
+   "id": "da29a176-c3e5-42af-b91b-1c4977d35223",
+   "name": "Márcio",
+   "entity_type": "character"
+  },
+  {
+   "id": "d7446150-b362-428d-b4af-ca1797a77a43",
+   "name": "Rebeca",
+   "entity_type": "character"
+  },
+  {
+   "id": "0a0ddc49-9497-4a94-911d-fce9cd77a6f4",
+   "name": "sobrinho de Silvana",
+   "entity_type": "character"
+  },
+  {
+   "id": "7aa4ed32-056b-4f5b-b08d-0b8e1cc9a498",
+   "name": "filha de Rebeca",
+   "entity_type": "character"
+  },
+  {
+   "id": "6569abba-15e9-412f-ad54-b0f844cbb605",
+   "name": "escola técnica",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "57a194ee-a4b7-40ec-b837-44d2c92e63b7",
+   "name": "folha original de notas",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "e6a7acf5-2c79-4bda-9912-ff885d7dd605",
+   "name": "Curitiba",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+ "events": [
+  {
+   "event_id": "ab378584-1f19-4f5e-8557-5428b0d6ce71",
+   "prose": "Márcio esperou que os passos cessassem no corredor da escola técnica antes de tirar do bolso a folha original de notas e estendê-la diante de Tânia. Os dois, que já haviam sido parceiros no passado, sustentaram o olhar sobre o papel rasurado que desfazia a autoridade dela como superiora dele. Com um meio sorriso, ele quebrou o silêncio para exigir o que pretendia: — Você vai assinar a minha promoção, ou todo mundo vai saber o que está escrito aqui. O choque de Tânia deu lugar a um ressentimento amargo ao ver o subordinado romper de vez qualquer aliança que ainda restasse entre eles. Encurralada pela chantagem, ela compreendeu que a antiga parceria acabava de se converter em uma rivalidade aberta."
+  },
+  {
+   "event_id": "a6986567-0839-4920-9ba8-ea121ebb2730",
+   "prose": "Ainda abalada pelo confronto, Tânia procurou Silvana em uma das salas da escola técnica para relatar o que acabara de acontecer. Diante de sua superiora e aliada, ela expôs a gravidade da situação sem rodeios: — O Márcio está usando a folha original de notas para me chantagear e conseguir uma promoção. Silvana ouviu o relato com uma expressão severa, absorvendo a denúncia contra o subordinado comum. Naquele instante, qualquer segurança em relação a Márcio se desfez em uma desconfiança imediata. A conduta do funcionário traçou uma linha definitiva entre os dois, transformando Silvana em sua nova rival."
+  },
+  {
+   "event_id": "4f7f7581-42c5-4a5e-aa87-a134497f5bcc",
+   "prose": "Silvana apoiou as mãos sobre a mesa da sala e encarou a subordinada com firmeza inflexível. Sem hesitar, ela ditou a conduta que esperava diante da ameaça: — Recuse a promoção de Márcio e encontre um meio de recuperar essa folha original de notas antes do fim do prazo das matrículas. O peso daquela ordem direta recaiu sobre Tânia, que esperava respaldo e não uma cobrança tão arriscada sobre seus próprios ombros. Ao perceber a frieza com que a superiora a empurrava para a linha de frente, a segurança que sentia na parceira se desfez por completo. Naquele mesmo instante, a lealdade de Tânia cedeu espaço a uma desconfiança silenciosa em relação a Silvana."
+  },
+  {
+   "event_id": "0d3e6914-dd72-4b7a-9a01-142de783af13",
+   "prose": "Pouco depois, Rebeca entrou na escola técnica acompanhada da filha e confrontou Silvana diretamente. Diante da gestora e da jovem, ela expôs sua reivindicação sem hesitar: — Exijo a revisão da prova da minha filha antes que as matrículas se encerrem. O tom firme marcou o instante exato em que a consideração prévia ruiu, fazendo com que Rebeca passasse a desconfiar abertamente da mulher à sua frente. Silvana sustentou a cobrança com rigidez, sentindo a tensão se consolidar entre as duas. Naquele embate, ambas romperam qualquer possibilidade de entendimento e assumiram uma rivalidade mútua."
+  },
+  {
+   "event_id": "d2c1574b-4b20-4c06-be47-c4a590b0c150",
+   "prose": "Determinada a conter o avanço do subordinado, Tânia abordou Márcio em um dos corredores da escola técnica para pôr um fim definitivo àquela chantagem. Sustentando o olhar do rival, ela barrou a exigência que ele impusera e tentou abrir outro caminho: — Você não terá essa promoção, mas precisamos negociar a entrega da folha original de notas. A recusa categórica atingiu o homem em cheio, desfazendo a vantagem que ele julgava possuir sobre a superiora imediata. Ao constatar que a manobra falhara diante da firmeza dela, Márcio foi tomado por um ressentimento amargo contra a antiga parceira. A negativa traçou um impasse perigoso entre os dois, aprofundando a mútua aversão que agora definia a convivência de ambos."
+  },
+  {
+   "event_id": "25624326-e970-4cf3-b11f-01b75a3f8e1e",
+   "prose": "Márcio sustentou a postura desafiadora diante da superiora e descartou qualquer acordo de imediato. Tomado pelo rancor acumulado contra a antiga parceira, ele deu um passo à frente para deixar claro que não cederia àquela tentativa de barganha. Com a voz carregada de frieza, ele lançou o ultimato que selava o confronto entre os dois: — Nós não temos nada para negociar; se a minha promoção não sair, entregarei a folha original de notas diretamente para Rebeca. A ameaça explícita ecoou pelo corredor da escola técnica, elevando a disputa a um patamar sem retorno. Tânia encarou a insolência do subordinado enquanto o peso da chantagem se consumava entre os rivais."
+  },
+  {
+   "event_id": "3372f054-83f0-4ccd-bd79-cab272aacdda",
+   "prose": "Sem perder tempo, Tânia procurou Silvana na escola técnica para repassar a gravidade da situação. Embora desconfiasse da gestora a quem servia, ela manteve a aliança profissional e dirigiu-se à sua superiora com a devida urgência. Diante de Silvana, Tânia alertou-a sobre o perigo iminente que rondava a instituição: — Márcio recusou qualquer acordo e avisou que entregará a folha original de notas para Rebeca se a promoção dele não for aprovada. A revelação trouxe à tona o risco direto representado pela rival de Silvana, que já desconfiava da administração escolar. Silvana absorveu o aviso com seriedade, ciente de que a ameaça colocava a posição de ambas em xeque."
+  },
+  {
+   "event_id": "fdd40862-0204-4ad1-8759-62bb8233ba25",
+   "prose": "Silvana procurou Márcio na escola técnica disposta a cortar o mal pela raiz e impor sua autoridade de superiora sobre o subordinado. Com o semblante rígido, a gestora confrontou o homem diretamente para neutralizar o risco que ele representava: — Entregue a folha original de notas imediatamente, ou você será demitido agora mesmo desta instituição. A intervenção direta e agressiva de Silvana destruiu qualquer resquício de complacência entre eles, fazendo com que Márcio passasse a desconfiar abertamente das intenções dela. Diante da ameaça incisiva de demissão, o funcionário também passou a enxergá-la como sua rival, consolidando a oposição mútua que agora os separava."
+  },
+  {
+   "event_id": "28efdea9-e03b-4bcb-8c15-0568f8029a2e",
+   "prose": "Márcio procurou Rebeca nas dependências da escola técnica para consumar o que havia prometido. Diante da mãe da aluna, ele expôs a verdade oculta pela administração e revelou a existência do documento retido: — Eu tenho a folha original de notas que comprova a aprovação da sua filha. A confirmação daquele registro alterou por completo o rumo do conflito que se desenhava na instituição. Com o segredo compartilhado, Rebeca e Márcio uniram suas forças contra os desmandos da gestão, estabelecendo uma firme aliança mútua."
+  },
+  {
+   "event_id": "2ea3fce2-ccfd-4bf2-8b16-df25e338072b",
+   "prose": "Munida da folha original de notas, Rebeca dirigiu-se à escola técnica disposta a encerrar as manobras da administração. Movida pela desconfiança que nutria em relação a Silvana, a mãe confrontou diretamente a rival ao estender o documento comprobatório sobre a mesa. Sem hesitar, ela expressou sua cobrança de forma categórica: — Faça a matrícula imediata da minha filha agora mesmo. Diante do registro irrefutável da aprovação, Silvana viu ruir suas defesas e percebeu que não tinha como sustentar a recusa anterior. Encurralada pela evidência incontestável, a gestora passou a ficar em dívida com Rebeca ao ter de acatar o direito que havia sido negado à jovem."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0a0ddc49-9497-4a94-911d-fce9cd77a6f4",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7aa4ed32-056b-4f5b-b08d-0b8e1cc9a498",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6569abba-15e9-412f-ad54-b0f844cbb605",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "57a194ee-a4b7-40ec-b837-44d2c92e63b7",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "e6a7acf5-2c79-4bda-9912-ff885d7dd605",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "ab378584-1f19-4f5e-8557-5428b0d6ce71",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Márcio chantageia Tânia na escola técnica, exigindo uma promoção em troca de manter em segredo a folha original de notas."
+   },
+   {
+    "id": "a6986567-0839-4920-9ba8-ea121ebb2730",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Tânia procura Silvana na escola técnica e relata que Márcio está usando a folha original de notas para chantageá-la."
+   },
+   {
+    "id": "4f7f7581-42c5-4a5e-aa87-a134497f5bcc",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Silvana ordena a Tânia que recuse a promoção de Márcio e encontre um meio de recuperar a folha original de notas antes do fim do prazo das matrículas."
+   },
+   {
+    "id": "0d3e6914-dd72-4b7a-9a01-142de783af13",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Rebeca confronta Silvana na escola técnica, exigindo a revisão da prova da filha de Rebeca antes do encerramento das matrículas."
+   },
+   {
+    "id": "d2c1574b-4b20-4c06-be47-c4a590b0c150",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Tânia aborda Márcio na escola técnica e recusa a promoção exigida, tentando negociar a entrega da folha original de notas."
+   },
+   {
+    "id": "25624326-e970-4cf3-b11f-01b75a3f8e1e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Márcio rejeita a negociação de Tânia e ameaça entregar a folha original de notas para Rebeca caso a promoção não seja concedida."
+   },
+   {
+    "id": "3372f054-83f0-4ccd-bd79-cab272aacdda",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Tânia alerta Silvana sobre o ultimato de Márcio de entregar a folha original de notas a Rebeca."
+   },
+   {
+    "id": "fdd40862-0204-4ad1-8759-62bb8233ba25",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Silvana confronta Márcio na escola técnica, ameaçando demiti-lo se ele não entregar a folha original de notas imediatamente."
+   },
+   {
+    "id": "28efdea9-e03b-4bcb-8c15-0568f8029a2e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Márcio procura Rebeca e revela a existência da folha original de notas com a aprovação da filha de Rebeca."
+   },
+   {
+    "id": "2ea3fce2-ccfd-4bf2-8b16-df25e338072b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Rebeca vai à escola técnica com a folha original de notas e confronta Silvana, exigindo a matrícula imediata da filha de Rebeca."
+   }
+  ],
+  "edges": [
+   {
+    "source": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "4f7f7581-42c5-4a5e-aa87-a134497f5bcc",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "ex_partner_of",
+    "axis": "bond",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "ab378584-1f19-4f5e-8557-5428b0d6ce71",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "ab378584-1f19-4f5e-8557-5428b0d6ce71",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a6986567-0839-4920-9ba8-ea121ebb2730",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a6986567-0839-4920-9ba8-ea121ebb2730",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "target": "0a0ddc49-9497-4a94-911d-fce9cd77a6f4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "aunt_of",
+    "axis": "kinship",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "target": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "0d3e6914-dd72-4b7a-9a01-142de783af13",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "target": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "2ea3fce2-ccfd-4bf2-8b16-df25e338072b",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "fdd40862-0204-4ad1-8759-62bb8233ba25",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "fdd40862-0204-4ad1-8759-62bb8233ba25",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "ex_partner_of",
+    "axis": "bond",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "ab378584-1f19-4f5e-8557-5428b0d6ce71",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "d2c1574b-4b20-4c06-be47-c4a590b0c150",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "target": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "28efdea9-e03b-4bcb-8c15-0568f8029a2e",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "target": "7aa4ed32-056b-4f5b-b08d-0b8e1cc9a498",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "0d3e6914-dd72-4b7a-9a01-142de783af13",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0d3e6914-dd72-4b7a-9a01-142de783af13",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "28efdea9-e03b-4bcb-8c15-0568f8029a2e",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "0a0ddc49-9497-4a94-911d-fce9cd77a6f4",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "nephew_of",
+    "axis": "kinship",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7aa4ed32-056b-4f5b-b08d-0b8e1cc9a498",
+    "target": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "daughter_of",
+    "axis": "kinship",
+    "reason_event": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a2ea4667-4c0f-4b96-893b-6abbc4895412",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ab378584-1f19-4f5e-8557-5428b0d6ce71",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ab378584-1f19-4f5e-8557-5428b0d6ce71",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ab378584-1f19-4f5e-8557-5428b0d6ce71",
+    "target": "57a194ee-a4b7-40ec-b837-44d2c92e63b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ab378584-1f19-4f5e-8557-5428b0d6ce71",
+    "target": "a6986567-0839-4920-9ba8-ea121ebb2730",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A chantagem de Márcio força Tânia a alertar Silvana sobre o risco de exposição da fraude."
+   },
+   {
+    "source": "ab378584-1f19-4f5e-8557-5428b0d6ce71",
+    "target": "d2c1574b-4b20-4c06-be47-c4a590b0c150",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Márcio havia feito a chantagem exigindo a promoção em troca da folha."
+   },
+   {
+    "source": "a6986567-0839-4920-9ba8-ea121ebb2730",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a6986567-0839-4920-9ba8-ea121ebb2730",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a6986567-0839-4920-9ba8-ea121ebb2730",
+    "target": "57a194ee-a4b7-40ec-b837-44d2c92e63b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a6986567-0839-4920-9ba8-ea121ebb2730",
+    "target": "4f7f7581-42c5-4a5e-aa87-a134497f5bcc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Tânia informou Silvana sobre a chantagem de Márcio envolvendo a folha original de notas."
+   },
+   {
+    "source": "4f7f7581-42c5-4a5e-aa87-a134497f5bcc",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4f7f7581-42c5-4a5e-aa87-a134497f5bcc",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4f7f7581-42c5-4a5e-aa87-a134497f5bcc",
+    "target": "57a194ee-a4b7-40ec-b837-44d2c92e63b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4f7f7581-42c5-4a5e-aa87-a134497f5bcc",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4f7f7581-42c5-4a5e-aa87-a134497f5bcc",
+    "target": "0d3e6914-dd72-4b7a-9a01-142de783af13",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A pressão sobre as vagas aumenta enquanto Silvana e Tânia tentam conter a chantagem."
+   },
+   {
+    "source": "4f7f7581-42c5-4a5e-aa87-a134497f5bcc",
+    "target": "d2c1574b-4b20-4c06-be47-c4a590b0c150",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Silvana ordenou a Tânia que recusasse a promoção e recuperasse a folha original de notas."
+   },
+   {
+    "source": "0d3e6914-dd72-4b7a-9a01-142de783af13",
+    "target": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0d3e6914-dd72-4b7a-9a01-142de783af13",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0d3e6914-dd72-4b7a-9a01-142de783af13",
+    "target": "7aa4ed32-056b-4f5b-b08d-0b8e1cc9a498",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d2c1574b-4b20-4c06-be47-c4a590b0c150",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d2c1574b-4b20-4c06-be47-c4a590b0c150",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d2c1574b-4b20-4c06-be47-c4a590b0c150",
+    "target": "57a194ee-a4b7-40ec-b837-44d2c92e63b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d2c1574b-4b20-4c06-be47-c4a590b0c150",
+    "target": "25624326-e970-4cf3-b11f-01b75a3f8e1e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa de Tânia em conceder a promoção faz Márcio escalar a ameaça envolvendo Rebeca."
+   },
+   {
+    "source": "25624326-e970-4cf3-b11f-01b75a3f8e1e",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "25624326-e970-4cf3-b11f-01b75a3f8e1e",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "25624326-e970-4cf3-b11f-01b75a3f8e1e",
+    "target": "57a194ee-a4b7-40ec-b837-44d2c92e63b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "25624326-e970-4cf3-b11f-01b75a3f8e1e",
+    "target": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "25624326-e970-4cf3-b11f-01b75a3f8e1e",
+    "target": "3372f054-83f0-4ccd-bd79-cab272aacdda",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ameaça de Márcio de expor a fraude diretamente para Rebeca força Tânia a reportar a escalada da chantagem a Silvana."
+   },
+   {
+    "source": "25624326-e970-4cf3-b11f-01b75a3f8e1e",
+    "target": "28efdea9-e03b-4bcb-8c15-0568f8029a2e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Márcio já havia planejado entregar a prova a Rebeca caso fosse contrariado."
+   },
+   {
+    "source": "3372f054-83f0-4ccd-bd79-cab272aacdda",
+    "target": "52177f73-d125-4ed0-8a66-27007c5a162d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3372f054-83f0-4ccd-bd79-cab272aacdda",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3372f054-83f0-4ccd-bd79-cab272aacdda",
+    "target": "57a194ee-a4b7-40ec-b837-44d2c92e63b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3372f054-83f0-4ccd-bd79-cab272aacdda",
+    "target": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3372f054-83f0-4ccd-bd79-cab272aacdda",
+    "target": "fdd40862-0204-4ad1-8759-62bb8233ba25",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Tânia sobre a chantagem de Márcio a Rebeca faz Silvana intervir diretamente contra ele."
+   },
+   {
+    "source": "fdd40862-0204-4ad1-8759-62bb8233ba25",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fdd40862-0204-4ad1-8759-62bb8233ba25",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fdd40862-0204-4ad1-8759-62bb8233ba25",
+    "target": "57a194ee-a4b7-40ec-b837-44d2c92e63b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fdd40862-0204-4ad1-8759-62bb8233ba25",
+    "target": "28efdea9-e03b-4bcb-8c15-0568f8029a2e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ameaça de demissão por Silvana faz Márcio cumprir seu ultimato e procurar Rebeca."
+   },
+   {
+    "source": "28efdea9-e03b-4bcb-8c15-0568f8029a2e",
+    "target": "da29a176-c3e5-42af-b91b-1c4977d35223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "28efdea9-e03b-4bcb-8c15-0568f8029a2e",
+    "target": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "28efdea9-e03b-4bcb-8c15-0568f8029a2e",
+    "target": "57a194ee-a4b7-40ec-b837-44d2c92e63b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "28efdea9-e03b-4bcb-8c15-0568f8029a2e",
+    "target": "7aa4ed32-056b-4f5b-b08d-0b8e1cc9a498",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "28efdea9-e03b-4bcb-8c15-0568f8029a2e",
+    "target": "2ea3fce2-ccfd-4bf2-8b16-df25e338072b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação feita por Márcio municiou Rebeca com a prova da fraude para cobrar Silvana."
+   },
+   {
+    "source": "2ea3fce2-ccfd-4bf2-8b16-df25e338072b",
+    "target": "d7446150-b362-428d-b4af-ca1797a77a43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2ea3fce2-ccfd-4bf2-8b16-df25e338072b",
+    "target": "cf687e7c-cb07-4150-a97e-0a341c1661d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2ea3fce2-ccfd-4bf2-8b16-df25e338072b",
+    "target": "57a194ee-a4b7-40ec-b837-44d2c92e63b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2ea3fce2-ccfd-4bf2-8b16-df25e338072b",
+    "target": "7aa4ed32-056b-4f5b-b08d-0b8e1cc9a498",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

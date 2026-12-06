@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c37-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 2,
+   "type": "E",
+   "justification": "Kelly menciona o registro que Wilmar diz ter feito sozinho, mas a premissa estabelece que só Wilmar e Aurino sabem do registro da patente em nome dele, e o texto não mostra como ela soube."
+  }
+ ]
+}

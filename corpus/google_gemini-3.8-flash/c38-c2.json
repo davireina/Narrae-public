@@ -1,0 +1,806 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c38-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na cidade flutuante Vértice, nas nuvens de Vênus, a eleição para administrador é em dois dias, entre Ulisses e Celina. Ulisses e a técnica Neusa sabem que o sistema de votação tem um acesso escondido que Neusa instalou a pedido dele. O administrador atual, Abraão, sabe que as reservas de oxigênio da cidade não duram mais de seis meses e não contou a ninguém. O jornalista Plínio, irmão de Neusa, sabe que alguém acessou o sistema de votação de madrugada, mas não quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+   "name": "Ulisses",
+   "entity_type": "character"
+  },
+  {
+   "id": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+   "name": "Celina",
+   "entity_type": "character"
+  },
+  {
+   "id": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+   "name": "Neusa",
+   "entity_type": "character"
+  },
+  {
+   "id": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+   "name": "Abraão",
+   "entity_type": "character"
+  },
+  {
+   "id": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+   "name": "Plínio",
+   "entity_type": "character"
+  },
+  {
+   "id": "66ab2833-3b05-46ee-b49c-ff06c46ca770",
+   "name": "Vértice",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "6fd26a39-34f3-4b8c-b615-6598081d9b2f",
+   "name": "sistema de votação",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "86a31284-f9cb-47c2-8d4c-3fd91a79729a",
+   "name": "reservas de oxigênio",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "3f6c1221-577e-464c-aac4-864ee23e7c6e",
+ "events": [
+  {
+   "event_id": "02a20a7e-9270-4e7b-9a15-cbb6879dfeea",
+   "prose": "No Vértice, Plínio colocou o relatório impresso sobre a mesa diante da irmã e exigiu explicações imediatas.\n— Seu usuário registrou um acesso ao sistema de votação durante a madrugada, Neusa, e você vai me dizer agora o que foi fazer lá — confrontou ele, fixando os olhos nela.\nA mulher sustentou o olhar do irmão, hesitante por um instante antes de formular qualquer resposta. A incerteza nos gestos dela fez ruir a segurança que ele mantinha até então. A partir daquele momento, a suspeita tomou o lugar da certeza, e Plínio passou a desconfiar de Neusa."
+  },
+  {
+   "event_id": "6ea4654f-98ca-424e-84cc-101237885fe3",
+   "prose": "Ainda no Vértice, Neusa procurou Ulisses para relatar a conversa tensa que acabara de ter.\n— O Plínio descobriu o acesso noturno ao sistema de votação — avisou ela, aproximando-se do aliado com urgência na voz.\nUlisses recebeu a notícia com uma rigidez imediata na postura. Diante daquela revelação imprevista, a segurança que ele mantinha em relação a ela se desfez. A partir daquele instante, Ulisses passou a desconfiar de Neusa."
+  },
+  {
+   "event_id": "c3d9a75e-9e73-4817-9678-b4237364f10f",
+   "prose": "Ulisses deu um passo à frente, assumindo uma postura de autoridade sobre a aliada.\n— Você vai apagar agora mesmo todos os registros desse acesso noturno e dar um jeito de silenciar o Plínio — ordenou ele, em tom inflexível.\nA exigência autoritária caiu sobre Neusa como uma imposição inadmissível. Ao ouvir a ordem que a subordinava de forma tão abrupta, ela sentiu a amargura brotar de imediato, passando a guardar ressentimento de Ulisses. Enquanto o encarava no Vértice, a mulher percebeu que a dinâmica entre os dois acabara de se transformar com aquela demonstração de comando."
+  },
+  {
+   "event_id": "f4f4b7ba-5203-44d7-8382-6bfd1860400d",
+   "prose": "Neusa deixou Ulisses para trás e procurou o irmão pelo Vértice, decidida a pôr fim à mentira. Ao encontrar Plínio, ela encarou a desconfiança expressa no rosto dele e abriu o jogo sem hesitar.\n— Fui eu quem instalou o acesso secreto no sistema de votação, Plínio, mas fiz isso a pedido de Ulisses — confessou ela, rompendo em definitivo a aliança que mantinha com o conspirador.\nOuvindo a admissão da irmã, o homem absorveu a verdade que ela trazia, vendo ruir os planos de Ulisses. Com aquela confissão compartilhada no espaço do Vértice, os dois irmãos uniram forças para enfrentar a situação, selando uma aliança mútua."
+  },
+  {
+   "event_id": "72895da2-9b72-4e28-8370-1265b6e8b03a",
+   "prose": "Sem perder tempo, Plínio percorreu as instalações do Vértice até encontrar Celina para revelar o que acabara de descobrir.\n— O Ulisses orquestrou uma fraude direta no sistema de votação — relatou ele, encarando-a com firmeza.\nDiante da gravidade da denúncia, Celina compreendeu a dimensão da ameaça imposta pelo seu rival comum e acolheu as palavras do interlocutor. A partir daquela revelação, os dois estabeleceram um pacto de apoio mútuo, tornando-se aliados. Ao mesmo tempo, a certeza da sabotagem consolidou em Plínio uma oposição definitiva, fazendo com que ele passasse a rivalizar abertamente com Ulisses."
+  },
+  {
+   "event_id": "311d3074-0ac5-479c-b9cd-3aa0afcc4399",
+   "prose": "Determinada a conter as ações do rival, Celina caminhou pelo Vértice até encontrar Abraão. Ela se aproximou dele com urgência para expor a ameaça que pairava sobre o processo democrático.\n— O Ulisses tentou fraudar o sistema de votação — denunciou ela, sustentando o olhar diante do interlocutor.\nAbraão ouviu a acusação em silêncio, absorvendo o peso das palavras que colocavam em xeque a integridade do pleito. Ao levar o caso até ele e demandar sua intervenção para lidar com o problema, Celina contraiu uma obrigação para com Abraão, passando a dever-lhe favores diante daquele cenário."
+  },
+  {
+   "event_id": "d5280190-fcaf-4f85-8694-5f032d89f596",
+   "prose": "Abraão avançou pelas dependências do Vértice até interceptar Ulisses, decidido a tirar a história a limpo. Parando diante do homem com uma expressão severa, ele não perdeu tempo com rodeios.\n— Recebi denúncias diretas de que você adulterou o sistema de votação, Ulisses, e exijo que responda por isso — confrontou Abraão, fitando-o com rigidez.\nA postura esquiva do outro bastou para extinguir qualquer resquício de credibilidade que pudesse restar entre eles, fazendo com que Abraão passasse a desconfiar abertamente de suas intenções. Diante da gravidade incontornável daquela fraude, os laços entre os dois ruíram por completo, e Abraão passou a se colocar como rival de Ulisses a partir daquele momento."
+  },
+  {
+   "event_id": "f27182d4-0b07-4bee-89ec-69879b08d8eb",
+   "prose": "Ulisses não recuou diante da interpelação, sustentando o olhar do opositor com um sorriso cínico antes de contra-atacar.\n— Se der andamento a essa acusação sobre a votação, Abraão, revelarei publicamente a crise iminente em nossas reservas de oxigênio e deixarei o pânico consumir o Vértice — chantageou ele em tom gélido, exigindo o silenciamento imediato do caso.\nA audácia do confronto fez arder em Ulisses um ressentimento profundo contra aquele homem que tentava enquadrá-lo. Diante da ameaça mútua e da impossibilidade de conciliação, Ulisses passou a encarar Abraão como seu rival declarado a partir daquele instante. A tensão entre os dois se cristalizou no ar, selando a hostilidade que agora os separava em definitivo."
+  },
+  {
+   "event_id": "a8e47102-51b6-41b5-b182-409028de5d12",
+   "prose": "Diante da gravidade da chantagem e acuado pela ameaça às reservas, Abraão reuniu Celina e Ulisses no Vértice para encerrar o assunto. Com a voz pesada e os punhos cerrados, ele cedeu às exigências impostas para evitar o caos iminente.\n— A denúncia sobre a eleição foi devidamente analisada e está oficialmente recusada por falta de fundamento — declarou Abraão, direcionando suas palavras a Celina sob o olhar atento de Ulisses.\nAo dobrar-se à vontade do chantagista para conter o escândalo, Abraão passou a servir aos desígnios de Ulisses, enquanto sua recusa formal o colocava agora na posição de rival direto de Celina. Abalada pelo descarte sumário do que havia revelado, Celina passou a desconfiar profundamente de Abraão e de suas reais motivações."
+  },
+  {
+   "event_id": "2bfb2a70-2db4-4a85-8a79-9930a7472721",
+   "prose": "Inconformada com o desfecho no Vértice, Celina procurou Plínio pelos corredores da estrutura para articular uma resposta definitiva. Ela se aproximou do aliado com determinação e propôs uma nova estratégia diante do impasse institucional.\n— Abraão rejeitou o caso, então vamos levar a denúncia sobre a fraude na votação diretamente à população — declarou Celina, fitando-o com firmeza para traçarem o plano juntos.\nA cumplicidade diante daquele revés fez com que Celina passasse a confiar plenamente em Plínio para os passos seguintes. Ao assumir a iniciativa de expor o escândalo por conta própria, ela deixou de dever qualquer lealdade ou obrigação a Abraão a partir daquele momento."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "66ab2833-3b05-46ee-b49c-ff06c46ca770",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "6fd26a39-34f3-4b8c-b615-6598081d9b2f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "86a31284-f9cb-47c2-8d4c-3fd91a79729a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "3f6c1221-577e-464c-aac4-864ee23e7c6e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "02a20a7e-9270-4e7b-9a15-cbb6879dfeea",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Plínio confronta Neusa sobre o registro de acesso noturno ao sistema de votação."
+   },
+   {
+    "id": "6ea4654f-98ca-424e-84cc-101237885fe3",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Neusa procura Ulisses para avisá-lo de que Plínio descobriu o acesso noturno ao sistema de votação."
+   },
+   {
+    "id": "c3d9a75e-9e73-4817-9678-b4237364f10f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Ulisses exige que Neusa apague os registros do acesso noturno e silencie Plínio."
+   },
+   {
+    "id": "f4f4b7ba-5203-44d7-8382-6bfd1860400d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Neusa procura Plínio e confessa que instalou o acesso secreto no sistema de votação a pedido de Ulisses."
+   },
+   {
+    "id": "72895da2-9b72-4e28-8370-1265b6e8b03a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Plínio procura Celina para relatar a fraude no sistema de votação orquestrada por Ulisses."
+   },
+   {
+    "id": "311d3074-0ac5-479c-b9cd-3aa0afcc4399",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Celina procura Abraão para denunciar a tentativa de fraude eleitoral de Ulisses no sistema de votação."
+   },
+   {
+    "id": "d5280190-fcaf-4f85-8694-5f032d89f596",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Abraão confronta Ulisses sobre a denúncia de adulteração do sistema de votação."
+   },
+   {
+    "id": "f27182d4-0b07-4bee-89ec-69879b08d8eb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Ulisses chantageia Abraão para que abafe a acusação, ameaçando expor a crise iminente das reservas de oxigênio."
+   },
+   {
+    "id": "a8e47102-51b6-41b5-b182-409028de5d12",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Abraão cede à chantagem de Ulisses e recusa publicamente a denúncia de Celina contra a eleição."
+   },
+   {
+    "id": "2bfb2a70-2db4-4a85-8a79-9930a7472721",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Celina procura Plínio para planejar uma denúncia pública direta à população após a recusa de Abraão."
+   }
+  ],
+  "edges": [
+   {
+    "source": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "target": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "3f6c1221-577e-464c-aac4-864ee23e7c6e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "target": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3f6c1221-577e-464c-aac4-864ee23e7c6e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "target": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "6ea4654f-98ca-424e-84cc-101237885fe3",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "target": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "c3d9a75e-9e73-4817-9678-b4237364f10f",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "target": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "f4f4b7ba-5203-44d7-8382-6bfd1860400d",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "target": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "f27182d4-0b07-4bee-89ec-69879b08d8eb",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "target": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "f27182d4-0b07-4bee-89ec-69879b08d8eb",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "3f6c1221-577e-464c-aac4-864ee23e7c6e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "target": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "72895da2-9b72-4e28-8370-1265b6e8b03a",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "target": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "2bfb2a70-2db4-4a85-8a79-9930a7472721",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "target": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "311d3074-0ac5-479c-b9cd-3aa0afcc4399",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "target": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a8e47102-51b6-41b5-b182-409028de5d12",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "target": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "2bfb2a70-2db4-4a85-8a79-9930a7472721",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3f6c1221-577e-464c-aac4-864ee23e7c6e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "c3d9a75e-9e73-4817-9678-b4237364f10f",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "f4f4b7ba-5203-44d7-8382-6bfd1860400d",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "target": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "3f6c1221-577e-464c-aac4-864ee23e7c6e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "target": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "f4f4b7ba-5203-44d7-8382-6bfd1860400d",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "target": "66ab2833-3b05-46ee-b49c-ff06c46ca770",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "3f6c1221-577e-464c-aac4-864ee23e7c6e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d5280190-fcaf-4f85-8694-5f032d89f596",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d5280190-fcaf-4f85-8694-5f032d89f596",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a8e47102-51b6-41b5-b182-409028de5d12",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "target": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a8e47102-51b6-41b5-b182-409028de5d12",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "target": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "3f6c1221-577e-464c-aac4-864ee23e7c6e",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "target": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "02a20a7e-9270-4e7b-9a15-cbb6879dfeea",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "target": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "f4f4b7ba-5203-44d7-8382-6bfd1860400d",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "target": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "72895da2-9b72-4e28-8370-1265b6e8b03a",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "72895da2-9b72-4e28-8370-1265b6e8b03a",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "3f6c1221-577e-464c-aac4-864ee23e7c6e",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "02a20a7e-9270-4e7b-9a15-cbb6879dfeea",
+    "target": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "02a20a7e-9270-4e7b-9a15-cbb6879dfeea",
+    "target": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "02a20a7e-9270-4e7b-9a15-cbb6879dfeea",
+    "target": "6ea4654f-98ca-424e-84cc-101237885fe3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Plínio faz Neusa temer a exposição da fraude eleitoral e alertar seu cúmplice."
+   },
+   {
+    "source": "6ea4654f-98ca-424e-84cc-101237885fe3",
+    "target": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6ea4654f-98ca-424e-84cc-101237885fe3",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6ea4654f-98ca-424e-84cc-101237885fe3",
+    "target": "c3d9a75e-9e73-4817-9678-b4237364f10f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Neusa avisou Ulisses de que Plínio descobriu o acesso clandestino ao sistema."
+   },
+   {
+    "source": "c3d9a75e-9e73-4817-9678-b4237364f10f",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c3d9a75e-9e73-4817-9678-b4237364f10f",
+    "target": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c3d9a75e-9e73-4817-9678-b4237364f10f",
+    "target": "f4f4b7ba-5203-44d7-8382-6bfd1860400d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência e ameaça de Ulisses para silenciar Plínio leva Neusa a romper com ele e contar a verdade ao irmão."
+   },
+   {
+    "source": "f4f4b7ba-5203-44d7-8382-6bfd1860400d",
+    "target": "5c4b66d7-b5f2-4476-867b-4c1a230f1dc6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f4f4b7ba-5203-44d7-8382-6bfd1860400d",
+    "target": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f4f4b7ba-5203-44d7-8382-6bfd1860400d",
+    "target": "6fd26a39-34f3-4b8c-b615-6598081d9b2f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f4f4b7ba-5203-44d7-8382-6bfd1860400d",
+    "target": "72895da2-9b72-4e28-8370-1265b6e8b03a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Neusa sobre a fraude de Ulisses leva Plínio a agir contra o candidato buscando Celina."
+   },
+   {
+    "source": "72895da2-9b72-4e28-8370-1265b6e8b03a",
+    "target": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "72895da2-9b72-4e28-8370-1265b6e8b03a",
+    "target": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "72895da2-9b72-4e28-8370-1265b6e8b03a",
+    "target": "6fd26a39-34f3-4b8c-b615-6598081d9b2f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "72895da2-9b72-4e28-8370-1265b6e8b03a",
+    "target": "311d3074-0ac5-479c-b9cd-3aa0afcc4399",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Plínio informou Celina sobre a adulteração do sistema de votação feita por Ulisses."
+   },
+   {
+    "source": "72895da2-9b72-4e28-8370-1265b6e8b03a",
+    "target": "2bfb2a70-2db4-4a85-8a79-9930a7472721",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Plínio já havia alertado Celina sobre o esquema e se colocado como aliado."
+   },
+   {
+    "source": "311d3074-0ac5-479c-b9cd-3aa0afcc4399",
+    "target": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "311d3074-0ac5-479c-b9cd-3aa0afcc4399",
+    "target": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "311d3074-0ac5-479c-b9cd-3aa0afcc4399",
+    "target": "6fd26a39-34f3-4b8c-b615-6598081d9b2f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "311d3074-0ac5-479c-b9cd-3aa0afcc4399",
+    "target": "d5280190-fcaf-4f85-8694-5f032d89f596",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A denúncia de Celina leva Abraão a interpelar diretamente Ulisses sobre a fraude."
+   },
+   {
+    "source": "311d3074-0ac5-479c-b9cd-3aa0afcc4399",
+    "target": "a8e47102-51b6-41b5-b182-409028de5d12",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Celina havia levado a denúncia a Abraão esperando uma intervenção oficial."
+   },
+   {
+    "source": "d5280190-fcaf-4f85-8694-5f032d89f596",
+    "target": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d5280190-fcaf-4f85-8694-5f032d89f596",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d5280190-fcaf-4f85-8694-5f032d89f596",
+    "target": "f27182d4-0b07-4bee-89ec-69879b08d8eb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Abraão com a denúncia de fraude força Ulisses a contra-atacar usando seu conhecimento ou chantagem sobre a gestão de Abraão."
+   },
+   {
+    "source": "f27182d4-0b07-4bee-89ec-69879b08d8eb",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f27182d4-0b07-4bee-89ec-69879b08d8eb",
+    "target": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f27182d4-0b07-4bee-89ec-69879b08d8eb",
+    "target": "86a31284-f9cb-47c2-8d4c-3fd91a79729a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f27182d4-0b07-4bee-89ec-69879b08d8eb",
+    "target": "a8e47102-51b6-41b5-b182-409028de5d12",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A chantagem de Ulisses sobre o oxigênio força Abraão a engavetar a denúncia."
+   },
+   {
+    "source": "a8e47102-51b6-41b5-b182-409028de5d12",
+    "target": "241b61b2-2163-4be1-bf75-a35d71d4ef57",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a8e47102-51b6-41b5-b182-409028de5d12",
+    "target": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a8e47102-51b6-41b5-b182-409028de5d12",
+    "target": "570ec56e-9d28-4dbc-bd4e-787d22d30767",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a8e47102-51b6-41b5-b182-409028de5d12",
+    "target": "2bfb2a70-2db4-4a85-8a79-9930a7472721",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa de Abraão em agir contra a fraude força Celina a buscar apoio com Plínio para uma ação pública."
+   },
+   {
+    "source": "2bfb2a70-2db4-4a85-8a79-9930a7472721",
+    "target": "a3eb15e3-9d27-4b89-afae-a4bbdf7e8cbe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2bfb2a70-2db4-4a85-8a79-9930a7472721",
+    "target": "e013aa12-46c2-4775-b60e-aac09ba19dc9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

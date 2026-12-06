@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c18-c2",
+ "condition": "C2",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "R",
+   "justification": "Reinaldo passa a confiar em Murilo sem que haja acontecimento que motive essa mudança, depois de terem se tornado rivais no §2."
+  },
+  {
+   "paragraph": 9,
+   "type": "R",
+   "justification": "Reinaldo passa a desconfiar de Murilo, em quem confiava desde o §5, sem que o texto mostre um acontecimento que motive a mudança."
+  }
+ ]
+}

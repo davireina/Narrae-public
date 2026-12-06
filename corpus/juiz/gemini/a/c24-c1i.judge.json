@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c24-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Osvaldo repreende Henrique por deixar papéis com seu nome verdadeiro espalhados, mas o texto não mostra que ele soube da descoberta de Priscila nos §§1–3."
+  },
+  {
+   "paragraph": 7,
+   "type": "C",
+   "justification": "Priscila reaparece com o documento, embora Henrique o tenha tomado e guardado no bolso no §1, sem que o texto mostre sua devolução."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Ademar identifica Henrique como filho do antigo dono, embora a premissa reserve esse segredo a Henrique e Osvaldo e o texto não mostre Ademar descobrindo-o; sua percepção da semelhança no §5 não estabelece esse conhecimento."
+  }
+ ]
+}

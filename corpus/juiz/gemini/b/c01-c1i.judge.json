@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c01-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Ao afirmar que o luto de Iolanda foi construído sobre uma fraude, Garcia parece conhecer a falsidade da causa da morte, segredo que, segundo a premissa, só Bastião e Brígida conhecem; a frase, porém, também pode se referir à fraude na sucessão revelada pelo decreto no §8."
+  }
+ ]
+}

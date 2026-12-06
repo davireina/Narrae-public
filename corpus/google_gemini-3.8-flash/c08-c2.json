@@ -1,0 +1,832 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c08-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "A cidade murada de Porto-Lume espera o exército inimigo em três dias, e a capitã da guarda Joana prepara a defesa. O embaixador Cirilo e a tecelã Amélia sabem que Amélia tece mensagens cifradas nos tapetes que Cirilo envia como presentes ao inimigo. Inácio, filho de Joana, entregou a Cirilo o mapa das muralhas, achando que era para reforçar a defesa; só ele sabe disso. O mendigo Simeão viu Cirilo receber um tapete de madrugada, mas não sabe o que há nele.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+   "name": "Joana",
+   "entity_type": "character"
+  },
+  {
+   "id": "7f925ac3-6533-4401-878e-070f96527800",
+   "name": "Cirilo",
+   "entity_type": "character"
+  },
+  {
+   "id": "66865dd7-773e-4006-836c-15f28e5d21a8",
+   "name": "Amélia",
+   "entity_type": "character"
+  },
+  {
+   "id": "c7bd0e69-a684-4b74-b21f-975424a49253",
+   "name": "Inácio",
+   "entity_type": "character"
+  },
+  {
+   "id": "d59d71d8-1bbf-4582-b549-00daab51d530",
+   "name": "Simeão",
+   "entity_type": "character"
+  },
+  {
+   "id": "345ca536-8024-4ddd-ab7d-d2f200880145",
+   "name": "Porto-Lume",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "63177b8f-6263-486d-980b-166d750dcb5c",
+   "name": "guarda de Porto-Lume",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "23a8b19f-f6d0-4478-a701-e9ab559daeda",
+   "name": "exército inimigo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "2689ef6b-0c77-4669-ab0d-5371f16de688",
+   "name": "mapa das muralhas",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "0037d9bd-00a4-4432-a176-06eeccbe4d30",
+   "name": "tapete com mensagens cifradas",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+ "events": [
+  {
+   "event_id": "4baae53f-3763-4fde-88cc-2e4d65f87487",
+   "prose": "Simeão interceptou os passos de Joana pelas ruas de Porto-Lume, aproximando-se com passos rápidos para lhe trazer a notícia. Ele tocou o braço da mulher e baixou a voz para relatar o que testemunhara horas antes.\n— Eu vi Cirilo receber um tapete suspeito durante a madrugada — afirmou Simeão, sem rodeios.\nJoana sentiu o peso daquela revelação assentar-se sobre si, absorvendo cada detalhe dito sobre o volume entregue na escuridão. Diante das palavras dele, a desconfiança em relação a Cirilo começou a tomar conta de seus pensamentos."
+  },
+  {
+   "event_id": "22f9e1a8-ca69-40fe-90b9-f53a7475df6e",
+   "prose": "Joana não hesitou e convocou os membros da guarda de Porto-Lume que estavam sob o seu comando. Diante dos guardas que a serviam, a desconfiança que nutria por Cirilo converteu-se em uma rivalidade declarada. Endireitando a postura, ela emitiu ordens claras e severas para conter os passos do agora rival.\n— Vigiem a residência de Cirilo dia e noite — ordenou Joana com firmeza.\n— Interceptem qualquer carregamento de tapete com mensagens cifradas que tente entrar ou sair de lá — completou ela, selando o cerco em torno do homem."
+  },
+  {
+   "event_id": "6dcb38bf-3bf2-4a23-ad5b-1a084690f32d",
+   "prose": "Ao notar a movimentação incomum do lado de fora, Cirilo espiou pela fresta e percebeu a vigilância constante da guarda de Porto-Lume em torno de sua residência. A presença ostensiva dos guardas fez com que ele passasse a desconfiar de Joana e das intenções dela. Sem perder tempo, o homem virou-se para Amélia, sua aliada naquela situação de perigo iminente. Aproximando-se com passos tensos, ele apontou para a peça comprometedora e fez o alerta com urgência.\n— Esconda o tapete com mensagens cifradas agora mesmo — sussurrou Cirilo."
+  },
+  {
+   "event_id": "fcd805d9-df8f-446a-a83e-5dcdfcf5cda2",
+   "prose": "Amélia recolheu a peça com pressa e seguiu direto para sua oficina em Porto-Lume. Diante do perigo iminente, ela sabia que apenas ocultar o tecido não bastaria para afastar a ameaça que rondava as redondezas. Decidida a impedir que a guarda de Porto-Lume encontrasse as provas da conspiração, a mulher ateou fogo à trama e cortou os fios restantes. As chamas e as lâminas consumiram os padrões bordados até transformá-los em cinzas irreconhecíveis sobre o chão de trabalho. Assim, o tapete com mensagens cifradas deixou de existir antes que qualquer ronda pudesse alcançar o local."
+  },
+  {
+   "event_id": "55f5f758-95bf-40bd-bfcd-54092b8aa77c",
+   "prose": "Com a perda do tecido e o fracasso do plano anterior, Cirilo procurou Inácio em Porto-Lume para exigir uma saída imediata. Encurralando o homem com evidente rispidez, ele não poupou exigências para contornar o revés.\n— Preciso que você me entregue agora mesmo a cópia de segurança do mapa das muralhas — pressionou Cirilo, fitando-o com severidade.\nA postura incisiva e a cobrança súbita abalaram a relação entre os dois, fazendo com que Inácio deixasse de confiar em Cirilo e passasse a encará-lo com profunda desconfiança. O silêncio tenso que se seguiu evidenciou o distanciamento imediato provocado pela cobrança desmedida."
+  },
+  {
+   "event_id": "24a5899b-d24e-4748-9485-5096f2ceea34",
+   "prose": "Abalado pela desconfiança recente e pelo rumo dos acontecimentos, Inácio procurou Joana em Porto-Lume para revelar o que havia feito. Diante de sua mãe, ele não escondeu o erro que cometera ao ceder às exigências anteriores.\n— Eu entreguei o mapa das muralhas a Cirilo e preciso da sua proteção agora — confessou Inácio, buscando o amparo dela com urgência.\nAo admitir o fato e pedir abrigo, o filho selou uma nova aliança com Joana, unindo-se a ela contra a ameaça comum. Essa decisão consumou o rompimento definitivo com Cirilo, transformando a antiga ligação em uma rivalidade declarada."
+  },
+  {
+   "event_id": "350f50f1-6b10-4950-9274-e3d3c2d7164b",
+   "prose": "Determinada a agir sem demora em Porto-Lume, Joana convocou seus subordinados imediatos para conter a ameaça que pairava sobre a cidade. Diante da tropa perfilada, ela assumiu a liderança com firmeza e emitiu as instruções precisas para a intervenção.\n— Prendam Cirilo imediatamente e confisquem o mapa das muralhas que está com ele — ordenou Joana à guarda de Porto-Lume, com a voz cortante.\nAo dar a ordem contra o rival, a antiga desconfiança que Joana nutria por Cirilo se transformou em um profundo ressentimento pelas ações dele. Os guardas partiram prontamente para cumprir a determinação, prontos para capturar o homem e recuperar o documento estratégico."
+  },
+  {
+   "event_id": "da9ed03a-72b4-48df-b86d-da2e85902196",
+   "prose": "A notícia da captura de Cirilo espalhou-se rapidamente pelas ruelas de Porto-Lume, forçando Amélia a agir para não ter o mesmo destino. Em meio ao alvoroço provocado pelas patrulhas, ela tentou fugir da cidade para escapar do cerco montado pela guarda de Porto-Lume. A queda do parceiro fez ruir a segurança que sentia, levando-a a desconfiar de Cirilo e dos passos que culminaram naquele desfecho. Ao mesmo tempo, a perseguição deflagrada colocou-a em rota direta de colisão contra as ordens vigentes, tornando Amélia uma rival declarada de Joana. Apressando o passo pelas saídas do local, ela buscou qualquer brecha que lhe permitisse evitar as patrulhas e consumar sua fuga."
+  },
+  {
+   "event_id": "97f3843b-fcc5-4789-9ca4-752a1ad04808",
+   "prose": "A corrida desabalada de Amélia pelos becos de Porto-Lume foi bruscamente interrompida quando Simeão surgiu em seu caminho, bloqueando a passagem e contendo seus movimentos. Sem hesitar, ele a subjugou no local e a conduziu diretamente aos homens que patrulhavam as imediações sob as ordens da liderança da cidade. Ao render a fugitiva e entregá-la à guarda de Porto-Lume, Simeão colocou-se abertamente contra ela, tornando-se rival de Amélia naquele mesmo instante. O ato consumou também uma mudança decisiva em sua lealdade, fazendo com que Simeão passasse a ser aliado de Joana ao colaborar ativamente com suas forças. Sob a custódia dos soldados que serviam ao comando vigente, a mulher perdeu qualquer chance de escapar pelas ruelas."
+  },
+  {
+   "event_id": "226092e6-bba9-4eb0-ba1d-92a4dc8abf53",
+   "prose": "Joana aproximou-se da prisioneira mantida sob a estrita vigilância da guarda de Porto-Lume, decidida a extrair a verdade sem mais delongas. Diante da mulher contida pelos soldados, Joana assumiu de vez o comando sobre ela, encarando-a com um ressentimento amargo que transparecia em seu semblante severo.\n— Diga agora quais mensagens você enviou ao exército inimigo — exigiu Joana, fitando a rival nos olhos.\nA determinação de Joana em arrancar os segredos da aliada dos invasores ecoou com autoridade incontestável no recinto. Sem desviar a atenção, ela aguardou as respostas que revelariam o teor das comunicações clandestinas remetidas às forças rivais."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7f925ac3-6533-4401-878e-070f96527800",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "c7bd0e69-a684-4b74-b21f-975424a49253",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d59d71d8-1bbf-4582-b549-00daab51d530",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "345ca536-8024-4ddd-ab7d-d2f200880145",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "63177b8f-6263-486d-980b-166d750dcb5c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "23a8b19f-f6d0-4478-a701-e9ab559daeda",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "2689ef6b-0c77-4669-ab0d-5371f16de688",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "0037d9bd-00a4-4432-a176-06eeccbe4d30",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "4baae53f-3763-4fde-88cc-2e4d65f87487",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Simeão aborda Joana nas ruas de Porto-Lume e relata ter visto Cirilo receber um tapete suspeito durante a madrugada."
+   },
+   {
+    "id": "22f9e1a8-ca69-40fe-90b9-f53a7475df6e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Joana ordena à guarda de Porto-Lume que vigie a residência de Cirilo e intercepte qualquer carregamento de tapete com mensagens cifradas."
+   },
+   {
+    "id": "6dcb38bf-3bf2-4a23-ad5b-1a084690f32d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Cirilo percebe a vigilância da guarda de Porto-Lume e alerta Amélia para esconder o tapete com mensagens cifradas."
+   },
+   {
+    "id": "fcd805d9-df8f-446a-a83e-5dcdfcf5cda2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Amélia destrói o tapete com mensagens cifradas em sua oficina para impedir que a guarda de Porto-Lume encontre as provas da conspiração."
+   },
+   {
+    "id": "55f5f758-95bf-40bd-bfcd-54092b8aa77c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Cirilo pressiona Inácio para obter uma cópia de segurança do mapa das muralhas após o plano dos tapetes falhar."
+   },
+   {
+    "id": "24a5899b-d24e-4748-9485-5096f2ceea34",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Inácio confessa a Joana que entregou o mapa das muralhas a Cirilo e pede sua proteção."
+   },
+   {
+    "id": "350f50f1-6b10-4950-9274-e3d3c2d7164b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Joana comanda a guarda de Porto-Lume para prender Cirilo e confiscar o mapa das muralhas."
+   },
+   {
+    "id": "da9ed03a-72b4-48df-b86d-da2e85902196",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Amélia tenta fugir de Porto-Lume após a prisão de Cirilo para escapar da guarda de Porto-Lume."
+   },
+   {
+    "id": "97f3843b-fcc5-4789-9ca4-752a1ad04808",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Simeão intercepta Amélia durante sua fuga nos becos de Porto-Lume e a entrega à guarda de Porto-Lume."
+   },
+   {
+    "id": "226092e6-bba9-4eb0-ba1d-92a4dc8abf53",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Joana interroga Amélia sob custódia da guarda de Porto-Lume para descobrir as mensagens enviadas ao exército inimigo."
+   }
+  ],
+  "edges": [
+   {
+    "source": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "target": "63177b8f-6263-486d-980b-166d750dcb5c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "target": "c7bd0e69-a684-4b74-b21f-975424a49253",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "target": "23a8b19f-f6d0-4478-a701-e9ab559daeda",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "target": "7f925ac3-6533-4401-878e-070f96527800",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "4baae53f-3763-4fde-88cc-2e4d65f87487",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "target": "7f925ac3-6533-4401-878e-070f96527800",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "22f9e1a8-ca69-40fe-90b9-f53a7475df6e",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "target": "7f925ac3-6533-4401-878e-070f96527800",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "350f50f1-6b10-4950-9274-e3d3c2d7164b",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "target": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "226092e6-bba9-4eb0-ba1d-92a4dc8abf53",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "target": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "226092e6-bba9-4eb0-ba1d-92a4dc8abf53",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "7f925ac3-6533-4401-878e-070f96527800",
+    "target": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7f925ac3-6533-4401-878e-070f96527800",
+    "target": "23a8b19f-f6d0-4478-a701-e9ab559daeda",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7f925ac3-6533-4401-878e-070f96527800",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "6dcb38bf-3bf2-4a23-ad5b-1a084690f32d",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "target": "7f925ac3-6533-4401-878e-070f96527800",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "target": "7f925ac3-6533-4401-878e-070f96527800",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "da9ed03a-72b4-48df-b86d-da2e85902196",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "target": "23a8b19f-f6d0-4478-a701-e9ab559daeda",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "da9ed03a-72b4-48df-b86d-da2e85902196",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "c7bd0e69-a684-4b74-b21f-975424a49253",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c7bd0e69-a684-4b74-b21f-975424a49253",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "24a5899b-d24e-4748-9485-5096f2ceea34",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "c7bd0e69-a684-4b74-b21f-975424a49253",
+    "target": "7f925ac3-6533-4401-878e-070f96527800",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c7bd0e69-a684-4b74-b21f-975424a49253",
+    "target": "7f925ac3-6533-4401-878e-070f96527800",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "55f5f758-95bf-40bd-bfcd-54092b8aa77c",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "c7bd0e69-a684-4b74-b21f-975424a49253",
+    "target": "7f925ac3-6533-4401-878e-070f96527800",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "24a5899b-d24e-4748-9485-5096f2ceea34",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "d59d71d8-1bbf-4582-b549-00daab51d530",
+    "target": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "97f3843b-fcc5-4789-9ca4-752a1ad04808",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "d59d71d8-1bbf-4582-b549-00daab51d530",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "97f3843b-fcc5-4789-9ca4-752a1ad04808",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "63177b8f-6263-486d-980b-166d750dcb5c",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "23a8b19f-f6d0-4478-a701-e9ab559daeda",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "426a37c1-e17a-4f9c-8299-f34b76d59ecb",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4baae53f-3763-4fde-88cc-2e4d65f87487",
+    "target": "d59d71d8-1bbf-4582-b549-00daab51d530",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4baae53f-3763-4fde-88cc-2e4d65f87487",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4baae53f-3763-4fde-88cc-2e4d65f87487",
+    "target": "0037d9bd-00a4-4432-a176-06eeccbe4d30",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4baae53f-3763-4fde-88cc-2e4d65f87487",
+    "target": "22f9e1a8-ca69-40fe-90b9-f53a7475df6e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O relato de Simeão sobre a entrega noturna do tapete a Cirilo motiva Joana a ordenar a vigilância sobre o embaixador."
+   },
+   {
+    "source": "22f9e1a8-ca69-40fe-90b9-f53a7475df6e",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "22f9e1a8-ca69-40fe-90b9-f53a7475df6e",
+    "target": "63177b8f-6263-486d-980b-166d750dcb5c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "22f9e1a8-ca69-40fe-90b9-f53a7475df6e",
+    "target": "7f925ac3-6533-4401-878e-070f96527800",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "22f9e1a8-ca69-40fe-90b9-f53a7475df6e",
+    "target": "0037d9bd-00a4-4432-a176-06eeccbe4d30",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "22f9e1a8-ca69-40fe-90b9-f53a7475df6e",
+    "target": "6dcb38bf-3bf2-4a23-ad5b-1a084690f32d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem de Joana de cercar a residência de Cirilo faz com que ele note a presença dos guardas e procure Amélia para evitar o flagrante."
+   },
+   {
+    "source": "6dcb38bf-3bf2-4a23-ad5b-1a084690f32d",
+    "target": "7f925ac3-6533-4401-878e-070f96527800",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6dcb38bf-3bf2-4a23-ad5b-1a084690f32d",
+    "target": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6dcb38bf-3bf2-4a23-ad5b-1a084690f32d",
+    "target": "0037d9bd-00a4-4432-a176-06eeccbe4d30",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6dcb38bf-3bf2-4a23-ad5b-1a084690f32d",
+    "target": "fcd805d9-df8f-446a-a83e-5dcdfcf5cda2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Cirilo sobre a vigilância da guarda levou Amélia a agir para eliminar o tapete com mensagens cifradas."
+   },
+   {
+    "source": "fcd805d9-df8f-446a-a83e-5dcdfcf5cda2",
+    "target": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fcd805d9-df8f-446a-a83e-5dcdfcf5cda2",
+    "target": "0037d9bd-00a4-4432-a176-06eeccbe4d30",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fcd805d9-df8f-446a-a83e-5dcdfcf5cda2",
+    "target": "63177b8f-6263-486d-980b-166d750dcb5c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fcd805d9-df8f-446a-a83e-5dcdfcf5cda2",
+    "target": "55f5f758-95bf-40bd-bfcd-54092b8aa77c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A destruição do tapete com mensagens força Cirilo a buscar uma via alternativa para repassar informações ao exército inimigo."
+   },
+   {
+    "source": "55f5f758-95bf-40bd-bfcd-54092b8aa77c",
+    "target": "7f925ac3-6533-4401-878e-070f96527800",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "55f5f758-95bf-40bd-bfcd-54092b8aa77c",
+    "target": "c7bd0e69-a684-4b74-b21f-975424a49253",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "55f5f758-95bf-40bd-bfcd-54092b8aa77c",
+    "target": "2689ef6b-0c77-4669-ab0d-5371f16de688",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "55f5f758-95bf-40bd-bfcd-54092b8aa77c",
+    "target": "24a5899b-d24e-4748-9485-5096f2ceea34",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A pressão e ameaça de Cirilo fazem Inácio perceber o perigo da traição e buscar o apoio de sua mãe."
+   },
+   {
+    "source": "24a5899b-d24e-4748-9485-5096f2ceea34",
+    "target": "c7bd0e69-a684-4b74-b21f-975424a49253",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "24a5899b-d24e-4748-9485-5096f2ceea34",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "24a5899b-d24e-4748-9485-5096f2ceea34",
+    "target": "2689ef6b-0c77-4669-ab0d-5371f16de688",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "24a5899b-d24e-4748-9485-5096f2ceea34",
+    "target": "350f50f1-6b10-4950-9274-e3d3c2d7164b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Inácio revela a traição de Cirilo e a perda do mapa das muralhas."
+   },
+   {
+    "source": "350f50f1-6b10-4950-9274-e3d3c2d7164b",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "350f50f1-6b10-4950-9274-e3d3c2d7164b",
+    "target": "63177b8f-6263-486d-980b-166d750dcb5c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "350f50f1-6b10-4950-9274-e3d3c2d7164b",
+    "target": "7f925ac3-6533-4401-878e-070f96527800",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "350f50f1-6b10-4950-9274-e3d3c2d7164b",
+    "target": "2689ef6b-0c77-4669-ab0d-5371f16de688",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "350f50f1-6b10-4950-9274-e3d3c2d7164b",
+    "target": "da9ed03a-72b4-48df-b86d-da2e85902196",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A prisão de Cirilo por Joana faz Amélia temer ser descoberta pela guarda."
+   },
+   {
+    "source": "350f50f1-6b10-4950-9274-e3d3c2d7164b",
+    "target": "226092e6-bba9-4eb0-ba1d-92a4dc8abf53",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A prisão de Cirilo e a apreensão do mapa impulsionam Joana a desarticular toda a rede de traição antes da chegada do inimigo."
+   },
+   {
+    "source": "da9ed03a-72b4-48df-b86d-da2e85902196",
+    "target": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "da9ed03a-72b4-48df-b86d-da2e85902196",
+    "target": "63177b8f-6263-486d-980b-166d750dcb5c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "da9ed03a-72b4-48df-b86d-da2e85902196",
+    "target": "345ca536-8024-4ddd-ab7d-d2f200880145",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "da9ed03a-72b4-48df-b86d-da2e85902196",
+    "target": "97f3843b-fcc5-4789-9ca4-752a1ad04808",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A tentativa de fuga de Amélia permite que Simeão a aviste e a capture nas ruas de Porto-Lume."
+   },
+   {
+    "source": "97f3843b-fcc5-4789-9ca4-752a1ad04808",
+    "target": "d59d71d8-1bbf-4582-b549-00daab51d530",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "97f3843b-fcc5-4789-9ca4-752a1ad04808",
+    "target": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "97f3843b-fcc5-4789-9ca4-752a1ad04808",
+    "target": "63177b8f-6263-486d-980b-166d750dcb5c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "97f3843b-fcc5-4789-9ca4-752a1ad04808",
+    "target": "226092e6-bba9-4eb0-ba1d-92a4dc8abf53",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A captura de Amélia por Simeão e sua entrega à guarda permite que Joana a interrogue."
+   },
+   {
+    "source": "226092e6-bba9-4eb0-ba1d-92a4dc8abf53",
+    "target": "5703a5ee-c1fa-4082-9a04-e9dc6b989615",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "226092e6-bba9-4eb0-ba1d-92a4dc8abf53",
+    "target": "66865dd7-773e-4006-836c-15f28e5d21a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "226092e6-bba9-4eb0-ba1d-92a4dc8abf53",
+    "target": "63177b8f-6263-486d-980b-166d750dcb5c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "226092e6-bba9-4eb0-ba1d-92a4dc8abf53",
+    "target": "23a8b19f-f6d0-4478-a701-e9ab559daeda",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

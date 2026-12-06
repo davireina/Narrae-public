@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c35-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Olga teme que Carla revele a anomalia sob pressão, mas a conversa em que Carla soube da carga dobrada ocorreu em particular no §1, e o texto não mostra Olga descobrindo que ela sabe; é possível, porém, que Olga apenas suspeite disso."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c26-c2",
+ "condition": "C2",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Nelson fala das notas que não podiam continuar na pasta, mas o §7 não mostra Josiane lhe contando que os comprovantes estavam na pasta ou que Arnaldo os retirou, como ela viu no §5."
+  }
+ ]
+}

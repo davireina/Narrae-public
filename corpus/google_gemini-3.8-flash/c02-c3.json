@@ -1,0 +1,1498 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c02-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No planalto de Sarmento, os clãs do Lobo e das Garças renovam sua aliança na assembleia da lua cheia, em três dias. Úrsula, chefe do clã do Lobo, confia no irmão Dâmaso, casado com Cândida, filha de Elmo, chefe das Garças. Dâmaso e Elmo combinaram em segredo abrir o desfiladeiro aos cavaleiros do norte em troca das terras do rio. Cândida sabe que o pai pretende, depois do acordo, trair também Dâmaso e ficar com tudo. O batedor Rufino achou rastros de cavaleiros do norte no desfiladeiro, mas não sabe quem os chamou.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "2400f65a-29ef-45af-a0ff-fda703378e43",
+   "name": "Úrsula",
+   "entity_type": "character"
+  },
+  {
+   "id": "abad5f11-7e66-482a-a46b-692513e18dfa",
+   "name": "Dâmaso",
+   "entity_type": "character"
+  },
+  {
+   "id": "ecc66487-745b-48c5-bb0e-951a04293251",
+   "name": "Elmo",
+   "entity_type": "character"
+  },
+  {
+   "id": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+   "name": "Cândida",
+   "entity_type": "character"
+  },
+  {
+   "id": "84b18a0b-8f64-4f5e-a339-66aa0edd17ce",
+   "name": "Rufino",
+   "entity_type": "character"
+  },
+  {
+   "id": "1360dd7b-cf8d-4f59-bd1e-c8e4a1dde91b",
+   "name": "clã do Lobo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "a791385d-23b6-464b-89ad-a659eb87b466",
+   "name": "clã das Garças",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "1809c333-60db-4b9a-a6b9-5e6e4bb6040b",
+   "name": "cavaleiros do norte",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "1a35f68a-3d30-4033-9b91-acafdea0f81f",
+   "name": "planalto de Sarmento",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "3536b982-80e8-4657-bb92-cd3c69988c1a",
+   "name": "desfiladeiro",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4714d9e6-3213-478e-8fdb-c3277e57a15c",
+   "name": "terras do rio",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+ "events": [
+  {
+   "event_id": "9f3407c0-d898-4f00-98e8-3be679709e02",
+   "prose": "O vento cortante soprava sobre o planalto de Sarmento quando Rufino se aproximou de Úrsula para dar o informe. Ele conteve o passo diante dela, trazendo a notícia que acabara de confirmar no terreno acidentado. — Encontrei rastros recentes dos cavaleiros do norte no desfiladeiro — relatou ele, com a voz firme. Úrsula ouviu a revelação com atenção imediata, voltando o olhar na direção da passagem pedregosa. Diante daquela constatação, os dois permaneceram em silêncio por um breve instante, cientes da proximidade daquela tropa."
+  },
+  {
+   "event_id": "bb6dabde-d775-475b-9475-a4e7a161b8c2",
+   "prose": "Sem perder tempo, Úrsula mandou chamar Dâmaso para partilhar o que acabara de saber. O irmão atendeu prontamente ao chamado dela ali mesmo, sob a amplidão batida do planalto de Sarmento. Confiando nele, Úrsula foi direta ao ponto e transmitiu o informe de Rufino. — Rufino encontrou rastros recentes dos cavaleiros do norte no desfiladeiro — disse ela, fitando-o com gravidade. Dâmaso escutou o relato da irmã, recebendo a confirmação sobre os sinais deixados pela tropa na passagem."
+  },
+  {
+   "event_id": "cef9b2e4-37e3-434d-a991-82d38decd767",
+   "prose": "Logo depois, Dâmaso procurou Cândida em segredo para lhe transmitir o informe sem que outros notassem. Ele se aproximou da esposa com cautela, medindo as palavras antes de romper a reserva do encontro. — Encontraram rastros recentes dos cavaleiros do norte no desfiladeiro — revelou ele em tom baixo. Cândida recebeu a notícia com atenção contida, assimilando o que o marido acabava de lhe confiar."
+  },
+  {
+   "event_id": "1268a4fc-c641-4690-a760-3659e364e59f",
+   "prose": "Diante do que acabara de ouvir do marido, Cândida deu um passo à frente e decidiu expor a verdade que guardava. Ela fitou Dâmaso com seriedade antes de romper a confidência sobre o próprio pai. — Elmo planeja trair você após o acordo com os cavaleiros do norte e tomar todas as terras para si — revelou ela, em voz baixa e firme. O impacto daquelas palavras atingiu Dâmaso em cheio, desfazendo no mesmo instante a aliança que mantinha com o sogro. Abalado pela descoberta, ele sentiu a desconfiança em relação a Elmo se instalar de forma irreversível enquanto assimilava o aviso da esposa."
+  },
+  {
+   "event_id": "9649d68c-90e7-4f10-acf4-fd9f196cb976",
+   "prose": "Dâmaso foi ao encontro de Úrsula sem hesitar, decidido a desatar o peso do segredo diante da irmã. Ao ficar a sós com ela, encarou-a com rigidez e confessou a trama em que havia se envolvido. — Eu e Elmo combinamos abrir o desfiladeiro aos cavaleiros do norte em troca da posse das terras do rio, traindo o clã do Lobo — declarou ele, sem rodeios. Antes que ela pudesse reagir, Dâmaso completou a confissão sobre as verdadeiras intenções do sogro: — Mas Elmo planeja me trair após o acordo com os cavaleiros e tomar todas as terras para si. Ao expor a conjura, Dâmaso rompeu em definitivo qualquer laço com o sogro, tornando-se rival de Elmo a partir daquele momento. Úrsula ouviu a admissão do irmão em silêncio, absorvendo a gravidade da conspiração que ele acabara de desvendar."
+  },
+  {
+   "event_id": "ff893aa9-1697-4c4d-b30b-b5ca9520b80d",
+   "prose": "A indignação de Úrsula irrompeu no instante em que as palavras do irmão se calaram. Ela deu um passo vigoroso em direção a Dâmaso, tomada pela cólera diante do pacto que ele havia firmado com o sogro. — Você conspirou com Elmo para entregar a nossa gente, e agora vem me pedir clemência? — confrontou ela, com a voz carregada de revolta. Fitando o irmão com desprezo implacável, Úrsula sentenciou a ruptura irrevogável entre os dois: — A confiança que eu tinha em você acabou para sempre. Com aquela declaração irada, a certeza que outrora os unia desfez-se em desconfiança mútua, marcando a distância incontornável que agora os separava."
+  },
+  {
+   "event_id": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+   "prose": "No planalto de Sarmento, Úrsula procurou Rufino com a determinação endurecida pela traição recém-descoberta. Ela encarou o subordinado com severidade e transmitiu as ordens sem hesitar. — Dobre a vigilância no desfiladeiro e prepare guerreiros do clã do Lobo para emboscar qualquer invasão de cavaleiros do norte — comandou ela, com voz firme e imperativa. Rufino assentiu diante da determinação de sua líder, ciente do perigo iminente que rondava a passagem. Com aquele comando, a desconfiança de Úrsula em relação a Elmo consumou-se de vez, tornando-a declaradamente rival do conspirador."
+  },
+  {
+   "event_id": "7fbc4188-6286-422e-9f7b-282e8f7d3750",
+   "prose": "Ainda no planalto de Sarmento, Cândida aproximou-se do marido com a urgência estampada no semblante. Olhando firmemente para Dâmaso, ela advertiu-o sobre o perigo iminente que os cercava após o confronto com a cunhada. — Úrsula não vai perdoar você, e nós precisamos fugir daqui juntos antes da assembleia na lua cheia — propôs ela, em tom decidido. Com essas palavras, a desconfiança de Cândida em relação ao próprio pai consumou-se de vez, transformando-a em rival de Elmo. Dâmaso escutou a proposta da esposa em silêncio, ciente do prazo estreito que lhes restava até a reunião dos clãs."
+  },
+  {
+   "event_id": "c31355be-2eb6-4c9c-beba-04f7f25603a6",
+   "prose": "Dâmaso assentiu com gravidade, acolhendo sem hesitar o apelo de Cândida. — Você tem razão, nós partiremos em segredo antes que a assembleia da lua cheia se reúna — declarou ele, firmando o pacto com a esposa. Juntos, os dois começaram a alinhar os detalhes da fuga para deixarem o planalto de Sarmento sem levantar suspeitas. A concordância selou uma aliança definitiva entre marido e mulher diante da ameaça que os cercava. Unidos pelo mesmo propósito, eles acertaram os últimos passos da partida clandestina que definiria o destino de ambos."
+  },
+  {
+   "event_id": "aa1403eb-6115-465b-937d-5edee9707171",
+   "prose": "No planalto de Sarmento, Úrsula reuniu Rufino e os guerreiros do clã do Lobo para conter a ameaça que se alastrava. Tomada pela severidade, ela mirou o subordinado e ditou as novas ordens sem vacilar. — Capturem e prendam Dâmaso por traição ao clã do Lobo antes que ele fuja ou alerte Elmo — determinou ela, com voz cortante. Rufino recebeu o comando de imediato, preparando seus homens para interceptar o traidor. Com essa ordem decisiva, rompeu-se o último laço fraterno, tornando Úrsula abertamente rival de Dâmaso."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "84b18a0b-8f64-4f5e-a339-66aa0edd17ce",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "1360dd7b-cf8d-4f59-bd1e-c8e4a1dde91b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "a791385d-23b6-464b-89ad-a659eb87b466",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "1809c333-60db-4b9a-a6b9-5e6e4bb6040b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "1a35f68a-3d30-4033-9b91-acafdea0f81f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "3536b982-80e8-4657-bb92-cd3c69988c1a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4714d9e6-3213-478e-8fdb-c3277e57a15c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "55c261f2-1740-49f4-993a-162821c2f556",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O clã do Lobo e o clã das Garças têm uma assembleia marcada para a lua cheia em três dias no planalto de Sarmento para renovar a aliança."
+   },
+   {
+    "id": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Dâmaso e Elmo combinaram abrir o desfiladeiro aos cavaleiros do norte em troca da posse das terras do rio."
+   },
+   {
+    "id": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Elmo planeja trair Dâmaso após o acordo com os cavaleiros do norte e tomar todas as terras para si."
+   },
+   {
+    "id": "70fc5687-4367-419f-81d8-48e303178470",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Há rastros recentes dos cavaleiros do norte no desfiladeiro."
+   },
+   {
+    "id": "07fec77e-48d4-42d4-9500-7bbb38aeaadc",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "2cff468f-966e-4419-b338-c0c21b478306",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "9c68d2cf-c531-4ee5-8d27-b392391d8b85",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "22b4a21a-7c1c-4d14-bb7f-999c3a6c152f",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "ab93a797-2da8-405f-804b-71b8bbc6c446",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "9f3407c0-d898-4f00-98e8-3be679709e02",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Rufino relata a Úrsula ter encontrado rastros recentes dos cavaleiros do norte no desfiladeiro."
+   },
+   {
+    "id": "bb6dabde-d775-475b-9475-a4e7a161b8c2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Úrsula convoca Dâmaso e relata a ele que Rufino encontrou rastros recentes dos cavaleiros do norte no desfiladeiro."
+   },
+   {
+    "id": "cef9b2e4-37e3-434d-a991-82d38decd767",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Dâmaso procura Cândida em segredo e conta a ela que rastros dos cavaleiros do norte foram achados no desfiladeiro."
+   },
+   {
+    "id": "1268a4fc-c641-4690-a760-3659e364e59f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Cândida revela a Dâmaso que Elmo planeja traí-lo após o acordo com os cavaleiros do norte e tomar todas as terras para si."
+   },
+   {
+    "id": "9649d68c-90e7-4f10-acf4-fd9f196cb976",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Dâmaso procura Úrsula e confessa a conspiração de Elmo para abrir o desfiladeiro aos cavaleiros do norte e trair o clã do Lobo."
+   },
+   {
+    "id": "ff893aa9-1697-4c4d-b30b-b5ca9520b80d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Úrsula confronta Dâmaso com fúria por seu conluio com Elmo e declara que a confiança entre os dois acabou."
+   },
+   {
+    "id": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Úrsula ordena a Rufino que dobre a vigilância no desfiladeiro e prepare guerreiros do clã do Lobo para emboscar qualquer invasão de cavaleiros do norte."
+   },
+   {
+    "id": "a08df4e7-605b-4111-89da-44a4376b2a30",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Úrsula ordenou a Rufino que mobilize sentinelas do clã do Lobo para vigiar o desfiladeiro contra uma invasão iminente."
+   },
+   {
+    "id": "7fbc4188-6286-422e-9f7b-282e8f7d3750",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Cândida adverte Dâmaso de que Úrsula não o perdoará e propõe que ambos fujam antes da assembleia na lua cheia."
+   },
+   {
+    "id": "1831ae9f-ff4e-46df-b6f1-45f66826a5ca",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Cândida propôs a Dâmaso que fujam juntos do planalto de Sarmento antes da assembleia da lua cheia."
+   },
+   {
+    "id": "c31355be-2eb6-4c9c-beba-04f7f25603a6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Dâmaso aceita a proposta de fuga de Cândida e combina com ela o plano de partirem em segredo antes da assembleia da lua cheia."
+   },
+   {
+    "id": "a3f5c628-f806-4609-b4ef-b5f3dd1e4fc8",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Dâmaso e Cândida concordaram formalmente em fugir juntos do planalto de Sarmento antes da assembleia da lua cheia."
+   },
+   {
+    "id": "aa1403eb-6115-465b-937d-5edee9707171",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Úrsula reúne Rufino e os guerreiros do clã do Lobo e ordena a captura de Dâmaso antes que ele fuja ou alerte Elmo."
+   },
+   {
+    "id": "cdc011ec-dc27-4e58-b3a1-0f094846a8e3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Úrsula ordenou a Rufino a captura e prisão de Dâmaso por traição ao clã do Lobo."
+   }
+  ],
+  "edges": [
+   {
+    "source": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "ff893aa9-1697-4c4d-b30b-b5ca9520b80d",
+    "time_index": 6,
+    "basis_facts": [
+     "08597f73-70ec-4483-a2b4-246f83847e1c"
+    ]
+   },
+   {
+    "source": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "aa1403eb-6115-465b-937d-5edee9707171",
+    "time_index": 10,
+    "basis_facts": [
+     "08597f73-70ec-4483-a2b4-246f83847e1c"
+    ]
+   },
+   {
+    "source": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "target": "1360dd7b-cf8d-4f59-bd1e-c8e4a1dde91b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+    "time_index": 7,
+    "basis_facts": [
+     "08597f73-70ec-4483-a2b4-246f83847e1c"
+    ]
+   },
+   {
+    "source": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+    "time_index": 7,
+    "basis_facts": [
+     "08597f73-70ec-4483-a2b4-246f83847e1c"
+    ]
+   },
+   {
+    "source": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "target": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "target": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "target": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c31355be-2eb6-4c9c-beba-04f7f25603a6",
+    "time_index": 9,
+    "basis_facts": [
+     "a3f5c628-f806-4609-b4ef-b5f3dd1e4fc8"
+    ]
+   },
+   {
+    "source": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "1268a4fc-c641-4690-a760-3659e364e59f",
+    "time_index": 4,
+    "basis_facts": [
+     "ca88fc12-04f6-4522-a691-5d7ffe89a429"
+    ]
+   },
+   {
+    "source": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "1268a4fc-c641-4690-a760-3659e364e59f",
+    "time_index": 4,
+    "basis_facts": [
+     "ca88fc12-04f6-4522-a691-5d7ffe89a429"
+    ]
+   },
+   {
+    "source": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9649d68c-90e7-4f10-acf4-fd9f196cb976",
+    "time_index": 5,
+    "basis_facts": [
+     "ca88fc12-04f6-4522-a691-5d7ffe89a429"
+    ]
+   },
+   {
+    "source": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "target": "a791385d-23b6-464b-89ad-a659eb87b466",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "target": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "father_of",
+    "axis": "kinship",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "7fbc4188-6286-422e-9f7b-282e8f7d3750",
+    "time_index": 8,
+    "basis_facts": [
+     "ca88fc12-04f6-4522-a691-5d7ffe89a429"
+    ]
+   },
+   {
+    "source": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "7fbc4188-6286-422e-9f7b-282e8f7d3750",
+    "time_index": 8,
+    "basis_facts": [
+     "ca88fc12-04f6-4522-a691-5d7ffe89a429"
+    ]
+   },
+   {
+    "source": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c31355be-2eb6-4c9c-beba-04f7f25603a6",
+    "time_index": 9,
+    "basis_facts": [
+     "a3f5c628-f806-4609-b4ef-b5f3dd1e4fc8"
+    ]
+   },
+   {
+    "source": "84b18a0b-8f64-4f5e-a339-66aa0edd17ce",
+    "target": "1360dd7b-cf8d-4f59-bd1e-c8e4a1dde91b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1360dd7b-cf8d-4f59-bd1e-c8e4a1dde91b",
+    "target": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1360dd7b-cf8d-4f59-bd1e-c8e4a1dde91b",
+    "target": "a791385d-23b6-464b-89ad-a659eb87b466",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a791385d-23b6-464b-89ad-a659eb87b466",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a791385d-23b6-464b-89ad-a659eb87b466",
+    "target": "1360dd7b-cf8d-4f59-bd1e-c8e4a1dde91b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c3d63ba3-a2f4-48cf-a627-7218c22bbcff",
+    "target": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "55c261f2-1740-49f4-993a-162821c2f556",
+    "target": "1360dd7b-cf8d-4f59-bd1e-c8e4a1dde91b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "55c261f2-1740-49f4-993a-162821c2f556",
+    "target": "a791385d-23b6-464b-89ad-a659eb87b466",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "55c261f2-1740-49f4-993a-162821c2f556",
+    "target": "1a35f68a-3d30-4033-9b91-acafdea0f81f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "target": "1809c333-60db-4b9a-a6b9-5e6e4bb6040b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "target": "3536b982-80e8-4657-bb92-cd3c69988c1a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "target": "4714d9e6-3213-478e-8fdb-c3277e57a15c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "70fc5687-4367-419f-81d8-48e303178470",
+    "target": "1809c333-60db-4b9a-a6b9-5e6e4bb6040b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "70fc5687-4367-419f-81d8-48e303178470",
+    "target": "3536b982-80e8-4657-bb92-cd3c69988c1a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "07fec77e-48d4-42d4-9500-7bbb38aeaadc",
+    "target": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "07fec77e-48d4-42d4-9500-7bbb38aeaadc",
+    "target": "55c261f2-1740-49f4-993a-162821c2f556",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "07fec77e-48d4-42d4-9500-7bbb38aeaadc",
+    "target": "70fc5687-4367-419f-81d8-48e303178470",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "07fec77e-48d4-42d4-9500-7bbb38aeaadc",
+    "target": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "07fec77e-48d4-42d4-9500-7bbb38aeaadc",
+    "target": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "07fec77e-48d4-42d4-9500-7bbb38aeaadc",
+    "target": "a08df4e7-605b-4111-89da-44a4376b2a30",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "07fec77e-48d4-42d4-9500-7bbb38aeaadc",
+    "target": "cdc011ec-dc27-4e58-b3a1-0f094846a8e3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "2cff468f-966e-4419-b338-c0c21b478306",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "2cff468f-966e-4419-b338-c0c21b478306",
+    "target": "55c261f2-1740-49f4-993a-162821c2f556",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "2cff468f-966e-4419-b338-c0c21b478306",
+    "target": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "2cff468f-966e-4419-b338-c0c21b478306",
+    "target": "70fc5687-4367-419f-81d8-48e303178470",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "2cff468f-966e-4419-b338-c0c21b478306",
+    "target": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "2cff468f-966e-4419-b338-c0c21b478306",
+    "target": "1831ae9f-ff4e-46df-b6f1-45f66826a5ca",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "2cff468f-966e-4419-b338-c0c21b478306",
+    "target": "a3f5c628-f806-4609-b4ef-b5f3dd1e4fc8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "9c68d2cf-c531-4ee5-8d27-b392391d8b85",
+    "target": "ecc66487-745b-48c5-bb0e-951a04293251",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "9c68d2cf-c531-4ee5-8d27-b392391d8b85",
+    "target": "55c261f2-1740-49f4-993a-162821c2f556",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9c68d2cf-c531-4ee5-8d27-b392391d8b85",
+    "target": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9c68d2cf-c531-4ee5-8d27-b392391d8b85",
+    "target": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "22b4a21a-7c1c-4d14-bb7f-999c3a6c152f",
+    "target": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "22b4a21a-7c1c-4d14-bb7f-999c3a6c152f",
+    "target": "55c261f2-1740-49f4-993a-162821c2f556",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "22b4a21a-7c1c-4d14-bb7f-999c3a6c152f",
+    "target": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "22b4a21a-7c1c-4d14-bb7f-999c3a6c152f",
+    "target": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "22b4a21a-7c1c-4d14-bb7f-999c3a6c152f",
+    "target": "70fc5687-4367-419f-81d8-48e303178470",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "22b4a21a-7c1c-4d14-bb7f-999c3a6c152f",
+    "target": "1831ae9f-ff4e-46df-b6f1-45f66826a5ca",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "22b4a21a-7c1c-4d14-bb7f-999c3a6c152f",
+    "target": "a3f5c628-f806-4609-b4ef-b5f3dd1e4fc8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "ab93a797-2da8-405f-804b-71b8bbc6c446",
+    "target": "84b18a0b-8f64-4f5e-a339-66aa0edd17ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "ab93a797-2da8-405f-804b-71b8bbc6c446",
+    "target": "55c261f2-1740-49f4-993a-162821c2f556",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ab93a797-2da8-405f-804b-71b8bbc6c446",
+    "target": "70fc5687-4367-419f-81d8-48e303178470",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ab93a797-2da8-405f-804b-71b8bbc6c446",
+    "target": "a08df4e7-605b-4111-89da-44a4376b2a30",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "ab93a797-2da8-405f-804b-71b8bbc6c446",
+    "target": "cdc011ec-dc27-4e58-b3a1-0f094846a8e3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "9f3407c0-d898-4f00-98e8-3be679709e02",
+    "target": "84b18a0b-8f64-4f5e-a339-66aa0edd17ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9f3407c0-d898-4f00-98e8-3be679709e02",
+    "target": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9f3407c0-d898-4f00-98e8-3be679709e02",
+    "target": "70fc5687-4367-419f-81d8-48e303178470",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9f3407c0-d898-4f00-98e8-3be679709e02",
+    "target": "70fc5687-4367-419f-81d8-48e303178470",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9f3407c0-d898-4f00-98e8-3be679709e02",
+    "target": "bb6dabde-d775-475b-9475-a4e7a161b8c2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O aviso de Rufino leva Úrsula a procurar seu irmão de confiança antes da assembleia."
+   },
+   {
+    "source": "bb6dabde-d775-475b-9475-a4e7a161b8c2",
+    "target": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bb6dabde-d775-475b-9475-a4e7a161b8c2",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bb6dabde-d775-475b-9475-a4e7a161b8c2",
+    "target": "70fc5687-4367-419f-81d8-48e303178470",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bb6dabde-d775-475b-9475-a4e7a161b8c2",
+    "target": "70fc5687-4367-419f-81d8-48e303178470",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "bb6dabde-d775-475b-9475-a4e7a161b8c2",
+    "target": "55c261f2-1740-49f4-993a-162821c2f556",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bb6dabde-d775-475b-9475-a4e7a161b8c2",
+    "target": "cef9b2e4-37e3-434d-a991-82d38decd767",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Dâmaso foi informado por Úrsula sobre os rastros e decide avisar sua esposa Cândida."
+   },
+   {
+    "source": "cef9b2e4-37e3-434d-a991-82d38decd767",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "cef9b2e4-37e3-434d-a991-82d38decd767",
+    "target": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "cef9b2e4-37e3-434d-a991-82d38decd767",
+    "target": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "cef9b2e4-37e3-434d-a991-82d38decd767",
+    "target": "70fc5687-4367-419f-81d8-48e303178470",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "cef9b2e4-37e3-434d-a991-82d38decd767",
+    "target": "70fc5687-4367-419f-81d8-48e303178470",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "cef9b2e4-37e3-434d-a991-82d38decd767",
+    "target": "1268a4fc-c641-4690-a760-3659e364e59f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Dâmaso procurou Cândida para contar sobre os cavaleiros do norte, levando-a a alertá-lo da traição iminente de seu pai."
+   },
+   {
+    "source": "1268a4fc-c641-4690-a760-3659e364e59f",
+    "target": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1268a4fc-c641-4690-a760-3659e364e59f",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1268a4fc-c641-4690-a760-3659e364e59f",
+    "target": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1268a4fc-c641-4690-a760-3659e364e59f",
+    "target": "70fc5687-4367-419f-81d8-48e303178470",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1268a4fc-c641-4690-a760-3659e364e59f",
+    "target": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1268a4fc-c641-4690-a760-3659e364e59f",
+    "target": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "1268a4fc-c641-4690-a760-3659e364e59f",
+    "target": "9649d68c-90e7-4f10-acf4-fd9f196cb976",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Cândida sobre a iminente traição de Elmo leva Dâmaso a romper o pacto secreto e confessar tudo a Úrsula."
+   },
+   {
+    "source": "9649d68c-90e7-4f10-acf4-fd9f196cb976",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9649d68c-90e7-4f10-acf4-fd9f196cb976",
+    "target": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9649d68c-90e7-4f10-acf4-fd9f196cb976",
+    "target": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9649d68c-90e7-4f10-acf4-fd9f196cb976",
+    "target": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9649d68c-90e7-4f10-acf4-fd9f196cb976",
+    "target": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9649d68c-90e7-4f10-acf4-fd9f196cb976",
+    "target": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9649d68c-90e7-4f10-acf4-fd9f196cb976",
+    "target": "ff893aa9-1697-4c4d-b30b-b5ca9520b80d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Dâmaso sobre a conspiração com Elmo provoca a reação e fúria de Úrsula."
+   },
+   {
+    "source": "9649d68c-90e7-4f10-acf4-fd9f196cb976",
+    "target": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Dâmaso confessou a traição de Elmo com os cavaleiros do norte para abrir o desfiladeiro."
+   },
+   {
+    "source": "ff893aa9-1697-4c4d-b30b-b5ca9520b80d",
+    "target": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ff893aa9-1697-4c4d-b30b-b5ca9520b80d",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ff893aa9-1697-4c4d-b30b-b5ca9520b80d",
+    "target": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ff893aa9-1697-4c4d-b30b-b5ca9520b80d",
+    "target": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ff893aa9-1697-4c4d-b30b-b5ca9520b80d",
+    "target": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Úrsula rompeu a confiança com Dâmaso e assume diretamente as defesas do clã."
+   },
+   {
+    "source": "ff893aa9-1697-4c4d-b30b-b5ca9520b80d",
+    "target": "7fbc4188-6286-422e-9f7b-282e8f7d3750",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ruptura violenta de Úrsula com Dâmaso faz Cândida teme pela vida de ambos."
+   },
+   {
+    "source": "ff893aa9-1697-4c4d-b30b-b5ca9520b80d",
+    "target": "c31355be-2eb6-4c9c-beba-04f7f25603a6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A ruptura de Úrsula com Dâmaso deixou-o sem saída a não ser aceitar a fuga."
+   },
+   {
+    "source": "ff893aa9-1697-4c4d-b30b-b5ca9520b80d",
+    "target": "aa1403eb-6115-465b-937d-5edee9707171",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão da traição de Dâmaso e a perda total de confiança levam Úrsula a querer neutralizá-lo como traidor."
+   },
+   {
+    "source": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+    "target": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+    "target": "84b18a0b-8f64-4f5e-a339-66aa0edd17ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+    "target": "3536b982-80e8-4657-bb92-cd3c69988c1a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+    "target": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+    "target": "70fc5687-4367-419f-81d8-48e303178470",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+    "target": "a08df4e7-605b-4111-89da-44a4376b2a30",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "1dba936d-aea7-4978-a5fc-e0fb60bb78cd",
+    "target": "aa1403eb-6115-465b-937d-5edee9707171",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A mobilização militar do clã do Lobo facilita a ordem de captura interna."
+   },
+   {
+    "source": "a08df4e7-605b-4111-89da-44a4376b2a30",
+    "target": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a08df4e7-605b-4111-89da-44a4376b2a30",
+    "target": "84b18a0b-8f64-4f5e-a339-66aa0edd17ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a08df4e7-605b-4111-89da-44a4376b2a30",
+    "target": "3536b982-80e8-4657-bb92-cd3c69988c1a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a08df4e7-605b-4111-89da-44a4376b2a30",
+    "target": "1360dd7b-cf8d-4f59-bd1e-c8e4a1dde91b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7fbc4188-6286-422e-9f7b-282e8f7d3750",
+    "target": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7fbc4188-6286-422e-9f7b-282e8f7d3750",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7fbc4188-6286-422e-9f7b-282e8f7d3750",
+    "target": "55c261f2-1740-49f4-993a-162821c2f556",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7fbc4188-6286-422e-9f7b-282e8f7d3750",
+    "target": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7fbc4188-6286-422e-9f7b-282e8f7d3750",
+    "target": "1831ae9f-ff4e-46df-b6f1-45f66826a5ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "7fbc4188-6286-422e-9f7b-282e8f7d3750",
+    "target": "c31355be-2eb6-4c9c-beba-04f7f25603a6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Cândida propôs que ambos fujam antes da assembleia para escapar da fúria de Úrsula."
+   },
+   {
+    "source": "1831ae9f-ff4e-46df-b6f1-45f66826a5ca",
+    "target": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1831ae9f-ff4e-46df-b6f1-45f66826a5ca",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c31355be-2eb6-4c9c-beba-04f7f25603a6",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c31355be-2eb6-4c9c-beba-04f7f25603a6",
+    "target": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c31355be-2eb6-4c9c-beba-04f7f25603a6",
+    "target": "1831ae9f-ff4e-46df-b6f1-45f66826a5ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c31355be-2eb6-4c9c-beba-04f7f25603a6",
+    "target": "55c261f2-1740-49f4-993a-162821c2f556",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c31355be-2eb6-4c9c-beba-04f7f25603a6",
+    "target": "a3f5c628-f806-4609-b4ef-b5f3dd1e4fc8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a3f5c628-f806-4609-b4ef-b5f3dd1e4fc8",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a3f5c628-f806-4609-b4ef-b5f3dd1e4fc8",
+    "target": "d5c9d6ed-f66f-4920-985d-c8d197d37c26",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a3f5c628-f806-4609-b4ef-b5f3dd1e4fc8",
+    "target": "1a35f68a-3d30-4033-9b91-acafdea0f81f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "aa1403eb-6115-465b-937d-5edee9707171",
+    "target": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "aa1403eb-6115-465b-937d-5edee9707171",
+    "target": "84b18a0b-8f64-4f5e-a339-66aa0edd17ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "aa1403eb-6115-465b-937d-5edee9707171",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "aa1403eb-6115-465b-937d-5edee9707171",
+    "target": "08597f73-70ec-4483-a2b4-246f83847e1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "aa1403eb-6115-465b-937d-5edee9707171",
+    "target": "ca88fc12-04f6-4522-a691-5d7ffe89a429",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "aa1403eb-6115-465b-937d-5edee9707171",
+    "target": "cdc011ec-dc27-4e58-b3a1-0f094846a8e3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "cdc011ec-dc27-4e58-b3a1-0f094846a8e3",
+    "target": "2400f65a-29ef-45af-a0ff-fda703378e43",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cdc011ec-dc27-4e58-b3a1-0f094846a8e3",
+    "target": "abad5f11-7e66-482a-a46b-692513e18dfa",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cdc011ec-dc27-4e58-b3a1-0f094846a8e3",
+    "target": "84b18a0b-8f64-4f5e-a339-66aa0edd17ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c26-c3",
+ "condition": "C3",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Valdomiro afirma que Josiane levou a cópia a Nelson e contou tudo, mas o §7 só lhe mostrou que Nelson viu as notas, sem revelar como ele as obteve ou soube dos pagamentos."
+  }
+ ]
+}

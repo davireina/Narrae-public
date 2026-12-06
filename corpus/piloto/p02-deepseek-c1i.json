@@ -1,0 +1,21 @@
+{
+ "format": "narrae-baseline",
+ "version": 1,
+ "narrative_id": "p02-deepseek-c1i",
+ "condition": "C1",
+ "mode": "incremental",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "Na casa da Rua das Acácias, em Ouro Preto, Helena prepara a venda do imóvel onde criou os filhos, marcada para sábado. Antes de morrer, o marido dela, Otávio, deixou com o filho Rodrigo uma carta em que reconhece Tomás, o caseiro da casa, como seu filho. Helena e Tomás não sabem da carta. Rodrigo e a irmã, Júlia, não se falam desde que ela deixou de pagar um empréstimo que ele lhe fez. Júlia é quem mais insiste na venda, e Tomás mora nos fundos da casa há vinte anos",
+ "genre": "",
+ "detail": "",
+ "paragraphs": [
+  "Rodrigo abriu a gaveta do escritório, tirou o envelope amarelado e o guardou no bolso interno do casaco. Dirigiu-se à Rua das Acácias sem avisar Júlia, estacionou a caminhonete a duas quadras da casa e caminhou até o portão dos fundos. Tomás regava as samambaias quando o viu chegar, e a mangueira tremelicou na mão dele antes que a fechasse. — Preciso falar com você — disse Rodrigo, a voz mais baixa que o normal. O caseiro largou o regador no chão de terra e enxugou as mãos na calça, sem perguntar por quê.",
+  "Rodrigo olhou para a casa, depois para Tomás, e enfiou a mão no bolso interno do casaco. Tirou o envelope amarelado e o estendeu para o caseiro. — Meu pai deixou isso comigo — disse. — Antes de morrer. É para você. Tomás não pegou logo; olhou o envelope, depois o rosto de Rodrigo, e as mãos ficaram paradas no ar. Então deu um passo à frente e pegou o envelope, segurando-o com os dedos sujos de terra.",
+  "Tomás virou o envelope entre os dedos, como se pesasse, e enfiou o polegar sob a aba. Rasgou o papel devagar, tirou a folha dobrada em três e a abriu contra a luz poente. Leu em silêncio, os olhos descendo e voltando à mesma linha, e a boca foi se apertando até virar uma risca. Quando terminou, segurou a carta contra o peito e ergueu o rosto para Rodrigo. — Ele diz que eu sou filho dele — falou, a voz rouca. Rodrigo assentiu uma vez, sem tirar os olhos do chão.",
+  "Tomás dobrou a carta em três, devagar, e a guardou no bolso da camisa, por baixo do macacão. Depois encostou as costas na parede da casa e ficou olhando o portão dos fundos, por onde Rodrigo tinha entrado. — E a dona Helena? Ela sabe? — perguntou, sem virar a cabeça. Rodrigo negou com um movimento curto de queixo. — Ninguém sabe. Nem Júlia. Tomás fechou os olhos e soltou o ar pelo nariz, como quem apaga um fósforo.",
+  "Tomás abriu os olhos, se desencostou da parede e encarou Rodrigo. — Antes de sábado, eu falo com a dona Helena — disse. — Não posso deixar ela vender a casa sem saber. Rodrigo abriu a boca, tornou a fechá-la e enfiou as mãos nos bolsos. — Se você contar, a Júlia vai querer saber por que eu calei — murmurou. Tomás passou a mão pelo bolso da camisa, onde guardara a carta. — Então a gente conta junto — respondeu.",
+  "Rodrigo tirou o celular do bolso e discou para Júlia antes que Tomás dissesse mais alguma coisa. O telefone chamou três vezes até ela atender. — Preciso que você venha na casa hoje — disse ele, a voz baixa. — O Tomás tem uma coisa para contar para a mãe, e você tem que ouvir também. Júlia ficou calada por um instante e respondeu que não ia pôr os pés ali para tratar de herança. — Não é herança, é sobre o pai; vem — falou Rodrigo, e desligou.",
+  "Júlia ficou com o celular na mão, depois pegou a bolsa e as chaves do carro e saiu sem trancar a porta. Dirigiu até a Rua das Acácias e estacionou diante do portão. Antes de entrar, respirou fundo e empurrou a cancela. Rodrigo apareceu no corredor e, ao vê-la, deu um passo atrás. — Você veio — disse ele. — Vim ouvir o que o Tomás tem para contar — respondeu Júlia, sem olhá-lo.",
+  "Tomás apareceu no fim do corredor, com a carta dobrada na mão, e parou entre os dois irmãos. — Sua mãe está na cozinha; eu vou chamar ela, e nós três contamos juntos — disse ele. Júlia abriu a boca para responder, mas Rodrigo ergueu a mão, pedindo silêncio. Tomás virou as costas e caminhou até a cozinha, onde Helena mexia uma panela no fogão. — Dona Helena, venha à sala, por favor — chamou ele. — O Rodrigo e a Júlia estão aqui, e eu tenho uma coisa do seu Otávio para mostrar."
+ ]
+}

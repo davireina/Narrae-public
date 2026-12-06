@@ -1,0 +1,1677 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c04-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No porto de Brumal, o navio da mercadora Tereza e de seu sócio Anselmo parte em três dias com uma carga de sal de prata, e a partilha do lucro será assinada na véspera. Anselmo e o agiota Valério sabem que Anselmo empenhou a parte de Tereza no navio para cobrir uma dívida de jogo. O alquimista Ernesto sabe que o sal de prata é falso: ele mesmo o fabricou, por encomenda de Anselmo. A aprendiz de Tereza, Zuleica, viu Anselmo assinar um papel na casa de Valério, mas não sabe o que era.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "1b9f5e76-b301-4257-a1db-c5235136669e",
+   "name": "Tereza",
+   "entity_type": "character"
+  },
+  {
+   "id": "5fb49120-434e-44df-9c65-0d32720e5b55",
+   "name": "Anselmo",
+   "entity_type": "character"
+  },
+  {
+   "id": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+   "name": "Valério",
+   "entity_type": "character"
+  },
+  {
+   "id": "ba080926-58a1-47b7-97f0-48b26312c46b",
+   "name": "Ernesto",
+   "entity_type": "character"
+  },
+  {
+   "id": "1065622b-3cae-4d22-a233-b2c38144ff44",
+   "name": "Zuleica",
+   "entity_type": "character"
+  },
+  {
+   "id": "b66b1ae6-d249-4884-b2f7-09f13d79c794",
+   "name": "Porto de Brumal",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "509dd938-53f3-4162-99bb-0e8fd4049d16",
+   "name": "Navio mercante",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "dcdfe80d-5415-439f-8600-4233e777951a",
+   "name": "Carga de sal de prata",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "7e426ce8-0147-484f-8e81-750a726edb5d",
+   "name": "Casa de Valério",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "5493da79-9dc7-42de-9fe7-2199e836ee4f",
+   "name": "Contrato de empenho",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "8d80bc98-67d6-4214-8313-e99b3c0c00fa",
+ "events": [
+  {
+   "event_id": "b5af3d5d-899c-4dd9-9350-04cc6be36309",
+   "prose": "No convés do navio mercante, Zuleica aproximou-se de Tereza para lhe prestar contas do que havia testemunhado. Com a postura contida de quem cumpre uma ordem de sua senhora, ela revelou o que descobrira longe dali: — Eu vi Anselmo assinar um papel na casa de Valério, senhora; era o contrato de empenho. Ao ouvir o relato da subordinada, Tereza sentiu a certeza que tinha no aliado ruir de imediato. A revelação abriu espaço para uma profunda desconfiança em relação a Anselmo, enquanto o silêncio da embarcação pesava sobre a capitã."
+  },
+  {
+   "event_id": "6c5dcaef-e6bd-4ec2-8a9e-f3758a0ca985",
+   "prose": "Tereza marchou pelo convés do navio mercante até encontrar Anselmo, fitando o aliado com a frieza que a desconfiança recém-adquirida lhe impunha. Sem rodeios, ela bloqueou o caminho do homem e colocou em pratos limpos o que havia chegado aos seus ouvidos. — Sei que você esteve na casa de Valério e assinou o contrato de empenho — disparou ela, exigindo explicações com o olhar inflexível. Diante da acusação direta, Anselmo estacou, sentindo o peso do confronto inesperado recair sobre a parceria de ambos. A certeza de que estava sob vigilância corroeu a lealdade que ele mantinha por Tereza, fazendo com que uma profunda desconfiança em relação à capitã tomasse o lugar do antigo afeto."
+  },
+  {
+   "event_id": "20830715-5cda-4c3a-89dc-9d2e39891d81",
+   "prose": "Anselmo sustentou o olhar de Tereza no convés do navio mercante, disfarçando o sobressalto sob uma compostura fingida. Sem hesitar, ele mentiu com a voz firme para desarmar a capitã: — O que assinei na casa de Valério foi apenas um adiantamento financeiro pessoal para cobrir as taxas portuárias da viagem. As palavras soaram calculadas, moldadas pela cautela mútua que agora distanciava os dois aliados. Ele manteve a expressão serena enquanto observava a reação de Tereza, tentando medir o impacto de sua justificativa. Entre eles, o silêncio que se seguiu apenas reforçou a desconfiança que agora marcava o vínculo da parceria."
+  },
+  {
+   "event_id": "ac88ba57-53ee-4662-8502-ebf0f757bb45",
+   "prose": "Ainda no navio mercante, Tereza afastou-se do parceiro e chamou sua subordinada para um canto mais reservado. Movida pela desconfiança que a justificativa do homem não fora capaz de aplacar, a capitã deu uma nova incumbência à mulher: — Vigie a casa de Valério e descubra a verdadeira natureza do negócio de Anselmo. Zuleica acolheu a determinação em silêncio, assentindo com a prontidão habitual de quem serve às ordens diretas de sua senhora. Tereza manteve o olhar severo voltado para a subordinada, certa de que precisava de respostas concretas antes de tomar qualquer outra decisão. Com o novo encargo estabelecido entre ambas, a capitã preparou-se para aguardar o que a vigilância discreta traria à tona."
+  },
+  {
+   "event_id": "ee02521d-ccd1-49dc-aae6-ce051ceacd4a",
+   "prose": "Zuleica manteve-se oculta nas proximidades da residência de Valério, cumprindo à risca a ordem que recebera de sua capitã. Das sombras onde se abrigava, a subordinada acompanhou a movimentação da rua até avistar a figura familiar de Anselmo aproximando-se da entrada. Em silêncio e sem ser notada, ela observou o homem transpor a soleira e adentrar o imóvel para se reunir mais uma vez com o agiota. Atenta a cada detalhe do que presenciava, Zuleica fixou o olhar nas portas que se fechavam atrás do parceiro de Tereza. Com a confirmação daquele novo encontro agora guardada em sua memória, ela permaneceu vigilante em seu posto."
+  },
+  {
+   "event_id": "743457a5-c3e4-4045-bda6-df0c5a699859",
+   "prose": "No interior da residência, Valério encarou Anselmo com um semblante desprovido de qualquer complacência, consumido pela desconfiança em relação ao devedor. Sem rodeios, o agiota fez pesar sobre ele a cobrança que determinaria o destino daquela sociedade: — Você quitará essa dívida de jogo antes da partida do navio mercante, ou executarei o contrato de empenho e tomarei a cota de Tereza. A advertência ecoou firme pela sala, deixando patente que o prazo estipulado não admitiria contemporizações. Anselmo sustentou a tensão do momento diante da ameaça direta contra a posse de sua parceira, ciente de que as opções se esgotavam. Diante da postura irredutível de Valério, a certeza da cobrança imposta consolidou-se irrevogável entre os dois homens."
+  },
+  {
+   "event_id": "0e588b95-06a3-45cf-a892-25a1c9829e86",
+   "prose": "Colada à parede exterior da residência, Zuleica esgueirou-se até a fresta de uma janela para escutar o que se passava no recinto. Com a respiração contida, ela ouviu nitidamente Valério exigir que Anselmo quitasse a dívida de jogo antes da partida da embarcação, ameaçando executar o contrato de empenho e confiscar a parte de Tereza no navio mercante. Cada palavra dita pelo agiota dissipou qualquer dúvida sobre a conduta do homem, fazendo com que uma profunda desconfiança em relação a Anselmo se enraizasse na subordinada. Guardando a gravidade da revelação consigo, Zuleica permaneceu nas sombras, atenta a cada desdobramento antes de retornar à sua capitã."
+  },
+  {
+   "event_id": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+   "prose": "Ao retornar ao navio mercante, Zuleica procurou imediatamente a capitã para prestar contas do que havia descoberto. Aflita e sem rodeios, a subordinada relatou a verdade sobre a negociação: — Anselmo empenhou a sua parte no navio a Valério para cobrir uma dívida de jogo, e o agiota ameaçou confiscar a sua cota caso o pagamento não seja feito antes da partida. Ao ouvir a revelação, a desconfiança que Tereza mantinha transformou-se em um profundo ressentimento contra o parceiro. A capitã absorveu o golpe em silêncio, rompendo por completo a aliança com Anselmo e passando a enxergá-lo unicamente como um rival."
+  },
+  {
+   "event_id": "91f2c4c2-d547-427b-b302-8c006af5b2ed",
+   "prose": "No convés do navio mercante, a capitã ergueu o olhar resoluto, agora enxergando Valério como um rival direto que ameaçava o seu patrimônio. Determinada a não ceder um palmo de sua posse, Tereza tomou a decisão de confrontar o agiota pessoalmente em sua própria residência para resgatar o controle de sua cota antes da partida. Com autoridade indiscutível, ela voltou-se para a subordinada e proferiu a ordem irrevogável: — Zuleica, prepare-se e venha comigo; vamos à casa de Valério recuperar o que me pertence por direito. Sem hesitar, Zuleica anuiu ao comando da capitã, pronta para acompanhá-la na investida. Ciente dos riscos, Tereza ajustou o passo firme e liderou a saída do navio, disposta a encarar qualquer obstáculo para reaver o que era seu."
+  },
+  {
+   "event_id": "5fb1a62a-a234-40a8-bbb4-dd3661d63a41",
+   "prose": "Acompanhada por Zuleica, Tereza cruzou as portas da residência de Valério com passos decididos e encarou o agiota sem qualquer vacilo. Tomando a frente da subordinada que a escoltava, a capitã fixou o olhar no homem e declarou abertamente a sua oposição. Sem demonstrar temor diante daquele que agora via como um adversário declarado, Tereza proferiu a exigência irrevogável: — Exijo a anulação imediata do contrato de empenho que Anselmo firmou sobre a minha parte no navio mercante. O tom enérgico da capitã estabeleceu um confronto direto no recinto, transformando Valério em seu rival enquanto Zuleica permanecia atenta a cada gesto. Diante da investida incisiva, o agiota mediu a mulher à sua frente, ciente de que as pretensões sobre a embarcação haviam colidido com uma barreira intransigente."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ba080926-58a1-47b7-97f0-48b26312c46b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b66b1ae6-d249-4884-b2f7-09f13d79c794",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "509dd938-53f3-4162-99bb-0e8fd4049d16",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "dcdfe80d-5415-439f-8600-4233e777951a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "7e426ce8-0147-484f-8e81-750a726edb5d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "5493da79-9dc7-42de-9fe7-2199e836ee4f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "8d80bc98-67d6-4214-8313-e99b3c0c00fa",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "5e2100e5-49b5-4939-9077-860159a13753",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O navio mercante de Tereza e Anselmo está atracado no Porto de Brumal e partirá em três dias."
+   },
+   {
+    "id": "a57b3f26-82a3-4ffe-bf40-c067efb43648",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A partilha do lucro da viagem do navio mercante será assinada entre Tereza e Anselmo na véspera da partida."
+   },
+   {
+    "id": "94f23fb3-ea75-49e7-8b95-a19f022c78c0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Anselmo empenhou a parte de Tereza no navio mercante a Valério por meio de um contrato para cobrir uma dívida de jogo."
+   },
+   {
+    "id": "15d70542-386f-4213-b66a-6fc2368a6fdc",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A carga de sal de prata é falsa e foi fabricada por Ernesto a pedido de Anselmo."
+   },
+   {
+    "id": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Anselmo assinou o contrato de empenho na casa de Valério."
+   },
+   {
+    "id": "1022129c-bbd6-494e-b6e3-07daa01cc411",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "a65d7225-7811-4f00-9085-965b36649ee8",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "309d94ff-81bd-44b6-9400-328c185d1ef4",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "92c261a2-ad6b-4fa3-ab8c-a9325d01b9df",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "41a071cc-d670-43c3-b200-e2d0221f9893",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "b5af3d5d-899c-4dd9-9350-04cc6be36309",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Zuleica relata a Tereza no Navio mercante que viu Anselmo assinar um papel na Casa de Valério"
+   },
+   {
+    "id": "6c5dcaef-e6bd-4ec2-8a9e-f3758a0ca985",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Tereza confronta Anselmo no navio mercante sobre o documento que ele assinou na casa de Valério."
+   },
+   {
+    "id": "7b1f8167-ba52-4e7b-9ed6-a3673e095f95",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Tereza confrontou Anselmo a respeito do documento assinado na casa de Valério."
+   },
+   {
+    "id": "20830715-5cda-4c3a-89dc-9d2e39891d81",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Anselmo mente para Tereza, afirmando que o documento assinado na casa de Valério era apenas um adiantamento pessoal para despesas portuárias da viagem"
+   },
+   {
+    "id": "9e1156e2-83bf-47a3-8b72-858414470350",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Anselmo afirmou a Tereza que assinou na casa de Valério apenas um adiantamento financeiro pessoal para cobrir taxas portuárias da viagem"
+   },
+   {
+    "id": "ac88ba57-53ee-4662-8502-ebf0f757bb45",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Tereza ordena a Zuleica que vigie a Casa de Valério e descubra a verdadeira natureza do negócio de Anselmo."
+   },
+   {
+    "id": "d30e93e0-c110-4379-959d-0f5f58ee3e38",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Tereza encarregou Zuleica de vigiar a casa de Valério para investigar o que Anselmo assinou."
+   },
+   {
+    "id": "ee02521d-ccd1-49dc-aae6-ce051ceacd4a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Zuleica vigia a Casa de Valério escondida e observa Anselmo entrar para conversar com Valério."
+   },
+   {
+    "id": "f62cdba7-0b0f-449f-9005-bad358ca1ac0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Zuleica viu Anselmo entrar novamente na Casa de Valério para se reunir com o agiota."
+   },
+   {
+    "id": "743457a5-c3e4-4045-bda6-df0c5a699859",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Valério cobra de Anselmo a quitação da dívida de jogo antes da partida do navio mercante, sob ameaça de executar o contrato de empenho e tomar a parte de Tereza."
+   },
+   {
+    "id": "42c9de6b-e2ba-4ff2-9be5-7969b6106837",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Valério exigiu que Anselmo quite a dívida de jogo antes da partida do navio, ameaçando tomar posse da cota de Tereza por meio do contrato de empenho."
+   },
+   {
+    "id": "0e588b95-06a3-45cf-a892-25a1c9829e86",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Zuleica escuta escondida pela janela a conversa em que Valério ameaça tomar a cota de Tereza no navio mercante caso Anselmo não pague a dívida de jogo."
+   },
+   {
+    "id": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Zuleica ouviu Valério exigir o pagamento de Anselmo sob ameaça de confiscar a parte de Tereza no navio mercante usando o contrato de empenho."
+   },
+   {
+    "id": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Zuleica retorna ao navio mercante e relata a Tereza que Anselmo empenhou a parte dela no navio a Valério para pagar uma dívida de jogo."
+   },
+   {
+    "id": "35764739-35cd-4007-a0b0-0a5a9a014125",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Zuleica informou a Tereza no navio mercante que Anselmo empenhou a cota dela a Valério para quitar dívida de jogo."
+   },
+   {
+    "id": "91f2c4c2-d547-427b-b302-8c006af5b2ed",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Tereza decide confrontar Valério pessoalmente em sua casa e ordena que Zuleica a acompanhe para resgatar a posse de sua parte no navio mercante."
+   },
+   {
+    "id": "3f088b14-e70f-4713-86ca-d702add09969",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Tereza determinou ir à casa de Valério com Zuleica para reaver o controle sobre sua parte no navio antes da partida."
+   },
+   {
+    "id": "5fb1a62a-a234-40a8-bbb4-dd3661d63a41",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Tereza vai à Casa de Valério com Zuleica e exige de Valério a anulação do contrato de empenho de sua parte no navio mercante."
+   },
+   {
+    "id": "442a05d1-8823-4a95-8570-abc398f951fa",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Tereza exigiu diretamente de Valério na casa dele a anulação do contrato de empenho firmado por Anselmo sobre sua parte no navio mercante."
+   }
+  ],
+  "edges": [
+   {
+    "source": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "8d80bc98-67d6-4214-8313-e99b3c0c00fa",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b5af3d5d-899c-4dd9-9350-04cc6be36309",
+    "time_index": 1,
+    "basis_facts": [
+     "32fad376-3126-4f75-a256-5a23b90b26dd"
+    ]
+   },
+   {
+    "source": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "time_index": 8,
+    "basis_facts": [
+     "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+     "35764739-35cd-4007-a0b0-0a5a9a014125"
+    ]
+   },
+   {
+    "source": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "time_index": 8,
+    "basis_facts": [
+     "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+     "35764739-35cd-4007-a0b0-0a5a9a014125"
+    ]
+   },
+   {
+    "source": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "8d80bc98-67d6-4214-8313-e99b3c0c00fa",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "91f2c4c2-d547-427b-b302-8c006af5b2ed",
+    "time_index": 9,
+    "basis_facts": [
+     "35764739-35cd-4007-a0b0-0a5a9a014125",
+     "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b"
+    ]
+   },
+   {
+    "source": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "8d80bc98-67d6-4214-8313-e99b3c0c00fa",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "6c5dcaef-e6bd-4ec2-8a9e-f3758a0ca985",
+    "time_index": 2,
+    "basis_facts": [
+     "32fad376-3126-4f75-a256-5a23b90b26dd",
+     "7b1f8167-ba52-4e7b-9ed6-a3673e095f95"
+    ]
+   },
+   {
+    "source": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "8d80bc98-67d6-4214-8313-e99b3c0c00fa",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "target": "ba080926-58a1-47b7-97f0-48b26312c46b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "8d80bc98-67d6-4214-8313-e99b3c0c00fa",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "743457a5-c3e4-4045-bda6-df0c5a699859",
+    "time_index": 6,
+    "basis_facts": [
+     "42c9de6b-e2ba-4ff2-9be5-7969b6106837"
+    ]
+   },
+   {
+    "source": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "5fb1a62a-a234-40a8-bbb4-dd3661d63a41",
+    "time_index": 10,
+    "basis_facts": [
+     "442a05d1-8823-4a95-8570-abc398f951fa",
+     "94f23fb3-ea75-49e7-8b95-a19f022c78c0"
+    ]
+   },
+   {
+    "source": "ba080926-58a1-47b7-97f0-48b26312c46b",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "8d80bc98-67d6-4214-8313-e99b3c0c00fa",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "8d80bc98-67d6-4214-8313-e99b3c0c00fa",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0e588b95-06a3-45cf-a892-25a1c9829e86",
+    "time_index": 7,
+    "basis_facts": [
+     "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b"
+    ]
+   },
+   {
+    "source": "8d80bc98-67d6-4214-8313-e99b3c0c00fa",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5e2100e5-49b5-4939-9077-860159a13753",
+    "target": "509dd938-53f3-4162-99bb-0e8fd4049d16",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5e2100e5-49b5-4939-9077-860159a13753",
+    "target": "b66b1ae6-d249-4884-b2f7-09f13d79c794",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5e2100e5-49b5-4939-9077-860159a13753",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5e2100e5-49b5-4939-9077-860159a13753",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a57b3f26-82a3-4ffe-bf40-c067efb43648",
+    "target": "509dd938-53f3-4162-99bb-0e8fd4049d16",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a57b3f26-82a3-4ffe-bf40-c067efb43648",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a57b3f26-82a3-4ffe-bf40-c067efb43648",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "94f23fb3-ea75-49e7-8b95-a19f022c78c0",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "94f23fb3-ea75-49e7-8b95-a19f022c78c0",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "94f23fb3-ea75-49e7-8b95-a19f022c78c0",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "94f23fb3-ea75-49e7-8b95-a19f022c78c0",
+    "target": "509dd938-53f3-4162-99bb-0e8fd4049d16",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "94f23fb3-ea75-49e7-8b95-a19f022c78c0",
+    "target": "5493da79-9dc7-42de-9fe7-2199e836ee4f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "15d70542-386f-4213-b66a-6fc2368a6fdc",
+    "target": "dcdfe80d-5415-439f-8600-4233e777951a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "15d70542-386f-4213-b66a-6fc2368a6fdc",
+    "target": "ba080926-58a1-47b7-97f0-48b26312c46b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "15d70542-386f-4213-b66a-6fc2368a6fdc",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "target": "7e426ce8-0147-484f-8e81-750a726edb5d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "target": "5493da79-9dc7-42de-9fe7-2199e836ee4f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1022129c-bbd6-494e-b6e3-07daa01cc411",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "1022129c-bbd6-494e-b6e3-07daa01cc411",
+    "target": "5e2100e5-49b5-4939-9077-860159a13753",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "1022129c-bbd6-494e-b6e3-07daa01cc411",
+    "target": "a57b3f26-82a3-4ffe-bf40-c067efb43648",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "1022129c-bbd6-494e-b6e3-07daa01cc411",
+    "target": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "1022129c-bbd6-494e-b6e3-07daa01cc411",
+    "target": "7b1f8167-ba52-4e7b-9ed6-a3673e095f95",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "1022129c-bbd6-494e-b6e3-07daa01cc411",
+    "target": "9e1156e2-83bf-47a3-8b72-858414470350",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "1022129c-bbd6-494e-b6e3-07daa01cc411",
+    "target": "d30e93e0-c110-4379-959d-0f5f58ee3e38",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "1022129c-bbd6-494e-b6e3-07daa01cc411",
+    "target": "35764739-35cd-4007-a0b0-0a5a9a014125",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "1022129c-bbd6-494e-b6e3-07daa01cc411",
+    "target": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "1022129c-bbd6-494e-b6e3-07daa01cc411",
+    "target": "3f088b14-e70f-4713-86ca-d702add09969",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "1022129c-bbd6-494e-b6e3-07daa01cc411",
+    "target": "442a05d1-8823-4a95-8570-abc398f951fa",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "a65d7225-7811-4f00-9085-965b36649ee8",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "a65d7225-7811-4f00-9085-965b36649ee8",
+    "target": "5e2100e5-49b5-4939-9077-860159a13753",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "a65d7225-7811-4f00-9085-965b36649ee8",
+    "target": "a57b3f26-82a3-4ffe-bf40-c067efb43648",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "a65d7225-7811-4f00-9085-965b36649ee8",
+    "target": "94f23fb3-ea75-49e7-8b95-a19f022c78c0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "a65d7225-7811-4f00-9085-965b36649ee8",
+    "target": "15d70542-386f-4213-b66a-6fc2368a6fdc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "a65d7225-7811-4f00-9085-965b36649ee8",
+    "target": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "a65d7225-7811-4f00-9085-965b36649ee8",
+    "target": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "a65d7225-7811-4f00-9085-965b36649ee8",
+    "target": "7b1f8167-ba52-4e7b-9ed6-a3673e095f95",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "a65d7225-7811-4f00-9085-965b36649ee8",
+    "target": "9e1156e2-83bf-47a3-8b72-858414470350",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "a65d7225-7811-4f00-9085-965b36649ee8",
+    "target": "42c9de6b-e2ba-4ff2-9be5-7969b6106837",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "309d94ff-81bd-44b6-9400-328c185d1ef4",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "309d94ff-81bd-44b6-9400-328c185d1ef4",
+    "target": "5e2100e5-49b5-4939-9077-860159a13753",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "309d94ff-81bd-44b6-9400-328c185d1ef4",
+    "target": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "309d94ff-81bd-44b6-9400-328c185d1ef4",
+    "target": "d30e93e0-c110-4379-959d-0f5f58ee3e38",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "309d94ff-81bd-44b6-9400-328c185d1ef4",
+    "target": "f62cdba7-0b0f-449f-9005-bad358ca1ac0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "309d94ff-81bd-44b6-9400-328c185d1ef4",
+    "target": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "309d94ff-81bd-44b6-9400-328c185d1ef4",
+    "target": "35764739-35cd-4007-a0b0-0a5a9a014125",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "309d94ff-81bd-44b6-9400-328c185d1ef4",
+    "target": "3f088b14-e70f-4713-86ca-d702add09969",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "309d94ff-81bd-44b6-9400-328c185d1ef4",
+    "target": "442a05d1-8823-4a95-8570-abc398f951fa",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "92c261a2-ad6b-4fa3-ab8c-a9325d01b9df",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "92c261a2-ad6b-4fa3-ab8c-a9325d01b9df",
+    "target": "94f23fb3-ea75-49e7-8b95-a19f022c78c0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "92c261a2-ad6b-4fa3-ab8c-a9325d01b9df",
+    "target": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "92c261a2-ad6b-4fa3-ab8c-a9325d01b9df",
+    "target": "42c9de6b-e2ba-4ff2-9be5-7969b6106837",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "92c261a2-ad6b-4fa3-ab8c-a9325d01b9df",
+    "target": "442a05d1-8823-4a95-8570-abc398f951fa",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "41a071cc-d670-43c3-b200-e2d0221f9893",
+    "target": "ba080926-58a1-47b7-97f0-48b26312c46b",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "41a071cc-d670-43c3-b200-e2d0221f9893",
+    "target": "15d70542-386f-4213-b66a-6fc2368a6fdc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b5af3d5d-899c-4dd9-9350-04cc6be36309",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b5af3d5d-899c-4dd9-9350-04cc6be36309",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b5af3d5d-899c-4dd9-9350-04cc6be36309",
+    "target": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b5af3d5d-899c-4dd9-9350-04cc6be36309",
+    "target": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b5af3d5d-899c-4dd9-9350-04cc6be36309",
+    "target": "6c5dcaef-e6bd-4ec2-8a9e-f3758a0ca985",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O relato de Zuleica levou Tereza a exigir explicações imediatas de seu sócio."
+   },
+   {
+    "source": "6c5dcaef-e6bd-4ec2-8a9e-f3758a0ca985",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6c5dcaef-e6bd-4ec2-8a9e-f3758a0ca985",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6c5dcaef-e6bd-4ec2-8a9e-f3758a0ca985",
+    "target": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6c5dcaef-e6bd-4ec2-8a9e-f3758a0ca985",
+    "target": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "6c5dcaef-e6bd-4ec2-8a9e-f3758a0ca985",
+    "target": "a57b3f26-82a3-4ffe-bf40-c067efb43648",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6c5dcaef-e6bd-4ec2-8a9e-f3758a0ca985",
+    "target": "5e2100e5-49b5-4939-9077-860159a13753",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6c5dcaef-e6bd-4ec2-8a9e-f3758a0ca985",
+    "target": "7b1f8167-ba52-4e7b-9ed6-a3673e095f95",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6c5dcaef-e6bd-4ec2-8a9e-f3758a0ca985",
+    "target": "20830715-5cda-4c3a-89dc-9d2e39891d81",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Tereza confrontou Anselmo sobre sua visita e assinatura na casa de Valério."
+   },
+   {
+    "source": "7b1f8167-ba52-4e7b-9ed6-a3673e095f95",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7b1f8167-ba52-4e7b-9ed6-a3673e095f95",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "20830715-5cda-4c3a-89dc-9d2e39891d81",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "20830715-5cda-4c3a-89dc-9d2e39891d81",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "20830715-5cda-4c3a-89dc-9d2e39891d81",
+    "target": "7b1f8167-ba52-4e7b-9ed6-a3673e095f95",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "20830715-5cda-4c3a-89dc-9d2e39891d81",
+    "target": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "20830715-5cda-4c3a-89dc-9d2e39891d81",
+    "target": "94f23fb3-ea75-49e7-8b95-a19f022c78c0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "20830715-5cda-4c3a-89dc-9d2e39891d81",
+    "target": "9e1156e2-83bf-47a3-8b72-858414470350",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "20830715-5cda-4c3a-89dc-9d2e39891d81",
+    "target": "ac88ba57-53ee-4662-8502-ebf0f757bb45",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A explicação duvidosa de Anselmo sobre o adiantamento leva Tereza a investigar o agiota."
+   },
+   {
+    "source": "9e1156e2-83bf-47a3-8b72-858414470350",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9e1156e2-83bf-47a3-8b72-858414470350",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ac88ba57-53ee-4662-8502-ebf0f757bb45",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ac88ba57-53ee-4662-8502-ebf0f757bb45",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ac88ba57-53ee-4662-8502-ebf0f757bb45",
+    "target": "9e1156e2-83bf-47a3-8b72-858414470350",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ac88ba57-53ee-4662-8502-ebf0f757bb45",
+    "target": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ac88ba57-53ee-4662-8502-ebf0f757bb45",
+    "target": "d30e93e0-c110-4379-959d-0f5f58ee3e38",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ac88ba57-53ee-4662-8502-ebf0f757bb45",
+    "target": "ee02521d-ccd1-49dc-aae6-ce051ceacd4a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Tereza ordenou que Zuleica vigiasse a casa de Valério."
+   },
+   {
+    "source": "ac88ba57-53ee-4662-8502-ebf0f757bb45",
+    "target": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Tereza havia ordenado que Zuleica vigiasse a casa de Valério e trouxesse informações."
+   },
+   {
+    "source": "d30e93e0-c110-4379-959d-0f5f58ee3e38",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d30e93e0-c110-4379-959d-0f5f58ee3e38",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d30e93e0-c110-4379-959d-0f5f58ee3e38",
+    "target": "7e426ce8-0147-484f-8e81-750a726edb5d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ee02521d-ccd1-49dc-aae6-ce051ceacd4a",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ee02521d-ccd1-49dc-aae6-ce051ceacd4a",
+    "target": "7e426ce8-0147-484f-8e81-750a726edb5d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ee02521d-ccd1-49dc-aae6-ce051ceacd4a",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ee02521d-ccd1-49dc-aae6-ce051ceacd4a",
+    "target": "d30e93e0-c110-4379-959d-0f5f58ee3e38",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ee02521d-ccd1-49dc-aae6-ce051ceacd4a",
+    "target": "f62cdba7-0b0f-449f-9005-bad358ca1ac0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ee02521d-ccd1-49dc-aae6-ce051ceacd4a",
+    "target": "743457a5-c3e4-4045-bda6-df0c5a699859",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Anselmo entrou na casa de Valério para se reunir com o agiota."
+   },
+   {
+    "source": "ee02521d-ccd1-49dc-aae6-ce051ceacd4a",
+    "target": "0e588b95-06a3-45cf-a892-25a1c9829e86",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Zuleica já estava posicionada vigiando a Casa de Valério após ver Anselmo entrar."
+   },
+   {
+    "source": "f62cdba7-0b0f-449f-9005-bad358ca1ac0",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f62cdba7-0b0f-449f-9005-bad358ca1ac0",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f62cdba7-0b0f-449f-9005-bad358ca1ac0",
+    "target": "7e426ce8-0147-484f-8e81-750a726edb5d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f62cdba7-0b0f-449f-9005-bad358ca1ac0",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "743457a5-c3e4-4045-bda6-df0c5a699859",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "743457a5-c3e4-4045-bda6-df0c5a699859",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "743457a5-c3e4-4045-bda6-df0c5a699859",
+    "target": "5493da79-9dc7-42de-9fe7-2199e836ee4f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "743457a5-c3e4-4045-bda6-df0c5a699859",
+    "target": "94f23fb3-ea75-49e7-8b95-a19f022c78c0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "743457a5-c3e4-4045-bda6-df0c5a699859",
+    "target": "32fad376-3126-4f75-a256-5a23b90b26dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "743457a5-c3e4-4045-bda6-df0c5a699859",
+    "target": "42c9de6b-e2ba-4ff2-9be5-7969b6106837",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "743457a5-c3e4-4045-bda6-df0c5a699859",
+    "target": "0e588b95-06a3-45cf-a892-25a1c9829e86",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A discussão e ameaça de Valério a Anselmo ocorrem dentro da casa, permitindo que Zuleica as escute."
+   },
+   {
+    "source": "42c9de6b-e2ba-4ff2-9be5-7969b6106837",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "42c9de6b-e2ba-4ff2-9be5-7969b6106837",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "42c9de6b-e2ba-4ff2-9be5-7969b6106837",
+    "target": "5493da79-9dc7-42de-9fe7-2199e836ee4f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "42c9de6b-e2ba-4ff2-9be5-7969b6106837",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0e588b95-06a3-45cf-a892-25a1c9829e86",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0e588b95-06a3-45cf-a892-25a1c9829e86",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0e588b95-06a3-45cf-a892-25a1c9829e86",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0e588b95-06a3-45cf-a892-25a1c9829e86",
+    "target": "d30e93e0-c110-4379-959d-0f5f58ee3e38",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0e588b95-06a3-45cf-a892-25a1c9829e86",
+    "target": "f62cdba7-0b0f-449f-9005-bad358ca1ac0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0e588b95-06a3-45cf-a892-25a1c9829e86",
+    "target": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0e588b95-06a3-45cf-a892-25a1c9829e86",
+    "target": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Zuleica ouviu a exigência de Valério e corre para avisar Tereza sobre a traição de Anselmo."
+   },
+   {
+    "source": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "target": "509dd938-53f3-4162-99bb-0e8fd4049d16",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "target": "5493da79-9dc7-42de-9fe7-2199e836ee4f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "target": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "target": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "target": "d30e93e0-c110-4379-959d-0f5f58ee3e38",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "target": "35764739-35cd-4007-a0b0-0a5a9a014125",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "target": "91f2c4c2-d547-427b-b302-8c006af5b2ed",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O relatório de Zuleica revelando o empenho da cota de Tereza motiva Tereza a agir diretamente contra a chantagem de Valério."
+   },
+   {
+    "source": "07766954-ff49-4dfa-9bc8-38ce8be6f6c2",
+    "target": "5fb1a62a-a234-40a8-bbb4-dd3661d63a41",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Tereza soube por Zuleica da existência e dos termos do empenho."
+   },
+   {
+    "source": "35764739-35cd-4007-a0b0-0a5a9a014125",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "35764739-35cd-4007-a0b0-0a5a9a014125",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "35764739-35cd-4007-a0b0-0a5a9a014125",
+    "target": "5fb49120-434e-44df-9c65-0d32720e5b55",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "35764739-35cd-4007-a0b0-0a5a9a014125",
+    "target": "509dd938-53f3-4162-99bb-0e8fd4049d16",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "35764739-35cd-4007-a0b0-0a5a9a014125",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "91f2c4c2-d547-427b-b302-8c006af5b2ed",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "91f2c4c2-d547-427b-b302-8c006af5b2ed",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "91f2c4c2-d547-427b-b302-8c006af5b2ed",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "91f2c4c2-d547-427b-b302-8c006af5b2ed",
+    "target": "35764739-35cd-4007-a0b0-0a5a9a014125",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "91f2c4c2-d547-427b-b302-8c006af5b2ed",
+    "target": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "91f2c4c2-d547-427b-b302-8c006af5b2ed",
+    "target": "5e2100e5-49b5-4939-9077-860159a13753",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "91f2c4c2-d547-427b-b302-8c006af5b2ed",
+    "target": "3f088b14-e70f-4713-86ca-d702add09969",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "91f2c4c2-d547-427b-b302-8c006af5b2ed",
+    "target": "5fb1a62a-a234-40a8-bbb4-dd3661d63a41",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Tereza cumpre a decisão de confrontar Valério acompanhada por Zuleica."
+   },
+   {
+    "source": "3f088b14-e70f-4713-86ca-d702add09969",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3f088b14-e70f-4713-86ca-d702add09969",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3f088b14-e70f-4713-86ca-d702add09969",
+    "target": "7e426ce8-0147-484f-8e81-750a726edb5d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3f088b14-e70f-4713-86ca-d702add09969",
+    "target": "1065622b-3cae-4d22-a233-b2c38144ff44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5fb1a62a-a234-40a8-bbb4-dd3661d63a41",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5fb1a62a-a234-40a8-bbb4-dd3661d63a41",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5fb1a62a-a234-40a8-bbb4-dd3661d63a41",
+    "target": "5493da79-9dc7-42de-9fe7-2199e836ee4f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5fb1a62a-a234-40a8-bbb4-dd3661d63a41",
+    "target": "3f088b14-e70f-4713-86ca-d702add09969",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5fb1a62a-a234-40a8-bbb4-dd3661d63a41",
+    "target": "35764739-35cd-4007-a0b0-0a5a9a014125",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5fb1a62a-a234-40a8-bbb4-dd3661d63a41",
+    "target": "cd9b9848-38ca-4f6b-8342-9a3962a3ee8b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "5fb1a62a-a234-40a8-bbb4-dd3661d63a41",
+    "target": "442a05d1-8823-4a95-8570-abc398f951fa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "442a05d1-8823-4a95-8570-abc398f951fa",
+    "target": "1b9f5e76-b301-4257-a1db-c5235136669e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "442a05d1-8823-4a95-8570-abc398f951fa",
+    "target": "b8afb924-6da1-42a3-bfb4-cded28c12d6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "442a05d1-8823-4a95-8570-abc398f951fa",
+    "target": "5493da79-9dc7-42de-9fe7-2199e836ee4f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

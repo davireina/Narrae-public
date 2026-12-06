@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c20-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Eliane menciona uma nota fiscal e a suposta reforma da garagem, mas a premissa e o relato de Cida no §2 não mostram que ela soubesse de nenhuma das duas."
+  },
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Jurandir confronta Cida depois de supostamente descobrir que ela presenciou a entrega, mas Rute não lhe disse isso no §4 e o texto não mostra outra descoberta."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Hélio confronta Rute sobre a fraude na garagem, embora Eliane não tenha mencionado a garagem em sua denúncia no §7 e não se mostre outra fonte dessa informação."
+  }
+ ]
+}

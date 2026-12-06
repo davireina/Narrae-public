@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c04-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "Anselmo é apresentado como estando sem navio, embora a premissa o estabeleça como sócio no navio e nenhum acontecimento mostre que ele perdeu sua parte."
+  }
+ ]
+}

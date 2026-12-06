@@ -1,0 +1,1616 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c13-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na cidade de Pedrafria, o rei Evaristo deve presidir em quatro dias o torneio diante dos embaixadores dos reinos vizinhos. O físico Abílio e a guarda Natália sabem que o rei está cego há um mês e governa apenas pelas aparências. O embaixador Félix, aliado de Pedrafria, sabe que o anel que deu ao rei no último inverno causa a cegueira. A princesa Ludmila percebeu que o pai esconde uma fraqueza, mas não sabe qual, e só ela pode tomar o lugar dele no torneio.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "1e330656-866a-4870-8b2b-27e0b557784b",
+   "name": "Evaristo",
+   "entity_type": "character"
+  },
+  {
+   "id": "4b98d2f8-5097-419c-942f-93ad2d780108",
+   "name": "Ludmila",
+   "entity_type": "character"
+  },
+  {
+   "id": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+   "name": "Abílio",
+   "entity_type": "character"
+  },
+  {
+   "id": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+   "name": "Natália",
+   "entity_type": "character"
+  },
+  {
+   "id": "218be67b-e73c-4a89-a1c5-1feed44f2379",
+   "name": "Félix",
+   "entity_type": "character"
+  },
+  {
+   "id": "6ca1cfec-eb74-4166-b189-1b07e4115e8c",
+   "name": "Pedrafria",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "341b63a1-e4ec-4ff6-86cc-d5ebee800bc5",
+   "name": "o anel de Evaristo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "1c450932-6487-45cc-9703-5207e69660de",
+   "name": "o torneio de Pedrafria",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+ "events": [
+  {
+   "event_id": "d0254ad9-c3fc-4e8d-9e0a-9fc4ee3a7a1d",
+   "prose": "Evaristo reuniu Abílio e Natália em seus aposentos em Pedrafria para articular a farsa que manteria sua cegueira em segredo durante o torneio. Diante do olhar atento dos dois servos, o governante expôs a necessidade de simular normalidade e passou a depositar neles sua confiança para aquela tarefa crucial. — Vocês coordenarão sinais discretos para me guiar durante a abertura — determinou Evaristo com voz firme, delineando cada gesto e aviso sonoro que usariam para orientar seus passos e olhares. Abílio e Natália assentiram com seriedade, cientes da disciplina exigida para que a encenação não falhasse perante o público. Com o plano traçado no silêncio do quarto, os preparativos para ocultar a condição do senhor foram selados entre os três."
+  },
+  {
+   "event_id": "79447b8b-a0e0-4f7c-88d6-d3ddb6f098e4",
+   "prose": "Pouco depois de deixar os aposentos do governante, Natália teve seus passos interceptados por Ludmila em um dos corredores de Pedrafria. A filha de Evaristo bloqueou a passagem da serva com uma postura rígida, encarando-a com aberta desconfiança diante do silêncio que cercava aquele encontro. — Diga-me agora mesmo o que meu pai e Abílio estavam tramando a portas fechadas — exigiu Ludmila em tom ríspido, cobrando explicações diretas sobre as conversas reservadas com os auxiliares mais próximos. Sob o peso da cobrança da jovem, Natália sustentou o olhar sem ceder de imediato à pressão. A tensão entre as duas se instalou no corredor deserto enquanto a serva media com cuidado a resposta que daria à ordem recebida."
+  },
+  {
+   "event_id": "517c6070-1ae0-462d-b178-4b6714b9d442",
+   "prose": "Natália permaneceu impassível diante da filha de seu senhor, recusando-se a quebrar o silêncio sobre as instruções que acabara de receber nos aposentos. Sem recuar um único passo sob a pressão ríspida da jovem, a serva passou a encará-la com evidente desconfiança. — Nada tenho a declarar sobre as ordens de vosso pai; se deseja respostas sobre o que se passa com ele, procure o físico Abílio — respondeu Natália com firmeza calculada. As palavras curtas encerraram qualquer concessão da criada, que manteve a postura rígida no corredor de Pedrafria. Diante da recusa incontornável, restou a Ludmila apenas a indicação de buscar o físico para tentar desvendar o que cercava o governante."
+  },
+  {
+   "event_id": "9e98fc8a-2c24-43ce-9ef1-57a4e98319a0",
+   "prose": "Ludmila seguiu diretamente para os aposentos de Abílio em Pedrafria e entrou no recinto disposta a não sair dali sem respostas. Diante da presença do físico, a filha do governante assumiu uma postura resoluta e rompeu o silêncio da sala sem hesitação. — Exijo saber agora mesmo a verdade sobre o estado do meu pai e o que vocês dois estão escondendo sobre a condição dele — confrontou Ludmila em tom impositivo. Sob a pressão direta da jovem, Abílio viu-se cobrado a revelar os segredos que guardava a mando de seu senhor. Restou ao físico sustentar a investida obstinada da filha de Evaristo no isolamento do quarto."
+  },
+  {
+   "event_id": "94486272-a341-4274-afb3-a42bb09307b2",
+   "prose": "Pressionado pela postura obstinada da jovem em seus aposentos, Abílio baixou a guarda e decidiu romper a reserva que mantinha sobre o soberano. — Vosso pai perdeu totalmente a visão há um mês e tem governado apenas sustentando as aparências — confessou o físico em tom sóbrio, expondo a realidade oculta nos corredores de Pedrafria. A revelação direta desfez as dúvidas que cercavam o comportamento do governante e atingiu Ludmila com o peso da verdade até então resguardada. Diante da franqueza com que o homem que servia a seu pai admitiu o segredo, a filha de Evaristo passou a confiar nele."
+  },
+  {
+   "event_id": "f4156723-2fca-497e-89bb-afa65c1a4bb7",
+   "prose": "Sem hesitar após deixar o físico, Ludmila marchou até os aposentos de Evaristo em Pedrafria e rompeu a habitual subserviência devida ao pai. Diante da figura do governante, a jovem plantou-se com firmeza no recinto para confrontá-lo diretamente sobre a liderança da iminente disputa. — Exijo assumir a presidência do torneio no vosso lugar para proteger a coroa — declarou ela em tom categórico, desafiando abertamente a autoridade paterna. A cobrança formal ecoou pelo quarto silencioso, expondo a ruptura da obediência que a filha sempre prestara ao seu senhor. Evaristo ouviu a imposição insolente preencher o espaço entre os dois, vendo sua soberania ser questionada no próprio leito de seu poder."
+  },
+  {
+   "event_id": "01fad553-029d-4a6d-9a08-87091723bdda",
+   "prose": "Evaristo ergueu a cabeça na direção da voz da filha, sustentando a postura altiva apesar dos olhos desprovidos de visão. Diante da ousadia da jovem em tentar tomar seu lugar de comando, a recusa do governante manifestou-se com rigor inabalável. — Não cederei a presidência do torneio a você, pois eu mesmo presidirei a disputa e ordeno que obedeça ao meu plano de manter as aparências diante de todos — sentenciou ele com aspereza. A determinação inflexível do soberano encerrou qualquer possibilidade de partilha de poder entre os dois no aposento. Diante daquela audácia que desafiava sua liderança, Evaristo passou a desconfiar de Ludmila."
+  },
+  {
+   "event_id": "0553ee85-6989-4865-bcbf-4442e2669e9a",
+   "prose": "Determinada a não acatar a ordem paterna, Ludmila dirigiu-se aos aposentos da embaixada em Pedrafria para procurar Félix. Ao encontrar o emissário a sós no recinto, a jovem colocou-se diante dele para buscar a aliança necessária contra os desígnios do soberano. — Peço vosso apoio político e vossa influência diplomática para impedir que meu pai presida o torneio — solicitou ela com firmeza resoluta. A iniciativa consumou formalmente o rompimento entre filha e governante, tornando Ludmila rival declarada de Evaristo. Diante do pedido categórico, Félix ouviu a súplica que visava afastar o regente da liderança da iminente disputa."
+  },
+  {
+   "event_id": "98b41d22-a8c9-463c-88f6-330bcb9cee7f",
+   "prose": "Félix encarou Ludmila com frieza calculada e não hesitou em rechaçar a solicitação que acabara de ouvir. — Não atenderei ao vosso pedido, pois sustentarei publicamente a legitimidade de vosso pai perante os embaixadores estrangeiros durante a disputa — declarou o diplomata com voz firme. A recusa categórica estabeleceu uma rivalidade irremediável entre os dois no interior da embaixada. Diante da postura inflexível do homem, que garantiu sua lealdade pública a Evaristo para o torneio de Pedrafria, Ludmila passou a desconfiar de Félix."
+  },
+  {
+   "event_id": "31daf5ea-118b-4973-8c7f-6a5958463d1c",
+   "prose": "Frustrada pela recusa do diplomata, Ludmila percorreu as dependências do castelo em Pedrafria até encontrar Natália a sós. Aproximando-se com passos decididos para confrontar a guarda, a nobre impôs sua vontade sem rodeios. — Exijo que abandone a farsa de Evaristo e use seu posto para me ajudar a impedir que o rei cego participe do torneio e se exponha diante de todos — ordenou ela com veemência inflexível. Diante daquela exigência direta que visava sabotar a atuação do soberano, uma cisão irremediável instalou-se de imediato no recinto. A imposição consumou a ruptura entre as duas, tornando Natália rival declarada de Ludmila."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "218be67b-e73c-4a89-a1c5-1feed44f2379",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6ca1cfec-eb74-4166-b189-1b07e4115e8c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "341b63a1-e4ec-4ff6-86cc-d5ebee800bc5",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "1c450932-6487-45cc-9703-5207e69660de",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Evaristo está completamente cego há um mês e governa apenas mantendo as aparências."
+   },
+   {
+    "id": "1c8ad422-64c3-4682-824d-530da1d0322e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O anel dado por Félix a Evaristo no último inverno é a causa direta da cegueira do rei."
+   },
+   {
+    "id": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O torneio diante dos embaixadores dos reinos vizinhos ocorrerá em quatro dias e deve ser presidido por Evaristo."
+   },
+   {
+    "id": "311e93b1-d13a-4cd7-93d2-abedbb889c3b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Apenas Ludmila tem legitimidade para substituir Evaristo na presidência do torneio."
+   },
+   {
+    "id": "a32698c4-f52e-4a93-a7dd-7a8a21e2281b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Evaristo esconde uma grave fraqueza de sua corte e de sua filha."
+   },
+   {
+    "id": "7286899a-bab8-4ef2-9031-1f1bf5b3868c",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "442f53dc-b476-43b8-8898-2c5ec49c79b5",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "399f7063-ccd5-409f-95d3-626fa38923a5",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "67c293ff-0407-4ef6-92b5-5477692fdf60",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "d0254ad9-c3fc-4e8d-9e0a-9fc4ee3a7a1d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Evaristo convoca Abílio e Natália em seus aposentos para planejar a encenação que esconderá sua cegueira durante o torneio"
+   },
+   {
+    "id": "49e8c9b9-4c3e-4f38-afff-80329cca3300",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Evaristo determinou que Abílio e Natália coordenem sinais discretos para guiá-lo durante a abertura do torneio."
+   },
+   {
+    "id": "79447b8b-a0e0-4f7c-88d6-d3ddb6f098e4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Ludmila confronta Natália nos corredores de Pedrafria e exige saber o que Evaristo e Abílio tramavam a portas fechadas."
+   },
+   {
+    "id": "1dcd077a-e1e1-4629-b92e-f9e6a928776f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ludmila abordou Natália exigindo explicações sobre as reuniões a portas fechadas de Evaristo com seus auxiliares mais próximos."
+   },
+   {
+    "id": "517c6070-1ae0-462d-b178-4b6714b9d442",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Natália se recusa a revelar as ordens de Evaristo e aconselha Ludmila a procurar o físico Abílio se quiser respostas."
+   },
+   {
+    "id": "ca2ff6a2-219f-44ca-8c10-5dd6ed0c69b0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Natália recusou-se a trair o segredo de Evaristo perante Ludmila e indicou que apenas Abílio poderia esclarecer o estado do rei."
+   },
+   {
+    "id": "9e98fc8a-2c24-43ce-9ef1-57a4e98319a0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Ludmila procura Abílio em seus aposentos e o pressiona a revelar o que Evaristo oculta sobre sua condição."
+   },
+   {
+    "id": "fa399e44-7d60-4875-abc9-1fd35bd02299",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ludmila confrontou Abílio exigindo a verdade sobre o segredo e o estado físico de Evaristo."
+   },
+   {
+    "id": "94486272-a341-4274-afb3-a42bb09307b2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Abílio revela a Ludmila que o rei Evaristo está cego há um mês e governa pelas aparências."
+   },
+   {
+    "id": "f4156723-2fca-497e-89bb-afa65c1a4bb7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Ludmila confronta Evaristo em seus aposentos e exige assumir a presidência do torneio para proteger a coroa."
+   },
+   {
+    "id": "d97efca9-379c-448c-8d2f-c21c169da483",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ludmila exigiu formalmente de Evaristo assumir a presidência do torneio de Pedrafria no lugar dele."
+   },
+   {
+    "id": "01fad553-029d-4a6d-9a08-87091723bdda",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Evaristo recusa a exigência de Ludmila e ordena que ela obedeça ao seu plano de manter as aparências no torneio"
+   },
+   {
+    "id": "6649cf57-0e0a-479e-83e0-73c2dcea4d80",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Evaristo recusou formalmente ceder a presidência do torneio a Ludmila e determinou que presidirá o evento pessoalmente."
+   },
+   {
+    "id": "0553ee85-6989-4865-bcbf-4442e2669e9a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Ludmila procura Félix nos aposentos da embaixada em Pedrafria e pede apoio político para impedir que Evaristo presida o torneio."
+   },
+   {
+    "id": "e11077e6-678a-4e6c-8ce7-9d5e29804c1d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ludmila pediu formalmente a Félix que use sua influência diplomática para afastar Evaristo da presidência do torneio."
+   },
+   {
+    "id": "98b41d22-a8c9-463c-88f6-330bcb9cee7f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Félix rejeita o pedido de Ludmila e assegura seu apoio público a Evaristo no torneio de Pedrafria."
+   },
+   {
+    "id": "7384c0af-976f-4064-aae3-3791001e36ad",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Félix recusou o apelo de Ludmila e declarou que sustentará a legitimidade de Evaristo na presidência do torneio perante os embaixadores estrangeiros."
+   },
+   {
+    "id": "31daf5ea-118b-4973-8c7f-6a5958463d1c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Ludmila procura Natália nas dependências do castelo e exige sua ajuda como guarda para impedir Evaristo de se expor no torneio"
+   },
+   {
+    "id": "206f175b-507f-4d3e-a5b5-693a7de8e688",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ludmila exigiu que Natália abandone a farsa de Evaristo e ajude a impedir a participação do rei cego no torneio"
+   }
+  ],
+  "edges": [
+   {
+    "source": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "father_of",
+    "axis": "kinship",
+    "reason_event": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "01fad553-029d-4a6d-9a08-87091723bdda",
+    "time_index": 7,
+    "basis_facts": [
+     "d97efca9-379c-448c-8d2f-c21c169da483"
+    ]
+   },
+   {
+    "source": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "target": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "target": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "d0254ad9-c3fc-4e8d-9e0a-9fc4ee3a7a1d",
+    "time_index": 1,
+    "basis_facts": [
+     "18886f8e-b9ce-4ec3-9d32-c69f85dd6420"
+    ]
+   },
+   {
+    "source": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "target": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "target": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "d0254ad9-c3fc-4e8d-9e0a-9fc4ee3a7a1d",
+    "time_index": 1,
+    "basis_facts": [
+     "18886f8e-b9ce-4ec3-9d32-c69f85dd6420"
+    ]
+   },
+   {
+    "source": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "target": "218be67b-e73c-4a89-a1c5-1feed44f2379",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "daughter_of",
+    "axis": "kinship",
+    "reason_event": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "defies",
+    "axis": "hierarchy",
+    "reason_event": "f4156723-2fca-497e-89bb-afa65c1a4bb7",
+    "time_index": 6,
+    "basis_facts": [
+     "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+     "311e93b1-d13a-4cd7-93d2-abedbb889c3b"
+    ]
+   },
+   {
+    "source": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "0553ee85-6989-4865-bcbf-4442e2669e9a",
+    "time_index": 8,
+    "basis_facts": [
+     "e11077e6-678a-4e6c-8ce7-9d5e29804c1d"
+    ]
+   },
+   {
+    "source": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "target": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "79447b8b-a0e0-4f7c-88d6-d3ddb6f098e4",
+    "time_index": 2,
+    "basis_facts": [
+     "a32698c4-f52e-4a93-a7dd-7a8a21e2281b"
+    ]
+   },
+   {
+    "source": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "target": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "94486272-a341-4274-afb3-a42bb09307b2",
+    "time_index": 5,
+    "basis_facts": [
+     "18886f8e-b9ce-4ec3-9d32-c69f85dd6420"
+    ]
+   },
+   {
+    "source": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "target": "218be67b-e73c-4a89-a1c5-1feed44f2379",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "98b41d22-a8c9-463c-88f6-330bcb9cee7f",
+    "time_index": 9,
+    "basis_facts": [
+     "7384c0af-976f-4064-aae3-3791001e36ad"
+    ]
+   },
+   {
+    "source": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "517c6070-1ae0-462d-b178-4b6714b9d442",
+    "time_index": 3,
+    "basis_facts": [
+     "ca2ff6a2-219f-44ca-8c10-5dd6ed0c69b0"
+    ]
+   },
+   {
+    "source": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "31daf5ea-118b-4973-8c7f-6a5958463d1c",
+    "time_index": 10,
+    "basis_facts": [
+     "206f175b-507f-4d3e-a5b5-693a7de8e688"
+    ]
+   },
+   {
+    "source": "218be67b-e73c-4a89-a1c5-1feed44f2379",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "218be67b-e73c-4a89-a1c5-1feed44f2379",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "98b41d22-a8c9-463c-88f6-330bcb9cee7f",
+    "time_index": 9,
+    "basis_facts": [
+     "7384c0af-976f-4064-aae3-3791001e36ad"
+    ]
+   },
+   {
+    "source": "1af7faca-ade1-4352-a3db-d4135da14bfb",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1c8ad422-64c3-4682-824d-530da1d0322e",
+    "target": "341b63a1-e4ec-4ff6-86cc-d5ebee800bc5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1c8ad422-64c3-4682-824d-530da1d0322e",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "target": "1c450932-6487-45cc-9703-5207e69660de",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "311e93b1-d13a-4cd7-93d2-abedbb889c3b",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "311e93b1-d13a-4cd7-93d2-abedbb889c3b",
+    "target": "1c450932-6487-45cc-9703-5207e69660de",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "311e93b1-d13a-4cd7-93d2-abedbb889c3b",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a32698c4-f52e-4a93-a7dd-7a8a21e2281b",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7286899a-bab8-4ef2-9031-1f1bf5b3868c",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "7286899a-bab8-4ef2-9031-1f1bf5b3868c",
+    "target": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7286899a-bab8-4ef2-9031-1f1bf5b3868c",
+    "target": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7286899a-bab8-4ef2-9031-1f1bf5b3868c",
+    "target": "311e93b1-d13a-4cd7-93d2-abedbb889c3b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7286899a-bab8-4ef2-9031-1f1bf5b3868c",
+    "target": "a32698c4-f52e-4a93-a7dd-7a8a21e2281b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7286899a-bab8-4ef2-9031-1f1bf5b3868c",
+    "target": "49e8c9b9-4c3e-4f38-afff-80329cca3300",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "7286899a-bab8-4ef2-9031-1f1bf5b3868c",
+    "target": "d97efca9-379c-448c-8d2f-c21c169da483",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "7286899a-bab8-4ef2-9031-1f1bf5b3868c",
+    "target": "6649cf57-0e0a-479e-83e0-73c2dcea4d80",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "442f53dc-b476-43b8-8898-2c5ec49c79b5",
+    "target": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "442f53dc-b476-43b8-8898-2c5ec49c79b5",
+    "target": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "442f53dc-b476-43b8-8898-2c5ec49c79b5",
+    "target": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "442f53dc-b476-43b8-8898-2c5ec49c79b5",
+    "target": "a32698c4-f52e-4a93-a7dd-7a8a21e2281b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "442f53dc-b476-43b8-8898-2c5ec49c79b5",
+    "target": "49e8c9b9-4c3e-4f38-afff-80329cca3300",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "442f53dc-b476-43b8-8898-2c5ec49c79b5",
+    "target": "fa399e44-7d60-4875-abc9-1fd35bd02299",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "399f7063-ccd5-409f-95d3-626fa38923a5",
+    "target": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "399f7063-ccd5-409f-95d3-626fa38923a5",
+    "target": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "399f7063-ccd5-409f-95d3-626fa38923a5",
+    "target": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "399f7063-ccd5-409f-95d3-626fa38923a5",
+    "target": "a32698c4-f52e-4a93-a7dd-7a8a21e2281b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "399f7063-ccd5-409f-95d3-626fa38923a5",
+    "target": "49e8c9b9-4c3e-4f38-afff-80329cca3300",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "399f7063-ccd5-409f-95d3-626fa38923a5",
+    "target": "1dcd077a-e1e1-4629-b92e-f9e6a928776f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "399f7063-ccd5-409f-95d3-626fa38923a5",
+    "target": "ca2ff6a2-219f-44ca-8c10-5dd6ed0c69b0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "399f7063-ccd5-409f-95d3-626fa38923a5",
+    "target": "206f175b-507f-4d3e-a5b5-693a7de8e688",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "67c293ff-0407-4ef6-92b5-5477692fdf60",
+    "target": "218be67b-e73c-4a89-a1c5-1feed44f2379",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "67c293ff-0407-4ef6-92b5-5477692fdf60",
+    "target": "1c8ad422-64c3-4682-824d-530da1d0322e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "67c293ff-0407-4ef6-92b5-5477692fdf60",
+    "target": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "67c293ff-0407-4ef6-92b5-5477692fdf60",
+    "target": "e11077e6-678a-4e6c-8ce7-9d5e29804c1d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "67c293ff-0407-4ef6-92b5-5477692fdf60",
+    "target": "7384c0af-976f-4064-aae3-3791001e36ad",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "311e93b1-d13a-4cd7-93d2-abedbb889c3b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "a32698c4-f52e-4a93-a7dd-7a8a21e2281b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "1dcd077a-e1e1-4629-b92e-f9e6a928776f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "ca2ff6a2-219f-44ca-8c10-5dd6ed0c69b0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "fa399e44-7d60-4875-abc9-1fd35bd02299",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "d97efca9-379c-448c-8d2f-c21c169da483",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "6649cf57-0e0a-479e-83e0-73c2dcea4d80",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "e11077e6-678a-4e6c-8ce7-9d5e29804c1d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "7384c0af-976f-4064-aae3-3791001e36ad",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "e9714b4a-cb50-4a09-98a6-cb5bf3af73e9",
+    "target": "206f175b-507f-4d3e-a5b5-693a7de8e688",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "d0254ad9-c3fc-4e8d-9e0a-9fc4ee3a7a1d",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d0254ad9-c3fc-4e8d-9e0a-9fc4ee3a7a1d",
+    "target": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d0254ad9-c3fc-4e8d-9e0a-9fc4ee3a7a1d",
+    "target": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d0254ad9-c3fc-4e8d-9e0a-9fc4ee3a7a1d",
+    "target": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d0254ad9-c3fc-4e8d-9e0a-9fc4ee3a7a1d",
+    "target": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d0254ad9-c3fc-4e8d-9e0a-9fc4ee3a7a1d",
+    "target": "49e8c9b9-4c3e-4f38-afff-80329cca3300",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "d0254ad9-c3fc-4e8d-9e0a-9fc4ee3a7a1d",
+    "target": "79447b8b-a0e0-4f7c-88d6-d3ddb6f098e4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A reunião secreta de Evaristo com Abílio e Natália aumentou a desconfiança de Ludmila sobre a fraqueza oculta do rei."
+   },
+   {
+    "source": "49e8c9b9-4c3e-4f38-afff-80329cca3300",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "49e8c9b9-4c3e-4f38-afff-80329cca3300",
+    "target": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "49e8c9b9-4c3e-4f38-afff-80329cca3300",
+    "target": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "49e8c9b9-4c3e-4f38-afff-80329cca3300",
+    "target": "1c450932-6487-45cc-9703-5207e69660de",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "79447b8b-a0e0-4f7c-88d6-d3ddb6f098e4",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "79447b8b-a0e0-4f7c-88d6-d3ddb6f098e4",
+    "target": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "79447b8b-a0e0-4f7c-88d6-d3ddb6f098e4",
+    "target": "a32698c4-f52e-4a93-a7dd-7a8a21e2281b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "79447b8b-a0e0-4f7c-88d6-d3ddb6f098e4",
+    "target": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "79447b8b-a0e0-4f7c-88d6-d3ddb6f098e4",
+    "target": "1dcd077a-e1e1-4629-b92e-f9e6a928776f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "79447b8b-a0e0-4f7c-88d6-d3ddb6f098e4",
+    "target": "517c6070-1ae0-462d-b178-4b6714b9d442",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Ludmila força Natália a tomar uma posição entre a lealdade ao rei e a pressão da princesa."
+   },
+   {
+    "source": "1dcd077a-e1e1-4629-b92e-f9e6a928776f",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1dcd077a-e1e1-4629-b92e-f9e6a928776f",
+    "target": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "517c6070-1ae0-462d-b178-4b6714b9d442",
+    "target": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "517c6070-1ae0-462d-b178-4b6714b9d442",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "517c6070-1ae0-462d-b178-4b6714b9d442",
+    "target": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "517c6070-1ae0-462d-b178-4b6714b9d442",
+    "target": "1dcd077a-e1e1-4629-b92e-f9e6a928776f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "517c6070-1ae0-462d-b178-4b6714b9d442",
+    "target": "ca2ff6a2-219f-44ca-8c10-5dd6ed0c69b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "517c6070-1ae0-462d-b178-4b6714b9d442",
+    "target": "9e98fc8a-2c24-43ce-9ef1-57a4e98319a0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Natália sugeriu que apenas Abílio poderia responder às perguntas de Ludmila sobre o rei."
+   },
+   {
+    "source": "ca2ff6a2-219f-44ca-8c10-5dd6ed0c69b0",
+    "target": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ca2ff6a2-219f-44ca-8c10-5dd6ed0c69b0",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ca2ff6a2-219f-44ca-8c10-5dd6ed0c69b0",
+    "target": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9e98fc8a-2c24-43ce-9ef1-57a4e98319a0",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9e98fc8a-2c24-43ce-9ef1-57a4e98319a0",
+    "target": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9e98fc8a-2c24-43ce-9ef1-57a4e98319a0",
+    "target": "ca2ff6a2-219f-44ca-8c10-5dd6ed0c69b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9e98fc8a-2c24-43ce-9ef1-57a4e98319a0",
+    "target": "a32698c4-f52e-4a93-a7dd-7a8a21e2281b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9e98fc8a-2c24-43ce-9ef1-57a4e98319a0",
+    "target": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9e98fc8a-2c24-43ce-9ef1-57a4e98319a0",
+    "target": "fa399e44-7d60-4875-abc9-1fd35bd02299",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9e98fc8a-2c24-43ce-9ef1-57a4e98319a0",
+    "target": "94486272-a341-4274-afb3-a42bb09307b2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ludmila pressionou Abílio a contar a verdade sobre o segredo de Evaristo."
+   },
+   {
+    "source": "fa399e44-7d60-4875-abc9-1fd35bd02299",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fa399e44-7d60-4875-abc9-1fd35bd02299",
+    "target": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "94486272-a341-4274-afb3-a42bb09307b2",
+    "target": "4d3fc2a3-93b2-4fdf-9c65-8bb7a3f1b1b8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "94486272-a341-4274-afb3-a42bb09307b2",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "94486272-a341-4274-afb3-a42bb09307b2",
+    "target": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "94486272-a341-4274-afb3-a42bb09307b2",
+    "target": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "94486272-a341-4274-afb3-a42bb09307b2",
+    "target": "fa399e44-7d60-4875-abc9-1fd35bd02299",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "94486272-a341-4274-afb3-a42bb09307b2",
+    "target": "f4156723-2fca-497e-89bb-afa65c1a4bb7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ao descobrir por Abílio que o pai está cego, Ludmila vai confrontá-lo diretamente sobre a sucessão no torneio."
+   },
+   {
+    "source": "f4156723-2fca-497e-89bb-afa65c1a4bb7",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f4156723-2fca-497e-89bb-afa65c1a4bb7",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f4156723-2fca-497e-89bb-afa65c1a4bb7",
+    "target": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f4156723-2fca-497e-89bb-afa65c1a4bb7",
+    "target": "311e93b1-d13a-4cd7-93d2-abedbb889c3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f4156723-2fca-497e-89bb-afa65c1a4bb7",
+    "target": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f4156723-2fca-497e-89bb-afa65c1a4bb7",
+    "target": "d97efca9-379c-448c-8d2f-c21c169da483",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "f4156723-2fca-497e-89bb-afa65c1a4bb7",
+    "target": "01fad553-029d-4a6d-9a08-87091723bdda",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência de Ludmila de tomar o lugar de Evaristo no torneio força o rei a responder formalmente à filha."
+   },
+   {
+    "source": "d97efca9-379c-448c-8d2f-c21c169da483",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d97efca9-379c-448c-8d2f-c21c169da483",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d97efca9-379c-448c-8d2f-c21c169da483",
+    "target": "1c450932-6487-45cc-9703-5207e69660de",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "01fad553-029d-4a6d-9a08-87091723bdda",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "01fad553-029d-4a6d-9a08-87091723bdda",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "01fad553-029d-4a6d-9a08-87091723bdda",
+    "target": "d97efca9-379c-448c-8d2f-c21c169da483",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "01fad553-029d-4a6d-9a08-87091723bdda",
+    "target": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "01fad553-029d-4a6d-9a08-87091723bdda",
+    "target": "49e8c9b9-4c3e-4f38-afff-80329cca3300",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "01fad553-029d-4a6d-9a08-87091723bdda",
+    "target": "6649cf57-0e0a-479e-83e0-73c2dcea4d80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "01fad553-029d-4a6d-9a08-87091723bdda",
+    "target": "0553ee85-6989-4865-bcbf-4442e2669e9a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa intransigente de Evaristo leva Ludmila a buscar a influência de Félix para intervir antes do torneio."
+   },
+   {
+    "source": "01fad553-029d-4a6d-9a08-87091723bdda",
+    "target": "31daf5ea-118b-4973-8c7f-6a5958463d1c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa de Evaristo em ceder o comando do torneio motiva Ludmila a buscar formas de impedi-lo diretamente"
+   },
+   {
+    "source": "6649cf57-0e0a-479e-83e0-73c2dcea4d80",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6649cf57-0e0a-479e-83e0-73c2dcea4d80",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6649cf57-0e0a-479e-83e0-73c2dcea4d80",
+    "target": "1c450932-6487-45cc-9703-5207e69660de",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0553ee85-6989-4865-bcbf-4442e2669e9a",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0553ee85-6989-4865-bcbf-4442e2669e9a",
+    "target": "218be67b-e73c-4a89-a1c5-1feed44f2379",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0553ee85-6989-4865-bcbf-4442e2669e9a",
+    "target": "6649cf57-0e0a-479e-83e0-73c2dcea4d80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0553ee85-6989-4865-bcbf-4442e2669e9a",
+    "target": "311e93b1-d13a-4cd7-93d2-abedbb889c3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0553ee85-6989-4865-bcbf-4442e2669e9a",
+    "target": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0553ee85-6989-4865-bcbf-4442e2669e9a",
+    "target": "e11077e6-678a-4e6c-8ce7-9d5e29804c1d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0553ee85-6989-4865-bcbf-4442e2669e9a",
+    "target": "98b41d22-a8c9-463c-88f6-330bcb9cee7f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ludmila procurou Félix pedindo apoio diplomático contra a presidência de Evaristo, forçando Félix a tomar uma posição formal."
+   },
+   {
+    "source": "e11077e6-678a-4e6c-8ce7-9d5e29804c1d",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e11077e6-678a-4e6c-8ce7-9d5e29804c1d",
+    "target": "218be67b-e73c-4a89-a1c5-1feed44f2379",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e11077e6-678a-4e6c-8ce7-9d5e29804c1d",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e11077e6-678a-4e6c-8ce7-9d5e29804c1d",
+    "target": "1c450932-6487-45cc-9703-5207e69660de",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "98b41d22-a8c9-463c-88f6-330bcb9cee7f",
+    "target": "218be67b-e73c-4a89-a1c5-1feed44f2379",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "98b41d22-a8c9-463c-88f6-330bcb9cee7f",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "98b41d22-a8c9-463c-88f6-330bcb9cee7f",
+    "target": "e11077e6-678a-4e6c-8ce7-9d5e29804c1d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "98b41d22-a8c9-463c-88f6-330bcb9cee7f",
+    "target": "e9ac484e-8ba9-40de-9b49-467af250e61a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "98b41d22-a8c9-463c-88f6-330bcb9cee7f",
+    "target": "7384c0af-976f-4064-aae3-3791001e36ad",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "98b41d22-a8c9-463c-88f6-330bcb9cee7f",
+    "target": "31daf5ea-118b-4973-8c7f-6a5958463d1c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa de Félix em apoiar Ludmila deixa a princesa sem aliados externos, forçando-a a tentar cooptar a guarda do rei"
+   },
+   {
+    "source": "7384c0af-976f-4064-aae3-3791001e36ad",
+    "target": "218be67b-e73c-4a89-a1c5-1feed44f2379",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7384c0af-976f-4064-aae3-3791001e36ad",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7384c0af-976f-4064-aae3-3791001e36ad",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7384c0af-976f-4064-aae3-3791001e36ad",
+    "target": "1c450932-6487-45cc-9703-5207e69660de",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "31daf5ea-118b-4973-8c7f-6a5958463d1c",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "31daf5ea-118b-4973-8c7f-6a5958463d1c",
+    "target": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "31daf5ea-118b-4973-8c7f-6a5958463d1c",
+    "target": "18886f8e-b9ce-4ec3-9d32-c69f85dd6420",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "31daf5ea-118b-4973-8c7f-6a5958463d1c",
+    "target": "6649cf57-0e0a-479e-83e0-73c2dcea4d80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "31daf5ea-118b-4973-8c7f-6a5958463d1c",
+    "target": "7384c0af-976f-4064-aae3-3791001e36ad",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "31daf5ea-118b-4973-8c7f-6a5958463d1c",
+    "target": "206f175b-507f-4d3e-a5b5-693a7de8e688",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "206f175b-507f-4d3e-a5b5-693a7de8e688",
+    "target": "4b98d2f8-5097-419c-942f-93ad2d780108",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "206f175b-507f-4d3e-a5b5-693a7de8e688",
+    "target": "a2312983-442b-4305-aaa2-a1545b88fdd0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "206f175b-507f-4d3e-a5b5-693a7de8e688",
+    "target": "1e330656-866a-4870-8b2b-27e0b557784b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "206f175b-507f-4d3e-a5b5-693a7de8e688",
+    "target": "1c450932-6487-45cc-9703-5207e69660de",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

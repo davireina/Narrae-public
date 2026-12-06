@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c23-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Silvana manda Tânia destruir notas que Márcio guardaria no armário, mas a premissa diz que só ele sabia que tinha a folha e o §1 mostra que ele a recolheu ao casaco, não ao armário."
+  }
+ ]
+}

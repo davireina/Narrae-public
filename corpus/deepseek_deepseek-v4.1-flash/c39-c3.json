@@ -1,0 +1,2335 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c39-c3",
+ "condition": "C3",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "No porto espacial de Fobos, o capitão Jonas decola em dois dias para Marte. Jonas e o mecânico Romeu sabem que escondem no casco da nave uma carga de sementes proibidas. A fiscal Ester recebeu uma denúncia anônima e vai revistar a nave antes da decolagem; só ela sabe disso. Bárbara, filha de Jonas e namorada de Romeu, sabe que o pai mandou abrir um compartimento novo no casco, mas não sabe para quê.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+   "name": "Jonas",
+   "entity_type": "character"
+  },
+  {
+   "id": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+   "name": "Romeu",
+   "entity_type": "character"
+  },
+  {
+   "id": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+   "name": "Ester",
+   "entity_type": "character"
+  },
+  {
+   "id": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+   "name": "Bárbara",
+   "entity_type": "character"
+  },
+  {
+   "id": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+   "name": "a nave de Jonas",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+   "name": "o compartimento novo no casco",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "37f449e0-e3af-480e-8ff8-1a9e8ef11c9c",
+   "name": "as sementes proibidas",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "9ff2e20a-b28b-453c-8d3f-2d1ccb2ec3a9",
+   "name": "a denúncia anônima",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c3d80dba-a399-4076-89f4-3fe4ca489fa4",
+   "name": "o porto espacial de Fobos",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "71a93bfa-c947-4ffc-80f8-f0ee631621fd",
+   "name": "Marte",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "d6ed268c-cf43-4107-8c4c-571f6a0139c4",
+ "events": [
+  {
+   "event_id": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+   "prose": "No porto espacial de Fobos, antes da decolagem, Ester percorreu o casco da nave de Jonas com atenção, passando pelas placas antigas até encontrar um compartimento aberto ao lado delas. A solda era recente, e a fechadura independente destoava do resto da estrutura. Romeu, presente à revista, viu quando ela se inclinou para examinar a abertura. O afeto que antes se mostrava em seu rosto foi cedendo lugar a uma desconfiança dura, e ele passou a observar cada gesto da fiscal com reserva. Ester, porém, continuou a inspeção sem se voltar para ele."
+  },
+  {
+   "event_id": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+   "prose": "Romeu se aproximou de Ester junto ao compartimento de solda recente e, com a voz baixa, afirmou que ali era só um tanque de lastro vazio. — Deixe a revista para quando o capitão Jonas chegar — pediu, num gesto contido para a abertura. Ester não desviou os olhos da fechadura independente; o afeto que antes nutria por Romeu cedeu lugar a uma desconfiança que ela já não tentava disfarçar. Sem responder ao pedido, continuou a inspeção ao lado das placas antigas."
+  },
+  {
+   "event_id": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+   "prose": "Ester não aceitou a explicação sobre o tanque de lastro e apontou para o compartimento novo no casco, detendo-se na fechadura independente. — Abra esta fechadura — ordenou, sem recuar um passo. — Aqui, agora, antes da decolagem. Romeu permaneceu imóvel, e ela sustentou a ordem como quem já não pedia: — Se o senhor não abrir, chamo a equipe do porto e mando arrombar a solda. O tom era de comando, e a desconfiança entre os dois continuou dura no silêncio que se seguiu. Ester manteve o gesto apontado para o compartimento, à espera de que Romeu obedecesse ali mesmo."
+  },
+  {
+   "event_id": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+   "prose": "Romeu sustentou o olhar por um instante, então estendeu a mão e girou a fechadura independente. A trava cedeu com um estalo seco, e ele puxou a porta do compartimento novo, afastando-se em seguida. No interior, acomodadas em invólucros compactos, estavam as sementes proibidas. Ester inclinou-se para examinar a carga sem tocá-la, e a desconfiança que já reservava a Romeu se estendeu também a Jonas. Ela permaneceu diante da abertura, com o gesto ainda suspenso no ar e o casco antigo da nave às suas costas."
+  },
+  {
+   "event_id": "a7cb572d-ba19-4eef-a897-670395205280",
+   "prose": "Ester fechou a porta do compartimento novo, recolheu os invólucros com as sementes proibidas e lacrou a solda recente com fita de vedação do porto. — A carga está apreendida — declarou, voltando-se para Romeu. — A nave do capitão Jonas está retida no porto de Fobos e não decola para Marte enquanto isso não for apurado — acrescentou, com a voz firme. Em seguida, acionou o comunicador e ordenou: — Detenham Romeu aqui mesmo, junto ao casco. Romeu continuou diante da abertura, e Ester manteve o lacre à vista, sem desviar os olhos. A denúncia anônima que apontava a nave de Jonas se confirmara naquele compartimento."
+  },
+  {
+   "event_id": "07738392-8329-49c3-8d79-1779137b02ee",
+   "prose": "Romeu, detido junto ao casco da nave no porto espacial de Fobos, voltou-se para Ester. — Foi o capitão Jonas quem mandou abrir o compartimento novo no casco — declarou, sem desviar o rosto. A acusação colocava o capitão como responsável pela ordem que levara Romeu a girar a fechadura independente, e a aliança que até então o prendera a Jonas cedia lugar a uma rivalidade declarada. Ester ouviu a frase com a fita de vedação ainda à mão, mantendo o lacre à vista e a mesma desconfiança que já reservava a Romeu. O porto de Fobos continuava retendo a nave de Jonas, e a carga apreendida permanecia lacrada no compartimento."
+  },
+  {
+   "event_id": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+   "prose": "Ester localizou o capitão Jonas junto à doca do porto espacial de Fobos e parou diante dele com o auto de apreensão já aberto. — Capitão Jonas, as sementes proibidas foram apreendidas no compartimento novo do casco da sua nave, e a nave está retida — declarou, mostrando-lhe o documento. — O senhor está detido, e não decola para Marte enquanto a carga não for apurada. Jonas recebeu o auto sem tocar nele; o maxilar tenso e o olhar duro que lançou a Ester deixavam claro o ressentimento que passara a nutrir por ela. Quando Ester acrescentou que Romeu declarara ter recebido dele a ordem para abrir o compartimento, Jonas desviou o rosto e apertou os lábios, e a antiga aliança com o subordinado se converteu em rancor."
+  },
+  {
+   "event_id": "5573a3cd-1413-489c-adfc-2a69c928a03c",
+   "prose": "Bárbara encontrou o capitão Jonas detido junto à nave, no porto espacial de Fobos, e parou à sua frente. — O que aconteceu? Por que Romeu não está aqui com você? — exigiu, sem esconder a tensão na voz. Jonas sustentou o olhar por um instante e admitiu: — Fui eu que mandei carregar o compartimento novo do casco com as sementes proibidas. Ele estava detido sob a acusação de esconder a carga proibida no casco, e Romeu, sob custódia, o apontara como responsável pela ordem de abrir o compartimento. Bárbara ouviu a confissão em silêncio; o afeto que sentia pelo pai cedeu lugar a uma desconfiança que lhe endureceu o rosto."
+  },
+  {
+   "event_id": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+   "prose": "Bárbara encontrou a fiscal Ester no porto espacial de Fobos, junto às docas, e parou à sua frente com as mãos apertadas uma na outra. — Jonas confessou que foi ele quem mandou carregar o compartimento novo do casco com as sementes proibidas — disse, a voz firme. — Eu ofereço o meu testemunho contra ele em troca da libertação de Romeu. Ester sustentou o olhar por um instante, avaliando a mulher à sua frente, e assentiu, selando entre as duas uma aliança que não existia antes. Ao falar do pai, Bárbara sentiu a desconfiança que já carregava endurecer em ressentimento."
+  },
+  {
+   "event_id": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+   "prose": "Ester conduziu Bárbara até o capitão Jonas, detido junto à nave no porto espacial de Fobos, e parou diante dele com a moça ao lado. — Aceito o testemunho de Bárbara contra o senhor — declarou a fiscal, sem desviar o olhar. — Romeu será libertado em troca. Bárbara manteve o queixo erguido e as mãos ainda apertadas uma na outra; Jonas voltou-se para ela, e o maxilar tenso cedeu a um rancor que lhe escureceu o olhar. Ele nada disse, mas o afeto que antes dirigia à filha pareceu se recolher diante da acusação que acabara de ouvir. A fiscal permaneceu entre os dois, aguardando que o peso da promessa se assentasse no ar úmido da doca."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "37f449e0-e3af-480e-8ff8-1a9e8ef11c9c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "9ff2e20a-b28b-453c-8d3f-2d1ccb2ec3a9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c3d80dba-a399-4076-89f4-3fe4ca489fa4",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "71a93bfa-c947-4ffc-80f8-f0ee631621fd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "d6ed268c-cf43-4107-8c4c-571f6a0139c4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "1e71f9f7-4851-406d-835d-d33cc753ff29",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A nave de Jonas esconde no casco uma carga de sementes proibidas."
+   },
+   {
+    "id": "d824d04a-f4ac-4ac1-b013-f3fca0978e0a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A nave de Jonas decola do porto espacial de Fobos rumo a Marte em dois dias."
+   },
+   {
+    "id": "e69171d4-584e-4d01-8cfb-9e4630a83c4f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A fiscal Ester vai revistar a nave de Jonas antes da decolagem."
+   },
+   {
+    "id": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ester recebeu uma denúncia anônima que aponta a nave de Jonas."
+   },
+   {
+    "id": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Jonas mandou abrir um compartimento novo no casco da nave de Jonas."
+   },
+   {
+    "id": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "f6d3de0d-c617-4c6e-a3f6-06acf019d6af",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Ester revista o casco da nave de Jonas e encontra o compartimento novo, de solda recente, aberto ao lado das placas antigas"
+   },
+   {
+    "id": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ester encontrou no casco da nave de Jonas um compartimento novo, com solda recente e fechadura independente"
+   },
+   {
+    "id": "2c64c334-b437-495c-80b0-1bb171431e79",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ester está revistando a nave de Jonas no porto espacial de Fobos antes da decolagem"
+   },
+   {
+    "id": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Romeu se aproxima de Ester junto ao compartimento novo no casco e afirma que ali é só um tanque de lastro vazio, tentando convencê-la a adiar a revista até a chegada do capitão Jonas."
+   },
+   {
+    "id": "723c92ba-2d40-4376-a7dc-f1cce70f13b6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Romeu afirmou a Ester que o compartimento novo no casco da nave é apenas um tanque de lastro vazio, e pediu que a revista esperasse o capitão Jonas."
+   },
+   {
+    "id": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Ester recusa a explicação de Romeu, aponta para o compartimento novo no casco da nave de Jonas e ordena que ele abra a fechadura ali mesmo, antes da decolagem, ameaçando mandar arrombar a solda com a equipe do porto."
+   },
+   {
+    "id": "deb33f54-1803-4d6e-8311-1dab2e39e54d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ester exige que o compartimento novo no casco da nave de Jonas seja aberto imediatamente, antes da decolagem, sob ameaça de mandar arrombar a solda com a equipe do porto."
+   },
+   {
+    "id": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Romeu cede à ordem de Ester, gira a fechadura do compartimento novo no casco da nave de Jonas e o abre diante dela, deixando as sementes proibidas à vista."
+   },
+   {
+    "id": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O compartimento novo no casco da nave de Jonas, aberto por Romeu, está carregado com as sementes proibidas."
+   },
+   {
+    "id": "a7cb572d-ba19-4eef-a897-670395205280",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Ester apreende as sementes proibidas, lacra o compartimento novo no casco, declara a nave de Jonas retida no porto e ordena que Romeu seja detido ali mesmo."
+   },
+   {
+    "id": "1f082015-404a-4922-b372-ef32a452aa1a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "As sementes proibidas escondidas no compartimento do casco da nave de Jonas foram apreendidas pela fiscal Ester."
+   },
+   {
+    "id": "5cd2bfe7-9905-4947-99f8-4adc78988cfb",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A nave de Jonas está retida no porto espacial de Fobos por ordem da fiscal Ester e não decola rumo a Marte enquanto a carga não for apurada."
+   },
+   {
+    "id": "d53be8f7-03b1-4027-8a3f-4b831c51a4eb",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Romeu foi detido pela fiscal Ester junto ao casco da nave de Jonas, após abrir o compartimento carregado de sementes proibidas."
+   },
+   {
+    "id": "07738392-8329-49c3-8d79-1779137b02ee",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Romeu, detido junto ao casco, declara à fiscal Ester que foi o capitão Jonas quem mandou abrir o compartimento novo no casco da nave."
+   },
+   {
+    "id": "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Romeu, sob detenção no porto espacial de Fobos, aponta o capitão Jonas como o responsável pela ordem de abrir o compartimento novo no casco da nave."
+   },
+   {
+    "id": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Ester localiza o capitão Jonas no porto espacial de Fobos, mostra o auto de apreensão das sementes proibidas e ordena que ele seja detido, contando que Romeu já o acusou de mandar abrir o compartimento do casco."
+   },
+   {
+    "id": "fdd6ac26-4632-42ca-8abb-5eac98cc0a15",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A fiscal Ester ordena a detenção do capitão Jonas no porto espacial de Fobos, sob a acusação de esconder sementes proibidas no casco da nave."
+   },
+   {
+    "id": "5573a3cd-1413-489c-adfc-2a69c928a03c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Bárbara encontra o pai, o capitão Jonas, detido junto à nave no porto espacial de Fobos, e exige que ele lhe diga o que aconteceu e por que Romeu não está ali com ele."
+   },
+   {
+    "id": "ad5d56ab-b9e7-408b-9567-21bc4473a189",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O capitão Jonas está detido no porto espacial de Fobos, sob a acusação de esconder sementes proibidas no casco da nave."
+   },
+   {
+    "id": "2313caf5-133e-488b-86ec-c331931f819f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Jonas admite diante de Bárbara que foi ele quem mandou carregar o compartimento novo do casco da nave com as sementes proibidas."
+   },
+   {
+    "id": "252b1fa4-d25c-4dba-b236-22bf3c63fd80",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Romeu, sob custódia, apontou o capitão Jonas como o responsável pela ordem de abrir o compartimento novo do casco da nave."
+   },
+   {
+    "id": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Bárbara procura a fiscal Ester no porto espacial de Fobos e lhe conta que Jonas confessou ter mandado carregar o compartimento novo do casco com as sementes proibidas, oferecendo o próprio testemunho contra o pai em troca da libertação de Romeu."
+   },
+   {
+    "id": "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Bárbara oferece à fiscal Ester o próprio testemunho contra o capitão Jonas em troca da libertação de Romeu"
+   },
+   {
+    "id": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "A fiscal Ester leva Bárbara até o capitão Jonas, detido junto à nave no porto espacial de Fobos, e, diante dos dois, aceita o testemunho da moça contra o pai e promete libertar Romeu em troca."
+   },
+   {
+    "id": "95998a8c-ec86-41db-81fe-f7683286d856",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A fiscal Ester aceita o testemunho de Bárbara contra o capitão Jonas, diante dele, e promete libertar Romeu em troca."
+   }
+  ],
+  "edges": [
+   {
+    "source": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "target": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "father_of",
+    "axis": "kinship",
+    "reason_event": "d6ed268c-cf43-4107-8c4c-571f6a0139c4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "target": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "time_index": 10,
+    "basis_facts": [
+     "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+     "95998a8c-ec86-41db-81fe-f7683286d856"
+    ]
+   },
+   {
+    "source": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "d6ed268c-cf43-4107-8c4c-571f6a0139c4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d6ed268c-cf43-4107-8c4c-571f6a0139c4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "time_index": 7,
+    "basis_facts": [
+     "4ed9ace2-42de-431d-9c0b-192681b6fec6"
+    ]
+   },
+   {
+    "source": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "time_index": 7,
+    "basis_facts": [
+     "fdd6ac26-4632-42ca-8abb-5eac98cc0a15",
+     "5cd2bfe7-9905-4947-99f8-4adc78988cfb"
+    ]
+   },
+   {
+    "source": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "target": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "dating",
+    "axis": "bond",
+    "reason_event": "d6ed268c-cf43-4107-8c4c-571f6a0139c4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "d6ed268c-cf43-4107-8c4c-571f6a0139c4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d6ed268c-cf43-4107-8c4c-571f6a0139c4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "07738392-8329-49c3-8d79-1779137b02ee",
+    "time_index": 6,
+    "basis_facts": [
+     "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+     "1f082015-404a-4922-b372-ef32a452aa1a",
+     "5cd2bfe7-9905-4947-99f8-4adc78988cfb",
+     "1e71f9f7-4851-406d-835d-d33cc753ff29"
+    ]
+   },
+   {
+    "source": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+    "time_index": 1,
+    "basis_facts": [
+     "1e71f9f7-4851-406d-835d-d33cc753ff29",
+     "2c64c334-b437-495c-80b0-1bb171431e79",
+     "5d5a2501-5951-4633-b140-4d5a9ccb665c"
+    ]
+   },
+   {
+    "source": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "time_index": 2,
+    "basis_facts": [
+     "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+     "723c92ba-2d40-4376-a7dc-f1cce70f13b6"
+    ]
+   },
+   {
+    "source": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "time_index": 3,
+    "basis_facts": [
+     "e69171d4-584e-4d01-8cfb-9e4630a83c4f",
+     "723c92ba-2d40-4376-a7dc-f1cce70f13b6"
+    ]
+   },
+   {
+    "source": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a7cb572d-ba19-4eef-a897-670395205280",
+    "time_index": 5,
+    "basis_facts": [
+     "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+     "723c92ba-2d40-4376-a7dc-f1cce70f13b6"
+    ]
+   },
+   {
+    "source": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "time_index": 4,
+    "basis_facts": [
+     "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+     "9777c185-cc2a-40c3-84ad-8da27a26ffb7"
+    ]
+   },
+   {
+    "source": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a7cb572d-ba19-4eef-a897-670395205280",
+    "time_index": 5,
+    "basis_facts": [
+     "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+     "9777c185-cc2a-40c3-84ad-8da27a26ffb7"
+    ]
+   },
+   {
+    "source": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "time_index": 7,
+    "basis_facts": [
+     "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+     "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+     "1f082015-404a-4922-b372-ef32a452aa1a",
+     "fdd6ac26-4632-42ca-8abb-5eac98cc0a15"
+    ]
+   },
+   {
+    "source": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "target": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "time_index": 9,
+    "basis_facts": [
+     "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+     "2313caf5-133e-488b-86ec-c331931f819f"
+    ]
+   },
+   {
+    "source": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "daughter_of",
+    "axis": "kinship",
+    "reason_event": "d6ed268c-cf43-4107-8c4c-571f6a0139c4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "5573a3cd-1413-489c-adfc-2a69c928a03c",
+    "time_index": 8,
+    "basis_facts": [
+     "ad5d56ab-b9e7-408b-9567-21bc4473a189",
+     "2313caf5-133e-488b-86ec-c331931f819f"
+    ]
+   },
+   {
+    "source": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "time_index": 9,
+    "basis_facts": [
+     "2313caf5-133e-488b-86ec-c331931f819f",
+     "252b1fa4-d25c-4dba-b236-22bf3c63fd80"
+    ]
+   },
+   {
+    "source": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "dating",
+    "axis": "bond",
+    "reason_event": "d6ed268c-cf43-4107-8c4c-571f6a0139c4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "time_index": 9,
+    "basis_facts": [
+     "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+     "2313caf5-133e-488b-86ec-c331931f819f"
+    ]
+   },
+   {
+    "source": "d6ed268c-cf43-4107-8c4c-571f6a0139c4",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1e71f9f7-4851-406d-835d-d33cc753ff29",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1e71f9f7-4851-406d-835d-d33cc753ff29",
+    "target": "37f449e0-e3af-480e-8ff8-1a9e8ef11c9c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d824d04a-f4ac-4ac1-b013-f3fca0978e0a",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d824d04a-f4ac-4ac1-b013-f3fca0978e0a",
+    "target": "c3d80dba-a399-4076-89f4-3fe4ca489fa4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d824d04a-f4ac-4ac1-b013-f3fca0978e0a",
+    "target": "71a93bfa-c947-4ffc-80f8-f0ee631621fd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e69171d4-584e-4d01-8cfb-9e4630a83c4f",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e69171d4-584e-4d01-8cfb-9e4630a83c4f",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "target": "9ff2e20a-b28b-453c-8d3f-2d1ccb2ec3a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "target": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "1e71f9f7-4851-406d-835d-d33cc753ff29",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "d824d04a-f4ac-4ac1-b013-f3fca0978e0a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "fdd6ac26-4632-42ca-8abb-5eac98cc0a15",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "1f082015-404a-4922-b372-ef32a452aa1a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "5cd2bfe7-9905-4947-99f8-4adc78988cfb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "95998a8c-ec86-41db-81fe-f7683286d856",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "5be1abe1-a974-43d2-b955-5861b56dac2a",
+    "target": "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "1e71f9f7-4851-406d-835d-d33cc753ff29",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "d824d04a-f4ac-4ac1-b013-f3fca0978e0a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "2c64c334-b437-495c-80b0-1bb171431e79",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "723c92ba-2d40-4376-a7dc-f1cce70f13b6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "deb33f54-1803-4d6e-8311-1dab2e39e54d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "1f082015-404a-4922-b372-ef32a452aa1a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "5cd2bfe7-9905-4947-99f8-4adc78988cfb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "d53be8f7-03b1-4027-8a3f-4b831c51a4eb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "fb21ecf4-f7bd-41fa-ae29-95645d61f57a",
+    "target": "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "d824d04a-f4ac-4ac1-b013-f3fca0978e0a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "e69171d4-584e-4d01-8cfb-9e4630a83c4f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "2c64c334-b437-495c-80b0-1bb171431e79",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "723c92ba-2d40-4376-a7dc-f1cce70f13b6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "deb33f54-1803-4d6e-8311-1dab2e39e54d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "1f082015-404a-4922-b372-ef32a452aa1a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "5cd2bfe7-9905-4947-99f8-4adc78988cfb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "d53be8f7-03b1-4027-8a3f-4b831c51a4eb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "fdd6ac26-4632-42ca-8abb-5eac98cc0a15",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "2313caf5-133e-488b-86ec-c331931f819f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "697e0adf-1a0a-4e9e-afb6-693f1345090c",
+    "target": "95998a8c-ec86-41db-81fe-f7683286d856",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "f6d3de0d-c617-4c6e-a3f6-06acf019d6af",
+    "target": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "f6d3de0d-c617-4c6e-a3f6-06acf019d6af",
+    "target": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f6d3de0d-c617-4c6e-a3f6-06acf019d6af",
+    "target": "ad5d56ab-b9e7-408b-9567-21bc4473a189",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "f6d3de0d-c617-4c6e-a3f6-06acf019d6af",
+    "target": "2313caf5-133e-488b-86ec-c331931f819f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "f6d3de0d-c617-4c6e-a3f6-06acf019d6af",
+    "target": "252b1fa4-d25c-4dba-b236-22bf3c63fd80",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "f6d3de0d-c617-4c6e-a3f6-06acf019d6af",
+    "target": "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "f6d3de0d-c617-4c6e-a3f6-06acf019d6af",
+    "target": "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "f6d3de0d-c617-4c6e-a3f6-06acf019d6af",
+    "target": "95998a8c-ec86-41db-81fe-f7683286d856",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+    "target": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+    "target": "e69171d4-584e-4d01-8cfb-9e4630a83c4f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+    "target": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+    "target": "d824d04a-f4ac-4ac1-b013-f3fca0978e0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+    "target": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+    "target": "2c64c334-b437-495c-80b0-1bb171431e79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+    "target": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Romeu vê que Ester achou o compartimento novo e precisa impedir que ela o abra."
+   },
+   {
+    "source": "97fdf5a7-a179-4485-b2a8-3414016db4be",
+    "target": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Foi encontrar o compartimento novo de solda recente que a levou a exigir sua abertura."
+   },
+   {
+    "source": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "target": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2c64c334-b437-495c-80b0-1bb171431e79",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2c64c334-b437-495c-80b0-1bb171431e79",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2c64c334-b437-495c-80b0-1bb171431e79",
+    "target": "c3d80dba-a399-4076-89f4-3fe4ca489fa4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "target": "1e71f9f7-4851-406d-835d-d33cc753ff29",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "target": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "target": "2c64c334-b437-495c-80b0-1bb171431e79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "target": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "target": "d824d04a-f4ac-4ac1-b013-f3fca0978e0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "target": "723c92ba-2d40-4376-a7dc-f1cce70f13b6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "target": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A história do tanque de lastro vazio e o pedido de adiamento soaram como evasiva e a fizeram apertar o cerco."
+   },
+   {
+    "source": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "target": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A mentira do tanque de lastro vazio é desmentida no instante em que o compartimento se abre."
+   },
+   {
+    "source": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "target": "a7cb572d-ba19-4eef-a897-670395205280",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A tentativa de Romeu de disfarçar o compartimento como tanque de lastro já havia firmado a desconfiança de Ester."
+   },
+   {
+    "source": "01ef03b0-ad6e-42af-a773-fc70c16a5dc6",
+    "target": "07738392-8329-49c3-8d79-1779137b02ee",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A mentira do tanque de lastro já caiu; agora Romeu muda de versão e culpa Jonas."
+   },
+   {
+    "source": "723c92ba-2d40-4376-a7dc-f1cce70f13b6",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "723c92ba-2d40-4376-a7dc-f1cce70f13b6",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "723c92ba-2d40-4376-a7dc-f1cce70f13b6",
+    "target": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "target": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "target": "e69171d4-584e-4d01-8cfb-9e4630a83c4f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "target": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "target": "723c92ba-2d40-4376-a7dc-f1cce70f13b6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "target": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "target": "deb33f54-1803-4d6e-8311-1dab2e39e54d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6f3b032a-fbef-452f-98dd-09928caf47b7",
+    "target": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem de Ester e a ameaça de arrombar a solda com a equipe do porto forçam Romeu a abrir a fechadura ali mesmo."
+   },
+   {
+    "source": "deb33f54-1803-4d6e-8311-1dab2e39e54d",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "deb33f54-1803-4d6e-8311-1dab2e39e54d",
+    "target": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "deb33f54-1803-4d6e-8311-1dab2e39e54d",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "target": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "target": "37f449e0-e3af-480e-8ff8-1a9e8ef11c9c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "target": "deb33f54-1803-4d6e-8311-1dab2e39e54d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "target": "1e71f9f7-4851-406d-835d-d33cc753ff29",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "target": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "target": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "target": "a7cb572d-ba19-4eef-a897-670395205280",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Romeu abriu o compartimento e expôs as sementes proibidas diante de Ester, dando-lhe a prova material da carga."
+   },
+   {
+    "source": "e544786d-0a02-464c-a12a-20b2b39bc56d",
+    "target": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A abertura do compartimento revelou a carga que agora fundamenta a ordem contra Jonas."
+   },
+   {
+    "source": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "target": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "target": "37f449e0-e3af-480e-8ff8-1a9e8ef11c9c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "37f449e0-e3af-480e-8ff8-1a9e8ef11c9c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "deb33f54-1803-4d6e-8311-1dab2e39e54d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "e69171d4-584e-4d01-8cfb-9e4630a83c4f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "d824d04a-f4ac-4ac1-b013-f3fca0978e0a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "2c64c334-b437-495c-80b0-1bb171431e79",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "1f082015-404a-4922-b372-ef32a452aa1a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "5cd2bfe7-9905-4947-99f8-4adc78988cfb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "d53be8f7-03b1-4027-8a3f-4b831c51a4eb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "07738392-8329-49c3-8d79-1779137b02ee",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Sob a detenção e a nave retida, Romeu tenta dividir a responsabilidade e aponta o capitão."
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A apreensão das sementes e a retenção da nave dão a Ester a prova e o pretexto para deter o capitão."
+   },
+   {
+    "source": "a7cb572d-ba19-4eef-a897-670395205280",
+    "target": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A detenção de Romeu é o que Bárbara quer desfazer com o testemunho."
+   },
+   {
+    "source": "1f082015-404a-4922-b372-ef32a452aa1a",
+    "target": "37f449e0-e3af-480e-8ff8-1a9e8ef11c9c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1f082015-404a-4922-b372-ef32a452aa1a",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1f082015-404a-4922-b372-ef32a452aa1a",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5cd2bfe7-9905-4947-99f8-4adc78988cfb",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5cd2bfe7-9905-4947-99f8-4adc78988cfb",
+    "target": "c3d80dba-a399-4076-89f4-3fe4ca489fa4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5cd2bfe7-9905-4947-99f8-4adc78988cfb",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d53be8f7-03b1-4027-8a3f-4b831c51a4eb",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d53be8f7-03b1-4027-8a3f-4b831c51a4eb",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "1e71f9f7-4851-406d-835d-d33cc753ff29",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "1f082015-404a-4922-b372-ef32a452aa1a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "5cd2bfe7-9905-4947-99f8-4adc78988cfb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "d53be8f7-03b1-4027-8a3f-4b831c51a4eb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A acusação de Romeu dá a Ester o nome do responsável pela carga."
+   },
+   {
+    "source": "07738392-8329-49c3-8d79-1779137b02ee",
+    "target": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A acusação de Romeu contra Jonas é o que dá peso ao testemunho que Bárbara agora oferece."
+   },
+   {
+    "source": "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+    "target": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "9777c185-cc2a-40c3-84ad-8da27a26ffb7",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "1241a7d3-2bce-43fb-922b-74f9c0e73395",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "ecb42268-33f2-4c0d-98e6-b1e751f3b75a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "1f082015-404a-4922-b372-ef32a452aa1a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "1f082015-404a-4922-b372-ef32a452aa1a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "5cd2bfe7-9905-4947-99f8-4adc78988cfb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "5cd2bfe7-9905-4947-99f8-4adc78988cfb",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "fdd6ac26-4632-42ca-8abb-5eac98cc0a15",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "5d5a2501-5951-4633-b140-4d5a9ccb665c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "5573a3cd-1413-489c-adfc-2a69c928a03c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A detenção de Jonas pela fiscal Ester é o que faz Bárbara encontrá-lo sob custódia no porto."
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Com o pai detido pela fiscal, Bárbara sabe a quem dirigir sua barganha."
+   },
+   {
+    "source": "43781aad-96b7-4437-8f4d-8b514c26bc8a",
+    "target": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Ester já localizara e detivera Jonas no porto espacial de Fobos, podendo levá-la até ele."
+   },
+   {
+    "source": "fdd6ac26-4632-42ca-8abb-5eac98cc0a15",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fdd6ac26-4632-42ca-8abb-5eac98cc0a15",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fdd6ac26-4632-42ca-8abb-5eac98cc0a15",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5573a3cd-1413-489c-adfc-2a69c928a03c",
+    "target": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5573a3cd-1413-489c-adfc-2a69c928a03c",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5573a3cd-1413-489c-adfc-2a69c928a03c",
+    "target": "ad5d56ab-b9e7-408b-9567-21bc4473a189",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "5573a3cd-1413-489c-adfc-2a69c928a03c",
+    "target": "2313caf5-133e-488b-86ec-c331931f819f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "5573a3cd-1413-489c-adfc-2a69c928a03c",
+    "target": "252b1fa4-d25c-4dba-b236-22bf3c63fd80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "5573a3cd-1413-489c-adfc-2a69c928a03c",
+    "target": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão que Jonas fez a Bárbara é o que ela leva à fiscal."
+   },
+   {
+    "source": "ad5d56ab-b9e7-408b-9567-21bc4473a189",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ad5d56ab-b9e7-408b-9567-21bc4473a189",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ad5d56ab-b9e7-408b-9567-21bc4473a189",
+    "target": "98837fe0-c5c3-46a6-9f8d-4c8990b97d38",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2313caf5-133e-488b-86ec-c331931f819f",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2313caf5-133e-488b-86ec-c331931f819f",
+    "target": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2313caf5-133e-488b-86ec-c331931f819f",
+    "target": "37f449e0-e3af-480e-8ff8-1a9e8ef11c9c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2313caf5-133e-488b-86ec-c331931f819f",
+    "target": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "252b1fa4-d25c-4dba-b236-22bf3c63fd80",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "252b1fa4-d25c-4dba-b236-22bf3c63fd80",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "252b1fa4-d25c-4dba-b236-22bf3c63fd80",
+    "target": "4ec794a4-0fd5-464f-8bd3-42cc4bd15b39",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "target": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "target": "2313caf5-133e-488b-86ec-c331931f819f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "target": "2313caf5-133e-488b-86ec-c331931f819f",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "target": "252b1fa4-d25c-4dba-b236-22bf3c63fd80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "target": "ad5d56ab-b9e7-408b-9567-21bc4473a189",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "target": "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "8b29fec8-d03c-44d4-b40a-9425c259cb81",
+    "target": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Bárbara ofereceu a Ester o próprio testemunho contra o pai em troca da libertação de Romeu; Ester leva a moça até Jonas para fechar o acordo diante dele."
+   },
+   {
+    "source": "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+    "target": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "target": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "target": "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "target": "93a8a01a-455f-416f-b97e-3edddd3dcb10",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "target": "2313caf5-133e-488b-86ec-c331931f819f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "target": "fdd6ac26-4632-42ca-8abb-5eac98cc0a15",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "target": "d53be8f7-03b1-4027-8a3f-4b831c51a4eb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "target": "4ed9ace2-42de-431d-9c0b-192681b6fec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "target": "1f082015-404a-4922-b372-ef32a452aa1a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "da8a289b-fcbe-46ae-b4f5-d039e989bc08",
+    "target": "95998a8c-ec86-41db-81fe-f7683286d856",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "95998a8c-ec86-41db-81fe-f7683286d856",
+    "target": "0f9ad07d-364d-42f1-a6ce-23fff33ed0ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "95998a8c-ec86-41db-81fe-f7683286d856",
+    "target": "cb66fe71-d229-4c67-872c-a3a07512ee0d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "95998a8c-ec86-41db-81fe-f7683286d856",
+    "target": "d5b4b0b0-9c35-4f99-92b0-8dc734e647f0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "95998a8c-ec86-41db-81fe-f7683286d856",
+    "target": "44cd2963-0ce0-4086-bb01-6004037fb13f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

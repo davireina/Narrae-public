@@ -1,0 +1,852 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c18-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Joinville, a câmara vota em três dias a renovação da licença da fábrica de tintas de Reinaldo. Reinaldo e a técnica de segurança Ivone sabem que o vazamento que tingiu o rio no mês passado saiu da fábrica, e que o laudo foi refeito para esconder isso. O operário Jair guardou uma amostra da água do dia do vazamento; não contou a ninguém, nem ao primo Murilo, jornalista que investiga o caso. A gerente Patrícia sabe que um laudo foi refeito, mas não o motivo.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "df085528-d44f-4751-99a8-02ace66805a8",
+   "name": "Reinaldo",
+   "entity_type": "character"
+  },
+  {
+   "id": "9fdc44e8-4269-43e1-8d45-e2e33b92a892",
+   "name": "Ivone",
+   "entity_type": "character"
+  },
+  {
+   "id": "35809633-18ca-4eb8-be60-ad8a936d927d",
+   "name": "Jair",
+   "entity_type": "character"
+  },
+  {
+   "id": "506b715e-6863-413d-86a6-e73e97369036",
+   "name": "Murilo",
+   "entity_type": "character"
+  },
+  {
+   "id": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+   "name": "Patrícia",
+   "entity_type": "character"
+  },
+  {
+   "id": "0634375a-f6d8-4b77-9f03-cd6f905e2b0d",
+   "name": "Fábrica de tintas",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "166ab029-1364-426d-aa81-64f92bd34a76",
+   "name": "Câmara de Vereadores de Joinville",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4d9c0b18-f849-4fb6-8008-3cd5814731de",
+   "name": "Rio Cachoeira",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "7448ce99-837e-4c85-8e3e-c58f3111dcaa",
+   "name": "Amostra de água contaminada",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "e7ee34a2-c07b-4549-b1f7-336b7c3ce7f8",
+   "name": "Laudo adulterado",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+ "events": [
+  {
+   "event_id": "5d46bb0b-5415-40a0-8d9e-18c10d62a39b",
+   "prose": "Patrícia interceptou Reinaldo entre os corredores barulhentos da fábrica de tintas, segurando com firmeza as folhas recém-impressas. O cheiro forte de solvente impregnava o ar enquanto ela estendia o documento adulterado na direção do superior.\n— Este não é o laudo técnico original do vazamento, Reinaldo — afirmou ela, com a voz firme apesar da subordinação que lhe devia.\nReinaldo parou, sustentando o olhar da funcionária com uma rigidez calculada. Patrícia observou a reação do chefe, sentindo que qualquer confiança que depositava nele se desfazia diante daquela troca evidente de papéis. Diante do silêncio que se seguiu, a certeza da fraude consolidou a desconfiança que agora ela nutria por ele."
+  },
+  {
+   "event_id": "835d3560-30b5-4d98-8bb1-e0e41924b6c4",
+   "prose": "Abalado pelo confronto, Reinaldo procurou Ivone entre as máquinas da fábrica de tintas, passando a desconfiar abertamente de Patrícia após os questionamentos dela. Ele se aproximou de sua aliada e subordinada com passos firmes, buscando conter qualquer vazamento de informações que pudesse comprometer a situação.\n— Exijo silêncio absoluto sobre esse assunto e que você passe a fiscalizar de perto todo o acesso aos nossos arquivos — ordenou ele, usando sua autoridade para pressioná-la.\nIvone assentiu diante da determinação do superior, ciente da aliança que mantinham e das ordens que acabara de receber. Com a medida imposta, Reinaldo esperava neutralizar novas investidas e garantir que os registros permanecessem sob estrito controle."
+  },
+  {
+   "event_id": "3fb878b3-e725-4150-9396-8962e7f98d6f",
+   "prose": "Murilo adentrou a fábrica de tintas em busca de Jair, localizando-o próximo aos setores operacionais para tirar a limpo as suspeitas sobre o que havia ocorrido nas águas da região. O cheiro penetrante dos compostos químicos pesava no ar quando ele se postou diante do primo, decidido a obter respostas imediatas.\n— O que você realmente sabe sobre o vazamento no Rio Cachoeira, Jair? — interrogou Murilo, fixando nele um olhar inquisidor.\nJair recuou um passo, absorvendo o tom acusatório da pergunta que fez a tensão entre os primos se intensificar de súbito. Diante daquela cobrança direta, Jair passou a desconfiar das intenções de Murilo, encarando o parente com cautela e desconfiança evidentes."
+  },
+  {
+   "event_id": "766ffedd-c088-461c-a40c-0400d008fffb",
+   "prose": "Abalado pela interpelação de Murilo, Jair afastou-se pelas dependências da fábrica de tintas carregando consigo o frasco com a amostra de água contaminada. Ele examinou os cantos do setor operacional e encontrou um novo esconderijo entre as estruturas industriais, ocultando o recipiente com rapidez para mantê-lo a salvo. Enquanto realizava a tarefa, o peso da subordinação a Reinaldo converteu-se em uma crescente suspeita sobre o papel do superior em meio àquela crise. Ao terminar de proteger o material comprometedor, Jair percebeu que passava a desconfiar abertamente do homem a quem devia ordens."
+  },
+  {
+   "event_id": "cc8bdc24-a6e6-4628-9ec7-0a394163551f",
+   "prose": "Atenta à vigilância ordenada por Reinaldo, Ivone flagrou Jair vasculhando os cantos da área de armazenamento da fábrica de tintas. Ela avançou em direção a ele com passos pesados, rompendo o silêncio entre os tambores industriais para confrontá-lo de imediato.\n— O que você pensa que está procurando aqui uma hora dessas? — questionou ela com rispidez, encarando o funcionário com suspeita.\nJair estancou os movimentos e voltou-se para a mulher, sustentando o olhar rígido dela enquanto a tensão se instalava de vez entre os dois. A partir daquele instante, Ivone passou a desconfiar abertamente das atitudes de Jair, enquanto ele também começou a nutrir uma desconfiança imediata em relação a ela."
+  },
+  {
+   "event_id": "d65f00e5-68dc-4ac5-aa41-8ae93bae4818",
+   "prose": "Jair apressou o passo pelos corredores da fábrica de tintas até encontrar Patrícia, decidido a romper o silêncio diante da gravidade da situação. Ao se aproximar de sua superior, ele conteve a respiração por um instante antes de expor o perigo iminente.\n— Preciso avisar que a Ivone está vigiando cada movimento aqui dentro e que há uma tentativa clara de encobrir o que aconteceu — relatou ele em voz baixa, buscando os olhos dela.\nA constatação de que compartilhavam o mesmo terreno diante daquela crise transformou a postura do funcionário naquele instante. Ao confiar em Patrícia para lidar com a ameaça, Jair uniu-se a ela, passando a vê-la como sua aliada dentro da fábrica."
+  },
+  {
+   "event_id": "6115ea20-e28f-4ea8-a277-015243168c7c",
+   "prose": "Patrícia absorveu as palavras de Jair e assentiu com firmeza, decidida a levar a apuração até o fim para revelar a verdade. Aproximando-se do subordinado nos corredores da fábrica, ela formulou um plano direto diante do risco que ambos corriam.\n— Vamos nos unir em segredo para expor essa fraude no laudo, custe o que custar — propôs ela em tom resoluto.\nAo dar aquele passo definitivo, Patrícia passou a confiar em Jair e selou uma aliança com ele contra as manobras internas. Com a mesma determinação, ela rompeu de vez qualquer lealdade restante e tornou-se rival declarada de Reinaldo."
+  },
+  {
+   "event_id": "fb2fae55-ccc0-470a-8b1c-d06d5988a53b",
+   "prose": "Ainda sob a penumbra dos corredores da fábrica de tintas, Jair retirou o frasco que mantivera oculto e o estendeu com cuidado a Patrícia. O líquido turvo no recipiente selado continha a amostra da água contaminada, guardada como a prova definitiva da fraude cometida ali dentro. Patrícia recebeu o frasco com as mãos firmes, sentindo o peso daquela evidência crucial para desmascarar o esquema. Ao entregar a prova material à sua superior e aliada, Jair confirmou sua lealdade à causa que os dois haviam assumido juntos."
+  },
+  {
+   "event_id": "5839b76c-d09c-4e64-b5a7-88501570a2a7",
+   "prose": "De posse do frasco nos limites da fábrica de tintas, Patrícia contatou Murilo para dar o passo decisivo contra o esquema. Ao encontrá-lo, ela lhe estendeu o recipiente com a água turva e contaminada para viabilizar a divulgação do escândalo.\n— Use esta prova para publicar a denúncia contra a fábrica — instruiu ela com firmeza.\nMurilo recebeu o material e, diante da gravidade da evidência que tinha em mãos, passou a confiar em Patrícia. A partir daquele momento, ambos selaram uma aliança mútua para levar a público a verdade sobre a contaminação."
+  },
+  {
+   "event_id": "4320d968-2258-4d8f-98c5-c667b500c27c",
+   "prose": "Murilo dirigiu-se à Câmara de Vereadores de Joinville carregando os documentos e o material que recebera. No setor de protocolo do prédio público, ele formalizou a denúncia contra a fábrica de tintas de Reinaldo, anexando o laudo técnico aos papéis. Junto à documentação apresentada, depositou a amostra de água contaminada como evidência irrefutável do crime ambiental. Com o registro oficial concluído pelas autoridades locais, o confronto tornou-se irrevogável. Diante desse ato público de acusação, Murilo e Reinaldo tornaram-se rivais declarados."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "df085528-d44f-4751-99a8-02ace66805a8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "9fdc44e8-4269-43e1-8d45-e2e33b92a892",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "506b715e-6863-413d-86a6-e73e97369036",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0634375a-f6d8-4b77-9f03-cd6f905e2b0d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "166ab029-1364-426d-aa81-64f92bd34a76",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4d9c0b18-f849-4fb6-8008-3cd5814731de",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "7448ce99-837e-4c85-8e3e-c58f3111dcaa",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "e7ee34a2-c07b-4549-b1f7-336b7c3ce7f8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "5d46bb0b-5415-40a0-8d9e-18c10d62a39b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Patrícia confronta Reinaldo na fábrica sobre a substituição suspeita do laudo técnico do vazamento."
+   },
+   {
+    "id": "835d3560-30b5-4d98-8bb1-e0e41924b6c4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Reinaldo pressiona Ivone a manter silêncio absoluto e fiscalizar o acesso aos arquivos da fábrica após o questionamento de Patrícia."
+   },
+   {
+    "id": "3fb878b3-e725-4150-9396-8962e7f98d6f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Murilo procura Jair na fábrica de tintas para interrogá-lo sobre o vazamento no Rio Cachoeira, aumentando a tensão entre os primos."
+   },
+   {
+    "id": "766ffedd-c088-461c-a40c-0400d008fffb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Jair esconde a amostra de água contaminada em um novo esconderijo na fábrica após ser pressionado por Murilo."
+   },
+   {
+    "id": "cc8bdc24-a6e6-4628-9ec7-0a394163551f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Ivone surpreende Jair vasculhando a área de armazenamento e o questiona rispidamente sobre suas intenções."
+   },
+   {
+    "id": "d65f00e5-68dc-4ac5-aa41-8ae93bae4818",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Jair decide procurar Patrícia na fábrica de tintas para alertá-la sobre a vigilância de Ivone e a suspeita de encobrimento."
+   },
+   {
+    "id": "6115ea20-e28f-4ea8-a277-015243168c7c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Patrícia ouve o relato de Jair, decide investigar a fundo e propõe uma aliança secreta para expor a fraude do laudo."
+   },
+   {
+    "id": "fb2fae55-ccc0-470a-8b1c-d06d5988a53b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Jair entrega a amostra de água contaminada para Patrícia como prova da fraude da fábrica."
+   },
+   {
+    "id": "5839b76c-d09c-4e64-b5a7-88501570a2a7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Patrícia contata Murilo e entrega a amostra de água contaminada para que ele publique a denúncia contra a fábrica de tintas."
+   },
+   {
+    "id": "4320d968-2258-4d8f-98c5-c667b500c27c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Murilo protocola a denúncia com a amostra de água contaminada e laudo técnico na Câmara de Vereadores de Joinville contra a fábrica de tintas de Reinaldo."
+   }
+  ],
+  "edges": [
+   {
+    "source": "df085528-d44f-4751-99a8-02ace66805a8",
+    "target": "9fdc44e8-4269-43e1-8d45-e2e33b92a892",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "df085528-d44f-4751-99a8-02ace66805a8",
+    "target": "9fdc44e8-4269-43e1-8d45-e2e33b92a892",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "df085528-d44f-4751-99a8-02ace66805a8",
+    "target": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "df085528-d44f-4751-99a8-02ace66805a8",
+    "target": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "835d3560-30b5-4d98-8bb1-e0e41924b6c4",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "df085528-d44f-4751-99a8-02ace66805a8",
+    "target": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "df085528-d44f-4751-99a8-02ace66805a8",
+    "target": "506b715e-6863-413d-86a6-e73e97369036",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4320d968-2258-4d8f-98c5-c667b500c27c",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "9fdc44e8-4269-43e1-8d45-e2e33b92a892",
+    "target": "df085528-d44f-4751-99a8-02ace66805a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9fdc44e8-4269-43e1-8d45-e2e33b92a892",
+    "target": "df085528-d44f-4751-99a8-02ace66805a8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9fdc44e8-4269-43e1-8d45-e2e33b92a892",
+    "target": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "cc8bdc24-a6e6-4628-9ec7-0a394163551f",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "target": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "target": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "d65f00e5-68dc-4ac5-aa41-8ae93bae4818",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "target": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d65f00e5-68dc-4ac5-aa41-8ae93bae4818",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "target": "df085528-d44f-4751-99a8-02ace66805a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "target": "df085528-d44f-4751-99a8-02ace66805a8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "766ffedd-c088-461c-a40c-0400d008fffb",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "target": "506b715e-6863-413d-86a6-e73e97369036",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "cousin_of",
+    "axis": "kinship",
+    "reason_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "target": "506b715e-6863-413d-86a6-e73e97369036",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "3fb878b3-e725-4150-9396-8962e7f98d6f",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "target": "9fdc44e8-4269-43e1-8d45-e2e33b92a892",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "cc8bdc24-a6e6-4628-9ec7-0a394163551f",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "506b715e-6863-413d-86a6-e73e97369036",
+    "target": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "cousin_of",
+    "axis": "kinship",
+    "reason_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "506b715e-6863-413d-86a6-e73e97369036",
+    "target": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "5839b76c-d09c-4e64-b5a7-88501570a2a7",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "506b715e-6863-413d-86a6-e73e97369036",
+    "target": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "5839b76c-d09c-4e64-b5a7-88501570a2a7",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "506b715e-6863-413d-86a6-e73e97369036",
+    "target": "df085528-d44f-4751-99a8-02ace66805a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4320d968-2258-4d8f-98c5-c667b500c27c",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "target": "df085528-d44f-4751-99a8-02ace66805a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "target": "df085528-d44f-4751-99a8-02ace66805a8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "5d46bb0b-5415-40a0-8d9e-18c10d62a39b",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "target": "df085528-d44f-4751-99a8-02ace66805a8",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "6115ea20-e28f-4ea8-a277-015243168c7c",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "target": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "target": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "6115ea20-e28f-4ea8-a277-015243168c7c",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "target": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "6115ea20-e28f-4ea8-a277-015243168c7c",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "target": "506b715e-6863-413d-86a6-e73e97369036",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "5839b76c-d09c-4e64-b5a7-88501570a2a7",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "dc6f70c2-0768-42d0-b9f5-05c8fb2d3d96",
+    "target": "df085528-d44f-4751-99a8-02ace66805a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5d46bb0b-5415-40a0-8d9e-18c10d62a39b",
+    "target": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5d46bb0b-5415-40a0-8d9e-18c10d62a39b",
+    "target": "df085528-d44f-4751-99a8-02ace66805a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5d46bb0b-5415-40a0-8d9e-18c10d62a39b",
+    "target": "e7ee34a2-c07b-4549-b1f7-336b7c3ce7f8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5d46bb0b-5415-40a0-8d9e-18c10d62a39b",
+    "target": "835d3560-30b5-4d98-8bb1-e0e41924b6c4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A desconfiança de Patrícia leva Reinaldo a reforçar o encobrimento com sua cúmplice Ivone."
+   },
+   {
+    "source": "5d46bb0b-5415-40a0-8d9e-18c10d62a39b",
+    "target": "d65f00e5-68dc-4ac5-aa41-8ae93bae4818",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Jair sabe que Patrícia já tem desconfianças sobre as ordens da diretoria."
+   },
+   {
+    "source": "5d46bb0b-5415-40a0-8d9e-18c10d62a39b",
+    "target": "6115ea20-e28f-4ea8-a277-015243168c7c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A desconfiança prévia de Patrícia em relação à substituição do laudo fundamenta sua decisão."
+   },
+   {
+    "source": "835d3560-30b5-4d98-8bb1-e0e41924b6c4",
+    "target": "df085528-d44f-4751-99a8-02ace66805a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "835d3560-30b5-4d98-8bb1-e0e41924b6c4",
+    "target": "9fdc44e8-4269-43e1-8d45-e2e33b92a892",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "835d3560-30b5-4d98-8bb1-e0e41924b6c4",
+    "target": "3fb878b3-e725-4150-9396-8962e7f98d6f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A vigilância intensificada na fábrica coincide com o avanço da investigação jornalística de Murilo."
+   },
+   {
+    "source": "835d3560-30b5-4d98-8bb1-e0e41924b6c4",
+    "target": "cc8bdc24-a6e6-4628-9ec7-0a394163551f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Reinaldo instruiu Ivone a fiscalizar a fábrica e os arquivos com rigor."
+   },
+   {
+    "source": "3fb878b3-e725-4150-9396-8962e7f98d6f",
+    "target": "506b715e-6863-413d-86a6-e73e97369036",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3fb878b3-e725-4150-9396-8962e7f98d6f",
+    "target": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3fb878b3-e725-4150-9396-8962e7f98d6f",
+    "target": "766ffedd-c088-461c-a40c-0400d008fffb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A abordagem inquisitiva de Murilo deixou Jair alarmado e temeroso de que a amostra seja descoberta."
+   },
+   {
+    "source": "766ffedd-c088-461c-a40c-0400d008fffb",
+    "target": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "766ffedd-c088-461c-a40c-0400d008fffb",
+    "target": "7448ce99-837e-4c85-8e3e-c58f3111dcaa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "766ffedd-c088-461c-a40c-0400d008fffb",
+    "target": "cc8bdc24-a6e6-4628-9ec7-0a394163551f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A movimentação de Jair para esconder a amostra atrai a atenção vigilante de Ivone."
+   },
+   {
+    "source": "766ffedd-c088-461c-a40c-0400d008fffb",
+    "target": "fb2fae55-ccc0-470a-8b1c-d06d5988a53b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Jair havia guardado a amostra em segurança na fábrica."
+   },
+   {
+    "source": "cc8bdc24-a6e6-4628-9ec7-0a394163551f",
+    "target": "9fdc44e8-4269-43e1-8d45-e2e33b92a892",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "cc8bdc24-a6e6-4628-9ec7-0a394163551f",
+    "target": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "cc8bdc24-a6e6-4628-9ec7-0a394163551f",
+    "target": "d65f00e5-68dc-4ac5-aa41-8ae93bae4818",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto com Ivone faz Jair temer ser incriminado e buscar a proteção de Patrícia."
+   },
+   {
+    "source": "d65f00e5-68dc-4ac5-aa41-8ae93bae4818",
+    "target": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d65f00e5-68dc-4ac5-aa41-8ae93bae4818",
+    "target": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d65f00e5-68dc-4ac5-aa41-8ae93bae4818",
+    "target": "6115ea20-e28f-4ea8-a277-015243168c7c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta trazido por Jair motiva Patrícia a buscar uma parceria para desmascarar a farsa do laudo."
+   },
+   {
+    "source": "6115ea20-e28f-4ea8-a277-015243168c7c",
+    "target": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6115ea20-e28f-4ea8-a277-015243168c7c",
+    "target": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6115ea20-e28f-4ea8-a277-015243168c7c",
+    "target": "fb2fae55-ccc0-470a-8b1c-d06d5988a53b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A aliança secreta firmada com Patrícia encoraja Jair a confiar a prova material a ela."
+   },
+   {
+    "source": "6115ea20-e28f-4ea8-a277-015243168c7c",
+    "target": "5839b76c-d09c-4e64-b5a7-88501570a2a7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Patrícia decidiu agir para expor a fraude do laudo encomendado por Reinaldo."
+   },
+   {
+    "source": "fb2fae55-ccc0-470a-8b1c-d06d5988a53b",
+    "target": "35809633-18ca-4eb8-be60-ad8a936d927d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fb2fae55-ccc0-470a-8b1c-d06d5988a53b",
+    "target": "7448ce99-837e-4c85-8e3e-c58f3111dcaa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fb2fae55-ccc0-470a-8b1c-d06d5988a53b",
+    "target": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fb2fae55-ccc0-470a-8b1c-d06d5988a53b",
+    "target": "5839b76c-d09c-4e64-b5a7-88501570a2a7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Jair entregou a amostra de água contaminada para Patrícia, permitindo que ela a repasse à imprensa."
+   },
+   {
+    "source": "5839b76c-d09c-4e64-b5a7-88501570a2a7",
+    "target": "7a348991-3bc6-4441-a83f-9c0055d1b2b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5839b76c-d09c-4e64-b5a7-88501570a2a7",
+    "target": "506b715e-6863-413d-86a6-e73e97369036",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5839b76c-d09c-4e64-b5a7-88501570a2a7",
+    "target": "7448ce99-837e-4c85-8e3e-c58f3111dcaa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5839b76c-d09c-4e64-b5a7-88501570a2a7",
+    "target": "4320d968-2258-4d8f-98c5-c667b500c27c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Patrícia entregou a amostra e a denúncia a Murilo para publicação e exposição da fraude."
+   },
+   {
+    "source": "4320d968-2258-4d8f-98c5-c667b500c27c",
+    "target": "506b715e-6863-413d-86a6-e73e97369036",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4320d968-2258-4d8f-98c5-c667b500c27c",
+    "target": "166ab029-1364-426d-aa81-64f92bd34a76",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4320d968-2258-4d8f-98c5-c667b500c27c",
+    "target": "7448ce99-837e-4c85-8e3e-c58f3111dcaa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4320d968-2258-4d8f-98c5-c667b500c27c",
+    "target": "df085528-d44f-4751-99a8-02ace66805a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

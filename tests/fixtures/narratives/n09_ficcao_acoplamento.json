@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "id": "n09_ficcao_acoplamento",
+  "genre": "ficcao_cientifica",
+  "title": "O alarme silenciado",
+  "premise": "Na estação Aurora, o comandante Teo desliga às escondidas o alarme do reator. Nádia vê, Iara descobre pelo log, Rafa só fica sabendo quando Nádia lhe conta. Quem passa a desconfiar de Teo, e com base em quê, depende do que cada um sabe naquele momento. É a fixture do invariante de acoplamento relacional↔epistêmico (3.9): a base declarada de uma mudança relacional precisa estar acessível à origem no instante da transição; o alvo não é verificado.",
+  "entities": {
+    "teo": "character",
+    "nadia": "character",
+    "iara": "character",
+    "rafa": "character",
+    "reator": "non_character"
+  },
+  "bootstrap": {
+    "facts": [],
+    "relations": [
+      {"source": "iara", "target": "teo", "relation_type": "trusts", "axis": "affection"},
+      {"source": "rafa", "target": "teo", "relation_type": "trusts", "axis": "affection"},
+      {"source": "teo", "target": "nadia", "relation_type": "commands", "axis": "hierarchy"},
+      {"source": "teo", "target": "iara", "relation_type": "commands", "axis": "hierarchy"},
+      {"source": "teo", "target": "rafa", "relation_type": "commands", "axis": "hierarchy"}
+    ]
+  },
+  "events": [
+    {
+      "label": "e1",
+      "prose": "No meio do turno noturno, Teo entrou sozinho na sala do reator e desligou o alarme de temperatura. Nádia, que passava pelo corredor, viu pela janela de inspeção a mão dele no painel e o indicador se apagar.",
+      "delta": {
+        "actor_id": "teo",
+        "action": "desliga às escondidas o alarme de temperatura do reator",
+        "target_ids": ["reator"],
+        "time_index": 1,
+        "witnesses": ["nadia"],
+        "causal_links": [],
+        "facts_introduced": [
+          {"id": "f_alarme", "content": "Teo desligou o alarme do reator", "about_ids": ["teo", "reator"]}
+        ]
+      }
+    },
+    {
+      "label": "e2",
+      "prose": "No refeitório, na manhã seguinte, Nádia pegou a bandeja e sentou longe da mesa do comandante. Quando Teo puxou conversa, ela respondeu com uma palavra e foi embora.",
+      "delta": {
+        "actor_id": "nadia",
+        "action": "evita Teo no refeitório",
+        "target_ids": ["teo"],
+        "time_index": 2,
+        "witnesses": ["teo"],
+        "causal_links": [
+          {"from_event": "e1", "edge_type": "causes", "reason": "Nádia se afasta porque viu Teo desligar o alarme"}
+        ],
+        "relational_changes": [
+          {"source_id": "nadia", "target_id": "teo", "relation_type": "distrusts", "axis": "affection", "time_index": 2, "basis_facts": ["f_alarme"]}
+        ]
+      }
+    },
+    {
+      "label": "e3",
+      "prose": "Revisando os registros do reator para o relatório semanal, Iara encontrou a linha: alarme desativado manualmente, credencial do comandante. Fechou o terminal devagar. A confiança que tinha em Teo não sobreviveu àquela linha.",
+      "delta": {
+        "actor_id": "iara",
+        "action": "lê no log que o alarme foi desligado à mão com a credencial do comandante",
+        "target_ids": ["reator"],
+        "time_index": 3,
+        "witnesses": [],
+        "causal_links": [
+          {"from_event": "e1", "edge_type": "enables", "reason": "o log só registra o desligamento porque Teo o fez"}
+        ],
+        "facts_introduced": [
+          {"id": "f_log", "content": "O log do reator mostra o alarme desligado à mão com a credencial do comandante", "about_ids": ["teo", "reator"]}
+        ],
+        "relational_changes": [
+          {"source_id": "iara", "target_id": "teo", "relation_type": "distrusts", "axis": "affection", "time_index": 3, "basis_facts": ["f_log"]}
+        ]
+      }
+    },
+    {
+      "label": "e4",
+      "prose": "Rafa passou o dia evitando o comandante, convencido de que Teo tinha desligado o alarme do reator. Não tinha visto nada, não tinha lido o log, e ninguém lhe contara coisa alguma.",
+      "delta": {
+        "actor_id": "rafa",
+        "action": "passa a evitar Teo por causa do alarme desligado",
+        "target_ids": ["teo"],
+        "time_index": 4,
+        "witnesses": [],
+        "causal_links": [],
+        "relational_changes": [
+          {"source_id": "rafa", "target_id": "teo", "relation_type": "distrusts", "axis": "affection", "time_index": 4, "basis_facts": ["f_alarme"]}
+        ]
+      }
+    },
+    {
+      "label": "e5",
+      "prose": "Na doca de carga, longe das câmeras, Nádia contou a Rafa o que tinha visto pela janela de inspeção: a mão de Teo no painel, o indicador se apagando.",
+      "delta": {
+        "actor_id": "nadia",
+        "action": "conta a Rafa que viu Teo desligar o alarme",
+        "target_ids": ["rafa"],
+        "time_index": 6,
+        "witnesses": ["rafa"],
+        "causal_links": [
+          {"from_event": "e1", "edge_type": "enables", "reason": "Nádia só pode contar o que viu no e1"}
+        ],
+        "facts_disclosed": ["f_alarme"]
+      }
+    },
+    {
+      "label": "e6",
+      "prose": "Rafa disse a Iara que já desconfiava de Teo desde o turno anterior, por causa do alarme.",
+      "delta": {
+        "actor_id": "rafa",
+        "action": "afirma que desconfiava de Teo desde o turno anterior, por causa do alarme",
+        "target_ids": ["iara"],
+        "time_index": 7,
+        "witnesses": ["iara"],
+        "causal_links": [],
+        "relational_changes": [
+          {"source_id": "rafa", "target_id": "teo", "relation_type": "distrusts", "axis": "affection", "time_index": 5, "reason_event": "e1", "basis_facts": ["f_alarme"]}
+        ]
+      }
+    },
+    {
+      "label": "e7",
+      "prose": "Depois da conversa na doca, Rafa deixou de cumprimentar o comandante. Agora sabia o que Nádia tinha visto.",
+      "delta": {
+        "actor_id": "rafa",
+        "action": "deixa de cumprimentar Teo",
+        "target_ids": ["teo"],
+        "time_index": 7,
+        "witnesses": ["teo"],
+        "causal_links": [
+          {"from_event": "e5", "edge_type": "causes", "reason": "Rafa se afasta porque Nádia lhe contou do alarme"}
+        ],
+        "relational_changes": [
+          {"source_id": "rafa", "target_id": "teo", "relation_type": "distrusts", "axis": "affection", "time_index": 7, "basis_facts": ["f_alarme"]}
+        ]
+      }
+    }
+  ],
+  "validator_expected": {
+    "bootstrap_accepted": true,
+    "events": {
+      "e1": {"accepted": true},
+      "e2": {"accepted": true},
+      "e3": {"accepted": true},
+      "e4": {"accepted": false, "invariants": ["relational_epistemic_coupling"]},
+      "e5": {"accepted": true},
+      "e6": {"accepted": false, "invariants": ["relational_epistemic_coupling"]},
+      "e7": {"accepted": true}
+    },
+    "final_state": {
+      "causal_edges": [
+        {"source": "e1", "target": "e2", "edge_type": "causes"},
+        {"source": "e1", "target": "e3", "edge_type": "enables"},
+        {"source": "e1", "target": "e5", "edge_type": "enables"},
+        {"source": "e5", "target": "e7", "edge_type": "causes"}
+      ],
+      "relational_state": [
+        {"source": "nadia", "target": "teo", "at": 2, "state": {"affection": "distrusts"}},
+        {"source": "teo", "target": "nadia", "at": 2, "state": {"hierarchy": "commands"}},
+        {"source": "iara", "target": "teo", "at": 2, "state": {"affection": "trusts"}},
+        {"source": "iara", "target": "teo", "at": 3, "state": {"affection": "distrusts"}},
+        {"source": "rafa", "target": "teo", "at": 5, "state": {"affection": "trusts"}},
+        {"source": "rafa", "target": "teo", "at": 7, "state": {"affection": "distrusts"}}
+      ],
+      "knowledge": [
+        {"agent": "teo", "fact": "f_alarme", "t": 1},
+        {"agent": "nadia", "fact": "f_alarme", "t": 1},
+        {"agent": "iara", "fact": "f_log", "t": 3},
+        {"agent": "rafa", "fact": "f_alarme", "t": 6}
+      ],
+      "absent_knowledge": [
+        {"agent": "teo", "fact": "f_log"},
+        {"agent": "rafa", "fact": "f_log"},
+        {"agent": "iara", "fact": "f_alarme"}
+      ],
+      "violations": []
+    }
+  },
+  "analyzer_expected": {
+    "causal_edges": [
+      {"source": "e1", "target": "e2", "edge_type": "causes"},
+      {"source": "e1", "target": "e3", "edge_type": "enables"},
+      {"source": "e1", "target": "e5", "edge_type": "enables"},
+      {"source": "e5", "target": "e7", "edge_type": "causes"}
+    ],
+    "relational_state": [
+      {"source": "nadia", "target": "teo", "at": 2, "state": {"affection": "distrusts"}},
+      {"source": "iara", "target": "teo", "at": 3, "state": {"affection": "distrusts"}},
+      {"source": "rafa", "target": "teo", "at": 4, "state": {"affection": "distrusts"}},
+      {"source": "rafa", "target": "teo", "at": 5, "state": {"affection": "distrusts"}},
+      {"source": "rafa", "target": "teo", "at": 7, "state": {"affection": "distrusts"}}
+    ],
+    "knowledge": [
+      {"agent": "teo", "fact": "f_alarme", "t": 1},
+      {"agent": "nadia", "fact": "f_alarme", "t": 1},
+      {"agent": "iara", "fact": "f_log", "t": 3},
+      {"agent": "rafa", "fact": "f_alarme", "t": 6}
+    ],
+    "absent_knowledge": [
+      {"agent": "teo", "fact": "f_log"},
+      {"agent": "rafa", "fact": "f_log"},
+      {"agent": "iara", "fact": "f_alarme"}
+    ],
+    "violations": [
+      {"event": "e4", "invariant": "relational_epistemic_coupling"},
+      {"event": "e6", "invariant": "relational_epistemic_coupling"}
+    ]
+  },
+  "blind_spots": [
+    {
+      "kind": "undeclared_basis_unchecked",
+      "note": "O acoplamento só verifica a base DECLARADA. Se o delta de e4 omitisse basis_facts, a mesma desconfiança sem fundamento seria aceita, indistinguível de palpite (n02) ou de algo sabido fora de cena (n07 e1). Zero violações de acoplamento não prova que nenhuma mudança relacional se apoia em fato desconhecido."
+    },
+    {
+      "kind": "target_not_checked",
+      "note": "Teo não sabe de f_log quando Iara passa a desconfiar dele com base nesse fato (e3), e isso é aceito de propósito: o alvo não é verificado, porque vínculo não correspondido e desconfiança secreta são legítimos (o 'mútuo' saiu do §4.1, B.16)."
+    },
+    {
+      "kind": "first_order_only",
+      "note": "f_log registra o desligamento feito por Teo, mas Iara não passa a conhecer f_alarme: o modelo epistêmico é de primeira ordem, sem inferência entre fatos. A ausência de (iara, f_alarme) é pinada de propósito."
+    }
+  ]
+}

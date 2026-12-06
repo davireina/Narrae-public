@@ -1,0 +1,775 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c14-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No acampamento de Monte Sereno, a general Adelaide lança em dois dias o ataque para devolver o trono ao príncipe exilado Rômulo. Rômulo e Graça, a escriba do acampamento, vivem um amor que escondem de todos. Só Graça sabe que foi enviada pelo usurpador para vigiar Rômulo e que ainda manda notícias. O conselheiro Pascoal interceptou uma carta cifrada saindo do acampamento, mas não sabe quem a escreveu nem para quem ia.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+   "name": "Graça",
+   "entity_type": "character"
+  },
+  {
+   "id": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+   "name": "Rômulo",
+   "entity_type": "character"
+  },
+  {
+   "id": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+   "name": "Adelaide",
+   "entity_type": "character"
+  },
+  {
+   "id": "4963dca5-e977-459e-a5d1-06f574126014",
+   "name": "Pascoal",
+   "entity_type": "character"
+  },
+  {
+   "id": "8e19154c-27ca-4bec-ac05-36f096d7a368",
+   "name": "o usurpador",
+   "entity_type": "character"
+  },
+  {
+   "id": "7160127b-51f6-4813-950e-08fa7506cdea",
+   "name": "Monte Sereno",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4b36b002-0269-46db-bef7-72dc599b3b80",
+   "name": "a carta cifrada",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "edbf193d-b10c-44fa-963d-cebab0edb262",
+   "name": "o trono",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "1383d1f6-0316-4d03-808d-df622434d584",
+ "events": [
+  {
+   "event_id": "8fb3bbcf-f013-4cd8-8853-ad8c6fa47956",
+   "prose": "Em Monte Sereno, Pascoal aproximou-se de Adelaide e estendeu-lhe o papel marcado por códigos intrincados. Diante de sua comandante, ele manteve a postura contida de quem cumpre um dever urgente. Adelaide recebeu o documento em silêncio, passando os olhos pelas linhas indecifráveis enquanto aguardava a explicação. Com a voz firme, ele fez o aviso inevitável. — Esta carta cifrada confirma o que temíamos, senhora: há um traidor entre nós no acampamento."
+  },
+  {
+   "event_id": "51a4a615-30dd-4261-a749-a0b0d257d6e5",
+   "prose": "Diante da revelação perturbadora, Adelaide não hesitou e mandou chamar Graça à sua presença em Monte Sereno. Ao ver a mulher se aproximar, a comandante estendeu-lhe o papel recém-entregue, decidindo depositar nela sua confiança para lidar com o enigma. Graça acolheu o documento entre os dedos com atenção imediata. — Examine esta caligrafia com cuidado e tente decifrar o que está escrito — ordenou Adelaide, mantendo o tom resoluto. A mulher assentiu em silêncio, fixando o olhar sobre os traços sinuosos das palavras codificadas."
+  },
+  {
+   "event_id": "3e4a4716-957e-4fec-9c7a-0e8b134bd632",
+   "prose": "Graça percorreu as linhas com os olhos estreitos, simulando estranheza diante dos caracteres que já conhecia muito bem. Erguendo o rosto com uma serenidade calculada, ela sustentou o olhar da comandante Adelaide e de Pascoal, que aguardavam sua resposta. — Não há motivo para alarme com este papel — declarou Graça com firmeza fingida. Ela devolveu o documento com um gesto despretensioso antes de concluir a mentira. — Esta carta cifrada não passa de um registro comum de suprimentos mercantes, sem qualquer ameaça oculta."
+  },
+  {
+   "event_id": "d17deab5-535c-4796-9967-16f45285d684",
+   "prose": "Pascoal permaneceu imóvel ao ouvir a resposta, mas a calma excessiva nas palavras da mulher não o convenceu. Ele acompanhou cada gesto de Graça, sentindo a desconfiança fincar raízes imediatas diante daquela explicação sobre os suprimentos mercantes. Determinado a não deixar que nada escapasse, ele decidiu que vigiaria os passos dela secretamente por Monte Sereno. Seus olhos seguiram a figura de Graça enquanto ela se afastava pelo acampamento, traçando em silêncio a promessa de não perdê-la de vista."
+  },
+  {
+   "event_id": "3416f99a-dacc-4ed4-be69-e4eb44d1bd25",
+   "prose": "Afastando-se com passos rápidos, Graça procurou Rômulo em segredo por Monte Sereno, rompendo em seu íntimo a aliança que mantinha com o usurpador a quem ainda servia. Ao encontrá-lo, o amor mútuo que os unia intensificou o temor que ela sentia pela vida dele, rival declarado daquele mesmo governante. Ela se aproximou com urgência, buscando o olhar de Rômulo antes que a iminência do combate os alcançasse. — Preciso que você fuja comigo antes que a batalha comece — pediu Graça com a voz trêmula, tomada pelo medo de perdê-lo. Rômulo sustentou seu apelo em silêncio, sentindo o peso desesperado daquela súplica no ar tenso do acampamento."
+  },
+  {
+   "event_id": "fe949f06-7338-4296-9260-6a68740cb33b",
+   "prose": "Rômulo fitou Graça com o afeto que sentia por ela, mas recuou um passo, negando a proposta de fuga com um lento menear de cabeça. O dever que o ligava à causa falou mais alto enquanto ele sustentava o olhar aflito da mulher em Monte Sereno. — Não posso fugir com você — respondeu Rômulo com firmeza, contendo a própria emoção diante da súplica. Ele respirou fundo, reafirmando a aliança que mantinha com a comandante para o confronto iminente. — Meu compromisso é marchar ao lado de Adelaide e lutar para que possamos recuperar o trono."
+  },
+  {
+   "event_id": "e337be5b-a920-414c-90a2-c5e7e2d17de0",
+   "prose": "Oculto nas sombras de Monte Sereno, Pascoal manteve a vigília constante e acabou flagrando a conversa secreta entre a escriba e Rômulo. Ao testemunhar o encontro e a proximidade clandestina entre os dois, todas as suspeitas que ele guardava contra Graça finalmente se confirmaram. A desconfiança que nutria transformou-se em uma certeza amarga que rompeu qualquer laço prévio, tornando-a sua rival declarada. Diante daquela constatação, ele permaneceu em silêncio, gravando na memória cada detalhe da traição que se desenrolava diante de seus olhos."
+  },
+  {
+   "event_id": "4a704396-047f-4e4f-a9d4-f9d9f0ef1320",
+   "prose": "Sem perder tempo, Pascoal procurou a comandante em Monte Sereno para prestar contas do que havia testemunhado. Colocando-se diante de Adelaide, a quem servia com rigor, ele expôs a traição que ameaçava as forças ali reunidas. — Graça mantém encontros secretos com Rômulo e é a espiã por trás da carta cifrada — delatou Pascoal com voz firme, apontando a rival sem hesitar. As palavras ecoaram com severidade pelo ambiente e romperam de imediato a confiança que Adelaide depositava na escriba. Diante da revelação e da menção ao documento misterioso, a comandante passou a desconfiar abertamente de Graça."
+  },
+  {
+   "event_id": "acc36a1e-66fe-4b07-bc74-d667d652b97d",
+   "prose": "Adelaide ergueu-se de imediato em Monte Sereno, com o olhar endurecido pela desconfiança que agora guiava suas decisões. Assumindo o comando irrestrito sobre a escriba, a comandante declarou-a sua rival naquele mesmo instante. — Levem Graça sob custódia e tranquem-na agora mesmo — ordenou Adelaide, com a voz cortante e sem hesitação. Ela então estendeu a mão em um gesto severo, definindo os passos seguintes da apuração. — Revistem cada canto de seus aposentos e tragam-me todos os seus pertences sem deixar nada para trás."
+  },
+  {
+   "event_id": "ffd72ff7-4dab-4bd5-a54e-9c265c7dd70f",
+   "prose": "Ao saber das ordens que recaíram sobre a amada, Rômulo marchou resoluto por Monte Sereno até confrontar Adelaide diante de Graça. O aliado recusou-se a aceitar as suspeitas que pairavam sobre a escriba e encarou a comandante com veemência. — Graça não cometeu traição alguma contra nós, e exijo que a liberte dessa custódia imediatamente! — contestou Rômulo em tom inflamado, desafiando a decisão tomada. A postura inflexível de Adelaide perante suas palavras feriu a aliança que mantinham e fez brotar nele um ressentimento amargo contra ela. Graça acompanhou a intervenção do homem que amava, enquanto a tensão se estabelecia de vez entre os presentes."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "4963dca5-e977-459e-a5d1-06f574126014",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8e19154c-27ca-4bec-ac05-36f096d7a368",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7160127b-51f6-4813-950e-08fa7506cdea",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4b36b002-0269-46db-bef7-72dc599b3b80",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "edbf193d-b10c-44fa-963d-cebab0edb262",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "1383d1f6-0316-4d03-808d-df622434d584",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "8fb3bbcf-f013-4cd8-8853-ad8c6fa47956",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Pascoal apresenta a carta cifrada a Adelaide e alerta para a presença de um traidor no acampamento."
+   },
+   {
+    "id": "51a4a615-30dd-4261-a749-a0b0d257d6e5",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Adelaide convoca Graça para examinar a caligrafia da carta cifrada e tentar decifrar a mensagem."
+   },
+   {
+    "id": "3e4a4716-957e-4fec-9c7a-0e8b134bd632",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Graça finge não reconhecer o código e mente a Adelaide e Pascoal, afirmando que a carta cifrada é apenas um registro de suprimentos mercantes."
+   },
+   {
+    "id": "d17deab5-535c-4796-9967-16f45285d684",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Pascoal desconfia da explicação de Graça e decide vigiá-la secretamente pelo acampamento."
+   },
+   {
+    "id": "3416f99a-dacc-4ed4-be69-e4eb44d1bd25",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Graça procura Rômulo em segredo em Monte Sereno e pede que ele fuja com ela antes da batalha, temendo por sua vida."
+   },
+   {
+    "id": "fe949f06-7338-4296-9260-6a68740cb33b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Rômulo recusa a proposta de fuga de Graça, reafirmando seu compromisso de marchar com Adelaide para recuperar o trono."
+   },
+   {
+    "id": "e337be5b-a920-414c-90a2-c5e7e2d17de0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Pascoal flagra a conversa secreta entre Graça e Rômulo em Monte Sereno e confirma suas suspeitas contra a escriba."
+   },
+   {
+    "id": "4a704396-047f-4e4f-a9d4-f9d9f0ef1320",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Pascoal revela a Adelaide que Graça mantém encontros secretos com Rômulo e a acusa de ser a espiã da carta cifrada."
+   },
+   {
+    "id": "acc36a1e-66fe-4b07-bc74-d667d652b97d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Adelaide manda prender Graça sob custódia e ordena que revistem os pertences da escriba em Monte Sereno."
+   },
+   {
+    "id": "ffd72ff7-4dab-4bd5-a54e-9c265c7dd70f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Rômulo confronta Adelaide em Monte Sereno, exigindo a libertação de Graça e contestando as acusações de traição."
+   }
+  ],
+  "edges": [
+   {
+    "source": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "target": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "target": "8e19154c-27ca-4bec-ac05-36f096d7a368",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "target": "8e19154c-27ca-4bec-ac05-36f096d7a368",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "target": "8e19154c-27ca-4bec-ac05-36f096d7a368",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "3416f99a-dacc-4ed4-be69-e4eb44d1bd25",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "target": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "target": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "ffd72ff7-4dab-4bd5-a54e-9c265c7dd70f",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "target": "4963dca5-e977-459e-a5d1-06f574126014",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "target": "8e19154c-27ca-4bec-ac05-36f096d7a368",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "target": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "target": "4963dca5-e977-459e-a5d1-06f574126014",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "target": "8e19154c-27ca-4bec-ac05-36f096d7a368",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "51a4a615-30dd-4261-a749-a0b0d257d6e5",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "4a704396-047f-4e4f-a9d4-f9d9f0ef1320",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "acc36a1e-66fe-4b07-bc74-d667d652b97d",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "acc36a1e-66fe-4b07-bc74-d667d652b97d",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "4963dca5-e977-459e-a5d1-06f574126014",
+    "target": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4963dca5-e977-459e-a5d1-06f574126014",
+    "target": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4963dca5-e977-459e-a5d1-06f574126014",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d17deab5-535c-4796-9967-16f45285d684",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "4963dca5-e977-459e-a5d1-06f574126014",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "e337be5b-a920-414c-90a2-c5e7e2d17de0",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "8e19154c-27ca-4bec-ac05-36f096d7a368",
+    "target": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8e19154c-27ca-4bec-ac05-36f096d7a368",
+    "target": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "1383d1f6-0316-4d03-808d-df622434d584",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1383d1f6-0316-4d03-808d-df622434d584",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8fb3bbcf-f013-4cd8-8853-ad8c6fa47956",
+    "target": "4963dca5-e977-459e-a5d1-06f574126014",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8fb3bbcf-f013-4cd8-8853-ad8c6fa47956",
+    "target": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8fb3bbcf-f013-4cd8-8853-ad8c6fa47956",
+    "target": "4b36b002-0269-46db-bef7-72dc599b3b80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8fb3bbcf-f013-4cd8-8853-ad8c6fa47956",
+    "target": "51a4a615-30dd-4261-a749-a0b0d257d6e5",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Pascoal sobre o traidor faz Adelaide recorrer à escriba do acampamento para analisar a carta."
+   },
+   {
+    "source": "8fb3bbcf-f013-4cd8-8853-ad8c6fa47956",
+    "target": "4a704396-047f-4e4f-a9d4-f9d9f0ef1320",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A descoberta prévia da carta cifrada fundamenta a denúncia de traição."
+   },
+   {
+    "source": "51a4a615-30dd-4261-a749-a0b0d257d6e5",
+    "target": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "51a4a615-30dd-4261-a749-a0b0d257d6e5",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "51a4a615-30dd-4261-a749-a0b0d257d6e5",
+    "target": "4b36b002-0269-46db-bef7-72dc599b3b80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "51a4a615-30dd-4261-a749-a0b0d257d6e5",
+    "target": "3e4a4716-957e-4fec-9c7a-0e8b134bd632",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Adelaide convocou Graça para examinar a carta cifrada que a própria Graça havia redigido."
+   },
+   {
+    "source": "3e4a4716-957e-4fec-9c7a-0e8b134bd632",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3e4a4716-957e-4fec-9c7a-0e8b134bd632",
+    "target": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3e4a4716-957e-4fec-9c7a-0e8b134bd632",
+    "target": "4963dca5-e977-459e-a5d1-06f574126014",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3e4a4716-957e-4fec-9c7a-0e8b134bd632",
+    "target": "4b36b002-0269-46db-bef7-72dc599b3b80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3e4a4716-957e-4fec-9c7a-0e8b134bd632",
+    "target": "d17deab5-535c-4796-9967-16f45285d684",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A tentativa precipitada de Graça de descartar a carta cifrada como mero registro mercantil desperta a suspeita de Pascoal."
+   },
+   {
+    "source": "3e4a4716-957e-4fec-9c7a-0e8b134bd632",
+    "target": "3416f99a-dacc-4ed4-be69-e4eb44d1bd25",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Graça sabe que a interceptação da carta coloca a todos em perigo iminente e teme pelo destino de Rômulo."
+   },
+   {
+    "source": "d17deab5-535c-4796-9967-16f45285d684",
+    "target": "4963dca5-e977-459e-a5d1-06f574126014",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d17deab5-535c-4796-9967-16f45285d684",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d17deab5-535c-4796-9967-16f45285d684",
+    "target": "e337be5b-a920-414c-90a2-c5e7e2d17de0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Pascoal já estava vigiando os passos de Graça pelo acampamento."
+   },
+   {
+    "source": "3416f99a-dacc-4ed4-be69-e4eb44d1bd25",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3416f99a-dacc-4ed4-be69-e4eb44d1bd25",
+    "target": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3416f99a-dacc-4ed4-be69-e4eb44d1bd25",
+    "target": "fe949f06-7338-4296-9260-6a68740cb33b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Graça pediu a Rômulo que fugisse com ela antes da batalha."
+   },
+   {
+    "source": "3416f99a-dacc-4ed4-be69-e4eb44d1bd25",
+    "target": "e337be5b-a920-414c-90a2-c5e7e2d17de0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O encontro secreto de Graça com Rômulo dá a Pascoal a oportunidade de flagrá-la."
+   },
+   {
+    "source": "fe949f06-7338-4296-9260-6a68740cb33b",
+    "target": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fe949f06-7338-4296-9260-6a68740cb33b",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fe949f06-7338-4296-9260-6a68740cb33b",
+    "target": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fe949f06-7338-4296-9260-6a68740cb33b",
+    "target": "edbf193d-b10c-44fa-963d-cebab0edb262",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e337be5b-a920-414c-90a2-c5e7e2d17de0",
+    "target": "4963dca5-e977-459e-a5d1-06f574126014",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e337be5b-a920-414c-90a2-c5e7e2d17de0",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e337be5b-a920-414c-90a2-c5e7e2d17de0",
+    "target": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e337be5b-a920-414c-90a2-c5e7e2d17de0",
+    "target": "4a704396-047f-4e4f-a9d4-f9d9f0ef1320",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Pascoal flagrou o encontro clandestino entre Graça e Rômulo e decide denunciá-la imediatamente à líder."
+   },
+   {
+    "source": "4a704396-047f-4e4f-a9d4-f9d9f0ef1320",
+    "target": "4963dca5-e977-459e-a5d1-06f574126014",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4a704396-047f-4e4f-a9d4-f9d9f0ef1320",
+    "target": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4a704396-047f-4e4f-a9d4-f9d9f0ef1320",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4a704396-047f-4e4f-a9d4-f9d9f0ef1320",
+    "target": "4b36b002-0269-46db-bef7-72dc599b3b80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4a704396-047f-4e4f-a9d4-f9d9f0ef1320",
+    "target": "acc36a1e-66fe-4b07-bc74-d667d652b97d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A denúncia direta de Pascoal leva Adelaide a agir contra Graça antes que o ataque seja comprometido."
+   },
+   {
+    "source": "acc36a1e-66fe-4b07-bc74-d667d652b97d",
+    "target": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "acc36a1e-66fe-4b07-bc74-d667d652b97d",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "acc36a1e-66fe-4b07-bc74-d667d652b97d",
+    "target": "ffd72ff7-4dab-4bd5-a54e-9c265c7dd70f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A prisão de Graça ordenada por Adelaide faz Rômulo intervir imediatamente em defesa da amada."
+   },
+   {
+    "source": "ffd72ff7-4dab-4bd5-a54e-9c265c7dd70f",
+    "target": "86b2c856-2a3a-4853-8865-ec6c1caa8cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ffd72ff7-4dab-4bd5-a54e-9c265c7dd70f",
+    "target": "40c18131-7067-4ab5-a27a-bad93f8dc55b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ffd72ff7-4dab-4bd5-a54e-9c265c7dd70f",
+    "target": "5ffbe5f6-2856-4891-841d-7eca59e2eb92",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

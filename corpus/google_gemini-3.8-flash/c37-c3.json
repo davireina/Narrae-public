@@ -1,0 +1,1774 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c37-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Recife, em 2052, a startup de biotecnologia fundada pela cientista Rosana e por Wilmar fecha em três dias uma rodada de investimento. Wilmar e o investidor Aurino sabem que Wilmar registrou em nome próprio a patente da vacina que Rosana criou, com dinheiro de Aurino. Kelly, sobrinha de Rosana e técnica do laboratório, guarda os cadernos datados que provam a autoria da tia; só ela sabe que eles existem. A advogada Alessandra sabe que há um pedido de patente concorrente, mas não sabe de quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+   "name": "Rosana",
+   "entity_type": "character"
+  },
+  {
+   "id": "c981b259-ddf4-41ef-9cd7-52c572938884",
+   "name": "Wilmar",
+   "entity_type": "character"
+  },
+  {
+   "id": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+   "name": "Aurino",
+   "entity_type": "character"
+  },
+  {
+   "id": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+   "name": "Kelly",
+   "entity_type": "character"
+  },
+  {
+   "id": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+   "name": "Alessandra",
+   "entity_type": "character"
+  },
+  {
+   "id": "c58bb047-adc5-40f8-b5e0-93952a4b6d23",
+   "name": "startup de biotecnologia",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "f6e2608c-1ca4-4a2b-9204-cda6df17097e",
+   "name": "vacina",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "bae346c0-008d-4f11-8cfd-853329e0f881",
+   "name": "patente registrada por Wilmar",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "f9581965-26c6-4e37-a2dc-302f2680ae03",
+   "name": "cadernos datados",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "0c5b5cca-b6c0-4403-a17a-d77dc2ab637d",
+   "name": "Recife",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "ed14e98a-64d1-468f-b8cb-b5b9f3ef6239",
+ "events": [
+  {
+   "event_id": "1b866f03-afa9-4a8b-a8e1-1321c529ecb9",
+   "prose": "Alessandra entrou apressada na sala e fechou a porta atrás de si para falar a sós com Rosana nas dependências da startup de biotecnologia. Seus passos firmes denunciavam a urgência do momento, embora ela mantivesse a voz contida para não alarmar quem estivesse nos corredores. Aproximando-se da mesa onde a colega trabalhava, ela apoiou as mãos sobre a superfície e foi direto ao ponto crítico.\n— Rosana, nós temos um problema sério: existe um pedido de patente concorrente em tramitação contra a tecnologia da nossa vacina — alertou Alessandra, encarando-a com gravidade.\nRosana ergueu os olhos de imediato, paralisando os movimentos diante do aviso inesperado. O peso daquela constatação pairou no ar, transformando o silêncio que se seguiu em pura tensão dentro do laboratório."
+  },
+  {
+   "event_id": "fdc79f31-8b60-492e-a1a0-cbe4658e9e72",
+   "prose": "Sem perder um instante, Rosana deixou o laboratório e foi direto ao encontro de Wilmar, encontrando o sócio em seu escritório. A postura dela, agora tomada por uma evidente desconfiança, refletia o choque daquela revelação imprevista. Ela parou diante dele e o encarou com firmeza, decidida a esclarecer a situação de imediato.\n— Descobri que existe um pedido de patente concorrente em tramitação contra a nossa vacina — disparou Rosana, com a voz carregada de gravidade. — Exijo total transparência sobre todos os registros dessa tecnologia antes que a rodada de investimento seja fechada."
+  },
+  {
+   "event_id": "37b94f9e-5f07-40ab-a4ec-c080609e9ec1",
+   "prose": "Perturbado pela atitude da sócia, Wilmar deslocou-se discretamente pelas ruas do Recife para se encontrar em segredo com Aurino. A postura combativa de Rosana deixara evidente que ela não confiava mais nele, alimentando nele uma desconfiança mútua em relação aos passos da parceira. Ao ficar a sós com seu aliado, Wilmar respirou fundo e expôs o foco do problema sem rodeios.\n— Rosana descobriu o pedido concorrente e veio me pressionar diretamente — relatou Wilmar, com o semblante tenso. — Ela está exigindo transparência sobre todos os registros antes que a rodada de investimento seja concluída."
+  },
+  {
+   "event_id": "433b744d-c9c2-4769-84ba-a6ae1576b4eb",
+   "prose": "Aurino absorveu a notícia com frieza calculada, compreendendo de imediato o risco que a sócia de Wilmar representava para os planos de ambos. Posicionando-se abertamente contra Rosana diante da ameaça de intervenção dela, ele encarou o parceiro com determinação inabalável para conter qualquer hesitação.\n— Você precisa acelerar a assinatura dessa rodada de investimentos agora mesmo e manter Rosana totalmente afastada dos trâmites finais — orientou Aurino, com o tom firme e pragmático.\nWilmar anuiu, selando com seu aliado o pacto para finalizar o negócio sem a participação dela antes que houvesse qualquer tentativa de bloqueio. O entendimento mútuo definiu a estratégia urgente que executariam, consolidando o isolamento da parceira no desfecho da operação."
+  },
+  {
+   "event_id": "b8a42d99-8c7e-4864-aae9-6779093499e5",
+   "prose": "De volta à startup de biotecnologia, Rosana procurou Kelly para agir nos bastidores da empresa. Olhando ao redor para garantir que estavam sozinhas, ela se aproximou da sobrinha e subordinada, decidida a transformá-la em sua aliada naquela situação crítica.\n— Existe um pedido de patente concorrente em tramitação contra a nossa tecnologia — revelou Rosana, contendo a tensão na voz. — Preciso que você verifique com total discrição se há registros duplicados ou anomalias no sistema do laboratório.\nKelly assentiu em silêncio, compreendendo a gravidade da tarefa que recebia de sua tia e superior. Com esse pedido sigiloso, as duas firmaram uma aliança para averiguar o que realmente constava nos arquivos internos."
+  },
+  {
+   "event_id": "987db40e-90e0-41dc-bba9-bfd0ad944f5e",
+   "prose": "Sentando-se diante do terminal da startup de biotecnologia, Kelly iniciou a verificação minuciosa dos arquivos internos do sistema. Ela abriu os relatórios técnicos na tela e passou a confrontá-los, linha por linha, com as anotações dos cadernos datados de Rosana que mantinha sob sua guarda. O cotejo revelou uma discrepância estarrecedora: os dados que atribuíam à sua tia a autoria da fórmula da vacina haviam sido deliberadamente expurgados do servidor da empresa. Diante daquela adulteração indiscutível nos arquivos digitais, uma profunda desconfiança em relação a Wilmar se instalou de imediato em Kelly."
+  },
+  {
+   "event_id": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+   "prose": "Kelly fechou a tela do terminal e foi imediatamente ao encontro de Rosana na startup de biotecnologia. Estendendo os cadernos datados à tia, ela expôs a gravidade do que havia acabado de descobrir nas checagens internas.\n— Os registros da sua autoria sobre a fórmula da vacina foram apagados dos servidores do laboratório — revelou Kelly, indicando os volumes em suas mãos. — Mas estes cadernos que guardei preservam todo o histórico e comprovam que o desenvolvimento foi seu.\nAo receber os documentos físicos que fundamentavam a defesa de seu trabalho contra a fraude interna, Rosana passou a confiar plenamente na sobrinha. O respaldo daquela descoberta consolidou a segurança de que precisavam para enfrentar a adulteração nos sistemas da empresa."
+  },
+  {
+   "event_id": "b68d5a63-1287-4321-9d93-c24aa4708301",
+   "prose": "Rosana dirigiu-se até Alessandra nas dependências da startup de biotecnologia e colocou os cadernos datados sobre a mesa diante dela.\n— Os registros da minha autoria sobre a fórmula da vacina foram expurgados dos arquivos digitais do laboratório, mas estes cadernos guardados por Kelly comprovam que o desenvolvimento foi meu — afirmou Rosana com firmeza. — Solicito formalmente a abertura de uma contestação jurídica contra o pedido de patente concorrente utilizando este material.\nAlessandra examinou os volumes com atenção redobrada, assimilando o peso daquela documentação física diante da adulteração dos dados eletrônicos. Com a apresentação das provas e a formalização do pedido para resguardar a tecnologia, as duas selaram uma aliança para levar a disputa adiante."
+  },
+  {
+   "event_id": "d032e294-b578-480f-8ab9-b63799dfb527",
+   "prose": "Munida dos documentos necessários, Alessandra protocolou a impugnação formal contra o pedido de patente concorrente junto ao órgão de propriedade intelectual. Em seguida, ela procurou Wilmar nas instalações da startup de biotecnologia para cientificá-lo diretamente dos procedimentos legais que acabara de instaurar.\n— Notifico você oficialmente de que dei entrada na impugnação da patente e abri a disputa jurídica pela titularidade da vacina — declarou Alessandra, entregando-lhe o aviso da ação.\nA entrega formal do documento consolidou a ruptura definitiva, transformando os dois em rivais declarados na disputa pelo registro. Diante da investida jurídica imediata, Wilmar recebeu a notificação em silêncio, assimilando o início formal do embate pelos direitos da tecnologia."
+  },
+  {
+   "event_id": "ad3bd0c4-03ab-464a-b58a-c47e4fc8970a",
+   "prose": "Wilmar dirigiu-se ao escritório de Aurino em Recife, determinado a conter as consequências da notificação que acabara de receber. Sem rodeios, ele colocou o aliado a par do movimento legal recém-instaurado.\n— Alessandra protocolou uma impugnação oficial contra o pedido de patente concorrente e me notificou sobre a contestação da titularidade da vacina — alertou Wilmar, encarando-o com gravidade. — Preciso da sua intervenção imediata para neutralizar o impacto jurídico dessa impugnação antes da assinatura dos aportes da rodada.\nA revelação da manobra adversária posicionou Aurino em rivalidade direta contra Alessandra diante do conflito que ameaçava seus interesses comuns. Ciente do risco para as negociações em andamento, Aurino absorveu o alerta com tensão, medindo o alcance da ofensiva jurídica."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "c58bb047-adc5-40f8-b5e0-93952a4b6d23",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "f6e2608c-1ca4-4a2b-9204-cda6df17097e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "bae346c0-008d-4f11-8cfd-853329e0f881",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "f9581965-26c6-4e37-a2dc-302f2680ae03",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "0c5b5cca-b6c0-4403-a17a-d77dc2ab637d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "ed14e98a-64d1-468f-b8cb-b5b9f3ef6239",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "5491ca5c-9c63-4fba-8b6a-cad6d4c03524",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rosana criou a fórmula da vacina."
+   },
+   {
+    "id": "a5828cff-d68f-40b2-8788-3f9275790618",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Wilmar registrou a patente da vacina em seu próprio nome."
+   },
+   {
+    "id": "19ddd387-7580-4681-8f5f-eb16d230b409",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Aurino financiou o registro da patente feito por Wilmar."
+   },
+   {
+    "id": "1c72c58d-d45a-4291-8202-34d1e25f2937",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Os cadernos datados guardados por Kelly comprovam a autoria de Rosana sobre a vacina."
+   },
+   {
+    "id": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Existe um pedido de patente concorrente em tramitação contra a tecnologia da startup de biotecnologia."
+   },
+   {
+    "id": "0e725461-8af3-4aa1-9435-e546d8c68f90",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A startup de biotecnologia encerra sua rodada de investimento em três dias."
+   },
+   {
+    "id": "e58ffd17-c699-4f05-a807-59480c8dcb86",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "51984c55-b6e6-443a-880c-59cf2328c4db",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "cda767c8-ddbe-4b0b-9fc8-c023dd4e21bc",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "9c99e0b4-f62b-476d-8a85-d0e0383545b9",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "6091739a-0666-43d0-a8c8-6caa556c000c",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "1b866f03-afa9-4a8b-a8e1-1321c529ecb9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Alessandra alerta Rosana sobre a existência de um pedido de patente concorrente contra a tecnologia da vacina da startup de biotecnologia."
+   },
+   {
+    "id": "fdc79f31-8b60-492e-a1a0-cbe4658e9e72",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Rosana confronta Wilmar sobre o pedido de patente concorrente e exige transparência sobre os registros da vacina antes do fechamento da rodada de investimento."
+   },
+   {
+    "id": "37b94f9e-5f07-40ab-a4ec-c080609e9ec1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Wilmar procura Aurino em segredo e relata que Rosana começou a pressioná-lo sobre a patente concorrente antes da conclusão da rodada."
+   },
+   {
+    "id": "5b78298f-e64e-44f4-a517-a8ee7e91d174",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rosana confrontou Wilmar exigindo esclarecimentos sobre a patente concorrente e os registros da vacina antes do término da rodada de investimento."
+   },
+   {
+    "id": "433b744d-c9c2-4769-84ba-a6ae1576b4eb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Aurino orienta Wilmar a acelerar a assinatura da rodada e a manter Rosana afastada dos trâmites finais do investimento"
+   },
+   {
+    "id": "bfb60e73-2838-4ad5-96e1-68d89c6a356d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Aurino e Wilmar combinaram acelerar o fechamento da rodada de investimentos excluindo Rosana dos trâmites finais para evitar que ela bloqueie a operação"
+   },
+   {
+    "id": "b8a42d99-8c7e-4864-aae9-6779093499e5",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Rosana pede a Kelly para verificar com discrição se há registros duplicados ou anomalias no sistema do laboratório da startup de biotecnologia."
+   },
+   {
+    "id": "9e902991-fb4b-4db4-a4b5-f7ddbd113d6c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rosana encarregou Kelly de investigar discretamente inconsistências no laboratório da startup de biotecnologia."
+   },
+   {
+    "id": "987db40e-90e0-41dc-bba9-bfd0ad944f5e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Kelly examina os arquivos do sistema e compara os relatórios técnicos com os cadernos datados de Rosana, constatando a supressão de dados de autoria da vacina no servidor da startup de biotecnologia."
+   },
+   {
+    "id": "bb207894-97e3-4b1e-beda-f888bd7988ee",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Os arquivos digitais do laboratório da startup de biotecnologia tiveram os registros de autoria de Rosana sobre a fórmula da vacina expurgados."
+   },
+   {
+    "id": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Kelly revela a Rosana que os registros de autoria da vacina foram apagados dos servidores e mostra os cadernos datados preservados."
+   },
+   {
+    "id": "9acf268a-2664-4960-a23f-a3ae06c2ad15",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Kelly entregou os cadernos datados a Rosana para fundamentar a defesa da autoria da vacina contra a fraude interna."
+   },
+   {
+    "id": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Rosana apresenta os cadernos datados a Alessandra para contestar o pedido de patente concorrente e comprovar a autoria da vacina."
+   },
+   {
+    "id": "6d9db49a-1790-493b-a6f2-0e5a8ba5096d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rosana solicitou formalmente a Alessandra a abertura de uma contestação jurídica contra o pedido de patente concorrente usando os cadernos datados."
+   },
+   {
+    "id": "d032e294-b578-480f-8ab9-b63799dfb527",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Alessandra protocola uma impugnação formal contra o pedido de patente concorrente no órgão de propriedade intelectual e notifica Wilmar sobre a abertura da disputa jurídica."
+   },
+   {
+    "id": "50c82576-0151-4395-922b-5e6298676e77",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Alessandra protocolou uma impugnação oficial contra o pedido de patente concorrente e notificou Wilmar sobre a contestação da titularidade da vacina."
+   },
+   {
+    "id": "ad3bd0c4-03ab-464a-b58a-c47e4fc8970a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Wilmar procura Aurino em seu escritório para alertá-lo sobre a notificação de impugnação de patente enviada por Alessandra."
+   },
+   {
+    "id": "1e8c02fd-661f-48ca-a613-84f843efa88a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Wilmar pediu intervenção imediata de Aurino para neutralizar o impacto jurídico da impugnação da patente antes da assinatura dos aportes da rodada."
+   }
+  ],
+  "edges": [
+   {
+    "source": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "target": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "aunt_of",
+    "axis": "kinship",
+    "reason_event": "ed14e98a-64d1-468f-b8cb-b5b9f3ef6239",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "target": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "ed14e98a-64d1-468f-b8cb-b5b9f3ef6239",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "target": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "b8a42d99-8c7e-4864-aae9-6779093499e5",
+    "time_index": 5,
+    "basis_facts": [
+     "b1832b80-a59d-4939-84ee-36f7e0c7f795"
+    ]
+   },
+   {
+    "source": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "target": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "time_index": 7,
+    "basis_facts": [
+     "9acf268a-2664-4960-a23f-a3ae06c2ad15",
+     "bb207894-97e3-4b1e-beda-f888bd7988ee",
+     "1c72c58d-d45a-4291-8202-34d1e25f2937"
+    ]
+   },
+   {
+    "source": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "business_partner_of",
+    "axis": "bond",
+    "reason_event": "ed14e98a-64d1-468f-b8cb-b5b9f3ef6239",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "fdc79f31-8b60-492e-a1a0-cbe4658e9e72",
+    "time_index": 2,
+    "basis_facts": [
+     "b1832b80-a59d-4939-84ee-36f7e0c7f795"
+    ]
+   },
+   {
+    "source": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "target": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "time_index": 8,
+    "basis_facts": [
+     "1c72c58d-d45a-4291-8202-34d1e25f2937",
+     "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+     "6d9db49a-1790-493b-a6f2-0e5a8ba5096d"
+    ]
+   },
+   {
+    "source": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "business_partner_of",
+    "axis": "bond",
+    "reason_event": "ed14e98a-64d1-468f-b8cb-b5b9f3ef6239",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "37b94f9e-5f07-40ab-a4ec-c080609e9ec1",
+    "time_index": 3,
+    "basis_facts": [
+     "5b78298f-e64e-44f4-a517-a8ee7e91d174",
+     "a5828cff-d68f-40b2-8788-3f9275790618"
+    ]
+   },
+   {
+    "source": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "target": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "ed14e98a-64d1-468f-b8cb-b5b9f3ef6239",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "target": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d032e294-b578-480f-8ab9-b63799dfb527",
+    "time_index": 9,
+    "basis_facts": [
+     "50c82576-0151-4395-922b-5e6298676e77"
+    ]
+   },
+   {
+    "source": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "ed14e98a-64d1-468f-b8cb-b5b9f3ef6239",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "433b744d-c9c2-4769-84ba-a6ae1576b4eb",
+    "time_index": 4,
+    "basis_facts": [
+     "5b78298f-e64e-44f4-a517-a8ee7e91d174",
+     "bfb60e73-2838-4ad5-96e1-68d89c6a356d"
+    ]
+   },
+   {
+    "source": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+    "target": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "ad3bd0c4-03ab-464a-b58a-c47e4fc8970a",
+    "time_index": 10,
+    "basis_facts": [
+     "50c82576-0151-4395-922b-5e6298676e77"
+    ]
+   },
+   {
+    "source": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "niece_of",
+    "axis": "kinship",
+    "reason_event": "ed14e98a-64d1-468f-b8cb-b5b9f3ef6239",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "subordinate_to",
+    "axis": "hierarchy",
+    "reason_event": "ed14e98a-64d1-468f-b8cb-b5b9f3ef6239",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "987db40e-90e0-41dc-bba9-bfd0ad944f5e",
+    "time_index": 6,
+    "basis_facts": [
+     "bb207894-97e3-4b1e-beda-f888bd7988ee"
+    ]
+   },
+   {
+    "source": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "target": "c58bb047-adc5-40f8-b5e0-93952a4b6d23",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "ed14e98a-64d1-468f-b8cb-b5b9f3ef6239",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "time_index": 8,
+    "basis_facts": [
+     "1c72c58d-d45a-4291-8202-34d1e25f2937",
+     "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+     "6d9db49a-1790-493b-a6f2-0e5a8ba5096d"
+    ]
+   },
+   {
+    "source": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d032e294-b578-480f-8ab9-b63799dfb527",
+    "time_index": 9,
+    "basis_facts": [
+     "50c82576-0151-4395-922b-5e6298676e77"
+    ]
+   },
+   {
+    "source": "ed14e98a-64d1-468f-b8cb-b5b9f3ef6239",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5491ca5c-9c63-4fba-8b6a-cad6d4c03524",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5491ca5c-9c63-4fba-8b6a-cad6d4c03524",
+    "target": "f6e2608c-1ca4-4a2b-9204-cda6df17097e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a5828cff-d68f-40b2-8788-3f9275790618",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a5828cff-d68f-40b2-8788-3f9275790618",
+    "target": "bae346c0-008d-4f11-8cfd-853329e0f881",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a5828cff-d68f-40b2-8788-3f9275790618",
+    "target": "f6e2608c-1ca4-4a2b-9204-cda6df17097e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "19ddd387-7580-4681-8f5f-eb16d230b409",
+    "target": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "19ddd387-7580-4681-8f5f-eb16d230b409",
+    "target": "bae346c0-008d-4f11-8cfd-853329e0f881",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1c72c58d-d45a-4291-8202-34d1e25f2937",
+    "target": "f9581965-26c6-4e37-a2dc-302f2680ae03",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1c72c58d-d45a-4291-8202-34d1e25f2937",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "target": "bae346c0-008d-4f11-8cfd-853329e0f881",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "target": "c58bb047-adc5-40f8-b5e0-93952a4b6d23",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0e725461-8af3-4aa1-9435-e546d8c68f90",
+    "target": "c58bb047-adc5-40f8-b5e0-93952a4b6d23",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e58ffd17-c699-4f05-a807-59480c8dcb86",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "e58ffd17-c699-4f05-a807-59480c8dcb86",
+    "target": "5491ca5c-9c63-4fba-8b6a-cad6d4c03524",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e58ffd17-c699-4f05-a807-59480c8dcb86",
+    "target": "0e725461-8af3-4aa1-9435-e546d8c68f90",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e58ffd17-c699-4f05-a807-59480c8dcb86",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "e58ffd17-c699-4f05-a807-59480c8dcb86",
+    "target": "9e902991-fb4b-4db4-a4b5-f7ddbd113d6c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "e58ffd17-c699-4f05-a807-59480c8dcb86",
+    "target": "9acf268a-2664-4960-a23f-a3ae06c2ad15",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "e58ffd17-c699-4f05-a807-59480c8dcb86",
+    "target": "bb207894-97e3-4b1e-beda-f888bd7988ee",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "e58ffd17-c699-4f05-a807-59480c8dcb86",
+    "target": "1c72c58d-d45a-4291-8202-34d1e25f2937",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "e58ffd17-c699-4f05-a807-59480c8dcb86",
+    "target": "6d9db49a-1790-493b-a6f2-0e5a8ba5096d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "51984c55-b6e6-443a-880c-59cf2328c4db",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "51984c55-b6e6-443a-880c-59cf2328c4db",
+    "target": "5491ca5c-9c63-4fba-8b6a-cad6d4c03524",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "51984c55-b6e6-443a-880c-59cf2328c4db",
+    "target": "a5828cff-d68f-40b2-8788-3f9275790618",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "51984c55-b6e6-443a-880c-59cf2328c4db",
+    "target": "19ddd387-7580-4681-8f5f-eb16d230b409",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "51984c55-b6e6-443a-880c-59cf2328c4db",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "51984c55-b6e6-443a-880c-59cf2328c4db",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "51984c55-b6e6-443a-880c-59cf2328c4db",
+    "target": "0e725461-8af3-4aa1-9435-e546d8c68f90",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "51984c55-b6e6-443a-880c-59cf2328c4db",
+    "target": "5b78298f-e64e-44f4-a517-a8ee7e91d174",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "51984c55-b6e6-443a-880c-59cf2328c4db",
+    "target": "bfb60e73-2838-4ad5-96e1-68d89c6a356d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "51984c55-b6e6-443a-880c-59cf2328c4db",
+    "target": "50c82576-0151-4395-922b-5e6298676e77",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "51984c55-b6e6-443a-880c-59cf2328c4db",
+    "target": "1e8c02fd-661f-48ca-a613-84f843efa88a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "cda767c8-ddbe-4b0b-9fc8-c023dd4e21bc",
+    "target": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "cda767c8-ddbe-4b0b-9fc8-c023dd4e21bc",
+    "target": "5491ca5c-9c63-4fba-8b6a-cad6d4c03524",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "cda767c8-ddbe-4b0b-9fc8-c023dd4e21bc",
+    "target": "a5828cff-d68f-40b2-8788-3f9275790618",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "cda767c8-ddbe-4b0b-9fc8-c023dd4e21bc",
+    "target": "19ddd387-7580-4681-8f5f-eb16d230b409",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "cda767c8-ddbe-4b0b-9fc8-c023dd4e21bc",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "cda767c8-ddbe-4b0b-9fc8-c023dd4e21bc",
+    "target": "0e725461-8af3-4aa1-9435-e546d8c68f90",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "cda767c8-ddbe-4b0b-9fc8-c023dd4e21bc",
+    "target": "5b78298f-e64e-44f4-a517-a8ee7e91d174",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "cda767c8-ddbe-4b0b-9fc8-c023dd4e21bc",
+    "target": "bfb60e73-2838-4ad5-96e1-68d89c6a356d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "cda767c8-ddbe-4b0b-9fc8-c023dd4e21bc",
+    "target": "1e8c02fd-661f-48ca-a613-84f843efa88a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "cda767c8-ddbe-4b0b-9fc8-c023dd4e21bc",
+    "target": "50c82576-0151-4395-922b-5e6298676e77",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "9c99e0b4-f62b-476d-8a85-d0e0383545b9",
+    "target": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "9c99e0b4-f62b-476d-8a85-d0e0383545b9",
+    "target": "5491ca5c-9c63-4fba-8b6a-cad6d4c03524",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9c99e0b4-f62b-476d-8a85-d0e0383545b9",
+    "target": "1c72c58d-d45a-4291-8202-34d1e25f2937",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9c99e0b4-f62b-476d-8a85-d0e0383545b9",
+    "target": "9e902991-fb4b-4db4-a4b5-f7ddbd113d6c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "9c99e0b4-f62b-476d-8a85-d0e0383545b9",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "9c99e0b4-f62b-476d-8a85-d0e0383545b9",
+    "target": "bb207894-97e3-4b1e-beda-f888bd7988ee",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "9c99e0b4-f62b-476d-8a85-d0e0383545b9",
+    "target": "9acf268a-2664-4960-a23f-a3ae06c2ad15",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "6091739a-0666-43d0-a8c8-6caa556c000c",
+    "target": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "6091739a-0666-43d0-a8c8-6caa556c000c",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "6091739a-0666-43d0-a8c8-6caa556c000c",
+    "target": "0e725461-8af3-4aa1-9435-e546d8c68f90",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "6091739a-0666-43d0-a8c8-6caa556c000c",
+    "target": "6d9db49a-1790-493b-a6f2-0e5a8ba5096d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "6091739a-0666-43d0-a8c8-6caa556c000c",
+    "target": "1c72c58d-d45a-4291-8202-34d1e25f2937",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "6091739a-0666-43d0-a8c8-6caa556c000c",
+    "target": "bb207894-97e3-4b1e-beda-f888bd7988ee",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "6091739a-0666-43d0-a8c8-6caa556c000c",
+    "target": "50c82576-0151-4395-922b-5e6298676e77",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "1b866f03-afa9-4a8b-a8e1-1321c529ecb9",
+    "target": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1b866f03-afa9-4a8b-a8e1-1321c529ecb9",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1b866f03-afa9-4a8b-a8e1-1321c529ecb9",
+    "target": "0e725461-8af3-4aa1-9435-e546d8c68f90",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1b866f03-afa9-4a8b-a8e1-1321c529ecb9",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1b866f03-afa9-4a8b-a8e1-1321c529ecb9",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "1b866f03-afa9-4a8b-a8e1-1321c529ecb9",
+    "target": "fdc79f31-8b60-492e-a1a0-cbe4658e9e72",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O aviso de Alessandra levou Rosana a cobrar explicações imediatas de Wilmar."
+   },
+   {
+    "source": "1b866f03-afa9-4a8b-a8e1-1321c529ecb9",
+    "target": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Alessandra alertou Rosana sobre a patente concorrente, levando Rosana a buscar provas para impugná-la."
+   },
+   {
+    "source": "fdc79f31-8b60-492e-a1a0-cbe4658e9e72",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fdc79f31-8b60-492e-a1a0-cbe4658e9e72",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fdc79f31-8b60-492e-a1a0-cbe4658e9e72",
+    "target": "0e725461-8af3-4aa1-9435-e546d8c68f90",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fdc79f31-8b60-492e-a1a0-cbe4658e9e72",
+    "target": "5491ca5c-9c63-4fba-8b6a-cad6d4c03524",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fdc79f31-8b60-492e-a1a0-cbe4658e9e72",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fdc79f31-8b60-492e-a1a0-cbe4658e9e72",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "fdc79f31-8b60-492e-a1a0-cbe4658e9e72",
+    "target": "37b94f9e-5f07-40ab-a4ec-c080609e9ec1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A cobrança incisiva de Rosana força Wilmar a alinhar medidas de contenção com Aurino antes que a fraude seja desmascarada."
+   },
+   {
+    "source": "fdc79f31-8b60-492e-a1a0-cbe4658e9e72",
+    "target": "b8a42d99-8c7e-4864-aae9-6779093499e5",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após o confronto sem respostas claras de Wilmar, Rosana busca evidências internas no laboratório."
+   },
+   {
+    "source": "37b94f9e-5f07-40ab-a4ec-c080609e9ec1",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "37b94f9e-5f07-40ab-a4ec-c080609e9ec1",
+    "target": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "37b94f9e-5f07-40ab-a4ec-c080609e9ec1",
+    "target": "a5828cff-d68f-40b2-8788-3f9275790618",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "37b94f9e-5f07-40ab-a4ec-c080609e9ec1",
+    "target": "19ddd387-7580-4681-8f5f-eb16d230b409",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "37b94f9e-5f07-40ab-a4ec-c080609e9ec1",
+    "target": "0e725461-8af3-4aa1-9435-e546d8c68f90",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "37b94f9e-5f07-40ab-a4ec-c080609e9ec1",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "37b94f9e-5f07-40ab-a4ec-c080609e9ec1",
+    "target": "5b78298f-e64e-44f4-a517-a8ee7e91d174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "37b94f9e-5f07-40ab-a4ec-c080609e9ec1",
+    "target": "433b744d-c9c2-4769-84ba-a6ae1576b4eb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Wilmar procurou Aurino para alertá-lo da pressão de Rosana, motivando a resposta estratégica do investidor."
+   },
+   {
+    "source": "5b78298f-e64e-44f4-a517-a8ee7e91d174",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5b78298f-e64e-44f4-a517-a8ee7e91d174",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "433b744d-c9c2-4769-84ba-a6ae1576b4eb",
+    "target": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "433b744d-c9c2-4769-84ba-a6ae1576b4eb",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "433b744d-c9c2-4769-84ba-a6ae1576b4eb",
+    "target": "0e725461-8af3-4aa1-9435-e546d8c68f90",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "433b744d-c9c2-4769-84ba-a6ae1576b4eb",
+    "target": "19ddd387-7580-4681-8f5f-eb16d230b409",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "433b744d-c9c2-4769-84ba-a6ae1576b4eb",
+    "target": "5b78298f-e64e-44f4-a517-a8ee7e91d174",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "433b744d-c9c2-4769-84ba-a6ae1576b4eb",
+    "target": "a5828cff-d68f-40b2-8788-3f9275790618",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "433b744d-c9c2-4769-84ba-a6ae1576b4eb",
+    "target": "bfb60e73-2838-4ad5-96e1-68d89c6a356d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "bfb60e73-2838-4ad5-96e1-68d89c6a356d",
+    "target": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bfb60e73-2838-4ad5-96e1-68d89c6a356d",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bfb60e73-2838-4ad5-96e1-68d89c6a356d",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bfb60e73-2838-4ad5-96e1-68d89c6a356d",
+    "target": "c58bb047-adc5-40f8-b5e0-93952a4b6d23",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b8a42d99-8c7e-4864-aae9-6779093499e5",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b8a42d99-8c7e-4864-aae9-6779093499e5",
+    "target": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b8a42d99-8c7e-4864-aae9-6779093499e5",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b8a42d99-8c7e-4864-aae9-6779093499e5",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b8a42d99-8c7e-4864-aae9-6779093499e5",
+    "target": "0e725461-8af3-4aa1-9435-e546d8c68f90",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b8a42d99-8c7e-4864-aae9-6779093499e5",
+    "target": "5491ca5c-9c63-4fba-8b6a-cad6d4c03524",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b8a42d99-8c7e-4864-aae9-6779093499e5",
+    "target": "9e902991-fb4b-4db4-a4b5-f7ddbd113d6c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "b8a42d99-8c7e-4864-aae9-6779093499e5",
+    "target": "987db40e-90e0-41dc-bba9-bfd0ad944f5e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Rosana pediu que Kelly investigasse anomalias e registros duplicados no laboratório."
+   },
+   {
+    "source": "9e902991-fb4b-4db4-a4b5-f7ddbd113d6c",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9e902991-fb4b-4db4-a4b5-f7ddbd113d6c",
+    "target": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9e902991-fb4b-4db4-a4b5-f7ddbd113d6c",
+    "target": "c58bb047-adc5-40f8-b5e0-93952a4b6d23",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "987db40e-90e0-41dc-bba9-bfd0ad944f5e",
+    "target": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "987db40e-90e0-41dc-bba9-bfd0ad944f5e",
+    "target": "c58bb047-adc5-40f8-b5e0-93952a4b6d23",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "987db40e-90e0-41dc-bba9-bfd0ad944f5e",
+    "target": "f9581965-26c6-4e37-a2dc-302f2680ae03",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "987db40e-90e0-41dc-bba9-bfd0ad944f5e",
+    "target": "9e902991-fb4b-4db4-a4b5-f7ddbd113d6c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "987db40e-90e0-41dc-bba9-bfd0ad944f5e",
+    "target": "1c72c58d-d45a-4291-8202-34d1e25f2937",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "987db40e-90e0-41dc-bba9-bfd0ad944f5e",
+    "target": "5491ca5c-9c63-4fba-8b6a-cad6d4c03524",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "987db40e-90e0-41dc-bba9-bfd0ad944f5e",
+    "target": "bb207894-97e3-4b1e-beda-f888bd7988ee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "987db40e-90e0-41dc-bba9-bfd0ad944f5e",
+    "target": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A descoberta da exclusão dos dados digitais faz Kelly procurar Rosana imediatamente para apresentar as provas físicas."
+   },
+   {
+    "source": "bb207894-97e3-4b1e-beda-f888bd7988ee",
+    "target": "c58bb047-adc5-40f8-b5e0-93952a4b6d23",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bb207894-97e3-4b1e-beda-f888bd7988ee",
+    "target": "f6e2608c-1ca4-4a2b-9204-cda6df17097e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bb207894-97e3-4b1e-beda-f888bd7988ee",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "target": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "target": "f9581965-26c6-4e37-a2dc-302f2680ae03",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "target": "bb207894-97e3-4b1e-beda-f888bd7988ee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "target": "bb207894-97e3-4b1e-beda-f888bd7988ee",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "target": "1c72c58d-d45a-4291-8202-34d1e25f2937",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "target": "1c72c58d-d45a-4291-8202-34d1e25f2937",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "target": "9e902991-fb4b-4db4-a4b5-f7ddbd113d6c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "target": "9acf268a-2664-4960-a23f-a3ae06c2ad15",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6fbd6854-dbee-4b61-b5e7-d9d1e10e9ad4",
+    "target": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Kelly entregou os cadernos datados a Rosana, permitindo que ela comprove formalmente a autoria da vacina perante a advogada."
+   },
+   {
+    "source": "9acf268a-2664-4960-a23f-a3ae06c2ad15",
+    "target": "8378015c-e197-4eec-bcc1-b87f0288f6ac",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9acf268a-2664-4960-a23f-a3ae06c2ad15",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9acf268a-2664-4960-a23f-a3ae06c2ad15",
+    "target": "f9581965-26c6-4e37-a2dc-302f2680ae03",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "target": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "target": "f9581965-26c6-4e37-a2dc-302f2680ae03",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "target": "1c72c58d-d45a-4291-8202-34d1e25f2937",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "target": "1c72c58d-d45a-4291-8202-34d1e25f2937",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "target": "9acf268a-2664-4960-a23f-a3ae06c2ad15",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "target": "bb207894-97e3-4b1e-beda-f888bd7988ee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "target": "bb207894-97e3-4b1e-beda-f888bd7988ee",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "target": "6d9db49a-1790-493b-a6f2-0e5a8ba5096d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "b68d5a63-1287-4321-9d93-c24aa4708301",
+    "target": "d032e294-b578-480f-8ab9-b63799dfb527",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A apresentação dos cadernos datados e o pedido formal de Rosana levaram Alessandra a impugnar o pedido de patente concorrente."
+   },
+   {
+    "source": "6d9db49a-1790-493b-a6f2-0e5a8ba5096d",
+    "target": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6d9db49a-1790-493b-a6f2-0e5a8ba5096d",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6d9db49a-1790-493b-a6f2-0e5a8ba5096d",
+    "target": "f9581965-26c6-4e37-a2dc-302f2680ae03",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6d9db49a-1790-493b-a6f2-0e5a8ba5096d",
+    "target": "bae346c0-008d-4f11-8cfd-853329e0f881",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d032e294-b578-480f-8ab9-b63799dfb527",
+    "target": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d032e294-b578-480f-8ab9-b63799dfb527",
+    "target": "bae346c0-008d-4f11-8cfd-853329e0f881",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d032e294-b578-480f-8ab9-b63799dfb527",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d032e294-b578-480f-8ab9-b63799dfb527",
+    "target": "6d9db49a-1790-493b-a6f2-0e5a8ba5096d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d032e294-b578-480f-8ab9-b63799dfb527",
+    "target": "1c72c58d-d45a-4291-8202-34d1e25f2937",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d032e294-b578-480f-8ab9-b63799dfb527",
+    "target": "b1832b80-a59d-4939-84ee-36f7e0c7f795",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d032e294-b578-480f-8ab9-b63799dfb527",
+    "target": "50c82576-0151-4395-922b-5e6298676e77",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "d032e294-b578-480f-8ab9-b63799dfb527",
+    "target": "ad3bd0c4-03ab-464a-b58a-c47e4fc8970a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A notificação formal de impugnação recebida por Wilmar o leva a buscar apoio urgente de seu financiador Aurino."
+   },
+   {
+    "source": "50c82576-0151-4395-922b-5e6298676e77",
+    "target": "209be267-d965-4dc0-b4fb-0e7600a6fb7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "50c82576-0151-4395-922b-5e6298676e77",
+    "target": "bae346c0-008d-4f11-8cfd-853329e0f881",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "50c82576-0151-4395-922b-5e6298676e77",
+    "target": "ca5d912a-d5f7-4f91-ad6a-9d78d5a4fb5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "50c82576-0151-4395-922b-5e6298676e77",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ad3bd0c4-03ab-464a-b58a-c47e4fc8970a",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ad3bd0c4-03ab-464a-b58a-c47e4fc8970a",
+    "target": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ad3bd0c4-03ab-464a-b58a-c47e4fc8970a",
+    "target": "50c82576-0151-4395-922b-5e6298676e77",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ad3bd0c4-03ab-464a-b58a-c47e4fc8970a",
+    "target": "50c82576-0151-4395-922b-5e6298676e77",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "ad3bd0c4-03ab-464a-b58a-c47e4fc8970a",
+    "target": "bfb60e73-2838-4ad5-96e1-68d89c6a356d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ad3bd0c4-03ab-464a-b58a-c47e4fc8970a",
+    "target": "0e725461-8af3-4aa1-9435-e546d8c68f90",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ad3bd0c4-03ab-464a-b58a-c47e4fc8970a",
+    "target": "1e8c02fd-661f-48ca-a613-84f843efa88a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "1e8c02fd-661f-48ca-a613-84f843efa88a",
+    "target": "c981b259-ddf4-41ef-9cd7-52c572938884",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1e8c02fd-661f-48ca-a613-84f843efa88a",
+    "target": "6d89e3f2-97a5-4860-a4b6-cfb4d2a9ebf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1e8c02fd-661f-48ca-a613-84f843efa88a",
+    "target": "bae346c0-008d-4f11-8cfd-853329e0f881",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c34-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Domingos exige especificamente a cápsula, embora a premissa só lhe dê conhecimento de um dispositivo de gravação e o §7 mostre apenas um volume no bolso de Péricles, sem revelar que é uma cápsula."
+  },
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Valéria percebe que seu blefe foi desmascarado, mas nada mostra que ela soube da revelação de Mirela a Arthur no §5."
+  }
+ ]
+}

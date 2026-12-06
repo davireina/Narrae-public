@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c10-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Rogério chama Martim de bastardo, embora a premissa reserve o segredo de sua filiação a Leonor e Clementina e nada mostre que Rogério o descobriu; há dúvida, pois a palavra também poderia ser apenas um insulto."
+  }
+ ]
+}

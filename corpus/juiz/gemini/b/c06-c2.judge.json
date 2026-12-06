@@ -1,0 +1,32 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c06-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "E",
+   "justification": "Bento sabe das vendas clandestinas pela premissa, mas não é mostrado como soube que Filomena comprou tomos; há dúvida porque a premissa não identifica os compradores."
+  },
+  {
+   "paragraph": 4,
+   "type": "C",
+   "justification": "Bento exige o dobro de um valor, mas Heitor não ofereceu nenhum valor no §3."
+  },
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Bento ameaça revelar o esquema da prova, mas a premissa e os parágrafos anteriores não mostram como ele soube dele."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Lucinda chega com o tomo, embora no §9 tenha fechado o armário sem que o texto mostrasse sua retirada; há dúvida porque o parágrafo não diz expressamente que ela o deixou dentro."
+  }
+ ]
+}

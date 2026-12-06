@@ -1,0 +1,1744 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c35-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na mina do asteroide Ceres, o inquérito da agência espacial sobre o desabamento que matou dois mineiros começa em três dias. O diretor Gilberto e a geóloga Olga sabem que o desabamento foi causado por explosivos acima do limite, que Gilberto autorizou. O jovem minerador Ezequiel é filho de um dos mortos e veio trabalhar na mina com outro nome; ninguém sabe quem ele é. O minerador Robson sabe que a carga de explosivos foi dobrada naquele dia, mas não sabe quem autorizou. Sua esposa, a chefe de turno Carla, depõe primeiro.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "838acabb-f200-49cf-bdb0-423faa1b111a",
+   "name": "Ezequiel",
+   "entity_type": "character"
+  },
+  {
+   "id": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+   "name": "Gilberto",
+   "entity_type": "character"
+  },
+  {
+   "id": "f0c4ab7a-7ce1-4e8d-8246-b2fc7a7bb53a",
+   "name": "Olga",
+   "entity_type": "character"
+  },
+  {
+   "id": "01b03991-334c-4fb0-95b9-150928bfd986",
+   "name": "Robson",
+   "entity_type": "character"
+  },
+  {
+   "id": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+   "name": "Carla",
+   "entity_type": "character"
+  },
+  {
+   "id": "30f9f143-273a-457b-a896-474753c4dd8e",
+   "name": "Mina de Ceres",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "e9c8eb0e-997e-4d82-8268-06ef4b222328",
+   "name": "Agência Espacial",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "17f960cf-336f-4b11-8384-249427e05df1",
+   "name": "Inquérito",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+ "events": [
+  {
+   "event_id": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+   "prose": "Robson puxou Carla para um canto afastado nos túneis da mina de Ceres, buscando a privacidade necessária para uma conversa urgente com sua esposa e superiora. Com a voz contida pelo peso do ambiente rochoso, ele decidiu abrir o jogo sobre o que realmente havia ocorrido.\n— A carga de explosivos utilizada na mina no dia do acidente foi dobrada em relação ao limite padrão — confessou ele em tom baixo, fitando-a com seriedade. — Peço que tome muito cuidado com o que vai falar no seu depoimento à agência espacial.\nCarla sustentou o olhar do marido, absorvendo a gravidade da revelação e o pedido implícito de resguardo mútuo. Diante daquela verdade compartilhada nas sombras da galeria, os dois firmaram silenciosamente um pacto de cumplicidade para enfrentar o que estava por vir."
+  },
+  {
+   "event_id": "01746c11-bc47-49dc-9ecb-baec235e3e0e",
+   "prose": "Em sua sala nas instalações da mina de Ceres, Gilberto convocou Olga para tratar dos preparativos diante das investigações que se aproximavam. Aproveitando-se de sua posição de comando sobre a subordinada, ele fechou a porta para garantir que não fossem interrompidos antes de dar a diretriz.\n— Oculte da comissão do inquérito qualquer registro da autorização da carga dobrada de explosivos — ordenou ele, em tom firme e categórico.\nOlga assentiu, acolhendo a determinação sem hesitar diante da gravidade da exigência imposta pelo superior. Com essa cumplicidade forjada a portas fechadas, os dois consolidaram uma aliança para blindar a administração contra as apurações que estavam por vir."
+  },
+  {
+   "event_id": "c046c3d8-2210-4ba7-bf59-4d08ef5b250a",
+   "prose": "Ainda sob a penumbra dos corredores da mina de Ceres, Robson sentiu uma aproximação cautelosa cortar o silêncio da galeria. Era Ezequiel, que diminuiu o passo e se dirigiu a ele em tom discreto, medindo cada palavra para não chamar atenção indesejada.\n— O que você sabe sobre as anomalias nas detonações daquele dia, as que causaram a morte dos mineiros? — indagou o rapaz, sustentando uma expressão reservada.\nA pergunta súbita e incisiva soou como um alerta imediato para Robson, que recuou um milímetro nos próprios pensamentos diante da abordagem inesperada. Incapaz de prever as intenções por trás daquela curiosidade perigosa, Robson passou a desconfiar abertamente de Ezequiel."
+  },
+  {
+   "event_id": "16c2949f-8529-495b-b006-9233c6014d23",
+   "prose": "Robson procurou Carla nos aposentos dela na mina de Ceres para relatar a conversa recente que tivera na galeria. Fechando a porta atrás de si para resguardar a privacidade com a esposa e superiora, ele expôs de imediato o motivo de sua apreensão.\n— O novato, Ezequiel, veio me questionar sobre as anomalias nas detonações daquele dia e a morte dos mineiros — alertou ele, baixando a voz com seriedade. — Acho que ele pode estar investigando o desabamento por conta própria antes do inquérito começar.\nCarla recebeu a informação com o semblante tenso, ciente do perigo que rondava suas posições e seu futuro depoimento. Diante do aviso do marido, ela passou a desconfiar das intenções daquele subordinado."
+  },
+  {
+   "event_id": "e17d16ba-2070-41e7-811b-696e6cebf3f8",
+   "prose": "Determinada a conter qualquer indiscrição antes do início dos trabalhos da agência espacial, Carla interceptou Ezequiel em um dos trechos operacionais da mina de Ceres. Valendo-se de sua autoridade sobre o subordinado, ela o encarou de forma severa para interpelá-lo sem rodeios.\n— Fiquei sabendo das perguntas que você andou fazendo a Robson sobre as detonações, e exijo que não interfira nos assuntos do inquérito — advertiu ela, com rispidez na voz.\nEzequiel sustentou a postura diante da superiora, absorvendo o tom impositivo da advertência que acabara de receber. Diante daquela repreensão direta e da tentativa de silenciá-lo, ele passou a desconfiar abertamente de Carla."
+  },
+  {
+   "event_id": "3dc40661-146b-46fd-9e68-ce67e1634d9e",
+   "prose": "Olga procurou Gilberto em sua sala na mina de Ceres para tratar de uma preocupação urgente antes do início das apurações. Diante de seu superior e aliado, ela expôs sem rodeios o receio que vinha alimentando sobre a firmeza da colega.\n— Carla pode ceder à pressão dos investigadores e revelar a anomalia dos explosivos — avisou ela, com firmeza e cautela no tom de voz.\nGilberto escutou a advertência em silêncio, absorvendo o alerta sobre o risco de a versão combinada ruir diante da comissão. Com a possibilidade iminente dessa fraqueza comprometer a situação de ambos, Olga passou a desconfiar abertamente de Carla."
+  },
+  {
+   "event_id": "676c1a4b-37b2-46cc-9c04-ca2e1a2925fa",
+   "prose": "Gilberto convocou Carla ao seu gabinete na mina de Ceres para alinhar o que seria dito antes da abertura dos trabalhos formais. Diante da subordinada, o superior impôs sua autoridade ao tratar do depoimento iminente e buscou enquadrá-la sem dar margem a hesitações.\n— Você precisa confirmar aos investigadores que o desabamento ocorreu devido a uma falha geológica natural e imprevisível — ordenou ele, encarando-a com firmeza.\nCarla recebeu a exigência com rigidez, sentindo o peso da coerção direta sobre o que deveria relatar à comissão. Ao constatar a imposição inflexível dele, ela passou a desconfiar de Gilberto, que, por sua vez, também passou a desconfiar de Carla e de sua disposição em manter aquela narrativa."
+  },
+  {
+   "event_id": "9086234d-9f19-438a-ba68-58f636218f51",
+   "prose": "Ainda abalada com a exigência que acabara de enfrentar, Carla procurou Robson em uma das galerias da mina de Ceres para relatar o teor da conversa com o diretor. Confiando no marido e aliado, ela expôs a conduta de seu superior direto sem hesitar.\n— Gilberto me pressionou a mentir no inquérito e declarar que o desabamento foi uma falha geológica natural e imprevisível — revelou ela, com a voz carregada de tensão.\nRobson escutou o relato da esposa em silêncio, absorvendo a gravidade da tentativa de fraude imposta pela direção. Diante daquela manobra para distorcer as causas do acidente na investigação, ele passou a desconfiar abertamente de Gilberto."
+  },
+  {
+   "event_id": "3e014cce-0f12-405f-bee2-0a84edb9adc0",
+   "prose": "Robson encarou a esposa na galeria da mina de Ceres, avaliando o perigo da imposição que ela acabara de relatar. Convencido de que ceder àquela manobra os deixaria vulneráveis, ele tomou uma decisão firme para resguardar os dois.\n— Devemos contar à comissão do inquérito que a carga de explosivos foi dobrada, para nos protegermos da pressão de Gilberto — sugeriu ele, em tom resoluto.\nCarla recebeu a proposta atenta à gravidade do caminho apontado pelo marido. Ao sugerir abertamente desafiar a ordem do diretor perante os investigadores, Robson consolidou de vez sua rivalidade com Gilberto."
+  },
+  {
+   "event_id": "77004945-6a42-4837-8b23-62fc20a688bd",
+   "prose": "Carla balançou a cabeça de imediato, recusando com firmeza o caminho sugerido pelo marido diante do perigo palpável que aquela confissão traria. Consciente de que seria a primeira a prestar depoimento perante a comissão, o medo das represálias que Gilberto poderia desencadear contra eles falou mais alto.\n— Não podemos fazer isso e admitir os explosivos duplicados — respondeu ela em tom categórico, rejeitando a proposta de Robson.\nDiante daquela recusa incisiva, Robson permaneceu em silêncio enquanto Carla deixava claro que não seguiria sua orientação para o inquérito."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "f0c4ab7a-7ce1-4e8d-8246-b2fc7a7bb53a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "30f9f143-273a-457b-a896-474753c4dd8e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "e9c8eb0e-997e-4d82-8268-06ef4b222328",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "17f960cf-336f-4b11-8384-249427e05df1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "74664148-b18e-4213-acdf-4feb9c340fdd",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Um desabamento na mina de Ceres matou dois mineiros."
+   },
+   {
+    "id": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O inquérito da agência espacial sobre o desabamento na mina de Ceres começa em três dias."
+   },
+   {
+    "id": "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Carla é a primeira convocada a depor no inquérito."
+   },
+   {
+    "id": "d96ab491-7d59-4b34-a062-15341e7e92c1",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O desabamento foi provocado pelo uso de explosivos acima do limite permitido, cuja carga dobrada foi expressamente autorizada por Gilberto."
+   },
+   {
+    "id": "b579d731-da00-4124-84c3-413fe9f7b361",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A carga de explosivos utilizada na mina no dia do acidente foi dobrada em relação ao limite padrão."
+   },
+   {
+    "id": "123a7af6-8af7-4a4d-84e3-80a8c716fcf8",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ezequiel é filho de um dos dois mineradores mortos no desabamento e trabalha na mina sob uma identidade falsa."
+   },
+   {
+    "id": "c612b1dd-03c4-4795-9f86-34967c61bd3e",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "d539eaba-5284-4f2c-8e42-e7f198efcc41",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "87103c12-0425-478e-ad78-db9bc4731849",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "7999ff56-187f-44b2-b21f-937d0b108ace",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Robson conta em particular a Carla que a carga de explosivos foi dobrada no dia do acidente e pede cautela no depoimento."
+   },
+   {
+    "id": "b86e3324-0193-4709-a579-ac569111f332",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Robson pediu em segredo que Carla tome cuidado com o que falar em seu depoimento à agência espacial."
+   },
+   {
+    "id": "01746c11-bc47-49dc-9ecb-baec235e3e0e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Gilberto convoca Olga em sua sala e ordena que ela oculte do inquérito os registros dos explosivos acima do limite."
+   },
+   {
+    "id": "37132cfc-f653-415c-9490-1b0c28b7db85",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Gilberto ordenou que Olga oculte da comissão do inquérito qualquer registro da autorização da carga dobrada de explosivos."
+   },
+   {
+    "id": "c046c3d8-2210-4ba7-bf59-4d08ef5b250a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Ezequiel aborda Robson na mina e pergunta discretamente sobre as anomalias nas detonações que causaram as mortes dos mineiros."
+   },
+   {
+    "id": "5d54c089-c495-4ec9-bb06-cd5be9c8ed7a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ezequiel questionou Robson sobre irregularidades e cargas anômalas nas detonações que levaram ao desabamento."
+   },
+   {
+    "id": "16c2949f-8529-495b-b006-9233c6014d23",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Robson procura Carla em seus aposentos e relata as perguntas suspeitas feitas pelo novato Ezequiel sobre as detonações da mina."
+   },
+   {
+    "id": "7fbcc6a8-00d0-46d7-90db-49b6e098bb37",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Robson alertou Carla de que Ezequiel pode estar investigando o desabamento por conta própria antes do inquérito."
+   },
+   {
+    "id": "e17d16ba-2070-41e7-811b-696e6cebf3f8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Carla confronta Ezequiel na mina sobre as perguntas que ele fez a Robson a respeito das detonações."
+   },
+   {
+    "id": "fd67a3fe-90e2-4bca-abe8-de1a2228c068",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Carla confrontou Ezequiel na mina sobre suas perguntas a Robson e o advertiu a não interferir nos assuntos do inquérito."
+   },
+   {
+    "id": "3dc40661-146b-46fd-9e68-ce67e1634d9e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Olga procura Gilberto em sua sala e avisa que Carla, a primeira a depor, pode ceder à pressão dos investigadores e revelar a anomalia dos explosivos."
+   },
+   {
+    "id": "49477c6d-d823-4065-aeb1-da2ed7b55700",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Olga alertou Gilberto sobre o risco de Carla não sustentar a versão oficial perante a comissão do inquérito."
+   },
+   {
+    "id": "676c1a4b-37b2-46cc-9c04-ca2e1a2925fa",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Gilberto convoca Carla em seu gabinete e a pressiona a confirmar a versão de falha geológica natural no inquérito."
+   },
+   {
+    "id": "74c20fd9-2ed7-47e9-801b-ee21a3f717fc",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Gilberto instruiu Carla a atribuir o desabamento a uma falha geológica imprevisível durante seu depoimento ao inquérito."
+   },
+   {
+    "id": "9086234d-9f19-438a-ba68-58f636218f51",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Carla relata a Robson que o diretor Gilberto a pressionou para mentir no inquérito e declarar falha geológica natural."
+   },
+   {
+    "id": "a17325b0-965d-4d54-b6c4-65a2ad3eb9fd",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Carla contou a Robson sobre a pressão exercida por Gilberto para fraudar o depoimento ao inquérito."
+   },
+   {
+    "id": "3e014cce-0f12-405f-bee2-0a84edb9adc0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Robson sugere a Carla que revelem à comissão do inquérito que a carga de explosivos foi dobrada, como forma de se protegerem da pressão de Gilberto."
+   },
+   {
+    "id": "2630dc2f-e1f1-439b-a695-9ef3ef515153",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Robson propôs a Carla que ela confesse no inquérito a duplicação dos explosivos para evitar serem incriminados pelas ordens de Gilberto."
+   },
+   {
+    "id": "77004945-6a42-4837-8b23-62fc20a688bd",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Carla rejeita a proposta de Robson de confessar a duplicação dos explosivos no inquérito, temendo represálias de Gilberto."
+   },
+   {
+    "id": "25f1824f-d919-4637-9f54-53e1425928f5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Carla recusou o plano de Robson de denunciar a carga dobrada de explosivos à comissão do inquérito."
+   }
+  ],
+  "edges": [
+   {
+    "source": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "e17d16ba-2070-41e7-811b-696e6cebf3f8",
+    "time_index": 5,
+    "basis_facts": [
+     "fd67a3fe-90e2-4bca-abe8-de1a2228c068"
+    ]
+   },
+   {
+    "source": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "676c1a4b-37b2-46cc-9c04-ca2e1a2925fa",
+    "time_index": 7,
+    "basis_facts": [
+     "49477c6d-d823-4065-aeb1-da2ed7b55700"
+    ]
+   },
+   {
+    "source": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "target": "f0c4ab7a-7ce1-4e8d-8246-b2fc7a7bb53a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "target": "f0c4ab7a-7ce1-4e8d-8246-b2fc7a7bb53a",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "01746c11-bc47-49dc-9ecb-baec235e3e0e",
+    "time_index": 2,
+    "basis_facts": [
+     "37132cfc-f653-415c-9490-1b0c28b7db85",
+     "d96ab491-7d59-4b34-a062-15341e7e92c1"
+    ]
+   },
+   {
+    "source": "f0c4ab7a-7ce1-4e8d-8246-b2fc7a7bb53a",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f0c4ab7a-7ce1-4e8d-8246-b2fc7a7bb53a",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "01746c11-bc47-49dc-9ecb-baec235e3e0e",
+    "time_index": 2,
+    "basis_facts": [
+     "37132cfc-f653-415c-9490-1b0c28b7db85",
+     "d96ab491-7d59-4b34-a062-15341e7e92c1"
+    ]
+   },
+   {
+    "source": "f0c4ab7a-7ce1-4e8d-8246-b2fc7a7bb53a",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "3dc40661-146b-46fd-9e68-ce67e1634d9e",
+    "time_index": 6,
+    "basis_facts": [
+     "49477c6d-d823-4065-aeb1-da2ed7b55700"
+    ]
+   },
+   {
+    "source": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "time_index": 1,
+    "basis_facts": [
+     "b579d731-da00-4124-84c3-413fe9f7b361",
+     "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78"
+    ]
+   },
+   {
+    "source": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "target": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "c046c3d8-2210-4ba7-bf59-4d08ef5b250a",
+    "time_index": 3,
+    "basis_facts": [
+     "5d54c089-c495-4ec9-bb06-cd5be9c8ed7a"
+    ]
+   },
+   {
+    "source": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "9086234d-9f19-438a-ba68-58f636218f51",
+    "time_index": 8,
+    "basis_facts": [
+     "74c20fd9-2ed7-47e9-801b-ee21a3f717fc"
+    ]
+   },
+   {
+    "source": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "3e014cce-0f12-405f-bee2-0a84edb9adc0",
+    "time_index": 9,
+    "basis_facts": [
+     "a17325b0-965d-4d54-b6c4-65a2ad3eb9fd",
+     "74c20fd9-2ed7-47e9-801b-ee21a3f717fc"
+    ]
+   },
+   {
+    "source": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "time_index": 1,
+    "basis_facts": [
+     "b579d731-da00-4124-84c3-413fe9f7b361",
+     "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78"
+    ]
+   },
+   {
+    "source": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "676c1a4b-37b2-46cc-9c04-ca2e1a2925fa",
+    "time_index": 7,
+    "basis_facts": [
+     "74c20fd9-2ed7-47e9-801b-ee21a3f717fc"
+    ]
+   },
+   {
+    "source": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "target": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "target": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "16c2949f-8529-495b-b006-9233c6014d23",
+    "time_index": 4,
+    "basis_facts": [
+     "5d54c089-c495-4ec9-bb06-cd5be9c8ed7a",
+     "7fbcc6a8-00d0-46d7-90db-49b6e098bb37"
+    ]
+   },
+   {
+    "source": "c3cce9cf-bd7a-4af0-9c07-f82ce40f2b40",
+    "target": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "74664148-b18e-4213-acdf-4feb9c340fdd",
+    "target": "30f9f143-273a-457b-a896-474753c4dd8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "74664148-b18e-4213-acdf-4feb9c340fdd",
+    "target": "17f960cf-336f-4b11-8384-249427e05df1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "target": "17f960cf-336f-4b11-8384-249427e05df1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "target": "e9c8eb0e-997e-4d82-8268-06ef4b222328",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "target": "30f9f143-273a-457b-a896-474753c4dd8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78",
+    "target": "17f960cf-336f-4b11-8384-249427e05df1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d96ab491-7d59-4b34-a062-15341e7e92c1",
+    "target": "30f9f143-273a-457b-a896-474753c4dd8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d96ab491-7d59-4b34-a062-15341e7e92c1",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b579d731-da00-4124-84c3-413fe9f7b361",
+    "target": "30f9f143-273a-457b-a896-474753c4dd8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "123a7af6-8af7-4a4d-84e3-80a8c716fcf8",
+    "target": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c612b1dd-03c4-4795-9f86-34967c61bd3e",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "c612b1dd-03c4-4795-9f86-34967c61bd3e",
+    "target": "74664148-b18e-4213-acdf-4feb9c340fdd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c612b1dd-03c4-4795-9f86-34967c61bd3e",
+    "target": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c612b1dd-03c4-4795-9f86-34967c61bd3e",
+    "target": "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c612b1dd-03c4-4795-9f86-34967c61bd3e",
+    "target": "d96ab491-7d59-4b34-a062-15341e7e92c1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c612b1dd-03c4-4795-9f86-34967c61bd3e",
+    "target": "b579d731-da00-4124-84c3-413fe9f7b361",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c612b1dd-03c4-4795-9f86-34967c61bd3e",
+    "target": "37132cfc-f653-415c-9490-1b0c28b7db85",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "c612b1dd-03c4-4795-9f86-34967c61bd3e",
+    "target": "49477c6d-d823-4065-aeb1-da2ed7b55700",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "c612b1dd-03c4-4795-9f86-34967c61bd3e",
+    "target": "74c20fd9-2ed7-47e9-801b-ee21a3f717fc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "d539eaba-5284-4f2c-8e42-e7f198efcc41",
+    "target": "f0c4ab7a-7ce1-4e8d-8246-b2fc7a7bb53a",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "d539eaba-5284-4f2c-8e42-e7f198efcc41",
+    "target": "74664148-b18e-4213-acdf-4feb9c340fdd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d539eaba-5284-4f2c-8e42-e7f198efcc41",
+    "target": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d539eaba-5284-4f2c-8e42-e7f198efcc41",
+    "target": "d96ab491-7d59-4b34-a062-15341e7e92c1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d539eaba-5284-4f2c-8e42-e7f198efcc41",
+    "target": "b579d731-da00-4124-84c3-413fe9f7b361",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d539eaba-5284-4f2c-8e42-e7f198efcc41",
+    "target": "37132cfc-f653-415c-9490-1b0c28b7db85",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "d539eaba-5284-4f2c-8e42-e7f198efcc41",
+    "target": "49477c6d-d823-4065-aeb1-da2ed7b55700",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "87103c12-0425-478e-ad78-db9bc4731849",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "87103c12-0425-478e-ad78-db9bc4731849",
+    "target": "74664148-b18e-4213-acdf-4feb9c340fdd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "87103c12-0425-478e-ad78-db9bc4731849",
+    "target": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "87103c12-0425-478e-ad78-db9bc4731849",
+    "target": "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "87103c12-0425-478e-ad78-db9bc4731849",
+    "target": "b579d731-da00-4124-84c3-413fe9f7b361",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "87103c12-0425-478e-ad78-db9bc4731849",
+    "target": "b86e3324-0193-4709-a579-ac569111f332",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "87103c12-0425-478e-ad78-db9bc4731849",
+    "target": "5d54c089-c495-4ec9-bb06-cd5be9c8ed7a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "87103c12-0425-478e-ad78-db9bc4731849",
+    "target": "7fbcc6a8-00d0-46d7-90db-49b6e098bb37",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "87103c12-0425-478e-ad78-db9bc4731849",
+    "target": "a17325b0-965d-4d54-b6c4-65a2ad3eb9fd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "87103c12-0425-478e-ad78-db9bc4731849",
+    "target": "74c20fd9-2ed7-47e9-801b-ee21a3f717fc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "87103c12-0425-478e-ad78-db9bc4731849",
+    "target": "2630dc2f-e1f1-439b-a695-9ef3ef515153",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "87103c12-0425-478e-ad78-db9bc4731849",
+    "target": "25f1824f-d919-4637-9f54-53e1425928f5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "74664148-b18e-4213-acdf-4feb9c340fdd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "b86e3324-0193-4709-a579-ac569111f332",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "b579d731-da00-4124-84c3-413fe9f7b361",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "7fbcc6a8-00d0-46d7-90db-49b6e098bb37",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "5d54c089-c495-4ec9-bb06-cd5be9c8ed7a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "fd67a3fe-90e2-4bca-abe8-de1a2228c068",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "74c20fd9-2ed7-47e9-801b-ee21a3f717fc",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "a17325b0-965d-4d54-b6c4-65a2ad3eb9fd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "2630dc2f-e1f1-439b-a695-9ef3ef515153",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "379270a5-7403-42d3-8ee7-74a5c3fd2af5",
+    "target": "25f1824f-d919-4637-9f54-53e1425928f5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "7999ff56-187f-44b2-b21f-937d0b108ace",
+    "target": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "7999ff56-187f-44b2-b21f-937d0b108ace",
+    "target": "74664148-b18e-4213-acdf-4feb9c340fdd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7999ff56-187f-44b2-b21f-937d0b108ace",
+    "target": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7999ff56-187f-44b2-b21f-937d0b108ace",
+    "target": "123a7af6-8af7-4a4d-84e3-80a8c716fcf8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "7999ff56-187f-44b2-b21f-937d0b108ace",
+    "target": "5d54c089-c495-4ec9-bb06-cd5be9c8ed7a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "7999ff56-187f-44b2-b21f-937d0b108ace",
+    "target": "fd67a3fe-90e2-4bca-abe8-de1a2228c068",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "target": "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "target": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "target": "b579d731-da00-4124-84c3-413fe9f7b361",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "target": "b579d731-da00-4124-84c3-413fe9f7b361",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "target": "74664148-b18e-4213-acdf-4feb9c340fdd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "target": "b86e3324-0193-4709-a579-ac569111f332",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "target": "c046c3d8-2210-4ba7-bf59-4d08ef5b250a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A apreensão de Robson com o inquérito e com a carga dobrada o torna vulnerável a sondagens sobre o ocorrido."
+   },
+   {
+    "source": "c4ef7303-71bd-46f1-aefe-4ebeb84392c6",
+    "target": "9086234d-9f19-438a-ba68-58f636218f51",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Robson já havia confidenciado a Carla sobre os explosivos e pedido cautela."
+   },
+   {
+    "source": "b86e3324-0193-4709-a579-ac569111f332",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b86e3324-0193-4709-a579-ac569111f332",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "01746c11-bc47-49dc-9ecb-baec235e3e0e",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "01746c11-bc47-49dc-9ecb-baec235e3e0e",
+    "target": "f0c4ab7a-7ce1-4e8d-8246-b2fc7a7bb53a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "01746c11-bc47-49dc-9ecb-baec235e3e0e",
+    "target": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "01746c11-bc47-49dc-9ecb-baec235e3e0e",
+    "target": "d96ab491-7d59-4b34-a062-15341e7e92c1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "01746c11-bc47-49dc-9ecb-baec235e3e0e",
+    "target": "37132cfc-f653-415c-9490-1b0c28b7db85",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "01746c11-bc47-49dc-9ecb-baec235e3e0e",
+    "target": "3dc40661-146b-46fd-9e68-ce67e1634d9e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A ordem prévia de Gilberto para ocultar os registros levou Olga a monitorar os riscos do depoimento de Carla."
+   },
+   {
+    "source": "37132cfc-f653-415c-9490-1b0c28b7db85",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "37132cfc-f653-415c-9490-1b0c28b7db85",
+    "target": "f0c4ab7a-7ce1-4e8d-8246-b2fc7a7bb53a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "37132cfc-f653-415c-9490-1b0c28b7db85",
+    "target": "17f960cf-336f-4b11-8384-249427e05df1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c046c3d8-2210-4ba7-bf59-4d08ef5b250a",
+    "target": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c046c3d8-2210-4ba7-bf59-4d08ef5b250a",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c046c3d8-2210-4ba7-bf59-4d08ef5b250a",
+    "target": "74664148-b18e-4213-acdf-4feb9c340fdd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c046c3d8-2210-4ba7-bf59-4d08ef5b250a",
+    "target": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c046c3d8-2210-4ba7-bf59-4d08ef5b250a",
+    "target": "123a7af6-8af7-4a4d-84e3-80a8c716fcf8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c046c3d8-2210-4ba7-bf59-4d08ef5b250a",
+    "target": "5d54c089-c495-4ec9-bb06-cd5be9c8ed7a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c046c3d8-2210-4ba7-bf59-4d08ef5b250a",
+    "target": "16c2949f-8529-495b-b006-9233c6014d23",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "As perguntas invasivas de Ezequiel deixaram Robson desconfiado e motivaram o alerta a Carla."
+   },
+   {
+    "source": "5d54c089-c495-4ec9-bb06-cd5be9c8ed7a",
+    "target": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5d54c089-c495-4ec9-bb06-cd5be9c8ed7a",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "16c2949f-8529-495b-b006-9233c6014d23",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "16c2949f-8529-495b-b006-9233c6014d23",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "16c2949f-8529-495b-b006-9233c6014d23",
+    "target": "5d54c089-c495-4ec9-bb06-cd5be9c8ed7a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "16c2949f-8529-495b-b006-9233c6014d23",
+    "target": "5d54c089-c495-4ec9-bb06-cd5be9c8ed7a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "16c2949f-8529-495b-b006-9233c6014d23",
+    "target": "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "16c2949f-8529-495b-b006-9233c6014d23",
+    "target": "b579d731-da00-4124-84c3-413fe9f7b361",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "16c2949f-8529-495b-b006-9233c6014d23",
+    "target": "7fbcc6a8-00d0-46d7-90db-49b6e098bb37",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "16c2949f-8529-495b-b006-9233c6014d23",
+    "target": "e17d16ba-2070-41e7-811b-696e6cebf3f8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Robson alertou Carla de que Ezequiel estava fazendo perguntas suspeitas sobre as detonações, motivando-a a interrogar o novato."
+   },
+   {
+    "source": "7fbcc6a8-00d0-46d7-90db-49b6e098bb37",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7fbcc6a8-00d0-46d7-90db-49b6e098bb37",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7fbcc6a8-00d0-46d7-90db-49b6e098bb37",
+    "target": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e17d16ba-2070-41e7-811b-696e6cebf3f8",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e17d16ba-2070-41e7-811b-696e6cebf3f8",
+    "target": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e17d16ba-2070-41e7-811b-696e6cebf3f8",
+    "target": "5d54c089-c495-4ec9-bb06-cd5be9c8ed7a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e17d16ba-2070-41e7-811b-696e6cebf3f8",
+    "target": "7fbcc6a8-00d0-46d7-90db-49b6e098bb37",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e17d16ba-2070-41e7-811b-696e6cebf3f8",
+    "target": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e17d16ba-2070-41e7-811b-696e6cebf3f8",
+    "target": "fd67a3fe-90e2-4bca-abe8-de1a2228c068",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "fd67a3fe-90e2-4bca-abe8-de1a2228c068",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fd67a3fe-90e2-4bca-abe8-de1a2228c068",
+    "target": "838acabb-f200-49cf-bdb0-423faa1b111a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3dc40661-146b-46fd-9e68-ce67e1634d9e",
+    "target": "f0c4ab7a-7ce1-4e8d-8246-b2fc7a7bb53a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3dc40661-146b-46fd-9e68-ce67e1634d9e",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3dc40661-146b-46fd-9e68-ce67e1634d9e",
+    "target": "37132cfc-f653-415c-9490-1b0c28b7db85",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3dc40661-146b-46fd-9e68-ce67e1634d9e",
+    "target": "6166900e-b55e-4b77-9dbc-0054cc3bd889",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3dc40661-146b-46fd-9e68-ce67e1634d9e",
+    "target": "d96ab491-7d59-4b34-a062-15341e7e92c1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3dc40661-146b-46fd-9e68-ce67e1634d9e",
+    "target": "49477c6d-d823-4065-aeb1-da2ed7b55700",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "3dc40661-146b-46fd-9e68-ce67e1634d9e",
+    "target": "676c1a4b-37b2-46cc-9c04-ca2e1a2925fa",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Olga sobre o risco de Carla ceder fez Gilberto agir diretamente sobre a chefe de turno antes do inquérito."
+   },
+   {
+    "source": "49477c6d-d823-4065-aeb1-da2ed7b55700",
+    "target": "f0c4ab7a-7ce1-4e8d-8246-b2fc7a7bb53a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "49477c6d-d823-4065-aeb1-da2ed7b55700",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "49477c6d-d823-4065-aeb1-da2ed7b55700",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "676c1a4b-37b2-46cc-9c04-ca2e1a2925fa",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "676c1a4b-37b2-46cc-9c04-ca2e1a2925fa",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "676c1a4b-37b2-46cc-9c04-ca2e1a2925fa",
+    "target": "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "676c1a4b-37b2-46cc-9c04-ca2e1a2925fa",
+    "target": "49477c6d-d823-4065-aeb1-da2ed7b55700",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "676c1a4b-37b2-46cc-9c04-ca2e1a2925fa",
+    "target": "74c20fd9-2ed7-47e9-801b-ee21a3f717fc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "676c1a4b-37b2-46cc-9c04-ca2e1a2925fa",
+    "target": "9086234d-9f19-438a-ba68-58f636218f51",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A pressão de Gilberto faz Carla procurar o marido para relatar a tentativa de coação."
+   },
+   {
+    "source": "676c1a4b-37b2-46cc-9c04-ca2e1a2925fa",
+    "target": "77004945-6a42-4837-8b23-62fc20a688bd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A ameaça e pressão prévia de Gilberto pesam na recusa de Carla em confessar abertamente."
+   },
+   {
+    "source": "74c20fd9-2ed7-47e9-801b-ee21a3f717fc",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "74c20fd9-2ed7-47e9-801b-ee21a3f717fc",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "74c20fd9-2ed7-47e9-801b-ee21a3f717fc",
+    "target": "17f960cf-336f-4b11-8384-249427e05df1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9086234d-9f19-438a-ba68-58f636218f51",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9086234d-9f19-438a-ba68-58f636218f51",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9086234d-9f19-438a-ba68-58f636218f51",
+    "target": "74c20fd9-2ed7-47e9-801b-ee21a3f717fc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9086234d-9f19-438a-ba68-58f636218f51",
+    "target": "74c20fd9-2ed7-47e9-801b-ee21a3f717fc",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9086234d-9f19-438a-ba68-58f636218f51",
+    "target": "b579d731-da00-4124-84c3-413fe9f7b361",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9086234d-9f19-438a-ba68-58f636218f51",
+    "target": "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9086234d-9f19-438a-ba68-58f636218f51",
+    "target": "a17325b0-965d-4d54-b6c4-65a2ad3eb9fd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9086234d-9f19-438a-ba68-58f636218f51",
+    "target": "3e014cce-0f12-405f-bee2-0a84edb9adc0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação da coação de Gilberto leva Robson a propor uma estratégia de autodefesa para o depoimento de Carla."
+   },
+   {
+    "source": "a17325b0-965d-4d54-b6c4-65a2ad3eb9fd",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a17325b0-965d-4d54-b6c4-65a2ad3eb9fd",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a17325b0-965d-4d54-b6c4-65a2ad3eb9fd",
+    "target": "3f4fca8b-14fe-42d4-a1b4-4c7916317bb6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3e014cce-0f12-405f-bee2-0a84edb9adc0",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3e014cce-0f12-405f-bee2-0a84edb9adc0",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3e014cce-0f12-405f-bee2-0a84edb9adc0",
+    "target": "a17325b0-965d-4d54-b6c4-65a2ad3eb9fd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3e014cce-0f12-405f-bee2-0a84edb9adc0",
+    "target": "b579d731-da00-4124-84c3-413fe9f7b361",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3e014cce-0f12-405f-bee2-0a84edb9adc0",
+    "target": "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3e014cce-0f12-405f-bee2-0a84edb9adc0",
+    "target": "74c20fd9-2ed7-47e9-801b-ee21a3f717fc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3e014cce-0f12-405f-bee2-0a84edb9adc0",
+    "target": "2630dc2f-e1f1-439b-a695-9ef3ef515153",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "3e014cce-0f12-405f-bee2-0a84edb9adc0",
+    "target": "77004945-6a42-4837-8b23-62fc20a688bd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Robson propôs confessar os explosivos dobrados, forçando Carla a tomar uma decisão antes do depoimento."
+   },
+   {
+    "source": "2630dc2f-e1f1-439b-a695-9ef3ef515153",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2630dc2f-e1f1-439b-a695-9ef3ef515153",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2630dc2f-e1f1-439b-a695-9ef3ef515153",
+    "target": "17f960cf-336f-4b11-8384-249427e05df1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "77004945-6a42-4837-8b23-62fc20a688bd",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "77004945-6a42-4837-8b23-62fc20a688bd",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "77004945-6a42-4837-8b23-62fc20a688bd",
+    "target": "2630dc2f-e1f1-439b-a695-9ef3ef515153",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "77004945-6a42-4837-8b23-62fc20a688bd",
+    "target": "74c20fd9-2ed7-47e9-801b-ee21a3f717fc",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "77004945-6a42-4837-8b23-62fc20a688bd",
+    "target": "ef84306c-2b9e-406b-a39a-d5c2b5bfbd78",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "77004945-6a42-4837-8b23-62fc20a688bd",
+    "target": "25f1824f-d919-4637-9f54-53e1425928f5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "25f1824f-d919-4637-9f54-53e1425928f5",
+    "target": "052bcbce-47a9-4bb3-8844-d6d11a9fec93",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "25f1824f-d919-4637-9f54-53e1425928f5",
+    "target": "01b03991-334c-4fb0-95b9-150928bfd986",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "25f1824f-d919-4637-9f54-53e1425928f5",
+    "target": "17f960cf-336f-4b11-8384-249427e05df1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

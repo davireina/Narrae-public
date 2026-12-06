@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c31-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Sônia pretende expor a traição de Gregório e alude ao conteúdo dos contêineres, embora a premissa diga que só ele conhece o segredo da carga; há dúvida porque ela não especifica o que sabe."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Íris pega o revólver do chão e seu cano está fumegante, embora no §9 Gregório apenas tenha tido a arma desviada e não haja queda nem disparo narrados."
+  }
+ ]
+}

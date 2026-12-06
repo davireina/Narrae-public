@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c23-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Tânia pede a folha original no armário de Márcio, embora no §1 o tenha visto guardá-la no casaco e nada mostre que ela soube de uma mudança de lugar; há dúvida, pois ela pode estar supondo onde ele a guarda."
+  }
+ ]
+}

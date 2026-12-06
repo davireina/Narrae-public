@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c36-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 6,
+   "type": "C",
+   "justification": "O ar da oficina é descrito como frio, embora a oficina tenha sido apresentada como aquecida no §3; não se mostra uma mudança de temperatura, embora a porta aberta possa deixar entrar ar frio."
+  }
+ ]
+}

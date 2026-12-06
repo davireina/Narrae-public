@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c01-c3",
+ "condition": "C3",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "C",
+   "justification": "Garcia encontra o decreto no quarto do rei, mas Iolanda o retirou de lá e o guardou consigo no §6, ainda estando com ele no §7."
+  }
+ ]
+}

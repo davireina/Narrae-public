@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c21-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "O afastamento imediato de Augusto e a decisão de não renovar seu contrato contradizem a premissa, segundo a qual ele rege o concerto de sábado e seu contrato é renovado na segunda."
+  }
+ ]
+}

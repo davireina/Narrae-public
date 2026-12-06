@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c38-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Plínio atribui a Neusa uma promessa de Ulisses, mas no §5 ele só identificou a assinatura digital da irmã, sem descobrir a ligação dela com o candidato."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Celina ameaça Abraão com a asfixia da população, mas a premissa diz que só ele conhece o estado das reservas e não mostra que ela descobriu o segredo."
+  },
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "Os votos começam a regredir e o bloqueio aparece assinado por Neusa, mas o texto não mostra que ela recebeu o código obtido por Celina no §8 nem que reverteu a alteração nos terminais."
+  }
+ ]
+}

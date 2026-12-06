@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c27-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Clóvis afirma que Leandro roubou os papéis de seu carro e os denunciou, mas o texto só mostra que ele descobriu a identidade de Leandro, não como soube do furto e da denúncia dos §§5–6."
+  }
+ ]
+}

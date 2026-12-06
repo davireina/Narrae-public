@@ -1,0 +1,1703 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c20-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No edifício Itaúba, em São Paulo, a assembleia de quinta-feira, em três dias, elege o novo síndico entre o atual, Jurandir, e a moradora Eliane. Jurandir e a tesoureira Rute sabem que o fundo de reserva foi gasto numa obra da garagem que nunca existiu. A zeladora Cida viu o empreiteiro devolver dinheiro a Jurandir na portaria; não contou a ninguém. Eliane sabe que falta dinheiro no fundo, mas não quanto nem quem o tirou. Hélio, marido de Rute, apoia Jurandir.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+   "name": "Jurandir",
+   "entity_type": "character"
+  },
+  {
+   "id": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+   "name": "Eliane",
+   "entity_type": "character"
+  },
+  {
+   "id": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+   "name": "Rute",
+   "entity_type": "character"
+  },
+  {
+   "id": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+   "name": "Cida",
+   "entity_type": "character"
+  },
+  {
+   "id": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+   "name": "Hélio",
+   "entity_type": "character"
+  },
+  {
+   "id": "b0ff3d56-add4-4a11-b4c5-7cac5a5bf626",
+   "name": "empreiteiro",
+   "entity_type": "character"
+  },
+  {
+   "id": "6080a984-94d0-4185-8523-25f90d7a248e",
+   "name": "Edifício Itaúba",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "df856b30-914c-41d8-aad6-7d7ce1bcf4eb",
+   "name": "fundo de reserva",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c47ccb66-b82e-4b1e-9aff-445082b5bb1c",
+   "name": "portaria do Itaúba",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "6990e7ab-e344-4bee-890d-a455126f3b61",
+   "name": "garagem do Itaúba",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "be30420b-e81a-45f3-8c50-abe20b3dce93",
+ "events": [
+  {
+   "event_id": "10856302-5eb6-405a-b22a-aca01908a7f5",
+   "prose": "Eliane caminhou até o balcão da portaria do Itaúba com passos firmes, decidida a obter respostas antes que a disputa pela administração avançasse. Ao encontrar Cida a postos em seu turno de trabalho, apoiou as mãos sobre a bancada e buscou a atenção da funcionária. Sabendo que precisava entender o que vinha ocorrendo nas dependências do condomínio, ela formulou a questão de maneira direta. — Cida, você notou alguma movimentação diferente de prestadores de serviço ou a realização de obras recentes aqui no prédio? — perguntou Eliane, mantendo o olhar atento à reação da funcionária de Jurandir."
+  },
+  {
+   "event_id": "3bb08615-7f9a-45eb-9ef2-aa0b87359e45",
+   "prose": "Cida olhou discretamente para os lados antes de se inclinar sobre o balcão da portaria, buscando manter a conversa em absoluto sigilo. Sentindo que podia firmar uma aliança com a concorrente de seu patrão, ela abaixou o tom de voz para responder. — Eu vi o empreiteiro repassar dinheiro vivo nas mãos do seu Jurandir bem aqui na portaria — revelou a funcionária, compartilhando o que presenciara. Eliane absorveu o relato em silêncio, selando com um aceno o pacto velado de mútua confiança que acabava de nascer entre as duas."
+  },
+  {
+   "event_id": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+   "prose": "Munida do que acabara de descobrir, Eliane procurou Rute nas dependências do Edifício Itaúba para exigir esclarecimentos imediatos sobre as contas da tesouraria e do fundo de reserva. Postando-se diante dela com firmeza, ela não hesitou em formalizar sua acusação em voz alta. — Eu quero explicações sobre essa nota fiscal da suposta reforma da garagem e sobre a devolução de dinheiro que o empreiteiro fez em mãos ao Jurandir aqui na portaria — confrontou Eliane, marcando a ruptura definitiva que as transformava em rivais. A cobrança direta pegou Rute de surpresa, fazendo com que a desconfiança em relação à concorrente de Jurandir se instalasse de vez em seu semblante. Diante da interpelação categórica, o silêncio tenso que se formou entre ambas selou o início de uma nova disputa interna no prédio."
+  },
+  {
+   "event_id": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+   "prose": "Abalada pela cobrança recente, Rute procurou Jurandir em um canto reservado do Edifício Itaúba para alertá-lo com urgência. Fechando a porta atrás de si para garantir a privacidade da conversa, ela expôs a gravidade da situação sem rodeios. — A Eliane me confrontou formalmente sobre as contas da tesouraria e do fundo de reserva; ela descobriu a falsa reforma da garagem e o dinheiro que o empreiteiro lhe entregou em mãos — relatou Rute, com a voz carregada de apreensão. Jurandir recebeu a notícia com espanto, percebendo de imediato o risco iminente que pairava sobre sua candidatura. Diante da ameaça comum, os dois selaram uma aliança e começaram a alinhar os pontos de sua defesa para tentar encobrir o desvio antes da assembleia de eleição de síndico."
+  },
+  {
+   "event_id": "0e377def-b357-4364-b3c0-53acc7d848b8",
+   "prose": "Jurandir marchou até a portaria do Edifício Itaúba e se postou diante do balcão para confrontar a funcionária, tomado por uma desconfiança imediata após descobrir que ela presenciara a entrega do dinheiro. Inclinando-se com rispidez sobre a bancada, ele fez valer sua autoridade para enquadrá-la sem rodeios. — Se você confirmar essa entrega de dinheiro a qualquer morador deste prédio, está demitida sumariamente — ameaçou Jurandir em tom ríspido e categórico. Cida sustentou a intimidação em silêncio, sentindo o ressentimento contra o chefe se instalar de vez diante da pressão covarde. A advertência encerrou o diálogo bruscamente, deixando o ar da portaria pesado com a tensão entre os dois."
+  },
+  {
+   "event_id": "fd25f5c4-be0c-4efe-9108-3386d1e6a148",
+   "prose": "Aproveitando a passagem de Eliane pela portaria do Edifício Itaúba, Cida chamou a moradora para desabafar sobre o que acabara de enfrentar. Depositando sua confiança na aliada, a funcionária revelou a intimidação sofrida sem ocultar o medo que sentia. — O Jurandir veio aqui e me ameaçou de demissão sumária se eu confirmar a qualquer morador que vi o empreiteiro entregar aquele dinheiro a ele — contou Cida, com a voz embargada. Em seguida, ela pediu formalmente o apoio e a proteção de Eliane contra as retaliações do síndico no condomínio. Diante do relato, o laço de confiança entre as duas se fortaleceu em meio à disputa que se acirrava no prédio."
+  },
+  {
+   "event_id": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+   "prose": "Eliane procurou Hélio nas dependências do Edifício Itaúba decidida a expor os desmandos do adversário antes da eleição. Sem meias-palavras, ela relatou a conduta ilícita do síndico diretamente ao morador. — O Jurandir desviou dinheiro do condomínio recebido em mãos do empreiteiro aqui na portaria e ameaçou a Cida de demissão sumária para que ela não confirme isso a ninguém — revelou Eliane, sustentando a gravidade de cada palavra. Hélio ouviu a denúncia estarrecido com os detalhes da fraude e da coação. O impacto da revelação abalou a lealdade que ele mantinha pelo síndico, fazendo nascer uma profunda desconfiança em relação a Jurandir."
+  },
+  {
+   "event_id": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+   "prose": "Transtornado com as revelações, Hélio procurou Rute no Edifício Itaúba e a confrontou de imediato sobre a fraude na garagem, o dinheiro do empreiteiro e a cumplicidade dela com Jurandir. Diante da esposa, ele expôs a gravidade do que acabara de descobrir sem atenuar o tom de censura. — O empreiteiro devolveu dinheiro em mãos a Jurandir aqui na portaria, e ele ameaçou a Cida de demissão sumária se ela confirmar isso a qualquer morador; eu não vou apoiar a reeleição dele nem encobrir desvios no condomínio — disparou Hélio, selando seu rompimento com o síndico ao se colocar como seu rival na disputa. Rute recebeu a acusação atônita, incapaz de desviar os olhos do marido. Naquele instante, ao enxergar a cumplicidade velada na postura da companheira, Hélio sentiu a desconfiança em relação a ela se consolidar de vez no casamento."
+  },
+  {
+   "event_id": "504a454b-e29b-495f-9aaa-7e8061d89fa9",
+   "prose": "Ainda abalada pela discussão com o marido, Rute procurou Jurandir no Edifício Itaúba para alertá-lo com urgência sobre a nova ameaça. Diante do aliado, ela relatou o confronto doméstico sem esconder a apreensão com os rumos da disputa. — O Hélio descobriu a fraude da garagem e avisou que não vai apoiar a sua reeleição nem encobrir desvios no condomínio — disparou Rute, repassando o ultimato que recebera em casa. Jurandir ouviu o aviso em silêncio tenso, absorvendo a perda definitiva daquele voto crucial. Diante da recusa categórica do morador, o síndico passou a enxergar Hélio abertamente como um rival no edifício."
+  },
+  {
+   "event_id": "721ba27b-f10d-4548-b6f5-73b54965241c",
+   "prose": "Decidido a agir após a conversa com a esposa, Hélio procurou Eliane nas dependências do Edifício Itaúba para formalizar uma nova postura diante da disputa. Sem hesitar, ele se colocou ao lado da candidata para barrar os planos do atual síndico na assembleia. — Eu avisei à Rute que não vou apoiar a reeleição de Jurandir nem encobrir desvios no condomínio, e vim declarar meu total apoio à sua candidatura para derrotá-lo na votação — afirmou Hélio, com determinação. Eliane acolheu a declaração com firmeza, ciente do peso daquele voto decisivo contra a gestão vigente. Com essa união estabelecida, ambos se tornaram aliados formais na eleição que pretendia destituir Jurandir da administração do prédio."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b0ff3d56-add4-4a11-b4c5-7cac5a5bf626",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6080a984-94d0-4185-8523-25f90d7a248e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "df856b30-914c-41d8-aad6-7d7ce1bcf4eb",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c47ccb66-b82e-4b1e-9aff-445082b5bb1c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "6990e7ab-e344-4bee-890d-a455126f3b61",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "be30420b-e81a-45f3-8c50-abe20b3dce93",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A assembleia de eleição para síndico do Edifício Itaúba ocorrerá em três dias, com Jurandir e Eliane concorrendo ao cargo."
+   },
+   {
+    "id": "9590ab17-663d-4ade-b75b-2c1ceb73d840",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O dinheiro do fundo de reserva foi desviado e gasto sob a justificativa de uma obra na garagem do Edifício Itaúba que nunca existiu."
+   },
+   {
+    "id": "e8517051-17b4-4ad4-92ff-0da28d372792",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Há um desfalque financeiro no fundo de reserva do Edifício Itaúba."
+   },
+   {
+    "id": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O empreiteiro devolveu dinheiro em mãos a Jurandir na portaria do Edifício Itaúba."
+   },
+   {
+    "id": "c38a0f10-4dcc-47fc-a78e-f880cc209904",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "d3b04c0a-3e3f-4cd2-8fc3-d0008ff5c955",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "c714bdfe-9049-4109-8dad-84763de49026",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "ad3a6340-76a5-4a7c-801e-75cd1c863b74",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "43f686d0-7c8f-489e-a164-7559bdb0a124",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "45996c10-8dd3-4991-a2d8-3a6c8bc7b771",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "10856302-5eb6-405a-b22a-aca01908a7f5",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Eliane aborda Cida na portaria do Itaúba para perguntar sobre a movimentação de prestadores de serviço e obras recentes no prédio."
+   },
+   {
+    "id": "3bb08615-7f9a-45eb-9ef2-aa0b87359e45",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Cida revela em segredo a Eliane que viu o empreiteiro repassar dinheiro em dinheiro vivo a Jurandir na portaria."
+   },
+   {
+    "id": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Eliane confronta Rute sobre a nota fiscal da suposta reforma da garagem e a devolução de dinheiro do empreiteiro a Jurandir."
+   },
+   {
+    "id": "81eb8694-e633-4801-9bfe-b26e14cef2dd",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Eliane confrontou Rute formalmente a respeito das irregularidades nas contas da tesouraria e do fundo de reserva do Edifício Itaúba."
+   },
+   {
+    "id": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Rute procura Jurandir no Edifício Itaúba e relata que Eliane descobriu o esquema da falsa reforma da garagem e o dinheiro entregue pelo empreiteiro."
+   },
+   {
+    "id": "a4f0e27e-31fe-42a3-92f9-8deebe60abfb",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rute e Jurandir alinham sua defesa para tentar encobrir o desvio antes da assembleia de eleição de síndico."
+   },
+   {
+    "id": "0e377def-b357-4364-b3c0-53acc7d848b8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Jurandir confronta e ameaça demitir Cida na portaria do Itaúba após descobrir que ela o viu receber dinheiro do empreiteiro."
+   },
+   {
+    "id": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Jurandir ameaçou Cida de demissão sumária caso ela confirme a entrega de dinheiro a qualquer morador do Edifício Itaúba."
+   },
+   {
+    "id": "fd25f5c4-be0c-4efe-9108-3386d1e6a148",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Cida relata a Eliane na portaria do Itaúba que Jurandir a ameaçou de demissão por ter testemunhado a entrega de dinheiro do empreiteiro."
+   },
+   {
+    "id": "cadc38ac-5b37-43a6-98b4-de891a5a9715",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Cida pediu formalmente o apoio e proteção de Eliane contra as retaliações de Jurandir no condomínio."
+   },
+   {
+    "id": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Eliane procura Hélio no Edifício Itaúba e revela que Jurandir desviou dinheiro do condomínio recebido do empreiteiro e que ameaçou Cida para encobrir a fraude."
+   },
+   {
+    "id": "cb93b8e6-2c00-466c-86e8-7c59def20e9c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Eliane denunciou diretamente a Hélio o esquema de propina de Jurandir com o empreiteiro e a coação contra Cida."
+   },
+   {
+    "id": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Hélio confronta sua esposa Rute no Edifício Itaúba sobre a fraude na garagem, o dinheiro do empreiteiro e a cumplicidade dela com Jurandir."
+   },
+   {
+    "id": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Hélio declarou a Rute que não apoiará a reeleição de Jurandir nem encobrirá desvios no condomínio."
+   },
+   {
+    "id": "504a454b-e29b-495f-9aaa-7e8061d89fa9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Rute procura Jurandir no Edifício Itaúba e avisa que Hélio descobriu a fraude e se recusou a apoiá-lo na eleição."
+   },
+   {
+    "id": "950bd258-3c3e-4e51-911a-f5e36056dae2",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rute comunicou a Jurandir que Hélio retirou qualquer apoio à sua reeleição após descobrir a fraude da garagem."
+   },
+   {
+    "id": "721ba27b-f10d-4548-b6f5-73b54965241c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Hélio procura Eliane no Edifício Itaúba e declara seu apoio à candidatura dela para derrotar Jurandir na assembleia."
+   },
+   {
+    "id": "acf1ea5d-2694-4802-bf71-dfd721c57056",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Hélio formalizou aliança eleitoral com Eliane para destituir Jurandir do cargo de síndico na assembleia."
+   }
+  ],
+  "edges": [
+   {
+    "source": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "be30420b-e81a-45f3-8c50-abe20b3dce93",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "target": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "be30420b-e81a-45f3-8c50-abe20b3dce93",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "target": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0e377def-b357-4364-b3c0-53acc7d848b8",
+    "time_index": 5,
+    "basis_facts": [
+     "1dceead0-0444-4de8-8708-30fec8f3f9d0"
+    ]
+   },
+   {
+    "source": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "time_index": 4,
+    "basis_facts": [
+     "81eb8694-e633-4801-9bfe-b26e14cef2dd",
+     "a4f0e27e-31fe-42a3-92f9-8deebe60abfb"
+    ]
+   },
+   {
+    "source": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "target": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "504a454b-e29b-495f-9aaa-7e8061d89fa9",
+    "time_index": 9,
+    "basis_facts": [
+     "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+     "950bd258-3c3e-4e51-911a-f5e36056dae2"
+    ]
+   },
+   {
+    "source": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "be30420b-e81a-45f3-8c50-abe20b3dce93",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "target": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3bb08615-7f9a-45eb-9ef2-aa0b87359e45",
+    "time_index": 2,
+    "basis_facts": [
+     "1dceead0-0444-4de8-8708-30fec8f3f9d0"
+    ]
+   },
+   {
+    "source": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+    "time_index": 3,
+    "basis_facts": [
+     "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+     "e8517051-17b4-4ad4-92ff-0da28d372792"
+    ]
+   },
+   {
+    "source": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "target": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "721ba27b-f10d-4548-b6f5-73b54965241c",
+    "time_index": 10,
+    "basis_facts": [
+     "acf1ea5d-2694-4802-bf71-dfd721c57056"
+    ]
+   },
+   {
+    "source": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "target": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "be30420b-e81a-45f3-8c50-abe20b3dce93",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+    "time_index": 3,
+    "basis_facts": [
+     "81eb8694-e633-4801-9bfe-b26e14cef2dd"
+    ]
+   },
+   {
+    "source": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "time_index": 4,
+    "basis_facts": [
+     "81eb8694-e633-4801-9bfe-b26e14cef2dd",
+     "a4f0e27e-31fe-42a3-92f9-8deebe60abfb"
+    ]
+   },
+   {
+    "source": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "be30420b-e81a-45f3-8c50-abe20b3dce93",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "0e377def-b357-4364-b3c0-53acc7d848b8",
+    "time_index": 5,
+    "basis_facts": [
+     "ecc515dd-f80e-41ff-b4c0-6f81774128e1"
+    ]
+   },
+   {
+    "source": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3bb08615-7f9a-45eb-9ef2-aa0b87359e45",
+    "time_index": 2,
+    "basis_facts": [
+     "1dceead0-0444-4de8-8708-30fec8f3f9d0"
+    ]
+   },
+   {
+    "source": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "fd25f5c4-be0c-4efe-9108-3386d1e6a148",
+    "time_index": 6,
+    "basis_facts": [
+     "ecc515dd-f80e-41ff-b4c0-6f81774128e1"
+    ]
+   },
+   {
+    "source": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "be30420b-e81a-45f3-8c50-abe20b3dce93",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "time_index": 8,
+    "basis_facts": [
+     "cb93b8e6-2c00-466c-86e8-7c59def20e9c"
+    ]
+   },
+   {
+    "source": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "be30420b-e81a-45f3-8c50-abe20b3dce93",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "time_index": 7,
+    "basis_facts": [
+     "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+     "ecc515dd-f80e-41ff-b4c0-6f81774128e1"
+    ]
+   },
+   {
+    "source": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "time_index": 8,
+    "basis_facts": [
+     "cb93b8e6-2c00-466c-86e8-7c59def20e9c",
+     "1dceead0-0444-4de8-8708-30fec8f3f9d0"
+    ]
+   },
+   {
+    "source": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "721ba27b-f10d-4548-b6f5-73b54965241c",
+    "time_index": 10,
+    "basis_facts": [
+     "acf1ea5d-2694-4802-bf71-dfd721c57056"
+    ]
+   },
+   {
+    "source": "be30420b-e81a-45f3-8c50-abe20b3dce93",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "target": "6080a984-94d0-4185-8523-25f90d7a248e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9590ab17-663d-4ade-b75b-2c1ceb73d840",
+    "target": "df856b30-914c-41d8-aad6-7d7ce1bcf4eb",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9590ab17-663d-4ade-b75b-2c1ceb73d840",
+    "target": "6990e7ab-e344-4bee-890d-a455126f3b61",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9590ab17-663d-4ade-b75b-2c1ceb73d840",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e8517051-17b4-4ad4-92ff-0da28d372792",
+    "target": "df856b30-914c-41d8-aad6-7d7ce1bcf4eb",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "target": "b0ff3d56-add4-4a11-b4c5-7cac5a5bf626",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "target": "c47ccb66-b82e-4b1e-9aff-445082b5bb1c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c38a0f10-4dcc-47fc-a78e-f880cc209904",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "c38a0f10-4dcc-47fc-a78e-f880cc209904",
+    "target": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c38a0f10-4dcc-47fc-a78e-f880cc209904",
+    "target": "9590ab17-663d-4ade-b75b-2c1ceb73d840",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c38a0f10-4dcc-47fc-a78e-f880cc209904",
+    "target": "e8517051-17b4-4ad4-92ff-0da28d372792",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c38a0f10-4dcc-47fc-a78e-f880cc209904",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c38a0f10-4dcc-47fc-a78e-f880cc209904",
+    "target": "a4f0e27e-31fe-42a3-92f9-8deebe60abfb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "c38a0f10-4dcc-47fc-a78e-f880cc209904",
+    "target": "81eb8694-e633-4801-9bfe-b26e14cef2dd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "c38a0f10-4dcc-47fc-a78e-f880cc209904",
+    "target": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "c38a0f10-4dcc-47fc-a78e-f880cc209904",
+    "target": "950bd258-3c3e-4e51-911a-f5e36056dae2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "c38a0f10-4dcc-47fc-a78e-f880cc209904",
+    "target": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "d3b04c0a-3e3f-4cd2-8fc3-d0008ff5c955",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "d3b04c0a-3e3f-4cd2-8fc3-d0008ff5c955",
+    "target": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d3b04c0a-3e3f-4cd2-8fc3-d0008ff5c955",
+    "target": "e8517051-17b4-4ad4-92ff-0da28d372792",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d3b04c0a-3e3f-4cd2-8fc3-d0008ff5c955",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "d3b04c0a-3e3f-4cd2-8fc3-d0008ff5c955",
+    "target": "81eb8694-e633-4801-9bfe-b26e14cef2dd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "d3b04c0a-3e3f-4cd2-8fc3-d0008ff5c955",
+    "target": "cadc38ac-5b37-43a6-98b4-de891a5a9715",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "d3b04c0a-3e3f-4cd2-8fc3-d0008ff5c955",
+    "target": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "d3b04c0a-3e3f-4cd2-8fc3-d0008ff5c955",
+    "target": "cb93b8e6-2c00-466c-86e8-7c59def20e9c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "d3b04c0a-3e3f-4cd2-8fc3-d0008ff5c955",
+    "target": "acf1ea5d-2694-4802-bf71-dfd721c57056",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "d3b04c0a-3e3f-4cd2-8fc3-d0008ff5c955",
+    "target": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "c714bdfe-9049-4109-8dad-84763de49026",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "c714bdfe-9049-4109-8dad-84763de49026",
+    "target": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c714bdfe-9049-4109-8dad-84763de49026",
+    "target": "9590ab17-663d-4ade-b75b-2c1ceb73d840",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c714bdfe-9049-4109-8dad-84763de49026",
+    "target": "e8517051-17b4-4ad4-92ff-0da28d372792",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c714bdfe-9049-4109-8dad-84763de49026",
+    "target": "81eb8694-e633-4801-9bfe-b26e14cef2dd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "c714bdfe-9049-4109-8dad-84763de49026",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "c714bdfe-9049-4109-8dad-84763de49026",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "c714bdfe-9049-4109-8dad-84763de49026",
+    "target": "a4f0e27e-31fe-42a3-92f9-8deebe60abfb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "c714bdfe-9049-4109-8dad-84763de49026",
+    "target": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "c714bdfe-9049-4109-8dad-84763de49026",
+    "target": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "c714bdfe-9049-4109-8dad-84763de49026",
+    "target": "950bd258-3c3e-4e51-911a-f5e36056dae2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "ad3a6340-76a5-4a7c-801e-75cd1c863b74",
+    "target": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "ad3a6340-76a5-4a7c-801e-75cd1c863b74",
+    "target": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ad3a6340-76a5-4a7c-801e-75cd1c863b74",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ad3a6340-76a5-4a7c-801e-75cd1c863b74",
+    "target": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "ad3a6340-76a5-4a7c-801e-75cd1c863b74",
+    "target": "cadc38ac-5b37-43a6-98b4-de891a5a9715",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "43f686d0-7c8f-489e-a164-7559bdb0a124",
+    "target": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "43f686d0-7c8f-489e-a164-7559bdb0a124",
+    "target": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "43f686d0-7c8f-489e-a164-7559bdb0a124",
+    "target": "cb93b8e6-2c00-466c-86e8-7c59def20e9c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "43f686d0-7c8f-489e-a164-7559bdb0a124",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "43f686d0-7c8f-489e-a164-7559bdb0a124",
+    "target": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "43f686d0-7c8f-489e-a164-7559bdb0a124",
+    "target": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "43f686d0-7c8f-489e-a164-7559bdb0a124",
+    "target": "acf1ea5d-2694-4802-bf71-dfd721c57056",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "45996c10-8dd3-4991-a2d8-3a6c8bc7b771",
+    "target": "b0ff3d56-add4-4a11-b4c5-7cac5a5bf626",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "45996c10-8dd3-4991-a2d8-3a6c8bc7b771",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "10856302-5eb6-405a-b22a-aca01908a7f5",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "10856302-5eb6-405a-b22a-aca01908a7f5",
+    "target": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "10856302-5eb6-405a-b22a-aca01908a7f5",
+    "target": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "10856302-5eb6-405a-b22a-aca01908a7f5",
+    "target": "e8517051-17b4-4ad4-92ff-0da28d372792",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "10856302-5eb6-405a-b22a-aca01908a7f5",
+    "target": "3bb08615-7f9a-45eb-9ef2-aa0b87359e45",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A abordagem prévia de Eliane incentivou Cida a compartilhar o que presenciou na portaria."
+   },
+   {
+    "source": "3bb08615-7f9a-45eb-9ef2-aa0b87359e45",
+    "target": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3bb08615-7f9a-45eb-9ef2-aa0b87359e45",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3bb08615-7f9a-45eb-9ef2-aa0b87359e45",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3bb08615-7f9a-45eb-9ef2-aa0b87359e45",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "3bb08615-7f9a-45eb-9ef2-aa0b87359e45",
+    "target": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3bb08615-7f9a-45eb-9ef2-aa0b87359e45",
+    "target": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A revelação de Cida dá a Eliane a evidência necessária para pressionar Rute sobre as contas."
+   },
+   {
+    "source": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+    "target": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+    "target": "e8517051-17b4-4ad4-92ff-0da28d372792",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+    "target": "81eb8694-e633-4801-9bfe-b26e14cef2dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e5c7da45-6d68-4ddc-8d1a-a514a2a51617",
+    "target": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto direto de Eliane com Rute sobre as fraudes forçou Rute a alertar Jurandir imediatamente."
+   },
+   {
+    "source": "81eb8694-e633-4801-9bfe-b26e14cef2dd",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "81eb8694-e633-4801-9bfe-b26e14cef2dd",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "81eb8694-e633-4801-9bfe-b26e14cef2dd",
+    "target": "df856b30-914c-41d8-aad6-7d7ce1bcf4eb",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "target": "81eb8694-e633-4801-9bfe-b26e14cef2dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "target": "81eb8694-e633-4801-9bfe-b26e14cef2dd",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "target": "9590ab17-663d-4ade-b75b-2c1ceb73d840",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "target": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "target": "a4f0e27e-31fe-42a3-92f9-8deebe60abfb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0d084413-963b-44c2-aa6f-babd1d2ede63",
+    "target": "0e377def-b357-4364-b3c0-53acc7d848b8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Rute avisou Jurandir de que Eliane soube do dinheiro entregue pelo empreiteiro na portaria, apontando Cida como a testemunha."
+   },
+   {
+    "source": "a4f0e27e-31fe-42a3-92f9-8deebe60abfb",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a4f0e27e-31fe-42a3-92f9-8deebe60abfb",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0e377def-b357-4364-b3c0-53acc7d848b8",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0e377def-b357-4364-b3c0-53acc7d848b8",
+    "target": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0e377def-b357-4364-b3c0-53acc7d848b8",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0e377def-b357-4364-b3c0-53acc7d848b8",
+    "target": "a4f0e27e-31fe-42a3-92f9-8deebe60abfb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0e377def-b357-4364-b3c0-53acc7d848b8",
+    "target": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0e377def-b357-4364-b3c0-53acc7d848b8",
+    "target": "fd25f5c4-be0c-4efe-9108-3386d1e6a148",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ameaça de demissão sofrida por Cida a motiva a buscar o apoio e a proteção de Eliane."
+   },
+   {
+    "source": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "target": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fd25f5c4-be0c-4efe-9108-3386d1e6a148",
+    "target": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fd25f5c4-be0c-4efe-9108-3386d1e6a148",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fd25f5c4-be0c-4efe-9108-3386d1e6a148",
+    "target": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fd25f5c4-be0c-4efe-9108-3386d1e6a148",
+    "target": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "fd25f5c4-be0c-4efe-9108-3386d1e6a148",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fd25f5c4-be0c-4efe-9108-3386d1e6a148",
+    "target": "cadc38ac-5b37-43a6-98b4-de891a5a9715",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "fd25f5c4-be0c-4efe-9108-3386d1e6a148",
+    "target": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Cida informou Eliane sobre a ameaça de Jurandir e pediu proteção, levando Eliane a expor o desvio para o marido da tesoureira."
+   },
+   {
+    "source": "cadc38ac-5b37-43a6-98b4-de891a5a9715",
+    "target": "1b99b0b6-ab3f-4527-8140-fa1d044a8817",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cadc38ac-5b37-43a6-98b4-de891a5a9715",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "target": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "target": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "target": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "target": "cadc38ac-5b37-43a6-98b4-de891a5a9715",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "target": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "target": "cb93b8e6-2c00-466c-86e8-7c59def20e9c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e2f8a1cd-4236-4627-ad6b-c97dab89e2e9",
+    "target": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Eliane revelou a Hélio o esquema de propina de Jurandir e a coação contra Cida, levando-o a cobrar explicações de Rute."
+   },
+   {
+    "source": "cb93b8e6-2c00-466c-86e8-7c59def20e9c",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cb93b8e6-2c00-466c-86e8-7c59def20e9c",
+    "target": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cb93b8e6-2c00-466c-86e8-7c59def20e9c",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "target": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "target": "cb93b8e6-2c00-466c-86e8-7c59def20e9c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "target": "1dceead0-0444-4de8-8708-30fec8f3f9d0",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "target": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "target": "ecc515dd-f80e-41ff-b4c0-6f81774128e1",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "target": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "target": "504a454b-e29b-495f-9aaa-7e8061d89fa9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa categórica de Hélio em apoiar Jurandir e acobertar o desvio faz Rute alertar imediatamente seu aliado."
+   },
+   {
+    "source": "f4fa8354-d1b2-4ae9-9bce-d931d7565e19",
+    "target": "721ba27b-f10d-4548-b6f5-73b54965241c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após romper com Jurandir e confrontar Rute sobre as fraudes, Hélio decide se aliar a Eliane na eleição."
+   },
+   {
+    "source": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "target": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "504a454b-e29b-495f-9aaa-7e8061d89fa9",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "504a454b-e29b-495f-9aaa-7e8061d89fa9",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "504a454b-e29b-495f-9aaa-7e8061d89fa9",
+    "target": "a4f0e27e-31fe-42a3-92f9-8deebe60abfb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "504a454b-e29b-495f-9aaa-7e8061d89fa9",
+    "target": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "504a454b-e29b-495f-9aaa-7e8061d89fa9",
+    "target": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "504a454b-e29b-495f-9aaa-7e8061d89fa9",
+    "target": "9590ab17-663d-4ade-b75b-2c1ceb73d840",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "504a454b-e29b-495f-9aaa-7e8061d89fa9",
+    "target": "950bd258-3c3e-4e51-911a-f5e36056dae2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "950bd258-3c3e-4e51-911a-f5e36056dae2",
+    "target": "b49549e5-ab5a-400d-b46e-827fd8aba4c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "950bd258-3c3e-4e51-911a-f5e36056dae2",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "950bd258-3c3e-4e51-911a-f5e36056dae2",
+    "target": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "721ba27b-f10d-4548-b6f5-73b54965241c",
+    "target": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "721ba27b-f10d-4548-b6f5-73b54965241c",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "721ba27b-f10d-4548-b6f5-73b54965241c",
+    "target": "8a8e2d99-c154-419b-a75e-585c87606484",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "721ba27b-f10d-4548-b6f5-73b54965241c",
+    "target": "cb93b8e6-2c00-466c-86e8-7c59def20e9c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "721ba27b-f10d-4548-b6f5-73b54965241c",
+    "target": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "721ba27b-f10d-4548-b6f5-73b54965241c",
+    "target": "fa40ad49-47c8-4230-a666-87dc3cbcc43a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "721ba27b-f10d-4548-b6f5-73b54965241c",
+    "target": "acf1ea5d-2694-4802-bf71-dfd721c57056",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "acf1ea5d-2694-4802-bf71-dfd721c57056",
+    "target": "ee64b9fa-cb52-4eb9-b359-ba276fc1c576",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "acf1ea5d-2694-4802-bf71-dfd721c57056",
+    "target": "880a7f2c-225a-4bb6-b29c-b2448c141136",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "acf1ea5d-2694-4802-bf71-dfd721c57056",
+    "target": "f287fc84-4ea3-4e9e-88ed-7b9bfade9f00",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

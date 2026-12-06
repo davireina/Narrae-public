@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c31-c1o",
+ "condition": "C1",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Juarez afirma ter descoberto que Gregório alterou a rota, mas o texto não mostra que ele soube disso; Sônia contou-lhe apenas que a carga era ilegal (§7)."
+  },
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Íris insere o código de override, mas o texto não mostra como ela o obteve; em §4, Juarez copia um cartão de acesso, não transmite um código a ela."
+  }
+ ]
+}

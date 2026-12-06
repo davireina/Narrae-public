@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c29-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "E",
+   "justification": "Agnes identifica a amostra desaparecida como uma rocha da borda norte, embora a premissa diga que ela não sabia qual amostra sumira e não mostre como descobriu."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Lázaro afirma que Saulo e Tainá condenaram a equipe ao confinamento, agindo como se soubesse do sinal de vida, embora a premissa reserve o achado aos dois biólogos e nada mostre que ele o descobriu."
+  }
+ ]
+}

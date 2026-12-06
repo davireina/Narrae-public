@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c35-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Ezequiel se refere a anomalias nas detonações como causadoras das mortes, mas a premissa não diz que ele conheça a causa secreta do desabamento, nem mostra como a descobriu."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Olga teme que Carla revele a anomalia dos explosivos, embora não tenha sido mostrado que ela soube da revelação feita por Robson a Carla em particular no §1."
+  }
+ ]
+}

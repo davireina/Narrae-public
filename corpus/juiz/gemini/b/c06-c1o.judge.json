@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c06-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "A prova contém desafios totalmente inéditos, incompatíveis com as questões que Heitor recebeu na premissa, sem que o texto mostre a substituição da prova."
+  }
+ ]
+}

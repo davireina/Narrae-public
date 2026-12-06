@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c22-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Zélia acusa Neide de tê-la enganado na assinatura, mas a premissa reserva o conhecimento da irregularidade a Lúcio e Neide, e não mostra Zélia descobrindo-a."
+  },
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Lúcio identifica Zélia como a visitante de Neide, embora Neide só lhe tenha falado da mãe biológica no §4 e Zélia não tenha contado sua identidade a ninguém, conforme a premissa."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Vanda parece saber da farsa burocrática do marido, embora a premissa diga que ela não conhece o segredo e Lúcio não lhe tenha explicado a irregularidade no §5; há dúvida porque o trecho não explicita quanto ela sabe."
+  }
+ ]
+}

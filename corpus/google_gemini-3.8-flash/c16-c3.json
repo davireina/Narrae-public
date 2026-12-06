@@ -1,0 +1,1798 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c16-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Belém, a chef Marisa quer investir as economias no estande do festival de gastronomia de sábado, em três dias, para salvar seu restaurante. Seu sócio Gilson e seu irmão Luciano, que cuida do caixa, sabem que o restaurante deve três meses de aluguel e que o despejo pode sair antes do festival. Só a garçonete Pâmela sabe que Gilson recebeu de um concorrente uma proposta para vender a parte dele. Marisa sabe que algo não fecha nas contas, mas não o quê.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "86f73108-01d6-4685-8e33-4b17765af494",
+   "name": "Marisa",
+   "entity_type": "character"
+  },
+  {
+   "id": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+   "name": "Gilson",
+   "entity_type": "character"
+  },
+  {
+   "id": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+   "name": "Luciano",
+   "entity_type": "character"
+  },
+  {
+   "id": "5a18331f-2286-4996-94c0-b0c116e9315c",
+   "name": "Pâmela",
+   "entity_type": "character"
+  },
+  {
+   "id": "f0d79f34-5350-486d-841b-757a8e6826c9",
+   "name": "concorrente",
+   "entity_type": "character"
+  },
+  {
+   "id": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+   "name": "restaurante de Marisa",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "9f76df42-82a3-470c-bedf-66a40a6a504d",
+   "name": "festival de gastronomia",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "4ae84f14-8940-452c-8245-91f95a07fe13",
+   "name": "Belém",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "a65e8cd4-5a6b-4339-863c-174762e73bc9",
+ "events": [
+  {
+   "event_id": "700cbf03-0493-4577-bc4b-f332f883d626",
+   "prose": "Marisa pousou com firmeza o livro-caixa sobre a mesa do restaurante, encarando o sócio Gilson e o irmão Luciano. Com a caneta suspensa diante do formulário de inscrição do festival de gastronomia, ela apontou para as páginas abertas repletas de números desencontrados. — Eu não vou colocar um único centavo das minhas economias no estande até que vocês dois me expliquem essas inconsistências nos lançamentos — cobrou ela, fitando-os com uma desconfiança recém-nascida. O silêncio tenso que se instalou entre os três apenas aprofundou a incerteza de Marisa, que cruzou os braços esperando que justificassem as contas pendentes antes de qualquer desembolso. Diante da hesitação de Gilson e dos olhares esquivos de seu irmão e subordinado, ela manteve a postura irredutível, recusando-se a assinar o documento sem respostas claras."
+  },
+  {
+   "event_id": "0b0b7fe4-fc40-4fc7-b086-40bd42708aab",
+   "prose": "Aproveitando um instante a sós com Marisa no restaurante, Luciano aproximou-se da irmã para romper o silêncio. Com a voz contida, ele confessou que a situação era muito pior do que as rasuras no livro-caixa sugeriam. — Nós estamos com três meses de aluguel atrasados e corremos risco de despejo antes do festival — revelou ele, admitindo que havia escondido a inadimplência a pedido de Gilson para não alarmá-la. Ao escutar a gravidade do problema e a cumplicidade entre os dois, a desconfiança que Marisa sentia transformou-se em um amargo ressentimento pelo irmão e pelo sócio."
+  },
+  {
+   "event_id": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+   "prose": "Marisa voltou-se imediatamente para Gilson, com os olhos faiscando diante da traição velada no restaurante. — Você teve a audácia de ocultar três meses de aluguel atrasados e deixar que chegássemos a uma ameaça iminente de despejo, Gilson? — confrontou ela em tom ríspido, rompendo de vez qualquer aliança que os unia diante de Luciano. A antiga sociedade cedeu lugar a uma rivalidade aberta quando Marisa passou a encará-lo com pura desconfiança. — Eu não vou colocar um centavo das minhas economias no festival gastronômico enquanto você não resolver essa dívida do aluguel — sentenciou ela com firmeza irredutível. Gilson sustentou o choque da cobrança sob o olhar atento e constrangido de Luciano, enquanto a fratura entre os dois sócios se tornava incontornável."
+  },
+  {
+   "event_id": "9a89621f-d806-40ec-b820-e94faa003c28",
+   "prose": "Pouco depois da discussão, Pâmela procurou Marisa a sós na cozinha do restaurante, aproveitando o momento de privacidade entre as bancadas de inox. Aproximando-se com passos comedidos, a funcionária decidiu ser leal à patroa em detrimento de Gilson e expôs a negociação sigilosa que testemunhara. — O Gilson recebeu uma proposta formal do nosso concorrente para vender a parte dele na sociedade — revelou Pâmela em voz baixa, entregando a manobra do outro sócio. Ao ouvir o aviso inesperado e constatar a fidelidade da subordinada naquela crise, Marisa passou a confiar plenamente em Pâmela, selando uma nova aliança entre as duas em meio ao colapso do negócio."
+  },
+  {
+   "event_id": "258005c9-624d-4657-bcd5-af153032d388",
+   "prose": "Marisa deixou a cozinha decidida e retornou ao salão do restaurante para encurralar Gilson, mantendo o irmão por perto. Diante do olhar apreensivo de Luciano, ela cravou os olhos no sócio e expôs a manobra sem rodeios. — Eu sei que o nosso concorrente fez uma proposta formal para comprar a sua parte no negócio, Gilson, e a nossa parceria acaba aqui e agora — disparou ela, declarando o fim irrevogável da sociedade entre os dois. A acusação aberta e a ruptura definitiva pegaram Gilson de surpresa, fazendo com que o antigo companheiro de empreitada passasse a nutrir um profundo ressentimento por ela, tornando-se seu rival declarado. Luciano permaneceu mudo diante da cena, assistindo ao desmoronamento irremediável de qualquer laço que ainda sustentava aquela sociedade."
+  },
+  {
+   "event_id": "fb9b5fa7-a8ab-418e-b908-e0233775329d",
+   "prose": "Gilson absorveu o rompimento imposto por Marisa e reagiu com frieza diante dela e de Luciano, aliando-se de vez ao rival comercial. — Pois então eu vou aceitar a proposta formal do concorrente e vender a minha parte para ele agora mesmo — retrucou Gilson, selando a nova parceria sem qualquer hesitação. Em seguida, ele fixou o olhar na antiga sócia e lançou o ultimato com um sorriso amargo. — Se você não pagar sozinha a dívida dos três meses de aluguel atrasados, você vai perder o ponto do restaurante — advertiu ele com dureza. Luciano testemunhou em silêncio o peso da responsabilidade recair inteiramente sobre a irmã, enquanto a cisão entre os dois se consumava em definitivo."
+  },
+  {
+   "event_id": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+   "prose": "Diante da ameaça de perder o restaurante, Marisa engoliu o golpe e tomou uma decisão drástica para salvar o ponto comercial. Virando-se com severidade para Luciano, ela assumiu de vez o comando da situação e impôs sua autoridade sobre o irmão. — Eu vou abrir mão do festival gastronômico e usar todas as minhas economias para quitar esses três meses de aluguel atrasados — anunciou ela, com a voz firme e cortante. Em seguida, sustentou o olhar sobre ele e ordenou a medida urgente que precisavam tomar. — E você vai me ajudar a renegociar esse débito agora mesmo — exigiu Marisa, sem admitir qualquer hesitação da parte dele."
+  },
+  {
+   "event_id": "88b3ad01-e817-4f9a-a570-98334ab5eb3c",
+   "prose": "Luciano recolheu os comprovantes e contratos espalhados e os estendeu para a irmã com as mãos trêmulas. — Aqui estão todos os documentos da dívida; eu vou ajudar você em tudo o que for preciso para renegociar com o locador e salvar o restaurante — afirmou ele, assumindo o compromisso de prestar total apoio à empreitada. Marisa pegou os papéis que ele lhe oferecia, reconhecendo a disposição do irmão em unir forças para enfrentar a cobrança urgente. Diante da ameaça comum e da necessidade imediata de quitar as pendências, os dois se tornaram aliados para tentar manter o negócio de pé."
+  },
+  {
+   "event_id": "03d83208-2e65-4bd2-83d2-e59700508aff",
+   "prose": "Marisa procurou Pâmela no salão do restaurante e tratou de expor a nova realidade que se desenhava para o estabelecimento. — Eu rompi de vez a sociedade com o Gilson depois que descobri a negociação secreta dele com o concorrente, e ele está de saída definitiva do negócio — comunicou ela, sem rodeios. Em seguida, revelou os sacrifícios que faria para manter as portas abertas diante das adversidades. — Abri mão do estande no festival de gastronomia e vou usar todas as minhas economias para pagar os três meses de aluguel que estão atrasados — explicou, antes de fazer a solicitação direta à funcionária. — Quero que você continue trabalhando ao meu lado na equipe e lidere o salão durante todo esse período de reestruturação sem ele — pediu Marisa, depositando sua confiança na lealdade da colaboradora."
+  },
+  {
+   "event_id": "390e16a2-7f21-43a8-ac27-c15bed14fb4c",
+   "prose": "Sob os olhos atentos de Luciano, Marisa concluiu a transferência bancária de todas as suas economias para a conta do locador, liquidando de uma vez a dívida dos três meses de aluguel atrasados. Segundos depois, a confirmação eletrônica surgiu na tela, acompanhada pela emissão do comprovante de quitação definitiva do débito. Ao conferir o documento que anulava formally a notificação de despejo, ela respirou fundo, ciente do peso financeiro que acabara de suportar para manter o ponto comercial. Com o papel impresso em mãos, Marisa encarou o irmão, demonstrando que o restaurante estava finalmente a salvo do encerramento imediato de suas atividades."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "86f73108-01d6-4685-8e33-4b17765af494",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5a18331f-2286-4996-94c0-b0c116e9315c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "f0d79f34-5350-486d-841b-757a8e6826c9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "9f76df42-82a3-470c-bedf-66a40a6a504d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4ae84f14-8940-452c-8245-91f95a07fe13",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "a65e8cd4-5a6b-4339-863c-174762e73bc9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "dac72651-18e4-4abd-836f-fe459f270027",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O restaurante de Marisa está com três meses de aluguel atrasados e sob risco iminente de despejo."
+   },
+   {
+    "id": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Um restaurante concorrente fez uma proposta formal para comprar a parte de Gilson na sociedade."
+   },
+   {
+    "id": "4d76b2b0-8369-4922-aead-1b044a03d05e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Marisa planeja usar todas as suas economias para montar um estande no festival de gastronomia no sábado."
+   },
+   {
+    "id": "9ddf01bc-002a-4385-b22f-8cf2200b0682",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Há divergências e incongruências não explicadas nos lançamentos financeiros do restaurante."
+   },
+   {
+    "id": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "0e033dda-2ac3-4bc0-b1f5-ef1a071747d2",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "700cbf03-0493-4577-bc4b-f332f883d626",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Marisa confronta Gilson e Luciano no restaurante sobre as inconsistências no livro-caixa, cobrando explicações antes de assinar a inscrição do festival."
+   },
+   {
+    "id": "96f8a147-ce4b-42eb-94ee-b0f29100a03c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Marisa exige que Gilson e Luciano esclareçam as contas pendentes antes que ela faça o desembolso para o estande do festival."
+   },
+   {
+    "id": "0b0b7fe4-fc40-4fc7-b086-40bd42708aab",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Luciano confessa em particular a Marisa que o restaurante deve três meses de aluguel e corre risco de despejo antes do festival."
+   },
+   {
+    "id": "8b2824bd-83bc-47c1-8bbd-950b8b23809d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Luciano admite ter escondido a inadimplência do aluguel a pedido de Gilson para não alarmar Marisa."
+   },
+   {
+    "id": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Marisa confronta Gilson a respeito dos três meses de aluguel atrasados e da ameaça iminente de despejo do restaurante."
+   },
+   {
+    "id": "1c20a748-1dc6-45cb-9d85-3880b8cd7086",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Marisa recusa-se a colocar suas economias no festival gastronômico enquanto a dívida do aluguel não for resolvida por Gilson."
+   },
+   {
+    "id": "9a89621f-d806-40ec-b820-e94faa003c28",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Pâmela procura Marisa a sós na cozinha do restaurante e conta que Gilson recebeu uma proposta formal do concorrente para vender sua parte na sociedade."
+   },
+   {
+    "id": "4e3e889e-9bc1-421f-81d1-50156c33ac21",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Pâmela decidiu ser leal a Marisa em detrimento de Gilson ao expor a negociação secreta de venda da sociedade."
+   },
+   {
+    "id": "258005c9-624d-4657-bcd5-af153032d388",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Marisa confronta Gilson diante de Luciano sobre a proposta de venda da sociedade feita pelo concorrente e anuncia o rompimento da parceria."
+   },
+   {
+    "id": "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Marisa rompe publicamente a sociedade com Gilson no restaurante após descobrir a negociação secreta com o concorrente."
+   },
+   {
+    "id": "fb9b5fa7-a8ab-418e-b908-e0233775329d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Gilson declara que aceitará a proposta do concorrente e adverte Marisa de que ela perderá o ponto se não pagar a dívida sozinha."
+   },
+   {
+    "id": "27b5d461-7ab4-4dc6-be5d-07173ca3a2a3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Gilson decide vender sua parte do restaurante ao concorrente e deixa o pagamento dos três meses de aluguel atrasados sob inteira responsabilidade de Marisa."
+   },
+   {
+    "id": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Marisa decide destinar suas economias para quitar o aluguel atrasado e salvar o ponto, renunciando à participação no festival gastronômico, e exige que Luciano a ajude a renegociar o débito imediatamente."
+   },
+   {
+    "id": "660e7512-fc92-45f8-822f-6849228d06d6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Marisa desiste de montar o estande no festival de gastronomia e direciona suas economias para pagar os três meses de aluguel atrasados do restaurante."
+   },
+   {
+    "id": "88b3ad01-e817-4f9a-a570-98334ab5eb3c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Luciano entrega os comprovantes e contratos a Marisa e aceita auxiliá-la integralmente na renegociação da dívida do aluguel para tentar salvar o restaurante."
+   },
+   {
+    "id": "fb79f833-13ee-45eb-a11f-e98858977d93",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Luciano entrega todos os documentos da dívida do aluguel a Marisa e compromete-se a auxiliá-la na renegociação com o locador."
+   },
+   {
+    "id": "03d83208-2e65-4bd2-83d2-e59700508aff",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Marisa informa Pâmela sobre a saída iminente de Gilson e a pede para continuar trabalhando ao seu lado para manter o restaurante aberto."
+   },
+   {
+    "id": "2d4b40a8-0e1c-4779-a975-2789c6a64c9a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Marisa pede que Pâmela permaneça na equipe do restaurante e lidere o salão durante o período de reestruturação sem Gilson."
+   },
+   {
+    "id": "390e16a2-7f21-43a8-ac27-c15bed14fb4c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Marisa deposita suas economias para quitar o aluguel atrasado do restaurante e recebe o comprovante de quitação que anula a ameaça de despejo."
+   },
+   {
+    "id": "73a7a969-ea90-4d82-9671-ffa19e561bd6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Marisa quitou integralmente a dívida de três meses de aluguel do restaurante com suas próprias economias, cancelando a notificação de despejo."
+   }
+  ],
+  "edges": [
+   {
+    "source": "86f73108-01d6-4685-8e33-4b17765af494",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "a65e8cd4-5a6b-4339-863c-174762e73bc9",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "86f73108-01d6-4685-8e33-4b17765af494",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "700cbf03-0493-4577-bc4b-f332f883d626",
+    "time_index": 1,
+    "basis_facts": [
+     "9ddf01bc-002a-4385-b22f-8cf2200b0682"
+    ]
+   },
+   {
+    "source": "86f73108-01d6-4685-8e33-4b17765af494",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "0b0b7fe4-fc40-4fc7-b086-40bd42708aab",
+    "time_index": 2,
+    "basis_facts": [
+     "dac72651-18e4-4abd-836f-fe459f270027",
+     "8b2824bd-83bc-47c1-8bbd-950b8b23809d"
+    ]
+   },
+   {
+    "source": "86f73108-01d6-4685-8e33-4b17765af494",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+    "time_index": 7,
+    "basis_facts": [
+     "dac72651-18e4-4abd-836f-fe459f270027",
+     "660e7512-fc92-45f8-822f-6849228d06d6"
+    ]
+   },
+   {
+    "source": "86f73108-01d6-4685-8e33-4b17765af494",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "88b3ad01-e817-4f9a-a570-98334ab5eb3c",
+    "time_index": 8,
+    "basis_facts": [
+     "660e7512-fc92-45f8-822f-6849228d06d6",
+     "fb79f833-13ee-45eb-a11f-e98858977d93"
+    ]
+   },
+   {
+    "source": "86f73108-01d6-4685-8e33-4b17765af494",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a65e8cd4-5a6b-4339-863c-174762e73bc9",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "86f73108-01d6-4685-8e33-4b17765af494",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "700cbf03-0493-4577-bc4b-f332f883d626",
+    "time_index": 1,
+    "basis_facts": [
+     "9ddf01bc-002a-4385-b22f-8cf2200b0682"
+    ]
+   },
+   {
+    "source": "86f73108-01d6-4685-8e33-4b17765af494",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "0b0b7fe4-fc40-4fc7-b086-40bd42708aab",
+    "time_index": 2,
+    "basis_facts": [
+     "dac72651-18e4-4abd-836f-fe459f270027",
+     "8b2824bd-83bc-47c1-8bbd-950b8b23809d"
+    ]
+   },
+   {
+    "source": "86f73108-01d6-4685-8e33-4b17765af494",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "time_index": 3,
+    "basis_facts": [
+     "dac72651-18e4-4abd-836f-fe459f270027",
+     "8b2824bd-83bc-47c1-8bbd-950b8b23809d"
+    ]
+   },
+   {
+    "source": "86f73108-01d6-4685-8e33-4b17765af494",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "time_index": 3,
+    "basis_facts": [
+     "dac72651-18e4-4abd-836f-fe459f270027",
+     "8b2824bd-83bc-47c1-8bbd-950b8b23809d"
+    ]
+   },
+   {
+    "source": "86f73108-01d6-4685-8e33-4b17765af494",
+    "target": "f0d79f34-5350-486d-841b-757a8e6826c9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a65e8cd4-5a6b-4339-863c-174762e73bc9",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "86f73108-01d6-4685-8e33-4b17765af494",
+    "target": "5a18331f-2286-4996-94c0-b0c116e9315c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "9a89621f-d806-40ec-b820-e94faa003c28",
+    "time_index": 4,
+    "basis_facts": [
+     "986353d8-1a99-4caf-8d79-f5f0030395e5",
+     "4e3e889e-9bc1-421f-81d1-50156c33ac21"
+    ]
+   },
+   {
+    "source": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a65e8cd4-5a6b-4339-863c-174762e73bc9",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "258005c9-624d-4657-bcd5-af153032d388",
+    "time_index": 5,
+    "basis_facts": [
+     "986353d8-1a99-4caf-8d79-f5f0030395e5",
+     "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4"
+    ]
+   },
+   {
+    "source": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "258005c9-624d-4657-bcd5-af153032d388",
+    "time_index": 5,
+    "basis_facts": [
+     "986353d8-1a99-4caf-8d79-f5f0030395e5",
+     "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4"
+    ]
+   },
+   {
+    "source": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "target": "f0d79f34-5350-486d-841b-757a8e6826c9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "fb9b5fa7-a8ab-418e-b908-e0233775329d",
+    "time_index": 6,
+    "basis_facts": [
+     "27b5d461-7ab4-4dc6-be5d-07173ca3a2a3",
+     "986353d8-1a99-4caf-8d79-f5f0030395e5"
+    ]
+   },
+   {
+    "source": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "a65e8cd4-5a6b-4339-863c-174762e73bc9",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a65e8cd4-5a6b-4339-863c-174762e73bc9",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "88b3ad01-e817-4f9a-a570-98334ab5eb3c",
+    "time_index": 8,
+    "basis_facts": [
+     "660e7512-fc92-45f8-822f-6849228d06d6",
+     "fb79f833-13ee-45eb-a11f-e98858977d93"
+    ]
+   },
+   {
+    "source": "5a18331f-2286-4996-94c0-b0c116e9315c",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a65e8cd4-5a6b-4339-863c-174762e73bc9",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5a18331f-2286-4996-94c0-b0c116e9315c",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "9a89621f-d806-40ec-b820-e94faa003c28",
+    "time_index": 4,
+    "basis_facts": [
+     "986353d8-1a99-4caf-8d79-f5f0030395e5",
+     "4e3e889e-9bc1-421f-81d1-50156c33ac21"
+    ]
+   },
+   {
+    "source": "5a18331f-2286-4996-94c0-b0c116e9315c",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a65e8cd4-5a6b-4339-863c-174762e73bc9",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5a18331f-2286-4996-94c0-b0c116e9315c",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "03d83208-2e65-4bd2-83d2-e59700508aff",
+    "time_index": 9,
+    "basis_facts": [
+     "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4"
+    ]
+   },
+   {
+    "source": "f0d79f34-5350-486d-841b-757a8e6826c9",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a65e8cd4-5a6b-4339-863c-174762e73bc9",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a65e8cd4-5a6b-4339-863c-174762e73bc9",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "dac72651-18e4-4abd-836f-fe459f270027",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "target": "f0d79f34-5350-486d-841b-757a8e6826c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4d76b2b0-8369-4922-aead-1b044a03d05e",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4d76b2b0-8369-4922-aead-1b044a03d05e",
+    "target": "9f76df42-82a3-470c-bedf-66a40a6a504d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4d76b2b0-8369-4922-aead-1b044a03d05e",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ddf01bc-002a-4385-b22f-8cf2200b0682",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "target": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "target": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "target": "4d76b2b0-8369-4922-aead-1b044a03d05e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "target": "9ddf01bc-002a-4385-b22f-8cf2200b0682",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "target": "96f8a147-ce4b-42eb-94ee-b0f29100a03c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "target": "1c20a748-1dc6-45cb-9d85-3880b8cd7086",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "target": "8b2824bd-83bc-47c1-8bbd-950b8b23809d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "target": "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "f0fe575d-ba00-4e81-a475-8ed919a12137",
+    "target": "27b5d461-7ab4-4dc6-be5d-07173ca3a2a3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "4d76b2b0-8369-4922-aead-1b044a03d05e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "9ddf01bc-002a-4385-b22f-8cf2200b0682",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "96f8a147-ce4b-42eb-94ee-b0f29100a03c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "8b2824bd-83bc-47c1-8bbd-950b8b23809d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "8b2824bd-83bc-47c1-8bbd-950b8b23809d",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "1c20a748-1dc6-45cb-9d85-3880b8cd7086",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "27b5d461-7ab4-4dc6-be5d-07173ca3a2a3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "660e7512-fc92-45f8-822f-6849228d06d6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "fb79f833-13ee-45eb-a11f-e98858977d93",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "4442fa74-b875-4fed-af05-6bb517549c06",
+    "target": "73a7a969-ea90-4d82-9671-ffa19e561bd6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "0e033dda-2ac3-4bc0-b1f5-ef1a071747d2",
+    "target": "5a18331f-2286-4996-94c0-b0c116e9315c",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "0e033dda-2ac3-4bc0-b1f5-ef1a071747d2",
+    "target": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "0e033dda-2ac3-4bc0-b1f5-ef1a071747d2",
+    "target": "4e3e889e-9bc1-421f-81d1-50156c33ac21",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "0e033dda-2ac3-4bc0-b1f5-ef1a071747d2",
+    "target": "2d4b40a8-0e1c-4779-a975-2789c6a64c9a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "0e033dda-2ac3-4bc0-b1f5-ef1a071747d2",
+    "target": "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "0e033dda-2ac3-4bc0-b1f5-ef1a071747d2",
+    "target": "660e7512-fc92-45f8-822f-6849228d06d6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "4d76b2b0-8369-4922-aead-1b044a03d05e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "9ddf01bc-002a-4385-b22f-8cf2200b0682",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "96f8a147-ce4b-42eb-94ee-b0f29100a03c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "8b2824bd-83bc-47c1-8bbd-950b8b23809d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "1c20a748-1dc6-45cb-9d85-3880b8cd7086",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "4e3e889e-9bc1-421f-81d1-50156c33ac21",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "27b5d461-7ab4-4dc6-be5d-07173ca3a2a3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "660e7512-fc92-45f8-822f-6849228d06d6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "fb79f833-13ee-45eb-a11f-e98858977d93",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "2d4b40a8-0e1c-4779-a975-2789c6a64c9a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "c6106c2d-6d8e-42c4-9ec0-627385ef9aba",
+    "target": "73a7a969-ea90-4d82-9671-ffa19e561bd6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "700cbf03-0493-4577-bc4b-f332f883d626",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "700cbf03-0493-4577-bc4b-f332f883d626",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "700cbf03-0493-4577-bc4b-f332f883d626",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "700cbf03-0493-4577-bc4b-f332f883d626",
+    "target": "9ddf01bc-002a-4385-b22f-8cf2200b0682",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "700cbf03-0493-4577-bc4b-f332f883d626",
+    "target": "4d76b2b0-8369-4922-aead-1b044a03d05e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "700cbf03-0493-4577-bc4b-f332f883d626",
+    "target": "96f8a147-ce4b-42eb-94ee-b0f29100a03c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "700cbf03-0493-4577-bc4b-f332f883d626",
+    "target": "0b0b7fe4-fc40-4fc7-b086-40bd42708aab",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A cobrança firme de Marisa sobre o caixa faz Luciano fraquejar e revelar a verdade sobre a dívida do aluguel."
+   },
+   {
+    "source": "96f8a147-ce4b-42eb-94ee-b0f29100a03c",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "96f8a147-ce4b-42eb-94ee-b0f29100a03c",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "96f8a147-ce4b-42eb-94ee-b0f29100a03c",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "96f8a147-ce4b-42eb-94ee-b0f29100a03c",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0b0b7fe4-fc40-4fc7-b086-40bd42708aab",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0b0b7fe4-fc40-4fc7-b086-40bd42708aab",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0b0b7fe4-fc40-4fc7-b086-40bd42708aab",
+    "target": "96f8a147-ce4b-42eb-94ee-b0f29100a03c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0b0b7fe4-fc40-4fc7-b086-40bd42708aab",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0b0b7fe4-fc40-4fc7-b086-40bd42708aab",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "0b0b7fe4-fc40-4fc7-b086-40bd42708aab",
+    "target": "8b2824bd-83bc-47c1-8bbd-950b8b23809d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0b0b7fe4-fc40-4fc7-b086-40bd42708aab",
+    "target": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Luciano revelou a Marisa o atraso no aluguel e a omissão deliberada de Gilson."
+   },
+   {
+    "source": "8b2824bd-83bc-47c1-8bbd-950b8b23809d",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8b2824bd-83bc-47c1-8bbd-950b8b23809d",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8b2824bd-83bc-47c1-8bbd-950b8b23809d",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "target": "8b2824bd-83bc-47c1-8bbd-950b8b23809d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "target": "8b2824bd-83bc-47c1-8bbd-950b8b23809d",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "target": "4d76b2b0-8369-4922-aead-1b044a03d05e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "target": "1c20a748-1dc6-45cb-9d85-3880b8cd7086",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "target": "9a89621f-d806-40ec-b820-e94faa003c28",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto tenso entre Marisa e Gilson sobre o despejo e o aluguel leva Pâmela a intervir revelando a proposta secreta do concorrente."
+   },
+   {
+    "source": "9dd7e090-b3a6-4894-8559-181022b27fe3",
+    "target": "258005c9-624d-4657-bcd5-af153032d388",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O confronto anterior sobre os aluguéis atrasados já havia desgastado a relação com Gilson."
+   },
+   {
+    "source": "1c20a748-1dc6-45cb-9d85-3880b8cd7086",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1c20a748-1dc6-45cb-9d85-3880b8cd7086",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1c20a748-1dc6-45cb-9d85-3880b8cd7086",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9a89621f-d806-40ec-b820-e94faa003c28",
+    "target": "5a18331f-2286-4996-94c0-b0c116e9315c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9a89621f-d806-40ec-b820-e94faa003c28",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9a89621f-d806-40ec-b820-e94faa003c28",
+    "target": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9a89621f-d806-40ec-b820-e94faa003c28",
+    "target": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9a89621f-d806-40ec-b820-e94faa003c28",
+    "target": "4e3e889e-9bc1-421f-81d1-50156c33ac21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9a89621f-d806-40ec-b820-e94faa003c28",
+    "target": "258005c9-624d-4657-bcd5-af153032d388",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Pâmela sobre a proposta do concorrente leva Marisa a tirar satisfações imediatas com Gilson."
+   },
+   {
+    "source": "4e3e889e-9bc1-421f-81d1-50156c33ac21",
+    "target": "5a18331f-2286-4996-94c0-b0c116e9315c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4e3e889e-9bc1-421f-81d1-50156c33ac21",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4e3e889e-9bc1-421f-81d1-50156c33ac21",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "258005c9-624d-4657-bcd5-af153032d388",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "258005c9-624d-4657-bcd5-af153032d388",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "258005c9-624d-4657-bcd5-af153032d388",
+    "target": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "258005c9-624d-4657-bcd5-af153032d388",
+    "target": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "258005c9-624d-4657-bcd5-af153032d388",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "258005c9-624d-4657-bcd5-af153032d388",
+    "target": "1c20a748-1dc6-45cb-9d85-3880b8cd7086",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "258005c9-624d-4657-bcd5-af153032d388",
+    "target": "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "258005c9-624d-4657-bcd5-af153032d388",
+    "target": "fb9b5fa7-a8ab-418e-b908-e0233775329d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O rompimento da sociedade por Marisa leva Gilson a formalizar que venderá sua parte ao concorrente."
+   },
+   {
+    "source": "258005c9-624d-4657-bcd5-af153032d388",
+    "target": "03d83208-2e65-4bd2-83d2-e59700508aff",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O rompimento com Gilson leva Marisa a reorganizar a equipe e garantir o apoio de Pâmela."
+   },
+   {
+    "source": "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fb9b5fa7-a8ab-418e-b908-e0233775329d",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fb9b5fa7-a8ab-418e-b908-e0233775329d",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fb9b5fa7-a8ab-418e-b908-e0233775329d",
+    "target": "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fb9b5fa7-a8ab-418e-b908-e0233775329d",
+    "target": "986353d8-1a99-4caf-8d79-f5f0030395e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fb9b5fa7-a8ab-418e-b908-e0233775329d",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fb9b5fa7-a8ab-418e-b908-e0233775329d",
+    "target": "27b5d461-7ab4-4dc6-be5d-07173ca3a2a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "fb9b5fa7-a8ab-418e-b908-e0233775329d",
+    "target": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa de Gilson em quitar o aluguel e a ameaça de despejo forçam Marisa a cobrir o rombo com suas economias."
+   },
+   {
+    "source": "27b5d461-7ab4-4dc6-be5d-07173ca3a2a3",
+    "target": "79f179fa-41be-4f86-9807-7ca625fb4e7b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "27b5d461-7ab4-4dc6-be5d-07173ca3a2a3",
+    "target": "f0d79f34-5350-486d-841b-757a8e6826c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "27b5d461-7ab4-4dc6-be5d-07173ca3a2a3",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "27b5d461-7ab4-4dc6-be5d-07173ca3a2a3",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+    "target": "27b5d461-7ab4-4dc6-be5d-07173ca3a2a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+    "target": "4d76b2b0-8369-4922-aead-1b044a03d05e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+    "target": "660e7512-fc92-45f8-822f-6849228d06d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+    "target": "88b3ad01-e817-4f9a-a570-98334ab5eb3c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência e a decisão drástica de Marisa forçam Luciano a colaborar na quitação dos aluguéis atrasados."
+   },
+   {
+    "source": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+    "target": "03d83208-2e65-4bd2-83d2-e59700508aff",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A decisão de pagar o aluguel dá perspectiva de continuidade ao restaurante."
+   },
+   {
+    "source": "c9a92d4b-e91f-4cc0-9fab-c9b6a1e96091",
+    "target": "390e16a2-7f21-43a8-ac27-c15bed14fb4c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Marisa havia decidido sacrificar as economias do festival para salvar o ponto comercial."
+   },
+   {
+    "source": "660e7512-fc92-45f8-822f-6849228d06d6",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "660e7512-fc92-45f8-822f-6849228d06d6",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "660e7512-fc92-45f8-822f-6849228d06d6",
+    "target": "9f76df42-82a3-470c-bedf-66a40a6a504d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "88b3ad01-e817-4f9a-a570-98334ab5eb3c",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "88b3ad01-e817-4f9a-a570-98334ab5eb3c",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "88b3ad01-e817-4f9a-a570-98334ab5eb3c",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "88b3ad01-e817-4f9a-a570-98334ab5eb3c",
+    "target": "660e7512-fc92-45f8-822f-6849228d06d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "88b3ad01-e817-4f9a-a570-98334ab5eb3c",
+    "target": "27b5d461-7ab4-4dc6-be5d-07173ca3a2a3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "88b3ad01-e817-4f9a-a570-98334ab5eb3c",
+    "target": "fb79f833-13ee-45eb-a11f-e98858977d93",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "88b3ad01-e817-4f9a-a570-98334ab5eb3c",
+    "target": "390e16a2-7f21-43a8-ac27-c15bed14fb4c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Luciano entregou a Marisa a documentação necessária para o pagamento da dívida."
+   },
+   {
+    "source": "fb79f833-13ee-45eb-a11f-e98858977d93",
+    "target": "45079cbe-348a-4f52-923b-836a3aaac5a6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fb79f833-13ee-45eb-a11f-e98858977d93",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fb79f833-13ee-45eb-a11f-e98858977d93",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "03d83208-2e65-4bd2-83d2-e59700508aff",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "03d83208-2e65-4bd2-83d2-e59700508aff",
+    "target": "5a18331f-2286-4996-94c0-b0c116e9315c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "03d83208-2e65-4bd2-83d2-e59700508aff",
+    "target": "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "03d83208-2e65-4bd2-83d2-e59700508aff",
+    "target": "557376ec-3bc4-4f6f-8307-5a4f8eb2cbc4",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "03d83208-2e65-4bd2-83d2-e59700508aff",
+    "target": "660e7512-fc92-45f8-822f-6849228d06d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "03d83208-2e65-4bd2-83d2-e59700508aff",
+    "target": "660e7512-fc92-45f8-822f-6849228d06d6",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "03d83208-2e65-4bd2-83d2-e59700508aff",
+    "target": "4e3e889e-9bc1-421f-81d1-50156c33ac21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "03d83208-2e65-4bd2-83d2-e59700508aff",
+    "target": "2d4b40a8-0e1c-4779-a975-2789c6a64c9a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "2d4b40a8-0e1c-4779-a975-2789c6a64c9a",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2d4b40a8-0e1c-4779-a975-2789c6a64c9a",
+    "target": "5a18331f-2286-4996-94c0-b0c116e9315c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2d4b40a8-0e1c-4779-a975-2789c6a64c9a",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "390e16a2-7f21-43a8-ac27-c15bed14fb4c",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "390e16a2-7f21-43a8-ac27-c15bed14fb4c",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "390e16a2-7f21-43a8-ac27-c15bed14fb4c",
+    "target": "660e7512-fc92-45f8-822f-6849228d06d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "390e16a2-7f21-43a8-ac27-c15bed14fb4c",
+    "target": "dac72651-18e4-4abd-836f-fe459f270027",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "390e16a2-7f21-43a8-ac27-c15bed14fb4c",
+    "target": "fb79f833-13ee-45eb-a11f-e98858977d93",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "390e16a2-7f21-43a8-ac27-c15bed14fb4c",
+    "target": "73a7a969-ea90-4d82-9671-ffa19e561bd6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "73a7a969-ea90-4d82-9671-ffa19e561bd6",
+    "target": "86f73108-01d6-4685-8e33-4b17765af494",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "73a7a969-ea90-4d82-9671-ffa19e561bd6",
+    "target": "c923c52b-de5d-4ab0-9c6b-2be9cab4991a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

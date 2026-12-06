@@ -1,0 +1,2013 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c23-c3",
+ "condition": "C3",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "Em Curitiba, a matrícula da escola técnica fecha na sexta-feira, em três dias, e só os aprovados no exame de seleção têm vaga. A diretora Silvana e a coordenadora Tânia sabem que as notas foram alteradas para aprovar o sobrinho de Silvana no lugar de outra candidata. O professor Márcio, ex-namorado de Tânia, guarda a folha original de notas e a usa para pressionar Tânia por uma promoção; só ele sabe que tem a folha. Rebeca sabe que a filha tirou nota maior do que a divulgada, mas não quem alterou.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+   "name": "Silvana",
+   "entity_type": "character"
+  },
+  {
+   "id": "8023afde-d335-4e3b-aec6-639f27be7331",
+   "name": "Tânia",
+   "entity_type": "character"
+  },
+  {
+   "id": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+   "name": "Márcio",
+   "entity_type": "character"
+  },
+  {
+   "id": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+   "name": "Rebeca",
+   "entity_type": "character"
+  },
+  {
+   "id": "5fd968d5-1a6f-46a6-afe7-362ebe219574",
+   "name": "O sobrinho de Silvana",
+   "entity_type": "character"
+  },
+  {
+   "id": "af05c87a-70f6-4e95-8bb1-5ed727599472",
+   "name": "A filha de Rebeca",
+   "entity_type": "character"
+  },
+  {
+   "id": "2ce86457-c8db-4e97-b0d0-d346bc754b5b",
+   "name": "Curitiba",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "8a44a384-87fd-4ebd-b97e-47f8c54a02ca",
+   "name": "A escola técnica",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "6aa3e651-d718-40ad-8dd2-991ae2fc11da",
+   "name": "A folha original de notas",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "066e6628-ca06-4d16-8aec-50c66614f666",
+   "name": "O registro de notas da escola",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "ad1bea24-e89d-4885-989b-5214e7cd54b7",
+ "events": [
+  {
+   "event_id": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+   "prose": "Márcio encontrou Tânia na escola técnica e, sem rodeios, colocou-se à frente dela. — Garanta a minha promoção antes de a matrícula fechar; caso contrário, eu revelo a folha original de notas. Tânia recuou meio passo, os olhos fixos nele, e sentiu o peso da ameaça. Ela sabia que a matrícula em Curitiba fechava na sexta-feira, três dias depois, e mediu as palavras antes de responder. Naquele instante, Tânia passou a desconfiar do ex-namorado."
+  },
+  {
+   "event_id": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+   "prose": "Tânia encontrou Silvana nos corredores da escola técnica e, sem esconder o nervosismo, puxou-a para um canto. — Márcio está me chantageando — contou, com a voz baixa. — Diz que tem a folha original de notas e exige que eu consiga a promoção para ele antes de a matrícula fechar na sexta. — Preciso que você conceda essa promoção a ele, antes que o prazo acabe. Silvana ouviu sem interromper, os dedos apertando a alça da pasta, e a partir dali passou a olhar Márcio com desconfiança; Tânia permaneceu ao lado dela, como quem confiava àquela mulher o que não diria a mais ninguém."
+  },
+  {
+   "event_id": "d62d5386-a246-4aef-a573-d93d942a4a40",
+   "prose": "Silvana chamou Márcio em particular na escola técnica e o levou a um canto, longe dos olhos dos demais. — Concedo a sua promoção antes de a matrícula fechar, desde que você me entregue a folha original de notas — disse ela, com a voz baixa, sem desviar o olhar. Márcio ouviu sem interromper, os ombros tensos e as mãos paradas junto ao corpo. A oferta deixou claro que Silvana queria o documento e que ele, ao tê-lo, ganhava poder naquela conversa. Silvana permaneceu à frente dele, à espera de uma resposta, e a partir dali passou a se dispor a um acordo com Márcio."
+  },
+  {
+   "event_id": "6c317cc4-a04c-407c-a4a3-0e8581d6d46e",
+   "prose": "Rebeca encontrou Silvana no corredor da escola técnica, com Tânia por perto, e exigiu: — Reveja a nota da minha filha no exame de seleção. Ela obteve uma nota maior do que a divulgada, e quero ver o registro de notas antes de a matrícula fechar na sexta. Silvana ouviu sem interromper, os lábios apertados e os olhos fixos em Rebeca. Tânia permaneceu ao lado dela, imóvel, e passou a olhar Rebeca com desconfiança. Silvana também passou a encarar Rebeca com desconfiança, e o silêncio entre as três ficou espesso no corredor."
+  },
+  {
+   "event_id": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+   "prose": "Silvana voltou-se para Rebeca e, com a voz endurecida, cortou: — O registro de notas não será aberto para você. Em seguida, sem desviar o rosto dela, ordenou a Tânia: — Não entregue nada a ela. Rebeca abriu a boca para responder, mas Silvana já se inclinava para Tânia e, baixando ainda mais o tom, acrescentou: — Antes de a matrícula fechar, troque o registro por um substituto, sem as notas originais do exame. Tânia ouviu sem se mexer, os olhos fixos em Rebeca, e assentiu com um movimento quase imperceptível. O corredor pareceu esfriar ao redor das três, e Silvana permaneceu de frente para Rebeca, agora como quem defendia um território do qual a outra fora excluída."
+  },
+  {
+   "event_id": "a7885b02-3115-450c-a250-0e9ba7824a39",
+   "prose": "Sozinha na secretaria, Tânia esperou que o corredor ficasse em silêncio antes de abrir o armário dos registros. Retirou a pasta do exame de seleção, os dedos firmes apesar do frio da sala, e conferiu uma última vez as folhas que traziam as notas verdadeiras. Separou o registro original e o substituiu por outro, sem as notas do exame, encaixando-o no mesmo lugar com cuidado para que nada parecesse fora de ordem. Fechou o armário, guardou a via retirada junto ao corpo e deixou a secretaria como a encontrara, com a matrícula ainda a três dias de fechar."
+  },
+  {
+   "event_id": "9b33842b-5a10-49fb-b523-10604589fdfd",
+   "prose": "Tânia recebeu Rebeca na secretaria da escola técnica, sem convidá-la a sentar, e ouviu o pedido com o rosto imóvel. Quando Rebeca voltou a exigir o registro de notas, Tânia respondeu, a voz baixa e cortante: — O registro de notas não será aberto para você. A nota divulgada da sua filha está encerrada e não será revista antes do fechamento da matrícula, na sexta-feira. Rebeca sustentou o olhar nela por um instante, e a desconfiança com que passou a encará-la deixou claro que não aceitava a resposta como definitiva. Tânia pousou a mão sobre o balcão e permaneceu à espera, sem acrescentar mais nada."
+  },
+  {
+   "event_id": "fc298f92-504d-448f-9bca-edeb609448de",
+   "prose": "Márcio entrou na secretaria da escola técnica e encontrou Silvana junto ao balcão. Estendeu-lhe a folha original de notas e, sem desviar o olhar, exigiu: — Cumpri o combinado. A promoção tem de ser efetivada antes de a matrícula fechar, na sexta-feira. Silvana recebeu o papel e o guardou consigo, sem que a desconfiança no rosto se abrandasse. — A matrícula fecha na sexta — respondeu ela, e a resposta curta bastou para que Márcio percebesse que, ao entregar a folha, deixara de ter o que brandir contra ela. Ele permaneceu diante do balcão por um instante, enquanto Silvana sustentava o olhar dele com a autoridade de quem já guardava o documento."
+  },
+  {
+   "event_id": "8481eded-baa9-45e3-a125-bb1a808d1171",
+   "prose": "Silvana entrou na secretaria da escola técnica com a folha original de notas na mão e a colocou diante de Tânia sobre o balcão. — Não concederei a promoção a Márcio — declarou, mantendo os olhos fixos nela. — Mantenha o registro substituto no armário e negue qualquer revisão da nota. Tânia olhou para o papel e depois para Silvana, e a confiança que até então depositava na chefe cedeu lugar a uma desconfiança fria. Silvana recolheu a folha e guardou-a consigo, sem esperar resposta."
+  },
+  {
+   "event_id": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+   "prose": "Márcio entrou na secretaria da escola técnica e encontrou Silvana junto ao balcão. Sem preâmbulo, fixou os olhos nela e exigiu: — A promoção tem de ser assinada e registrada por escrito antes de a matrícula fechar, na sexta. Silvana recebeu a exigência sem se mover, e Márcio prosseguiu, a voz mais baixa: — Se não estiver assinada até lá, eu conto à Rebeca que a nota original da filha dela é maior do que a divulgada. O rosto dele endureceu enquanto esperava, e a desconfiança com que passou a encará-la mostrava que já não contava com o acordo. Silvana continuou diante dele, e Márcio permaneceu junto ao balcão, sem desviar os olhos."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5fd968d5-1a6f-46a6-afe7-362ebe219574",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "af05c87a-70f6-4e95-8bb1-5ed727599472",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "2ce86457-c8db-4e97-b0d0-d346bc754b5b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "8a44a384-87fd-4ebd-b97e-47f8c54a02ca",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "6aa3e651-d718-40ad-8dd2-991ae2fc11da",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "066e6628-ca06-4d16-8aec-50c66614f666",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "ad1bea24-e89d-4885-989b-5214e7cd54b7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A matrícula da escola técnica em Curitiba fecha na sexta-feira, três dias depois de agora."
+   },
+   {
+    "id": "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "As notas do exame de seleção da escola técnica foram alteradas para aprovar O sobrinho de Silvana no lugar de A filha de Rebeca."
+   },
+   {
+    "id": "15e7ad48-3f27-45f0-89d2-64dac5c84aa3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A folha original de notas do exame de seleção existe e está em poder de Márcio."
+   },
+   {
+    "id": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A filha de Rebeca obteve no exame de seleção uma nota maior do que a nota que acabou divulgada."
+   },
+   {
+    "id": "77519d66-6c6a-4664-95b5-f963d01a1daa",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Márcio e Tânia foram namorados no passado."
+   },
+   {
+    "id": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Márcio se vale da posse da folha original de notas para pressionar Tânia a conseguir uma promoção."
+   },
+   {
+    "id": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "beed6b52-3573-4f11-abfd-0a23d13c2a54",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "5dcba816-8eb0-480a-bdd3-c08cee6e3bd5",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Márcio procura Tânia na escola técnica e exige que ela lhe garanta a promoção antes de a matrícula fechar, ameaçando revelar a folha original de notas"
+   },
+   {
+    "id": "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Márcio exige de Tânia que ela lhe garanta a promoção antes do fechamento da matrícula, sob ameaça de revelar a folha original de notas"
+   },
+   {
+    "id": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Tânia procura Silvana na escola técnica e conta que Márcio a está chantageando com a folha original de notas, pedindo que Silvana lhe conceda a promoção antes de a matrícula fechar na sexta."
+   },
+   {
+    "id": "062e07e2-43c7-48e9-aabf-a67094913ff7",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Tânia propõe a Silvana conceder a promoção a Márcio antes do fechamento da matrícula, para que ele não revele a folha original de notas."
+   },
+   {
+    "id": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Silvana chama Márcio em particular na escola técnica e oferece conceder-lhe a promoção antes do fechamento da matrícula, exigindo em troca a entrega da folha original de notas."
+   },
+   {
+    "id": "64217349-fbbd-4e66-a1e0-459875d038b4",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Silvana oferece a Márcio a promoção antes do fechamento da matrícula, condicionando-a à entrega da folha original de notas."
+   },
+   {
+    "id": "6c317cc4-a04c-407c-a4a3-0e8581d6d46e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Rebeca procura Silvana na escola técnica e exige a revisão da nota da filha no exame de seleção, pedindo para ver o registro de notas antes de a matrícula fechar na sexta"
+   },
+   {
+    "id": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Rebeca exige de Silvana, na escola técnica, a revisão da nota da filha no exame de seleção e pede acesso ao registro de notas antes do fim da matrícula"
+   },
+   {
+    "id": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Silvana ordena a Tânia que negue a Rebeca o acesso ao registro de notas e que troque o registro por um substituto, sem as notas originais, antes do fechamento da matrícula."
+   },
+   {
+    "id": "4d3328af-7903-4a29-8596-ae9fac26be9d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Silvana ordena a Tânia, na escola técnica, que negue a Rebeca o acesso ao registro de notas e que o troque por um substituto, sem as notas originais do exame, antes do fechamento da matrícula."
+   },
+   {
+    "id": "a7885b02-3115-450c-a250-0e9ba7824a39",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Tânia, sozinha na secretaria da escola técnica, troca o registro de notas da escola por um substituto, sem as notas originais do exame"
+   },
+   {
+    "id": "0e573a4e-6d76-47c6-a9f8-0644591480de",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O registro de notas da escola técnica foi substituído por um substituto que não traz as notas originais do exame de seleção"
+   },
+   {
+    "id": "9b33842b-5a10-49fb-b523-10604589fdfd",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Tânia recebe Rebeca na secretaria da escola técnica e nega-lhe o acesso ao registro de notas, afirmando que a nota divulgada da filha está encerrada e não será revista antes do fechamento da matrícula na sexta."
+   },
+   {
+    "id": "6be08380-a5e9-4fe8-b7f6-2f33c25e7aa5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Tânia nega a Rebeca, na secretaria da escola técnica, o acesso ao registro de notas e afirma que a nota divulgada da filha de Rebeca está encerrada e não será revista antes do fechamento da matrícula na sexta-feira"
+   },
+   {
+    "id": "fc298f92-504d-448f-9bca-edeb609448de",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Márcio procura Silvana na secretaria da escola técnica e entrega a folha original de notas, exigindo que a promoção seja efetivada antes do fechamento da matrícula na sexta-feira."
+   },
+   {
+    "id": "144ea173-c154-4c12-a08f-29924423511c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Márcio entregou a folha original de notas a Silvana, que agora a guarda consigo na escola técnica"
+   },
+   {
+    "id": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Silvana mostra a folha original de notas a Tânia na secretaria da escola técnica e declara que não concederá a promoção a Márcio, ordenando que Tânia mantenha o registro substituto e negue qualquer revisão da nota."
+   },
+   {
+    "id": "371092c8-911b-4da5-995f-33bae9ea40a4",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Silvana recusa-se a conceder a promoção a Márcio e mantém o registro de notas substituto, mesmo tendo a folha original de notas em seu poder"
+   },
+   {
+    "id": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Márcio procura Silvana na secretaria da escola técnica e exige que a promoção seja assinada e registrada por escrito antes do fechamento da matrícula na sexta, ameaçando contar a Rebeca que a nota original da filha dela é maior do que a divulgada."
+   },
+   {
+    "id": "2912613f-aef2-41c2-b838-96f77c548432",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Márcio ameaça Silvana de contar a Rebeca que a nota original da filha dela no exame de seleção é maior do que a nota divulgada, caso a promoção dele não seja assinada antes do fechamento da matrícula"
+   }
+  ],
+  "edges": [
+   {
+    "source": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "ad1bea24-e89d-4885-989b-5214e7cd54b7",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "ad1bea24-e89d-4885-989b-5214e7cd54b7",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "ad1bea24-e89d-4885-989b-5214e7cd54b7",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "time_index": 2,
+    "basis_facts": [
+     "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+     "a106ded7-5776-48fa-ae58-b4a11a7d6100"
+    ]
+   },
+   {
+    "source": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "in_league_with",
+    "axis": "alliance",
+    "reason_event": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "time_index": 3,
+    "basis_facts": [
+     "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+     "64217349-fbbd-4e66-a1e0-459875d038b4"
+    ]
+   },
+   {
+    "source": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "target": "5fd968d5-1a6f-46a6-afe7-362ebe219574",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "aunt_of",
+    "axis": "kinship",
+    "reason_event": "ad1bea24-e89d-4885-989b-5214e7cd54b7",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "target": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "6c317cc4-a04c-407c-a4a3-0e8581d6d46e",
+    "time_index": 4,
+    "basis_facts": [
+     "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+     "65cffe16-4985-4fa4-92c1-858073cc3205"
+    ]
+   },
+   {
+    "source": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "target": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+    "time_index": 5,
+    "basis_facts": [
+     "65cffe16-4985-4fa4-92c1-858073cc3205"
+    ]
+   },
+   {
+    "source": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "ad1bea24-e89d-4885-989b-5214e7cd54b7",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "time_index": 2,
+    "basis_facts": [
+     "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+     "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+     "062e07e2-43c7-48e9-aabf-a67094913ff7"
+    ]
+   },
+   {
+    "source": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "time_index": 9,
+    "basis_facts": [
+     "144ea173-c154-4c12-a08f-29924423511c",
+     "64217349-fbbd-4e66-a1e0-459875d038b4",
+     "371092c8-911b-4da5-995f-33bae9ea40a4"
+    ]
+   },
+   {
+    "source": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "time_index": 1,
+    "basis_facts": [
+     "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+     "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed"
+    ]
+   },
+   {
+    "source": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "target": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "6c317cc4-a04c-407c-a4a3-0e8581d6d46e",
+    "time_index": 4,
+    "basis_facts": [
+     "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+     "65cffe16-4985-4fa4-92c1-858073cc3205"
+    ]
+   },
+   {
+    "source": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "former_partners",
+    "axis": "bond",
+    "reason_event": "ad1bea24-e89d-4885-989b-5214e7cd54b7",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "has_leverage_over",
+    "axis": "hierarchy",
+    "reason_event": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "time_index": 3,
+    "basis_facts": [
+     "64217349-fbbd-4e66-a1e0-459875d038b4"
+    ]
+   },
+   {
+    "source": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "fc298f92-504d-448f-9bca-edeb609448de",
+    "time_index": 8,
+    "basis_facts": [
+     "144ea173-c154-4c12-a08f-29924423511c"
+    ]
+   },
+   {
+    "source": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "time_index": 10,
+    "basis_facts": [
+     "64217349-fbbd-4e66-a1e0-459875d038b4",
+     "144ea173-c154-4c12-a08f-29924423511c",
+     "2912613f-aef2-41c2-b838-96f77c548432"
+    ]
+   },
+   {
+    "source": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "target": "af05c87a-70f6-4e95-8bb1-5ed727599472",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "ad1bea24-e89d-4885-989b-5214e7cd54b7",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "9b33842b-5a10-49fb-b523-10604589fdfd",
+    "time_index": 7,
+    "basis_facts": [
+     "134519a3-292e-4a57-9e04-6f0d1040bd89",
+     "6be08380-a5e9-4fe8-b7f6-2f33c25e7aa5"
+    ]
+   },
+   {
+    "source": "ad1bea24-e89d-4885-989b-5214e7cd54b7",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "target": "8a44a384-87fd-4ebd-b97e-47f8c54a02ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "target": "2ce86457-c8db-4e97-b0d0-d346bc754b5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+    "target": "5fd968d5-1a6f-46a6-afe7-362ebe219574",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+    "target": "af05c87a-70f6-4e95-8bb1-5ed727599472",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+    "target": "8a44a384-87fd-4ebd-b97e-47f8c54a02ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+    "target": "066e6628-ca06-4d16-8aec-50c66614f666",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "15e7ad48-3f27-45f0-89d2-64dac5c84aa3",
+    "target": "6aa3e651-d718-40ad-8dd2-991ae2fc11da",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "15e7ad48-3f27-45f0-89d2-64dac5c84aa3",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "target": "af05c87a-70f6-4e95-8bb1-5ed727599472",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "target": "066e6628-ca06-4d16-8aec-50c66614f666",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "77519d66-6c6a-4664-95b5-f963d01a1daa",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "77519d66-6c6a-4664-95b5-f963d01a1daa",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "target": "6aa3e651-d718-40ad-8dd2-991ae2fc11da",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "062e07e2-43c7-48e9-aabf-a67094913ff7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "64217349-fbbd-4e66-a1e0-459875d038b4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "4d3328af-7903-4a29-8596-ae9fac26be9d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "144ea173-c154-4c12-a08f-29924423511c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "371092c8-911b-4da5-995f-33bae9ea40a4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "573597c2-8d8c-404d-987a-398fb2db8a45",
+    "target": "2912613f-aef2-41c2-b838-96f77c548432",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "77519d66-6c6a-4664-95b5-f963d01a1daa",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "062e07e2-43c7-48e9-aabf-a67094913ff7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "4d3328af-7903-4a29-8596-ae9fac26be9d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "0e573a4e-6d76-47c6-a9f8-0644591480de",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "6be08380-a5e9-4fe8-b7f6-2f33c25e7aa5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "371092c8-911b-4da5-995f-33bae9ea40a4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "144ea173-c154-4c12-a08f-29924423511c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "b98eb123-f767-4fa8-a8e7-8cb3b9350658",
+    "target": "64217349-fbbd-4e66-a1e0-459875d038b4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "beed6b52-3573-4f11-abfd-0a23d13c2a54",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "beed6b52-3573-4f11-abfd-0a23d13c2a54",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "beed6b52-3573-4f11-abfd-0a23d13c2a54",
+    "target": "15e7ad48-3f27-45f0-89d2-64dac5c84aa3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "beed6b52-3573-4f11-abfd-0a23d13c2a54",
+    "target": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "beed6b52-3573-4f11-abfd-0a23d13c2a54",
+    "target": "77519d66-6c6a-4664-95b5-f963d01a1daa",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "beed6b52-3573-4f11-abfd-0a23d13c2a54",
+    "target": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "beed6b52-3573-4f11-abfd-0a23d13c2a54",
+    "target": "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "beed6b52-3573-4f11-abfd-0a23d13c2a54",
+    "target": "64217349-fbbd-4e66-a1e0-459875d038b4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "beed6b52-3573-4f11-abfd-0a23d13c2a54",
+    "target": "144ea173-c154-4c12-a08f-29924423511c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "beed6b52-3573-4f11-abfd-0a23d13c2a54",
+    "target": "2912613f-aef2-41c2-b838-96f77c548432",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "5dcba816-8eb0-480a-bdd3-c08cee6e3bd5",
+    "target": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "5dcba816-8eb0-480a-bdd3-c08cee6e3bd5",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "5dcba816-8eb0-480a-bdd3-c08cee6e3bd5",
+    "target": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "5dcba816-8eb0-480a-bdd3-c08cee6e3bd5",
+    "target": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "5dcba816-8eb0-480a-bdd3-c08cee6e3bd5",
+    "target": "6be08380-a5e9-4fe8-b7f6-2f33c25e7aa5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "target": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "target": "15e7ad48-3f27-45f0-89d2-64dac5c84aa3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "target": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "target": "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "target": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ameaça de Márcio leva Tânia a buscar ajuda em Silvana."
+   },
+   {
+    "source": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "target": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A exigência de Márcio é o pano de fundo que Silvana tenta neutralizar."
+   },
+   {
+    "source": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "target": "a7885b02-3115-450c-a250-0e9ba7824a39",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A chantagem de Márcio com a folha original criou a urgência de esconder as notas verdadeiras."
+   },
+   {
+    "source": "54f5019c-a25b-413b-ad68-f5c8e12ed16e",
+    "target": "fc298f92-504d-448f-9bca-edeb609448de",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A chantagem iniciada por Márcio é o que sustenta a troca da folha pela promoção."
+   },
+   {
+    "source": "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+    "target": "6aa3e651-d718-40ad-8dd2-991ae2fc11da",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "target": "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "target": "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "target": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "target": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "target": "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "target": "062e07e2-43c7-48e9-aabf-a67094913ff7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "target": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Tânia contou a Silvana a chantagem de Márcio, levando Silvana a agir para contê-la."
+   },
+   {
+    "source": "1dfa1996-06e4-4f22-b8c0-b9bd421c033a",
+    "target": "fc298f92-504d-448f-9bca-edeb609448de",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Foi Tânia quem levou a Silvana a chantageada e abriu caminho para o acordo."
+   },
+   {
+    "source": "062e07e2-43c7-48e9-aabf-a67094913ff7",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "062e07e2-43c7-48e9-aabf-a67094913ff7",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "062e07e2-43c7-48e9-aabf-a67094913ff7",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "062e07e2-43c7-48e9-aabf-a67094913ff7",
+    "target": "6aa3e651-d718-40ad-8dd2-991ae2fc11da",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "target": "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "target": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "target": "062e07e2-43c7-48e9-aabf-a67094913ff7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "target": "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "target": "64217349-fbbd-4e66-a1e0-459875d038b4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "target": "fc298f92-504d-448f-9bca-edeb609448de",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Silvana ofereceu a promoção condicionada à entrega da folha original, e Márcio vem cobrar o acordo diante do prazo."
+   },
+   {
+    "source": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "target": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O acordo que Silvana ofereceu a Márcio é o que trouxe a folha original para as mãos dela."
+   },
+   {
+    "source": "d62d5386-a246-4aef-a573-d93d942a4a40",
+    "target": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A oferta de promoção condicionada à entrega da folha tornou possível a cobrança pelo cumprimento da promessa."
+   },
+   {
+    "source": "64217349-fbbd-4e66-a1e0-459875d038b4",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "64217349-fbbd-4e66-a1e0-459875d038b4",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "64217349-fbbd-4e66-a1e0-459875d038b4",
+    "target": "6aa3e651-d718-40ad-8dd2-991ae2fc11da",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6c317cc4-a04c-407c-a4a3-0e8581d6d46e",
+    "target": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6c317cc4-a04c-407c-a4a3-0e8581d6d46e",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6c317cc4-a04c-407c-a4a3-0e8581d6d46e",
+    "target": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6c317cc4-a04c-407c-a4a3-0e8581d6d46e",
+    "target": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "6c317cc4-a04c-407c-a4a3-0e8581d6d46e",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6c317cc4-a04c-407c-a4a3-0e8581d6d46e",
+    "target": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6c317cc4-a04c-407c-a4a3-0e8581d6d46e",
+    "target": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência de Rebeca de ver o registro de notas antes do fechamento leva Silvana a agir para bloquear o acesso."
+   },
+   {
+    "source": "6c317cc4-a04c-407c-a4a3-0e8581d6d46e",
+    "target": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "O pedido de Rebeca por revisão de nota é o que torna crível a ameaça de levar a ela a informação sobre a nota original."
+   },
+   {
+    "source": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "target": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "target": "8a44a384-87fd-4ebd-b97e-47f8c54a02ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "target": "066e6628-ca06-4d16-8aec-50c66614f666",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "target": "af05c87a-70f6-4e95-8bb1-5ed727599472",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+    "target": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+    "target": "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+    "target": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+    "target": "4d3328af-7903-4a29-8596-ae9fac26be9d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+    "target": "a7885b02-3115-450c-a250-0e9ba7824a39",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Silvana ordenou que Tânia trocasse o registro por um substituto antes do fechamento da matrícula."
+   },
+   {
+    "source": "ccf051dc-5579-4e83-9b09-b37fe0935144",
+    "target": "9b33842b-5a10-49fb-b523-10604589fdfd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Silvana ordenou a Tânia que negasse a Rebeca o acesso ao registro de notas antes do fechamento da matrícula."
+   },
+   {
+    "source": "4d3328af-7903-4a29-8596-ae9fac26be9d",
+    "target": "8a44a384-87fd-4ebd-b97e-47f8c54a02ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4d3328af-7903-4a29-8596-ae9fac26be9d",
+    "target": "066e6628-ca06-4d16-8aec-50c66614f666",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4d3328af-7903-4a29-8596-ae9fac26be9d",
+    "target": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4d3328af-7903-4a29-8596-ae9fac26be9d",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4d3328af-7903-4a29-8596-ae9fac26be9d",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a7885b02-3115-450c-a250-0e9ba7824a39",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a7885b02-3115-450c-a250-0e9ba7824a39",
+    "target": "066e6628-ca06-4d16-8aec-50c66614f666",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a7885b02-3115-450c-a250-0e9ba7824a39",
+    "target": "4d3328af-7903-4a29-8596-ae9fac26be9d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7885b02-3115-450c-a250-0e9ba7824a39",
+    "target": "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7885b02-3115-450c-a250-0e9ba7824a39",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7885b02-3115-450c-a250-0e9ba7824a39",
+    "target": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7885b02-3115-450c-a250-0e9ba7824a39",
+    "target": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a7885b02-3115-450c-a250-0e9ba7824a39",
+    "target": "0e573a4e-6d76-47c6-a9f8-0644591480de",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a7885b02-3115-450c-a250-0e9ba7824a39",
+    "target": "9b33842b-5a10-49fb-b523-10604589fdfd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O registro já havia sido trocado por um substituto, o que permitia a Tânia negar o acesso sem risco de exibir as notas originais."
+   },
+   {
+    "source": "0e573a4e-6d76-47c6-a9f8-0644591480de",
+    "target": "066e6628-ca06-4d16-8aec-50c66614f666",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0e573a4e-6d76-47c6-a9f8-0644591480de",
+    "target": "8a44a384-87fd-4ebd-b97e-47f8c54a02ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9b33842b-5a10-49fb-b523-10604589fdfd",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9b33842b-5a10-49fb-b523-10604589fdfd",
+    "target": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9b33842b-5a10-49fb-b523-10604589fdfd",
+    "target": "4d3328af-7903-4a29-8596-ae9fac26be9d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9b33842b-5a10-49fb-b523-10604589fdfd",
+    "target": "0e573a4e-6d76-47c6-a9f8-0644591480de",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9b33842b-5a10-49fb-b523-10604589fdfd",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9b33842b-5a10-49fb-b523-10604589fdfd",
+    "target": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9b33842b-5a10-49fb-b523-10604589fdfd",
+    "target": "65cffe16-4985-4fa4-92c1-858073cc3205",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9b33842b-5a10-49fb-b523-10604589fdfd",
+    "target": "6be08380-a5e9-4fe8-b7f6-2f33c25e7aa5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6be08380-a5e9-4fe8-b7f6-2f33c25e7aa5",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6be08380-a5e9-4fe8-b7f6-2f33c25e7aa5",
+    "target": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6be08380-a5e9-4fe8-b7f6-2f33c25e7aa5",
+    "target": "af05c87a-70f6-4e95-8bb1-5ed727599472",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6be08380-a5e9-4fe8-b7f6-2f33c25e7aa5",
+    "target": "066e6628-ca06-4d16-8aec-50c66614f666",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6be08380-a5e9-4fe8-b7f6-2f33c25e7aa5",
+    "target": "8a44a384-87fd-4ebd-b97e-47f8c54a02ca",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fc298f92-504d-448f-9bca-edeb609448de",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fc298f92-504d-448f-9bca-edeb609448de",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fc298f92-504d-448f-9bca-edeb609448de",
+    "target": "15e7ad48-3f27-45f0-89d2-64dac5c84aa3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fc298f92-504d-448f-9bca-edeb609448de",
+    "target": "a106ded7-5776-48fa-ae58-b4a11a7d6100",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fc298f92-504d-448f-9bca-edeb609448de",
+    "target": "64217349-fbbd-4e66-a1e0-459875d038b4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fc298f92-504d-448f-9bca-edeb609448de",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fc298f92-504d-448f-9bca-edeb609448de",
+    "target": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fc298f92-504d-448f-9bca-edeb609448de",
+    "target": "144ea173-c154-4c12-a08f-29924423511c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "fc298f92-504d-448f-9bca-edeb609448de",
+    "target": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Com a folha original já em suas mãos, Silvana não precisa mais pagar a promoção e decide comunicar isso a Tânia."
+   },
+   {
+    "source": "144ea173-c154-4c12-a08f-29924423511c",
+    "target": "6aa3e651-d718-40ad-8dd2-991ae2fc11da",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "144ea173-c154-4c12-a08f-29924423511c",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "144ea173-c154-4c12-a08f-29924423511c",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "target": "8023afde-d335-4e3b-aec6-639f27be7331",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "target": "144ea173-c154-4c12-a08f-29924423511c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "target": "144ea173-c154-4c12-a08f-29924423511c",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "target": "64217349-fbbd-4e66-a1e0-459875d038b4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "target": "64217349-fbbd-4e66-a1e0-459875d038b4",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "target": "4c3e9aa7-15f4-4ee1-8160-6afee0008cf0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "target": "062e07e2-43c7-48e9-aabf-a67094913ff7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "target": "4d3328af-7903-4a29-8596-ae9fac26be9d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "target": "371092c8-911b-4da5-995f-33bae9ea40a4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "8481eded-baa9-45e3-a125-bb1a808d1171",
+    "target": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Márcio entregou a folha exigindo a promoção efetivada e, sem sinal de que ela tenha sido assinada, volta a cobrar."
+   },
+   {
+    "source": "371092c8-911b-4da5-995f-33bae9ea40a4",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "371092c8-911b-4da5-995f-33bae9ea40a4",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "371092c8-911b-4da5-995f-33bae9ea40a4",
+    "target": "6aa3e651-d718-40ad-8dd2-991ae2fc11da",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "371092c8-911b-4da5-995f-33bae9ea40a4",
+    "target": "066e6628-ca06-4d16-8aec-50c66614f666",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "target": "134519a3-292e-4a57-9e04-6f0d1040bd89",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "target": "15e7ad48-3f27-45f0-89d2-64dac5c84aa3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "target": "144ea173-c154-4c12-a08f-29924423511c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "target": "64217349-fbbd-4e66-a1e0-459875d038b4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "target": "1d932dc8-c087-43cf-9358-e828e99ae2d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "target": "79b9f6c5-2e8f-4a10-9fcf-fcdb3acd98ed",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "target": "2912613f-aef2-41c2-b838-96f77c548432",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c074ec9a-f274-403d-a2ff-4dee01ff455d",
+    "target": "2912613f-aef2-41c2-b838-96f77c548432",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2912613f-aef2-41c2-b838-96f77c548432",
+    "target": "27ef275d-d07e-4674-b3d4-bb30a6b2d7c8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2912613f-aef2-41c2-b838-96f77c548432",
+    "target": "dc44ba7f-9d4d-4629-a055-ed400563afee",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2912613f-aef2-41c2-b838-96f77c548432",
+    "target": "93bf9f53-4878-4de2-9a31-dffdc9e0adb8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2912613f-aef2-41c2-b838-96f77c548432",
+    "target": "af05c87a-70f6-4e95-8bb1-5ed727599472",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2912613f-aef2-41c2-b838-96f77c548432",
+    "target": "6aa3e651-d718-40ad-8dd2-991ae2fc11da",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c33-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Daiane afirma que a água está contaminada e que Moisés sabe disso, mas a premissa reserva esse segredo a Paula e Moisés e nenhum parágrafo mostra Daiane descobrindo-o."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Paula reage à falsificação como uma nova revelação, embora Daiane já a tenha informado disso no §3 e ela tenha confirmado os dados no §4."
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c11-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Sabina passa a considerar Euclides rival após a denúncia, mas Fabrício não o associou às carroças e a premissa não diz que ela conhecia seu envolvimento."
+  },
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Sabina vai diretamente ao porão de Laura para interceptar as carroças, embora nem a premissa nem o §3 mostrem que ela sabia onde elas estavam."
+  },
+  {
+   "paragraph": 6,
+   "type": "C",
+   "justification": "A descoberta das armas é apresentada como causa do fim da subordinação de Bonifácio e do comando de Sabina, mas nada mostra como ela produziu essa mudança."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Sabina passa a encarar Bonifácio como rival sem que o texto mostre que ela descobriu seu envolvimento no esquema da premissa."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Laura afirma que Sabina encontrou armas no porão, mas o §6 mostra apenas Sabina fazendo essa descoberta, sem mostrar como Laura soube dela."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c39-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "O parágrafo diz que Jonas e Romeu passaram da simples detenção à prisão, mas Ester já havia dado voz de prisão aos dois no §8."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c05-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Benedita acusa Matias de forjar o brasão, mas Silvério lhe contou apenas sobre uma farsa e mostrou o anel no §6, sem mencionar o brasão."
+  },
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "Benedita restabelece seu comando sobre Matias apenas apontando para ele, embora o §8 tenha declarado desfeita sua autoridade sobre ele e nada mostre como ela foi recuperada."
+  }
+ ]
+}

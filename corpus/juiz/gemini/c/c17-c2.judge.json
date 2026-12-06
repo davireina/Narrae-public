@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c17-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Norberto afirma saber que Anísio é o pai biológico, mas a premissa só lhe dá conhecimento de que ele próprio não é o pai, e nenhum parágrafo mostra como soube da identidade do pai biológico."
+  }
+ ]
+}

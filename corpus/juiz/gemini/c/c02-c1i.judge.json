@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c02-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Cândida afirma que Elmo armou uma emboscada para matar Dâmaso e Úrsula, mas a premissa só lhe atribui conhecimento da intenção do pai de trair Dâmaso e ficar com as terras."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Cândida menciona o plano de abrir o desfiladeiro, secreto entre Dâmaso e Elmo na premissa, sem que o texto mostre como ela soube dele; o aviso de Dâmaso no §6 não descreve esse plano."
+  }
+ ]
+}

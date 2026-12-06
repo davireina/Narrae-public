@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c36-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "E",
+   "justification": "Mauro exige a cópia de Lorena sem que a premissa ou o texto mostrem como ele soube que ela a possui."
+  },
+  {
+   "paragraph": 8,
+   "type": "C",
+   "justification": "Lorena finalmente embarca após o golpe de Vítor, embora o §3 já tenha dito que ambos embarcaram."
+  }
+ ]
+}

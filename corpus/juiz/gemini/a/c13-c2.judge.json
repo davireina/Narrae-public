@@ -1,0 +1,32 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c13-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Abílio identifica o anel como envenenado, embora a premissa atribua a Félix o conhecimento de que ele causa a cegueira e não mostre Abílio descobrindo isso."
+  },
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Félix procura sondar as suspeitas de Ludmila sobre a fraqueza do rei, mas o texto não mostra como ele soube delas, expressas a Natália no §1."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Félix e Ludmila tornam-se rivais declarados, embora ela esteja escondida e nada mostre que Félix saiba que ela o observa ou desconfia dele."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Ludmila exige a verdade sobre a cegueira de Evaristo, mas até então só conhecia uma fraqueza não identificada e ouvira a referência ao anel envenenado no §6."
+  }
+ ]
+}

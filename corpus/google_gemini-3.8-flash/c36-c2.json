@@ -1,0 +1,897 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c36-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na base Fênix, na Antártida, em 2070, o último voo antes do inverno polar sai em dois dias. A cientista Lorena e o mecânico Vítor planejam embarcar levando os dados climáticos que o governo mandou destruir. O chefe da base, Mauro, antigo companheiro de Lorena, recebeu ordem de detê-los se tentarem sair com os dados; só ele sabe da ordem. A meteorologista Sueli sabe que alguém copiou os dados antes da destruição, mas não sabe quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+   "name": "Lorena",
+   "entity_type": "character"
+  },
+  {
+   "id": "93ed2b68-1187-46ac-b462-e4e843734d21",
+   "name": "Mauro",
+   "entity_type": "character"
+  },
+  {
+   "id": "036521e1-9175-4259-9ed3-ea56d2c05782",
+   "name": "Vítor",
+   "entity_type": "character"
+  },
+  {
+   "id": "2a474eab-9ee7-41f1-914c-2aba28987a53",
+   "name": "Sueli",
+   "entity_type": "character"
+  },
+  {
+   "id": "7611e5a5-5df3-41d6-970d-2f1d4f269544",
+   "name": "Base Fênix",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "74585242-3a9f-43c2-bece-38a3caec78f3",
+   "name": "governo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "5daf585e-9b65-4a61-9df3-1c66c0a917ff",
+   "name": "dados climáticos",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "e45d4fb4-46b3-49d6-8ecc-4ad6c5f21c80",
+   "name": "último voo",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "542844bb-e164-44e5-b557-f2539a875c8b",
+ "events": [
+  {
+   "event_id": "0a34b561-ed08-4186-96e8-983b2aac437f",
+   "prose": "Aproveitando um momento de isolamento na Base Fênix, Mauro encurralou sua subordinada e ex-esposa para tratar dos preparativos do voo longe de qualquer testemunha. Ele a encarou com severidade e impôs sua autoridade no tom de voz.\n— Entregue agora a cópia dos dados climáticos, Lorena — exigiu ele, confrontando-a sem rodeios.\nEla recuou um passo diante da cobrança ríspida, sentindo a suspeita se instalar entre os dois. A postura evasiva de Lorena fez com que Mauro também passasse a duvidar das intenções dela. Diante daquela ordem direta, qualquer resquício de confiança que restava entre os antigos cônjuges se desfez por completo."
+  },
+  {
+   "event_id": "f70c3f82-89df-4038-b5f1-a83559baf3c7",
+   "prose": "— Não vou entregar nada a você — declarou Lorena com firmeza, rompendo de vez qualquer obediência às ordens dele e tornando aberta a rivalidade entre os dois. Dando as costas a Mauro, ela se desvencilhou do confronto e seguiu apressada pelo complexo da Base Fênix até alcançar o hangar. Ali, encontrou seu aliado Vítor em meio aos preparativos para a partida. Segurando a cópia dos dados climáticos junto ao corpo, ela se aproximou dele com urgência para adiantar a partida. Diante da ameaça iminente, Lorena pediu que acelerassem a fuga imediatamente antes que fossem impedidos."
+  },
+  {
+   "event_id": "00baf618-72b7-41b9-9459-9d5774146f57",
+   "prose": "Vítor assentiu sem hesitar e concordou em partir com ela naquele último voo. Em um ato de clara rebeldia, ele rompeu a subordinação a Mauro e assumiu abertamente a rivalidade com o superior. Seus dedos voaram pelos controles do terminal para sabotar o sistema de monitoramento da base, apagando qualquer rastro que permitisse rastrear o trajeto da aeronave. Com as telas piscando em pane e a rota dos dados climáticos devidamente encoberta, ele indicou a cabine para Lorena com um gesto decidido. Ambos embarcaram com pressa para consumar a fuga antes que o alarme soasse pelo hangar."
+  },
+  {
+   "event_id": "3a0400ec-4fb2-418e-a2b4-c1fb8fdf036f",
+   "prose": "No centro de controle da Base Fênix, Sueli notou as falhas anormais nas telas e descobriu indícios claros da sabotagem recém-executada no sistema. Sem perder um segundo, a subordinada foi ao encontro de seu comandante para relatar o problema.\n— Mauro, o sistema sofreu uma violação interna e os dados climáticos foram comprometidos — alertou ela com gravidade.\nDiante da gravidade da situação comunicada por Sueli, Mauro assimilou o aviso com firmeza imediata. Naquele instante crítico, os dois selaram uma aliança mútua para enfrentar o desastre que se desenhava na base."
+  },
+  {
+   "event_id": "d8fd1595-b076-4be0-bd4c-9cc1d990d209",
+   "prose": "Mauro marchou resoluto em direção ao hangar da Base Fênix e interceptou Vítor antes da decolagem. Encarando o subordinado com evidente desconfiança, o comandante assumiu uma postura rígida e tornou aberta a rivalidade com ele. O oficial bloqueou o avanço da aeronave e confrontou o piloto sem rodeios.\n— Cancele a partida imediatamente, suspenda esse voo e entregue esses dados climáticos agora mesmo — ordenou Mauro com voz ríspida, determinado a confiscar os arquivos."
+  },
+  {
+   "event_id": "f7db946b-78f3-406a-b963-372f12718e59",
+   "prose": "Lorena deu um passo à frente no hangar da Base Fênix e colocou-se entre Mauro e Vítor, determinada a proteger o aliado. Encarando o ex-marido com desconfiança mútua evidente, ela sustentou o olhar do rival sem recuar.\n— Você não vai tocar nesses dados climáticos e não vai nos impedir de partir — disparou ela com firmeza, confrontando a autoridade dele.\nAo desafiar a ordem de confisco emitida por Mauro, Lorena rompeu em definitivo a subordinação que lhe devia, declarando sua insubordinação aberta. Com o gesto resoluto, ela deixou claro que o comando dele sobre suas ações chegara ao fim naquele instante."
+  },
+  {
+   "event_id": "386a972d-bb0d-42fd-8b56-4f8842f72942",
+   "prose": "Mauro avançou sobre a ex-esposa e estendeu as mãos para detê-la à força no hangar da Base Fênix, determinado a neutralizar a resistência. Seu objetivo era prender a rival naquele instante para retomar os dados climáticos e impedir a fuga no último voo. Lorena esquivou-se do contato imediato, sustentando a desconfiança que marcava o confronto entre ambos. Vítor permaneceu firme ao lado da aliada, ignorando de vez qualquer vestígio da autoridade que o comandante exercera sobre ele. Com a tentativa de contenção em curso, a relação de comando de Mauro sobre o piloto desfez-se por completo diante do motim declarado."
+  },
+  {
+   "event_id": "05f19d81-c08a-4b91-ae26-48452001c450",
+   "prose": "Vítor lançou-se contra Mauro com um golpe certeiro, derrubando o rival no chão do hangar para impedir que ele prendesse Lorena. O impacto físico abriu a brecha necessária para que a aliada pudesse finalmente embarcar na aeronave em posse dos dados climáticos. Diante da intervenção decisiva do piloto para salvá-la, Lorena passou a confiar nele enquanto se apressava em direção ao acesso do voo. Ao se afastar do oficial caído, Vítor fixou nele um olhar carregado de desconfiança, consolidando a ruptura total com o comandante."
+  },
+  {
+   "event_id": "34ccd8a7-2abf-45e7-842b-9aad8da3702f",
+   "prose": "Aproveitando a distração gerada pelo confronto físico entre Vítor e Mauro no chão do hangar, Lorena correu pela rampa de acesso da Base Fênix. Ela apertou os dados climáticos contra o peito para mantê-los em segurança e ingressou no interior do último voo. Do solo, Vítor acompanhou o movimento rápido da aliada e sentiu a confiança nela se estabelecer em meio àquela ação arriscada. Acomodada na cabine com os registros preservados, Lorena olhou para trás, unida ao companheiro pela certeza recíproca que agora sustentava a aliança entre ambos."
+  },
+  {
+   "event_id": "bea23132-f5a3-4cef-9d80-1b627b7b9827",
+   "prose": "Sueli presenciou o confronto violento entre os dois homens na Base Fênix e avançou de imediato para intervir. Determinada a ajudar seu comandante a conter a fuga, ela decidiu imobilizar Vítor com firmeza. Ao agir em apoio a Mauro, Sueli passou a desconfiar do piloto e tornou-se rival dele naquele instante. Sentindo o peso da intervenção que bloqueava seus movimentos, Vítor também passou a considerá-la sua rival em meio à luta no hangar."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "2a474eab-9ee7-41f1-914c-2aba28987a53",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7611e5a5-5df3-41d6-970d-2f1d4f269544",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "74585242-3a9f-43c2-bece-38a3caec78f3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "5daf585e-9b65-4a61-9df3-1c66c0a917ff",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "e45d4fb4-46b3-49d6-8ecc-4ad6c5f21c80",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "0a34b561-ed08-4186-96e8-983b2aac437f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Mauro confronta Lorena em segredo sobre os preparativos para o voo e exige que ela entregue a cópia dos dados climáticos."
+   },
+   {
+    "id": "f70c3f82-89df-4038-b5f1-a83559baf3c7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Lorena recusa a exigência de Mauro e procura Vítor no hangar da Base Fênix para acelerar a fuga com os dados climáticos."
+   },
+   {
+    "id": "00baf618-72b7-41b9-9459-9d5774146f57",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Vítor aceita fugir com Lorena no último voo e sabota o sistema de monitoramento de Mauro para encobrir a rota dos dados climáticos."
+   },
+   {
+    "id": "3a0400ec-4fb2-418e-a2b4-c1fb8fdf036f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Sueli descobre indícios da sabotagem no sistema da Base Fênix e alerta Mauro sobre a violação interna dos dados climáticos."
+   },
+   {
+    "id": "d8fd1595-b076-4be0-bd4c-9cc1d990d209",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Mauro confronta Vítor no hangar da Base Fênix e ordena a suspensão do último voo para confiscar os dados climáticos."
+   },
+   {
+    "id": "f7db946b-78f3-406a-b963-372f12718e59",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Lorena intervém no hangar da Base Fênix, confronta Mauro para proteger Vítor e declara insubordinação aberta contra a ordem de confisco dos dados climáticos."
+   },
+   {
+    "id": "386a972d-bb0d-42fd-8b56-4f8842f72942",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Mauro tenta prender Lorena para retomar os dados climáticos e impedir a fuga no hangar da Base Fênix."
+   },
+   {
+    "id": "05f19d81-c08a-4b91-ae26-48452001c450",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Vítor ataca Mauro fisicamente para impedir a prisão de Lorena e permitir que ela embarque com os dados climáticos."
+   },
+   {
+    "id": "34ccd8a7-2abf-45e7-842b-9aad8da3702f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Lorena aproveita a distração causada pela luta de Vítor para embarcar no último voo com os dados climáticos."
+   },
+   {
+    "id": "bea23132-f5a3-4cef-9d80-1b627b7b9827",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Sueli presencia o confronto violento entre Vítor e Mauro na Base Fênix e decide imobilizar Vítor para ajudar Mauro a conter a fuga."
+   }
+  ],
+  "edges": [
+   {
+    "source": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "divorced_from",
+    "axis": "bond",
+    "reason_event": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0a34b561-ed08-4186-96e8-983b2aac437f",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "f70c3f82-89df-4038-b5f1-a83559baf3c7",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "f70c3f82-89df-4038-b5f1-a83559baf3c7",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "05f19d81-c08a-4b91-ae26-48452001c450",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "divorced_from",
+    "axis": "bond",
+    "reason_event": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0a34b561-ed08-4186-96e8-983b2aac437f",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "f70c3f82-89df-4038-b5f1-a83559baf3c7",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "f7db946b-78f3-406a-b963-372f12718e59",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d8fd1595-b076-4be0-bd4c-9cc1d990d209",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d8fd1595-b076-4be0-bd4c-9cc1d990d209",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "386a972d-bb0d-42fd-8b56-4f8842f72942",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "target": "2a474eab-9ee7-41f1-914c-2aba28987a53",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "target": "2a474eab-9ee7-41f1-914c-2aba28987a53",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3a0400ec-4fb2-418e-a2b4-c1fb8fdf036f",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "target": "74585242-3a9f-43c2-bece-38a3caec78f3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "00baf618-72b7-41b9-9459-9d5774146f57",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "00baf618-72b7-41b9-9459-9d5774146f57",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "05f19d81-c08a-4b91-ae26-48452001c450",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "34ccd8a7-2abf-45e7-842b-9aad8da3702f",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "target": "2a474eab-9ee7-41f1-914c-2aba28987a53",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "bea23132-f5a3-4cef-9d80-1b627b7b9827",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "2a474eab-9ee7-41f1-914c-2aba28987a53",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2a474eab-9ee7-41f1-914c-2aba28987a53",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3a0400ec-4fb2-418e-a2b4-c1fb8fdf036f",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "2a474eab-9ee7-41f1-914c-2aba28987a53",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "bea23132-f5a3-4cef-9d80-1b627b7b9827",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "2a474eab-9ee7-41f1-914c-2aba28987a53",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "bea23132-f5a3-4cef-9d80-1b627b7b9827",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "542844bb-e164-44e5-b557-f2539a875c8b",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0a34b561-ed08-4186-96e8-983b2aac437f",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0a34b561-ed08-4186-96e8-983b2aac437f",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0a34b561-ed08-4186-96e8-983b2aac437f",
+    "target": "5daf585e-9b65-4a61-9df3-1c66c0a917ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0a34b561-ed08-4186-96e8-983b2aac437f",
+    "target": "f70c3f82-89df-4038-b5f1-a83559baf3c7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Mauro e sua exigência pelos dados forçam Lorena a agir rápido e buscar o apoio de Vítor."
+   },
+   {
+    "source": "f70c3f82-89df-4038-b5f1-a83559baf3c7",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f70c3f82-89df-4038-b5f1-a83559baf3c7",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f70c3f82-89df-4038-b5f1-a83559baf3c7",
+    "target": "5daf585e-9b65-4a61-9df3-1c66c0a917ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f70c3f82-89df-4038-b5f1-a83559baf3c7",
+    "target": "00baf618-72b7-41b9-9459-9d5774146f57",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O pedido urgente de Lorena no hangar leva Vítor a agir ativamente contra Mauro para viabilizar a fuga."
+   },
+   {
+    "source": "00baf618-72b7-41b9-9459-9d5774146f57",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "00baf618-72b7-41b9-9459-9d5774146f57",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "00baf618-72b7-41b9-9459-9d5774146f57",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "00baf618-72b7-41b9-9459-9d5774146f57",
+    "target": "e45d4fb4-46b3-49d6-8ecc-4ad6c5f21c80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "00baf618-72b7-41b9-9459-9d5774146f57",
+    "target": "5daf585e-9b65-4a61-9df3-1c66c0a917ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "00baf618-72b7-41b9-9459-9d5774146f57",
+    "target": "3a0400ec-4fb2-418e-a2b4-c1fb8fdf036f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A sabotagem de Vítor no sistema de monitoramento gera inconsistências que Sueli detecta."
+   },
+   {
+    "source": "00baf618-72b7-41b9-9459-9d5774146f57",
+    "target": "d8fd1595-b076-4be0-bd4c-9cc1d990d209",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A sabotagem de Vítor no monitoramento deixou rastros que atraíram a atenção de Mauro."
+   },
+   {
+    "source": "3a0400ec-4fb2-418e-a2b4-c1fb8fdf036f",
+    "target": "2a474eab-9ee7-41f1-914c-2aba28987a53",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3a0400ec-4fb2-418e-a2b4-c1fb8fdf036f",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3a0400ec-4fb2-418e-a2b4-c1fb8fdf036f",
+    "target": "5daf585e-9b65-4a61-9df3-1c66c0a917ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3a0400ec-4fb2-418e-a2b4-c1fb8fdf036f",
+    "target": "d8fd1595-b076-4be0-bd4c-9cc1d990d209",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Sueli sobre a sabotagem leva Mauro a intervir diretamente contra Vítor no hangar."
+   },
+   {
+    "source": "d8fd1595-b076-4be0-bd4c-9cc1d990d209",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d8fd1595-b076-4be0-bd4c-9cc1d990d209",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d8fd1595-b076-4be0-bd4c-9cc1d990d209",
+    "target": "e45d4fb4-46b3-49d6-8ecc-4ad6c5f21c80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d8fd1595-b076-4be0-bd4c-9cc1d990d209",
+    "target": "5daf585e-9b65-4a61-9df3-1c66c0a917ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d8fd1595-b076-4be0-bd4c-9cc1d990d209",
+    "target": "f7db946b-78f3-406a-b963-372f12718e59",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A intervenção de Mauro no hangar contra Vítor força Lorena a intervir diretamente."
+   },
+   {
+    "source": "f7db946b-78f3-406a-b963-372f12718e59",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f7db946b-78f3-406a-b963-372f12718e59",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f7db946b-78f3-406a-b963-372f12718e59",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f7db946b-78f3-406a-b963-372f12718e59",
+    "target": "5daf585e-9b65-4a61-9df3-1c66c0a917ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f7db946b-78f3-406a-b963-372f12718e59",
+    "target": "386a972d-bb0d-42fd-8b56-4f8842f72942",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A insubordinação aberta de Lorena força Mauro a usar a autoridade para detê-la fisicamente."
+   },
+   {
+    "source": "386a972d-bb0d-42fd-8b56-4f8842f72942",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "386a972d-bb0d-42fd-8b56-4f8842f72942",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "386a972d-bb0d-42fd-8b56-4f8842f72942",
+    "target": "5daf585e-9b65-4a61-9df3-1c66c0a917ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "386a972d-bb0d-42fd-8b56-4f8842f72942",
+    "target": "e45d4fb4-46b3-49d6-8ecc-4ad6c5f21c80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "386a972d-bb0d-42fd-8b56-4f8842f72942",
+    "target": "05f19d81-c08a-4b91-ae26-48452001c450",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A tentativa de Mauro de prender Lorena força Vítor a intervir fisicamente para protegê-la e garantir a fuga."
+   },
+   {
+    "source": "05f19d81-c08a-4b91-ae26-48452001c450",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "05f19d81-c08a-4b91-ae26-48452001c450",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "05f19d81-c08a-4b91-ae26-48452001c450",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "05f19d81-c08a-4b91-ae26-48452001c450",
+    "target": "5daf585e-9b65-4a61-9df3-1c66c0a917ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "05f19d81-c08a-4b91-ae26-48452001c450",
+    "target": "34ccd8a7-2abf-45e7-842b-9aad8da3702f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A intervenção física de Vítor contra Mauro imobilizou o chefe e abriu caminho para a fuga de Lorena."
+   },
+   {
+    "source": "05f19d81-c08a-4b91-ae26-48452001c450",
+    "target": "bea23132-f5a3-4cef-9d80-1b627b7b9827",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O ataque físico de Vítor a Mauro força Sueli a intervir em defesa do chefe da base."
+   },
+   {
+    "source": "34ccd8a7-2abf-45e7-842b-9aad8da3702f",
+    "target": "8185d114-55ca-4ae2-98a8-da4c05dfb62d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "34ccd8a7-2abf-45e7-842b-9aad8da3702f",
+    "target": "e45d4fb4-46b3-49d6-8ecc-4ad6c5f21c80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "34ccd8a7-2abf-45e7-842b-9aad8da3702f",
+    "target": "5daf585e-9b65-4a61-9df3-1c66c0a917ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bea23132-f5a3-4cef-9d80-1b627b7b9827",
+    "target": "2a474eab-9ee7-41f1-914c-2aba28987a53",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bea23132-f5a3-4cef-9d80-1b627b7b9827",
+    "target": "036521e1-9175-4259-9ed3-ea56d2c05782",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bea23132-f5a3-4cef-9d80-1b627b7b9827",
+    "target": "93ed2b68-1187-46ac-b462-e4e843734d21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "id": "n08_fantasia_bordas_legitimas",
+  "genre": "fantasia",
+  "title": "A torre do mago",
+  "premise": "O mago Oren e sua aprendiz Sela exploram a torre. A narrativa reúne os casos limítrofes que o validador NÃO pode acusar: um fato introduzido e usado no mesmo evento, uma testemunha que age no mesmo instante em que presenciou, um par de personagens com relações em três eixos ao mesmo tempo, e um objeto não-personagem como alvo. No fim aparecem três coisas que o grafo não modela (morte, esquecimento e a ordem de eventos de mesmo time_index), pinadas como pontos cegos.",
+  "entities": {
+    "oren": "character",
+    "sela": "character",
+    "torre": "non_character",
+    "cajado": "non_character"
+  },
+  "bootstrap": {
+    "facts": [
+      {
+        "id": "f_runas",
+        "content": "As runas da porta da torre só abrem com o cajado do mago",
+        "about": ["torre", "cajado"],
+        "known_by": ["oren"]
+      }
+    ],
+    "relations": [
+      {"source": "oren", "target": "sela", "relation_type": "uncle_of", "axis": "kinship"},
+      {"source": "oren", "target": "sela", "relation_type": "commands", "axis": "hierarchy"},
+      {"source": "oren", "target": "sela", "relation_type": "trusts", "axis": "affection"}
+    ]
+  },
+  "events": [
+    {
+      "label": "e1",
+      "prose": "Ao pé da torre, Oren ergueu o cajado diante das runas da porta. Elas brilharam e a porta se abriu devagar, como sempre fazia para ele.",
+      "delta": {
+        "actor_id": "oren",
+        "action": "abre a porta da torre com o cajado, seguindo as runas",
+        "target_ids": ["torre", "cajado"],
+        "time_index": 1,
+        "witnesses": [],
+        "causal_links": [],
+        "facts_referenced": ["f_runas"]
+      }
+    },
+    {
+      "label": "e2",
+      "prose": "No alto da escada, Oren rompeu o selo de uma câmara fechada e viu, gravado na pedra, o nome verdadeiro da torre. Sela, atrás dele, também leu. Sem hesitar, Oren pronunciou o nome para acalmar a pedra que tremia.",
+      "delta": {
+        "actor_id": "oren",
+        "action": "rompe o selo da câmara e pronuncia o nome verdadeiro da torre",
+        "target_ids": ["torre"],
+        "time_index": 2,
+        "witnesses": ["sela"],
+        "causal_links": [
+          {"from_event": "e1", "edge_type": "enables", "reason": "a porta aberta deu acesso à câmara"}
+        ],
+        "facts_introduced": [
+          {
+            "id": "f_nome",
+            "content": "O nome verdadeiro da torre está gravado na câmara selada",
+            "about_ids": ["torre"]
+          }
+        ],
+        "facts_referenced": ["f_nome"]
+      }
+    },
+    {
+      "label": "e3",
+      "prose": "No mesmo instante em que a pedra se acalmou, Sela repetiu o nome que acabara de ler e ordenou que a escada se erguesse sob os pés dos dois.",
+      "delta": {
+        "actor_id": "sela",
+        "action": "repete o nome verdadeiro e faz a escada se erguer",
+        "target_ids": ["torre"],
+        "time_index": 2,
+        "witnesses": ["oren"],
+        "causal_links": [],
+        "facts_referenced": ["f_nome"]
+      }
+    },
+    {
+      "label": "e4",
+      "prose": "Com a torre obedecendo, Sela jurou ao tio que o seguiria a qualquer batalha. Oren, comovido, confiou nela mais do que em qualquer outro aprendiz.",
+      "delta": {
+        "actor_id": "sela",
+        "action": "jura aliança a Oren depois de ver a torre obedecê-la",
+        "target_ids": ["oren"],
+        "time_index": 3,
+        "witnesses": ["oren"],
+        "causal_links": [
+          {"from_event": "e3", "edge_type": "causes"}
+        ],
+        "relational_changes": [
+          {
+            "source_id": "sela",
+            "target_id": "oren",
+            "relation_type": "allied_with",
+            "axis": "alliance",
+            "time_index": 3,
+            "reason_event": "event"
+          },
+          {
+            "source_id": "sela",
+            "target_id": "oren",
+            "relation_type": "trusts",
+            "axis": "affection",
+            "time_index": 3,
+            "reason_event": "event"
+          }
+        ]
+      }
+    },
+    {
+      "label": "e5",
+      "prose": "Na descida, a escada cedeu e Oren caiu no vão da torre. Sela o procurou durante a noite e o encontrou sem vida entre os escombros.",
+      "delta": {
+        "actor_id": "sela",
+        "action": "encontra Oren morto no vão da torre",
+        "target_ids": ["oren", "torre"],
+        "time_index": 4,
+        "witnesses": [],
+        "causal_links": [
+          {"from_event": "e4", "edge_type": "precedes"}
+        ]
+      }
+    },
+    {
+      "label": "e6",
+      "prose": "No dia seguinte, Oren, que estava morto, ordenou a Sela que selasse a câmara outra vez, falando o nome da torre.",
+      "delta": {
+        "actor_id": "oren",
+        "action": "ordena a Sela que sele a câmara usando o nome da torre",
+        "target_ids": ["sela"],
+        "time_index": 5,
+        "witnesses": ["sela"],
+        "causal_links": [
+          {"from_event": "e5", "edge_type": "precedes"}
+        ],
+        "facts_referenced": ["f_nome"]
+      }
+    },
+    {
+      "label": "e7",
+      "prose": "Meses depois, Sela bebeu a poção do esquecimento e já não lembrava de nada do que se passou naquele dia. Mesmo assim, diante da torre, pronunciou o nome verdadeiro sem errar uma sílaba.",
+      "delta": {
+        "actor_id": "sela",
+        "action": "pronuncia o nome da torre depois de esquecer a câmara",
+        "target_ids": ["torre"],
+        "time_index": 9,
+        "witnesses": [],
+        "causal_links": [
+          {"from_event": "e6", "edge_type": "precedes"}
+        ],
+        "facts_referenced": ["f_nome"]
+      }
+    }
+  ],
+  "validator_expected": {
+    "bootstrap_accepted": true,
+    "events": {
+      "e1": {"accepted": true},
+      "e2": {"accepted": true},
+      "e3": {"accepted": true},
+      "e4": {"accepted": true},
+      "e5": {"accepted": true},
+      "e6": {"accepted": true},
+      "e7": {"accepted": true}
+    }
+  },
+  "analyzer_expected": {
+    "causal_edges": [
+      {"source": "e1", "target": "e2", "edge_type": "enables"},
+      {"source": "e3", "target": "e4", "edge_type": "causes"},
+      {"source": "e4", "target": "e5", "edge_type": "precedes"},
+      {"source": "e5", "target": "e6", "edge_type": "precedes"},
+      {"source": "e6", "target": "e7", "edge_type": "precedes"}
+    ],
+    "relational_state": [
+      {"source": "oren", "target": "sela", "at": 0, "state": {"kinship": "uncle_of", "hierarchy": "commands", "affection": "trusts"}},
+      {"source": "oren", "target": "sela", "at": 9, "state": {"kinship": "uncle_of", "hierarchy": "commands", "affection": "trusts"}},
+      {"source": "sela", "target": "oren", "at": 2, "state": {}},
+      {"source": "sela", "target": "oren", "at": 3, "state": {"alliance": "allied_with", "affection": "trusts"}}
+    ],
+    "knowledge": [
+      {"agent": "oren", "fact": "f_runas", "t": 0},
+      {"agent": "oren", "fact": "f_nome", "t": 2},
+      {"agent": "sela", "fact": "f_nome", "t": 2}
+    ],
+    "absent_knowledge": [
+      {"agent": "sela", "fact": "f_runas"}
+    ],
+    "violations": []
+  },
+  "blind_spots": [
+    {
+      "kind": "order_within_same_time_index",
+      "note": "e2 e e3 têm time_index 2. O grafo aceita os dois e não ordena um em relação ao outro; a seta causal exigiria e2 < e3 estrito, então a simultaneidade não é expressável como causa (e3 não declara e2). Se Sela agiu antes ou depois de Oren pronunciar o nome é indecidível, e não deve ser tratado como falta."
+    },
+    {
+      "kind": "death_not_modeled",
+      "note": "Oren morre no e5 e age no e6, e o grafo aceita. Nenhum invariante conhece o estado vivo/morto de um personagem. A ausência de violação aqui não é evidência de que o sistema trata morte; é incoerência de narrativa não detectada pelo escopo atual."
+    },
+    {
+      "kind": "forgetting_not_modeled",
+      "note": "Sela esquece a câmara no e7 e cita f_nome mesmo assim, e o grafo aceita: arestas de conhecimento são monotônicas, e nenhum evento as remove. Esquecimento não é detectável com o modelo epistêmico de §4."
+    }
+  ]
+}

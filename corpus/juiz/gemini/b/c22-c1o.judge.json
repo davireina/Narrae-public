@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c22-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Zélia afirma que Neide a enganou na assinatura, mas a premissa diz que apenas Lúcio e Neide conhecem a irregularidade, sem mostrar como Zélia a descobriu."
+  },
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Lúcio identifica Zélia como a visitante de Neide, embora no §4 Neide tenha mencionado apenas a mãe biológica, cuja identidade Zélia não contou a ninguém, conforme a premissa."
+  }
+ ]
+}

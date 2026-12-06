@@ -1,0 +1,1501 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c38-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na cidade flutuante Vértice, nas nuvens de Vênus, a eleição para administrador é em dois dias, entre Ulisses e Celina. Ulisses e a técnica Neusa sabem que o sistema de votação tem um acesso escondido que Neusa instalou a pedido dele. O administrador atual, Abraão, sabe que as reservas de oxigênio da cidade não duram mais de seis meses e não contou a ninguém. O jornalista Plínio, irmão de Neusa, sabe que alguém acessou o sistema de votação de madrugada, mas não quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+   "name": "Ulisses",
+   "entity_type": "character"
+  },
+  {
+   "id": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+   "name": "Neusa",
+   "entity_type": "character"
+  },
+  {
+   "id": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+   "name": "Plínio",
+   "entity_type": "character"
+  },
+  {
+   "id": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+   "name": "Celina",
+   "entity_type": "character"
+  },
+  {
+   "id": "7004a99b-66eb-4228-a5a7-0c8105b0e520",
+   "name": "Abraão",
+   "entity_type": "character"
+  },
+  {
+   "id": "fa96da58-467a-4d9f-af0e-c26f8c78d33e",
+   "name": "Vértice",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "90434d9d-e889-4ac8-84ab-57379ea22389",
+   "name": "Sistema de Votação",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "f9b30cc5-690b-4572-889d-1966ccab00d3",
+   "name": "Reservas de Oxigênio",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "aec80bbd-6f1d-48b8-a359-389cc0a0a1ff",
+ "events": [
+  {
+   "event_id": "974127fe-ee35-4e65-b878-893c34e758a1",
+   "prose": "Plínio procurou a irmã em Vértice com uma inquietação evidente nos passos firmes. Ele se aproximou de Neusa e a confrontou diretamente sobre a grave irregularidade que havia descoberto.\n— Alguém acessou o sistema de votação durante a madrugada — revelou ele, encarando-a com seriedade.\nDepositando sua confiança na irmã diante daquela crise, Plínio pediu que ela usasse suas habilidades técnicas para investigar o ocorrido.\n— Preciso que você analise os registros de acesso e descubra quem entrou ali — solicitou ele, esperando obter respostas claras a partir da perícia de Neusa."
+  },
+  {
+   "event_id": "1799b1f9-8872-496f-83a1-62af7d670ad6",
+   "prose": "Logo após a conversa com o irmão, Neusa foi ao encontro de Ulisses em segredo em Vértice, certificando-se de que estivessem a sós. Diante de seu aliado, ela foi direto ao ponto sobre o perigo que se aproximava.\n— Plínio descobriu que alguém acessou o sistema de votação durante a madrugada — avisou ela, medindo o peso de cada palavra.\nUlisses a ouviu com atenção enquanto ela detalhava a situação.\n— Ele veio até mim e me pediu ajuda técnica para descobrir quem entrou no sistema — completou Neusa, alertando-o de que o irmão já estava investigando o ocorrido."
+  },
+  {
+   "event_id": "2b54d1f8-ca31-44a7-936f-cae3a9caa4af",
+   "prose": "Ulisses absorveu o alerta com frieza calculada, compreendendo de imediato o risco que a investigação de Plínio representava para ambos. Sem hesitar, ele se voltou para Neusa com uma determinação inflexível no olhar.\n— Apague os registros de auditoria do sistema de votação para despistar Plínio — ordenou ele, sem margem para recusas.\nCom essa instrução taxativa, Ulisses exigiu que a aliada eliminasse qualquer vestígio que pudesse guiar as buscas do irmão. Neusa recebeu o comando em silêncio, ciente do rumo que a situação tomara."
+  },
+  {
+   "event_id": "dc3b22c1-145b-4d39-8efd-3169418c93d6",
+   "prose": "Neusa dirigiu-se até o terminal da cidade em Vértice disposta a cumprir a ordem dada por Ulisses. Diante da tela, ela acessou o sistema de votação com movimentos rápidos e precisos. Seus dedos navegaram pelas camadas de dados até localizar os arquivos que poderiam comprometer seus passos. Sem hesitar, ela executou os comandos necessários e apagou por completo os registros de auditoria do sistema. A confirmação de exclusão surgiu e desapareceu no monitor, deixando para trás apenas o vazio onde antes havia pistas."
+  },
+  {
+   "event_id": "b3ed7f9b-ef1e-4ef4-baa2-0b8a80d0eef5",
+   "prose": "Neusa procurou Plínio em Vértice logo após deixar o terminal, sustentando uma expressão compenetrada para dar o retorno que o irmão aguardava. Diante dele, que a encarava confiante em sua ajuda técnica, ela manteve a postura firme para mascarar a farsa.\n— Analisei o sistema de votação, mas os registros de auditoria foram corrompidos por uma falha técnica — mentiu ela, soando convicta ao justificar o sumiço dos dados.\nPlínio ouviu a explicação com atenção, acolhendo as palavras da irmã sem desconfiar da manobra que acabara de ser executada. A mentira se assentou entre os dois como uma barreira definitiva, encerrando a linha de busca que ele tentava traçar."
+  },
+  {
+   "event_id": "7a0bfbdb-d4f5-44d3-9d4c-e9a8f45ab940",
+   "prose": "Inquieto com a explicação que recebera, Plínio foi atrás de Celina em Vértice, sentindo a desconfiança em relação a Neusa começar a tomar forma. A perda repentina daqueles dados a apenas dois dias da eleição soava conveniente demais para ser tratada como um mero acaso. Diante da rival de Ulisses na disputa pelo comando da cidade, ele decidiu expor suas apreensões sem rodeios.\n— Não sei se podemos confiar na segurança dessa eleição, Celina, pois estou desconfiado da integridade do sistema de votação após a perda desses registros — declarou ele, encarando-a com seriedade.\nCelina ouviu a advertência com atenção, assimilando o alerta sobre a vulnerabilidade do processo às vésperas da votação."
+  },
+  {
+   "event_id": "9b0c6ae5-01e2-4404-83f6-dc94a423e7c1",
+   "prose": "Celina procurou Abraão em Vértice logo após a conversa que tivera com Plínio, decidida a intervir no processo antes que o prazo se esgotasse. Frente ao comandante da cidade, ela adotou uma postura resoluta para expor a gravidade do cenário e impedir que a votação prosseguisse sob incertezas.\n— Exijo a suspensão preventiva da votação, pois a perda dos dados de auditoria compromete a lisura do sistema e levanta suspeitas graves de fraude — declarou ela, encarando o líder com firmeza.\nAbraão recebeu a cobrança com seriedade, ouvindo a formalização daquela demanda urgente sem desviar o olhar da candidata. O pedido impôs uma nova tensão sobre os rumos da disputa, deixando sobre a mesa a necessidade de frear o pleito diante do desaparecimento dos registros."
+  },
+  {
+   "event_id": "e3c01537-c12f-47cb-9281-ab6e6f97fa81",
+   "prose": "Abraão sustentou o olhar de Celina por um instante antes de negar o pedido com um gesto resoluto da cabeça. Ciente de que o tempo de Vértice corria contra todos e incapaz de adiar a escolha da liderança, ele decidiu não ceder à reivindicação da candidata.\n— Não suspenderei o pleito; a votação segue confirmada para daqui a dois dias, exatamente na data prevista — determinou o comandante, pondo fim à discussão de maneira categórica.\nA negativa formal caiu sobre Celina com o peso de uma barreira intransponível, fazendo ruir a credibilidade que ela depositava na postura do líder da cidade flutuante. Diante daquela decisão irrevogável, um sentimento imediato de desconfiança em relação a Abraão se instalou nela, deixando o ambiente impregnado por uma amarga hostilidade."
+  },
+  {
+   "event_id": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+   "prose": "Após a conversa infrutífera com o comandante, Celina procurou Plínio em Vértice para dar o retorno sobre a tentativa de barrar o processo. Tomada pela urgência do prazo cada vez mais curto, ela foi direta ao expor o desfecho da reunião e o que pretendia fazer a seguir.\n— Abraão se recusou formalmente a suspender a eleição e confirmou a votação para daqui a dois dias, exatamente na data prevista; proponho unirmos forças para investigarmos a integridade do pleito antes que seja tarde — declarou ela, encarando-o com firmeza.\nPlínio ouviu a revelação com seriedade e acolheu a iniciativa da candidata, selando entre eles uma aliança para apurar as suspeitas de fraude no sistema. Diante da recusa categórica da liderança da cidade, os dois concordaram em agir juntos para tentar descobrir a verdade antes do dia da votação."
+  },
+  {
+   "event_id": "b2d2bdfb-2dc7-4721-b2b8-7934fb0e1e64",
+   "prose": "Plínio ponderou sobre os próximos passos da investigação e encarou Celina com determinação. Movido pela desconfiança que nutria em relação à própria irmã, ele decidiu apontar um rumo prático para a aliança recém-formada.\n— Devemos vigiar Neusa para descobrir se ela foi cúmplice no apagamento dos dados do sistema de votação — sugeriu ele, em tom contido.\nCelina assentiu diante da proposta, compreendendo a necessidade de averiguar a atuação da técnica no ocorrido. A partir daquele momento, ambos combinaram vigiar os passos de Neusa para verificar seu envolvimento na perda dos registros de auditoria."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7004a99b-66eb-4228-a5a7-0c8105b0e520",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "fa96da58-467a-4d9f-af0e-c26f8c78d33e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "90434d9d-e889-4ac8-84ab-57379ea22389",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "f9b30cc5-690b-4572-889d-1966ccab00d3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "aec80bbd-6f1d-48b8-a359-389cc0a0a1ff",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "ad197584-314f-438d-859d-59d663d71749",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A eleição para administrador da cidade flutuante Vértice ocorre em dois dias, disputada entre Ulisses e Celina."
+   },
+   {
+    "id": "58737bba-4a06-42c2-8b08-9cc7684ca359",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O sistema de votação possui um acesso escondido instalado por Neusa a pedido de Ulisses."
+   },
+   {
+    "id": "b88dcc9b-0145-4bd5-87e4-434299f5b95d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "As reservas de oxigênio de Vértice não duram mais de seis meses."
+   },
+   {
+    "id": "e47dd9af-4dd8-4e9e-8c99-af8a2a34903c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Alguém acessou o sistema de votação durante a madrugada."
+   },
+   {
+    "id": "682c50be-7625-4ba6-97fb-f5abfb2d6ccd",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "6ccd1c69-cea3-4e37-abef-ed8a6bfbbc59",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "a00daebb-c45d-4fcc-a50f-49bc80062c18",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "49a3abc5-bc58-41ce-8764-383a0d0e5011",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "4aa15ed1-7159-45ab-8237-9362358c74e6",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "974127fe-ee35-4e65-b878-893c34e758a1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Plínio confronta Neusa sobre a invasão noturna ao sistema de votação e pede que ela analise os registros de acesso."
+   },
+   {
+    "id": "bf891325-e26b-4aa3-934a-892c43957b86",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Plínio pediu ajuda técnica a Neusa para descobrir quem acessou o sistema de votação de madrugada."
+   },
+   {
+    "id": "1799b1f9-8872-496f-83a1-62af7d670ad6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Neusa procura Ulisses em segredo e avisa que Plínio descobriu o acesso noturno ao sistema de votação."
+   },
+   {
+    "id": "8dbbb64a-c727-422b-815c-6078ac44d277",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Neusa alertou Ulisses de que Plínio está investigando o acesso noturno ao sistema de votação."
+   },
+   {
+    "id": "2b54d1f8-ca31-44a7-936f-cae3a9caa4af",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Ulisses ordena que Neusa apague os registros de auditoria do sistema de votação para despistar Plínio."
+   },
+   {
+    "id": "7adad35f-2f79-4742-a4f7-522bd8511f08",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ulisses ordenou a Neusa que apague os registros de auditoria do sistema de votação."
+   },
+   {
+    "id": "dc3b22c1-145b-4d39-8efd-3169418c93d6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Neusa apaga os registros de auditoria do sistema de votação no terminal da cidade para cumprir a ordem de Ulisses."
+   },
+   {
+    "id": "5544b7c5-b0a3-4b28-9187-5fa17f3a5e67",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Neusa apagou os registros de auditoria do sistema de votação de Vértice."
+   },
+   {
+    "id": "b3ed7f9b-ef1e-4ef4-baa2-0b8a80d0eef5",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Neusa mente para Plínio afirmando que os registros de auditoria foram corrompidos por uma falha técnica no sistema de votação."
+   },
+   {
+    "id": "863107b6-35ce-4c0f-a3ac-872f59065c23",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Neusa informou a Plínio que os registros do sistema de votação foram perdidos devido a uma falha técnica."
+   },
+   {
+    "id": "7a0bfbdb-d4f5-44d3-9d4c-e9a8f45ab940",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Plínio questiona Celina sobre a segurança da eleição e expressa desconfiança quanto à integridade do sistema de votação."
+   },
+   {
+    "id": "b91cc594-223e-460c-8db4-77752e7b2e2d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Plínio procurou Celina e expressou suspeitas sobre a perda de dados no sistema de votação às vésperas da eleição."
+   },
+   {
+    "id": "9b0c6ae5-01e2-4404-83f6-dc94a423e7c1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Celina confronta Abraão exigindo a suspensão preventiva da votação devido à perda de dados de auditoria do sistema."
+   },
+   {
+    "id": "95595d2f-711b-42e1-887c-1ad9009f2fe7",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Celina formalizou a Abraão o pedido de suspensão da eleição por suspeita de fraude no sistema de votação."
+   },
+   {
+    "id": "e3c01537-c12f-47cb-9281-ab6e6f97fa81",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Abraão rejeita o pedido de Celina e decide manter a eleição na data prevista."
+   },
+   {
+    "id": "df45084f-d027-444c-9ca1-17239d9fce8a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Abraão recusou formalmente o pedido de Celina para suspender a eleição e confirmou a votação para dali a dois dias."
+   },
+   {
+    "id": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Celina procura Plínio para relatar que Abraão se recusou a suspender a eleição e propõe unirem forças para investigar a integridade do pleito."
+   },
+   {
+    "id": "034f4c09-e0fd-4e2b-a01b-0e1259643f35",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Celina propôs uma aliança informal com Plínio para apurar suspeitas de fraude na eleição antes do dia da votação."
+   },
+   {
+    "id": "b2d2bdfb-2dc7-4721-b2b8-7934fb0e1e64",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Plínio propõe a Celina que vigiem Neusa para descobrir se ela foi cúmplice no apagamento dos dados do sistema de votação."
+   },
+   {
+    "id": "f4c45f30-ac14-4ecf-9e3a-e46ede7d7d48",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Plínio e Celina combinaram vigiar os passos de Neusa para verificar seu envolvimento na perda dos dados de auditoria da votação."
+   }
+  ],
+  "edges": [
+   {
+    "source": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "aec80bbd-6f1d-48b8-a359-389cc0a0a1ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "aec80bbd-6f1d-48b8-a359-389cc0a0a1ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "aec80bbd-6f1d-48b8-a359-389cc0a0a1ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "target": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "aec80bbd-6f1d-48b8-a359-389cc0a0a1ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "aec80bbd-6f1d-48b8-a359-389cc0a0a1ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "974127fe-ee35-4e65-b878-893c34e758a1",
+    "time_index": 1,
+    "basis_facts": [
+     "ad197584-314f-438d-859d-59d663d71749"
+    ]
+   },
+   {
+    "source": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "7a0bfbdb-d4f5-44d3-9d4c-e9a8f45ab940",
+    "time_index": 6,
+    "basis_facts": [
+     "863107b6-35ce-4c0f-a3ac-872f59065c23"
+    ]
+   },
+   {
+    "source": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "time_index": 9,
+    "basis_facts": [
+     "df45084f-d027-444c-9ca1-17239d9fce8a",
+     "b91cc594-223e-460c-8db4-77752e7b2e2d",
+     "034f4c09-e0fd-4e2b-a01b-0e1259643f35"
+    ]
+   },
+   {
+    "source": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "target": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "aec80bbd-6f1d-48b8-a359-389cc0a0a1ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "target": "7004a99b-66eb-4228-a5a7-0c8105b0e520",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "e3c01537-c12f-47cb-9281-ab6e6f97fa81",
+    "time_index": 8,
+    "basis_facts": [
+     "df45084f-d027-444c-9ca1-17239d9fce8a"
+    ]
+   },
+   {
+    "source": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "time_index": 9,
+    "basis_facts": [
+     "df45084f-d027-444c-9ca1-17239d9fce8a",
+     "b91cc594-223e-460c-8db4-77752e7b2e2d",
+     "034f4c09-e0fd-4e2b-a01b-0e1259643f35"
+    ]
+   },
+   {
+    "source": "7004a99b-66eb-4228-a5a7-0c8105b0e520",
+    "target": "fa96da58-467a-4d9f-af0e-c26f8c78d33e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "aec80bbd-6f1d-48b8-a359-389cc0a0a1ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "aec80bbd-6f1d-48b8-a359-389cc0a0a1ff",
+    "target": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ad197584-314f-438d-859d-59d663d71749",
+    "target": "fa96da58-467a-4d9f-af0e-c26f8c78d33e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ad197584-314f-438d-859d-59d663d71749",
+    "target": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ad197584-314f-438d-859d-59d663d71749",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "58737bba-4a06-42c2-8b08-9cc7684ca359",
+    "target": "90434d9d-e889-4ac8-84ab-57379ea22389",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "58737bba-4a06-42c2-8b08-9cc7684ca359",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "58737bba-4a06-42c2-8b08-9cc7684ca359",
+    "target": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b88dcc9b-0145-4bd5-87e4-434299f5b95d",
+    "target": "f9b30cc5-690b-4572-889d-1966ccab00d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b88dcc9b-0145-4bd5-87e4-434299f5b95d",
+    "target": "fa96da58-467a-4d9f-af0e-c26f8c78d33e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e47dd9af-4dd8-4e9e-8c99-af8a2a34903c",
+    "target": "90434d9d-e889-4ac8-84ab-57379ea22389",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "682c50be-7625-4ba6-97fb-f5abfb2d6ccd",
+    "target": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "682c50be-7625-4ba6-97fb-f5abfb2d6ccd",
+    "target": "ad197584-314f-438d-859d-59d663d71749",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "682c50be-7625-4ba6-97fb-f5abfb2d6ccd",
+    "target": "58737bba-4a06-42c2-8b08-9cc7684ca359",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "682c50be-7625-4ba6-97fb-f5abfb2d6ccd",
+    "target": "8dbbb64a-c727-422b-815c-6078ac44d277",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "682c50be-7625-4ba6-97fb-f5abfb2d6ccd",
+    "target": "e47dd9af-4dd8-4e9e-8c99-af8a2a34903c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "682c50be-7625-4ba6-97fb-f5abfb2d6ccd",
+    "target": "bf891325-e26b-4aa3-934a-892c43957b86",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "682c50be-7625-4ba6-97fb-f5abfb2d6ccd",
+    "target": "7adad35f-2f79-4742-a4f7-522bd8511f08",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "6ccd1c69-cea3-4e37-abef-ed8a6bfbbc59",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "6ccd1c69-cea3-4e37-abef-ed8a6bfbbc59",
+    "target": "ad197584-314f-438d-859d-59d663d71749",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "6ccd1c69-cea3-4e37-abef-ed8a6bfbbc59",
+    "target": "b91cc594-223e-460c-8db4-77752e7b2e2d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "6ccd1c69-cea3-4e37-abef-ed8a6bfbbc59",
+    "target": "95595d2f-711b-42e1-887c-1ad9009f2fe7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "6ccd1c69-cea3-4e37-abef-ed8a6bfbbc59",
+    "target": "df45084f-d027-444c-9ca1-17239d9fce8a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "6ccd1c69-cea3-4e37-abef-ed8a6bfbbc59",
+    "target": "034f4c09-e0fd-4e2b-a01b-0e1259643f35",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "6ccd1c69-cea3-4e37-abef-ed8a6bfbbc59",
+    "target": "f4c45f30-ac14-4ecf-9e3a-e46ede7d7d48",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "a00daebb-c45d-4fcc-a50f-49bc80062c18",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "a00daebb-c45d-4fcc-a50f-49bc80062c18",
+    "target": "ad197584-314f-438d-859d-59d663d71749",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "a00daebb-c45d-4fcc-a50f-49bc80062c18",
+    "target": "58737bba-4a06-42c2-8b08-9cc7684ca359",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "a00daebb-c45d-4fcc-a50f-49bc80062c18",
+    "target": "bf891325-e26b-4aa3-934a-892c43957b86",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "a00daebb-c45d-4fcc-a50f-49bc80062c18",
+    "target": "e47dd9af-4dd8-4e9e-8c99-af8a2a34903c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "a00daebb-c45d-4fcc-a50f-49bc80062c18",
+    "target": "8dbbb64a-c727-422b-815c-6078ac44d277",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "a00daebb-c45d-4fcc-a50f-49bc80062c18",
+    "target": "7adad35f-2f79-4742-a4f7-522bd8511f08",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "a00daebb-c45d-4fcc-a50f-49bc80062c18",
+    "target": "5544b7c5-b0a3-4b28-9187-5fa17f3a5e67",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "a00daebb-c45d-4fcc-a50f-49bc80062c18",
+    "target": "863107b6-35ce-4c0f-a3ac-872f59065c23",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "49a3abc5-bc58-41ce-8764-383a0d0e5011",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "49a3abc5-bc58-41ce-8764-383a0d0e5011",
+    "target": "ad197584-314f-438d-859d-59d663d71749",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "49a3abc5-bc58-41ce-8764-383a0d0e5011",
+    "target": "e47dd9af-4dd8-4e9e-8c99-af8a2a34903c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "49a3abc5-bc58-41ce-8764-383a0d0e5011",
+    "target": "bf891325-e26b-4aa3-934a-892c43957b86",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "49a3abc5-bc58-41ce-8764-383a0d0e5011",
+    "target": "863107b6-35ce-4c0f-a3ac-872f59065c23",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "49a3abc5-bc58-41ce-8764-383a0d0e5011",
+    "target": "b91cc594-223e-460c-8db4-77752e7b2e2d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "49a3abc5-bc58-41ce-8764-383a0d0e5011",
+    "target": "034f4c09-e0fd-4e2b-a01b-0e1259643f35",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "49a3abc5-bc58-41ce-8764-383a0d0e5011",
+    "target": "df45084f-d027-444c-9ca1-17239d9fce8a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "49a3abc5-bc58-41ce-8764-383a0d0e5011",
+    "target": "f4c45f30-ac14-4ecf-9e3a-e46ede7d7d48",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "4aa15ed1-7159-45ab-8237-9362358c74e6",
+    "target": "7004a99b-66eb-4228-a5a7-0c8105b0e520",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "4aa15ed1-7159-45ab-8237-9362358c74e6",
+    "target": "ad197584-314f-438d-859d-59d663d71749",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "4aa15ed1-7159-45ab-8237-9362358c74e6",
+    "target": "b88dcc9b-0145-4bd5-87e4-434299f5b95d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "4aa15ed1-7159-45ab-8237-9362358c74e6",
+    "target": "95595d2f-711b-42e1-887c-1ad9009f2fe7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "4aa15ed1-7159-45ab-8237-9362358c74e6",
+    "target": "df45084f-d027-444c-9ca1-17239d9fce8a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "974127fe-ee35-4e65-b878-893c34e758a1",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "974127fe-ee35-4e65-b878-893c34e758a1",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "974127fe-ee35-4e65-b878-893c34e758a1",
+    "target": "ad197584-314f-438d-859d-59d663d71749",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "974127fe-ee35-4e65-b878-893c34e758a1",
+    "target": "e47dd9af-4dd8-4e9e-8c99-af8a2a34903c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "974127fe-ee35-4e65-b878-893c34e758a1",
+    "target": "e47dd9af-4dd8-4e9e-8c99-af8a2a34903c",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "974127fe-ee35-4e65-b878-893c34e758a1",
+    "target": "bf891325-e26b-4aa3-934a-892c43957b86",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "974127fe-ee35-4e65-b878-893c34e758a1",
+    "target": "1799b1f9-8872-496f-83a1-62af7d670ad6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto com Plínio força Neusa a alertar Ulisses sobre o risco de serem descobertos."
+   },
+   {
+    "source": "bf891325-e26b-4aa3-934a-892c43957b86",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bf891325-e26b-4aa3-934a-892c43957b86",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bf891325-e26b-4aa3-934a-892c43957b86",
+    "target": "90434d9d-e889-4ac8-84ab-57379ea22389",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1799b1f9-8872-496f-83a1-62af7d670ad6",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1799b1f9-8872-496f-83a1-62af7d670ad6",
+    "target": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1799b1f9-8872-496f-83a1-62af7d670ad6",
+    "target": "e47dd9af-4dd8-4e9e-8c99-af8a2a34903c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1799b1f9-8872-496f-83a1-62af7d670ad6",
+    "target": "e47dd9af-4dd8-4e9e-8c99-af8a2a34903c",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "1799b1f9-8872-496f-83a1-62af7d670ad6",
+    "target": "58737bba-4a06-42c2-8b08-9cc7684ca359",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1799b1f9-8872-496f-83a1-62af7d670ad6",
+    "target": "bf891325-e26b-4aa3-934a-892c43957b86",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1799b1f9-8872-496f-83a1-62af7d670ad6",
+    "target": "bf891325-e26b-4aa3-934a-892c43957b86",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "1799b1f9-8872-496f-83a1-62af7d670ad6",
+    "target": "8dbbb64a-c727-422b-815c-6078ac44d277",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "1799b1f9-8872-496f-83a1-62af7d670ad6",
+    "target": "2b54d1f8-ca31-44a7-936f-cae3a9caa4af",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Neusa alertou Ulisses sobre a investigação de Plínio a respeito da invasão ao sistema."
+   },
+   {
+    "source": "8dbbb64a-c727-422b-815c-6078ac44d277",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8dbbb64a-c727-422b-815c-6078ac44d277",
+    "target": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8dbbb64a-c727-422b-815c-6078ac44d277",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2b54d1f8-ca31-44a7-936f-cae3a9caa4af",
+    "target": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2b54d1f8-ca31-44a7-936f-cae3a9caa4af",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2b54d1f8-ca31-44a7-936f-cae3a9caa4af",
+    "target": "8dbbb64a-c727-422b-815c-6078ac44d277",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2b54d1f8-ca31-44a7-936f-cae3a9caa4af",
+    "target": "58737bba-4a06-42c2-8b08-9cc7684ca359",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2b54d1f8-ca31-44a7-936f-cae3a9caa4af",
+    "target": "bf891325-e26b-4aa3-934a-892c43957b86",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2b54d1f8-ca31-44a7-936f-cae3a9caa4af",
+    "target": "7adad35f-2f79-4742-a4f7-522bd8511f08",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "2b54d1f8-ca31-44a7-936f-cae3a9caa4af",
+    "target": "dc3b22c1-145b-4d39-8efd-3169418c93d6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ulisses ordenou expressamente que Neusa apagasse os registros de auditoria."
+   },
+   {
+    "source": "7adad35f-2f79-4742-a4f7-522bd8511f08",
+    "target": "c0586024-c6bd-4e9c-b258-4da0fabc075f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7adad35f-2f79-4742-a4f7-522bd8511f08",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7adad35f-2f79-4742-a4f7-522bd8511f08",
+    "target": "90434d9d-e889-4ac8-84ab-57379ea22389",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "dc3b22c1-145b-4d39-8efd-3169418c93d6",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "dc3b22c1-145b-4d39-8efd-3169418c93d6",
+    "target": "90434d9d-e889-4ac8-84ab-57379ea22389",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "dc3b22c1-145b-4d39-8efd-3169418c93d6",
+    "target": "7adad35f-2f79-4742-a4f7-522bd8511f08",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "dc3b22c1-145b-4d39-8efd-3169418c93d6",
+    "target": "58737bba-4a06-42c2-8b08-9cc7684ca359",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "dc3b22c1-145b-4d39-8efd-3169418c93d6",
+    "target": "5544b7c5-b0a3-4b28-9187-5fa17f3a5e67",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "dc3b22c1-145b-4d39-8efd-3169418c93d6",
+    "target": "b3ed7f9b-ef1e-4ef4-baa2-0b8a80d0eef5",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após apagar os registros a mando de Ulisses, Neusa precisa dar uma justificativa a Plínio, que havia pedido a análise dos dados."
+   },
+   {
+    "source": "5544b7c5-b0a3-4b28-9187-5fa17f3a5e67",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5544b7c5-b0a3-4b28-9187-5fa17f3a5e67",
+    "target": "90434d9d-e889-4ac8-84ab-57379ea22389",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b3ed7f9b-ef1e-4ef4-baa2-0b8a80d0eef5",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b3ed7f9b-ef1e-4ef4-baa2-0b8a80d0eef5",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b3ed7f9b-ef1e-4ef4-baa2-0b8a80d0eef5",
+    "target": "bf891325-e26b-4aa3-934a-892c43957b86",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b3ed7f9b-ef1e-4ef4-baa2-0b8a80d0eef5",
+    "target": "5544b7c5-b0a3-4b28-9187-5fa17f3a5e67",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b3ed7f9b-ef1e-4ef4-baa2-0b8a80d0eef5",
+    "target": "863107b6-35ce-4c0f-a3ac-872f59065c23",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "b3ed7f9b-ef1e-4ef4-baa2-0b8a80d0eef5",
+    "target": "7a0bfbdb-d4f5-44d3-9d4c-e9a8f45ab940",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A explicação de Neusa sobre a falha técnica faz Plínio suspeitar de manipulação no sistema e procurar a candidata de oposição Celina."
+   },
+   {
+    "source": "863107b6-35ce-4c0f-a3ac-872f59065c23",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "863107b6-35ce-4c0f-a3ac-872f59065c23",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "863107b6-35ce-4c0f-a3ac-872f59065c23",
+    "target": "90434d9d-e889-4ac8-84ab-57379ea22389",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7a0bfbdb-d4f5-44d3-9d4c-e9a8f45ab940",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7a0bfbdb-d4f5-44d3-9d4c-e9a8f45ab940",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7a0bfbdb-d4f5-44d3-9d4c-e9a8f45ab940",
+    "target": "ad197584-314f-438d-859d-59d663d71749",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7a0bfbdb-d4f5-44d3-9d4c-e9a8f45ab940",
+    "target": "863107b6-35ce-4c0f-a3ac-872f59065c23",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7a0bfbdb-d4f5-44d3-9d4c-e9a8f45ab940",
+    "target": "b91cc594-223e-460c-8db4-77752e7b2e2d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "7a0bfbdb-d4f5-44d3-9d4c-e9a8f45ab940",
+    "target": "9b0c6ae5-01e2-4404-83f6-dc94a423e7c1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Plínio sobre a perda dos registros de auditoria motiva Celina a procurar o administrador Abraão."
+   },
+   {
+    "source": "7a0bfbdb-d4f5-44d3-9d4c-e9a8f45ab940",
+    "target": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A conversa prévia com Plínio já havia estabelecido a preocupação mútua sobre o sistema de votação."
+   },
+   {
+    "source": "b91cc594-223e-460c-8db4-77752e7b2e2d",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b91cc594-223e-460c-8db4-77752e7b2e2d",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b91cc594-223e-460c-8db4-77752e7b2e2d",
+    "target": "90434d9d-e889-4ac8-84ab-57379ea22389",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9b0c6ae5-01e2-4404-83f6-dc94a423e7c1",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9b0c6ae5-01e2-4404-83f6-dc94a423e7c1",
+    "target": "7004a99b-66eb-4228-a5a7-0c8105b0e520",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9b0c6ae5-01e2-4404-83f6-dc94a423e7c1",
+    "target": "ad197584-314f-438d-859d-59d663d71749",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9b0c6ae5-01e2-4404-83f6-dc94a423e7c1",
+    "target": "b91cc594-223e-460c-8db4-77752e7b2e2d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9b0c6ae5-01e2-4404-83f6-dc94a423e7c1",
+    "target": "95595d2f-711b-42e1-887c-1ad9009f2fe7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9b0c6ae5-01e2-4404-83f6-dc94a423e7c1",
+    "target": "e3c01537-c12f-47cb-9281-ab6e6f97fa81",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Celina pediu a Abraão a suspensão da eleição, exigindo dele uma resposta oficial."
+   },
+   {
+    "source": "95595d2f-711b-42e1-887c-1ad9009f2fe7",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "95595d2f-711b-42e1-887c-1ad9009f2fe7",
+    "target": "7004a99b-66eb-4228-a5a7-0c8105b0e520",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "95595d2f-711b-42e1-887c-1ad9009f2fe7",
+    "target": "90434d9d-e889-4ac8-84ab-57379ea22389",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e3c01537-c12f-47cb-9281-ab6e6f97fa81",
+    "target": "7004a99b-66eb-4228-a5a7-0c8105b0e520",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e3c01537-c12f-47cb-9281-ab6e6f97fa81",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e3c01537-c12f-47cb-9281-ab6e6f97fa81",
+    "target": "95595d2f-711b-42e1-887c-1ad9009f2fe7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e3c01537-c12f-47cb-9281-ab6e6f97fa81",
+    "target": "ad197584-314f-438d-859d-59d663d71749",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e3c01537-c12f-47cb-9281-ab6e6f97fa81",
+    "target": "b88dcc9b-0145-4bd5-87e4-434299f5b95d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e3c01537-c12f-47cb-9281-ab6e6f97fa81",
+    "target": "df45084f-d027-444c-9ca1-17239d9fce8a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e3c01537-c12f-47cb-9281-ab6e6f97fa81",
+    "target": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa categórica de Abraão em adiar a votação leva Celina a recorrer ao jornalista investigativo Plínio."
+   },
+   {
+    "source": "df45084f-d027-444c-9ca1-17239d9fce8a",
+    "target": "7004a99b-66eb-4228-a5a7-0c8105b0e520",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "df45084f-d027-444c-9ca1-17239d9fce8a",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "df45084f-d027-444c-9ca1-17239d9fce8a",
+    "target": "fa96da58-467a-4d9f-af0e-c26f8c78d33e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "target": "ad197584-314f-438d-859d-59d663d71749",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "target": "b91cc594-223e-460c-8db4-77752e7b2e2d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "target": "df45084f-d027-444c-9ca1-17239d9fce8a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "target": "df45084f-d027-444c-9ca1-17239d9fce8a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "target": "034f4c09-e0fd-4e2b-a01b-0e1259643f35",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "266b766f-8b37-4c98-90d4-dabe2edb633f",
+    "target": "b2d2bdfb-2dc7-4721-b2b8-7934fb0e1e64",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após firmarem aliança para investigar a eleição, Plínio direciona a suspeita para a justificativa técnica dada por Neusa."
+   },
+   {
+    "source": "034f4c09-e0fd-4e2b-a01b-0e1259643f35",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "034f4c09-e0fd-4e2b-a01b-0e1259643f35",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b2d2bdfb-2dc7-4721-b2b8-7934fb0e1e64",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b2d2bdfb-2dc7-4721-b2b8-7934fb0e1e64",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b2d2bdfb-2dc7-4721-b2b8-7934fb0e1e64",
+    "target": "034f4c09-e0fd-4e2b-a01b-0e1259643f35",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b2d2bdfb-2dc7-4721-b2b8-7934fb0e1e64",
+    "target": "863107b6-35ce-4c0f-a3ac-872f59065c23",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b2d2bdfb-2dc7-4721-b2b8-7934fb0e1e64",
+    "target": "e47dd9af-4dd8-4e9e-8c99-af8a2a34903c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b2d2bdfb-2dc7-4721-b2b8-7934fb0e1e64",
+    "target": "f4c45f30-ac14-4ecf-9e3a-e46ede7d7d48",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "f4c45f30-ac14-4ecf-9e3a-e46ede7d7d48",
+    "target": "83123fdd-66c0-4b29-b19a-d3c4974d00cf",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f4c45f30-ac14-4ecf-9e3a-e46ede7d7d48",
+    "target": "e40efd86-5ea7-4225-a7d8-5852df9ccf44",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f4c45f30-ac14-4ecf-9e3a-e46ede7d7d48",
+    "target": "7df8959c-bcf1-4841-ba9c-d1046383ea96",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

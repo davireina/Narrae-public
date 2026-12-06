@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c01-c1o",
+ "condition": "C1",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Iolanda convoca a corte antes de o texto mostrar que soube do decreto; há dúvida se a convocação foi motivada por ele, pois no §9 Garcia e Fausto apenas seguem para seus aposentos."
+  }
+ ]
+}

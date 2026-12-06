@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c05-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "Benedita restabelece seu comando sobre Matias, embora o §8 afirme que a ruptura desfez definitivamente a autoridade dela sobre ele."
+  }
+ ]
+}

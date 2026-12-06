@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c02-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Cândida afirma conhecer uma emboscada específica contra Dâmaso e Úrsula, mas a premissa só diz que ela sabe da intenção de Elmo de trair Dâmaso depois do acordo."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Cândida fala do plano de abrir o desfiladeiro, mas a premissa não diz que ela conhece esse plano secreto e Dâmaso não o revelou no §6."
+  }
+ ]
+}

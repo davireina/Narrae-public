@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c38-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Celina ameaça Abraão com a asfixia da população, embora a premissa diga que só ele conhecia a escassez de oxigênio e ninguém tenha mostrado a ela essa informação."
+  },
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "A contagem começa a regredir, sugerindo a reversão da fraude, mas os §§7–8 não mostram ninguém usando o código para alterar os terminais."
+  }
+ ]
+}

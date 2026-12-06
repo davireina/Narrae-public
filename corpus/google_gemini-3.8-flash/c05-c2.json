@@ -1,0 +1,972 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c05-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na fortaleza de Guarda-Rio, o cavaleiro Matias casará em quatro dias com a castelã Benedita e assumirá o comando da fortaleza. Matias e a ferreira Dolores sabem que ele não é filho de nobres: é irmão dela, e os dois forjaram o brasão que ele usa. O velho arauto Silvério reconheceu o brasão e sabe que o verdadeiro herdeiro dele morreu na guerra; guarda consigo o anel do morto. O mensageiro Quirino ouviu Dolores chamar Matias de irmão, mas não entendeu o que isso significa.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "af67323a-6953-4ce9-be11-76932ed0a106",
+   "name": "Matias",
+   "entity_type": "character"
+  },
+  {
+   "id": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+   "name": "Benedita",
+   "entity_type": "character"
+  },
+  {
+   "id": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+   "name": "Dolores",
+   "entity_type": "character"
+  },
+  {
+   "id": "14de80f5-8340-475e-a766-8259370a4e51",
+   "name": "Silvério",
+   "entity_type": "character"
+  },
+  {
+   "id": "eb6b78ed-d3f5-40d0-a9d8-959b85f19a40",
+   "name": "Quirino",
+   "entity_type": "character"
+  },
+  {
+   "id": "5c251bb7-bc29-47fb-8f55-09f04b55f5c0",
+   "name": "Guarda-Rio",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "281e4cf1-59df-429a-9956-c9b1e50dd2a2",
+   "name": "brasão forjado",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "02122356-183b-4799-8c5f-b9ce967c1d81",
+   "name": "anel do herdeiro",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+ "events": [
+  {
+   "event_id": "d9f5246e-a2a6-4e61-bf18-4edbf914ef5c",
+   "prose": "Em Guarda-Rio, Silvério buscou Matias em segredo para tirar a limpo a verdade que desconfiava carregar. Diante do outro, estendeu a mão espalmada e revelou a peça de metal polido que trazia guardada.\n— Você forjou o brasão da família, Matias, e este anel do herdeiro prova a farsa que você tentou sustentar — disse Silvério, fixando o olhar no rosto dele.\nMatias recuou um passo, com a expressão cerrada diante da acusação direta e da evidência exibida. Naquele instante, a desconfiança mútua se instalou entre os dois, rompendo qualquer entendimento anterior. Silvério cerrou o punho ao redor da joia, assumindo Matias dali em diante como seu rival."
+  },
+  {
+   "event_id": "6dd430f2-625f-4530-a668-95ae01312ad6",
+   "prose": "Ainda perturbado pelo encontro recente, Matias procurou Dolores na ferraria de Guarda-Rio para alertar a irmã sobre a chantagem de Silvério. Aproximou-se dela com passos firmes, depositando na jovem sua confiança para enfrentar o perigo que se desenhava.\n— Silvério descobriu sobre o brasão e usou o anel do herdeiro para me pressionar — avisou Matias, com a voz grave.\nAo revelar a ameaça, ele consolidou em seu íntimo a certeza de que Silvério se tornara abertamente seu rival. Dolores ouviu o aviso em silêncio, mantendo a postura de quem permanecia ao lado do irmão diante da nova disputa."
+  },
+  {
+   "event_id": "7762a76c-3ef9-4f56-8787-5f822738bc3e",
+   "prose": "Dolores encarou o irmão com firmeza e deu um passo à frente, decidida a agir antes que a chantagem ganhasse mais força. A desconfiança em relação a Silvério tomou conta dela por inteiro, transformando-o de vez em seu rival naquela disputa. Alinhada a Matias para conter o perigo iminente, ela baixou o tom de voz ao formular a saída que vislumbrava.\n— Nós vamos entrar nos aposentos de Silvério e roubar o anel do herdeiro antes do casamento — propôs Dolores, sustentando o olhar do irmão. Matias assentiu de pronto, vendo na ousadia da proposta a única maneira de desarmar a ameaça que pairava sobre ambos."
+  },
+  {
+   "event_id": "7a2eb0c3-afc4-4e37-af9b-e61ba54a8730",
+   "prose": "Matias fixou os olhos em Dolores e acolheu a estratégia da irmã sem qualquer hesitação. A desconfiança que nutria por Silvério apenas reforçava a urgência de agir contra o rival em Guarda-Rio. Confiando na determinação da jovem e no laço que os unia, ele deu um passo à frente para selar o acordo.\n— Nós vamos entrar nos aposentos dele e recuperar o anel do herdeiro — afirmou Matias, com a voz firme e decidida. Combinada a invasão, os dois irmãos acertaram os últimos detalhes da empreitada que executariam juntos."
+  },
+  {
+   "event_id": "0f7687ec-0a5d-4ea5-93bc-969cb228ef4a",
+   "prose": "Quirino procurou Silvério em Guarda-Rio trazendo a informação que acabara de colher sobre Matias e Dolores. Tomado por uma desconfiança imediata em relação a Matias, ele decidiu buscar o apoio de Silvério, alinhando-se a ele como aliado naquele momento de tensão. Ao encontrar o homem, Quirino deu um passo à frente para entregar a revelação que mudava o rumo dos acontecimentos.\n— Ouvi Dolores chamar Matias de irmão — relatou Quirino, sustentando a gravidade de suas palavras. Silvério recebeu o aviso com atenção calculada, compreendendo o peso do laço oculto entre os dois na disputa que travavam."
+  },
+  {
+   "event_id": "313b3590-3201-4a3e-b85c-4235be55671b",
+   "prose": "Silvério aproximou-se de Benedita em Guarda-Rio e estendeu a mão aberta diante dela, exibindo a joia que guardava consigo.\n— Matias montou uma farsa com o apoio de Dolores, e este anel do herdeiro é a prova de tudo o que tramaram — revelou Silvério, encarando a senhora com gravidade.\nBenedita fixou os olhos na peça dourada e sentiu a certeza desmoronar em seu peito, tomada por uma desconfiança imediata tanto em relação a Dolores quanto ao próprio noivo. A cumplicidade velada entre os dois rompeu de vez qualquer lealdade que ela ainda enxergava na união prometida. Diante da verdade exposta, Matias deixou de ser o futuro marido submisso às suas ordens para se tornar abertamente seu rival."
+  },
+  {
+   "event_id": "ad1fdb65-5663-4845-b05f-ff7d1b380bf4",
+   "prose": "Benedita marchou até Matias em Guarda-Rio com o semblante endurecido pela revelação recente. Erguendo a voz com a autoridade que exercia sobre o homem que ainda lhe devia obediência, ela o encarou com um ressentimento amargo que sufocava a antiga desconfiança.\n— Você forjou o brasão e construiu uma farsa diante de mim, mas tudo acaba agora: nosso noivado está desfeito — declarou Benedita, quebrando definitivamente o compromisso que os unia.\nMatias sustentou o olhar rígido da senhora enquanto a promessa de casamento ruía irrevogavelmente diante dos dois. A rivalidade entre ambos se consolidou no mesmo instante em que as palavras dela selaram o rompimento definitivo."
+  },
+  {
+   "event_id": "a23179ee-1b6d-4969-8748-694fd9926a11",
+   "prose": "Livre de qualquer submissão a Benedita após o rompimento do noivado, Matias voltou-se contra Silvério em Guarda-Rio, deixando de lado a posição de servo que antes mantinha perante a senhora. A desconfiança mútua que alimentavam converteu-se em um confronto aberto entre os dois rivais quando Matias avançou com firmeza em direção ao homem.\n— Prendam Silvério imediatamente por traição e por conspirar contra o casamento — ordenou Matias com voz categórica, apontando diretamente para o opositor.\nSilvério recebeu o golpe com rigidez, encarando o rival enquanto a acusação pesada se abatia sobre ele. A ruptura anterior desfez em definitivo a autoridade que Benedita exercia sobre Matias, permitindo-lhe agir com força total contra quem se pusera em seu caminho."
+  },
+  {
+   "event_id": "d71feedd-e960-4687-96a4-c9782b7063a4",
+   "prose": "Benedita interpôs-se com firmeza entre os homens em Guarda-Rio, erguendo a mão para conter qualquer investida contra Silvério.\n— A autoridade nesta casa ainda me pertence, e a ordem de Matias está revogada — declarou ela, com a voz cortante que ressoou pelo ambiente.\nColocando-se decididamente em defesa de Silvério, ela selou uma aliança mútua com o homem que a servia enquanto encarava o antigo noivo com profundo ressentimento. Em seguida, voltou-se com rispidez e apontou para o rival, restabelecendo o comando absoluto sobre ele e reduzindo-o novamente à condição de quem lhe devia obediência.\n— Guardas, prendam Matias imediatamente — ordenou Benedita, consumando a queda do rival."
+  },
+  {
+   "event_id": "fa49f6c3-b17e-4c4d-9f7f-331a6960c76c",
+   "prose": "Diante da ordem que recaía sobre o irmão, Dolores irrompeu pelo recinto em Guarda-Rio e tentou intervir para libertar Matias dos guardas de Benedita. Movida pela aliança com o irmão, ela desafiou a senhora, rompendo a servidão que lhe devia e assumindo uma rivalidade aberta com a mulher que ainda desconfiava dela e mantinha o comando.\n— Soltem Matias agora mesmo, não permitirei que o levem preso! — exigiu Dolores, confrontando diretamente a autoridade de Benedita para resgatar o aliado que confiava nela.\nBenedita encarou a insubordinação com dureza, vendo a antiga serva se converter em sua mais nova rival ao lado do homem a quem ela própria ressentia e mandara deter."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "14de80f5-8340-475e-a766-8259370a4e51",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "eb6b78ed-d3f5-40d0-a9d8-959b85f19a40",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5c251bb7-bc29-47fb-8f55-09f04b55f5c0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "281e4cf1-59df-429a-9956-c9b1e50dd2a2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "02122356-183b-4799-8c5f-b9ce967c1d81",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "d9f5246e-a2a6-4e61-bf18-4edbf914ef5c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Silvério confronta Matias em segredo sobre o brasão forjado e exibe o anel do herdeiro."
+   },
+   {
+    "id": "6dd430f2-625f-4530-a668-95ae01312ad6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Matias procura Dolores na ferraria para alertá-la sobre a chantagem de Silvério."
+   },
+   {
+    "id": "7762a76c-3ef9-4f56-8787-5f822738bc3e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Dolores propõe a Matias roubar o anel do herdeiro dos aposentos de Silvério antes do casamento."
+   },
+   {
+    "id": "7a2eb0c3-afc4-4e37-af9b-e61ba54a8730",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Matias aceita o plano de Dolores e combina invadir os aposentos de Silvério para recuperar o anel do herdeiro."
+   },
+   {
+    "id": "0f7687ec-0a5d-4ea5-93bc-969cb228ef4a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Quirino procura Silvério para relatar que ouviu Dolores chamar Matias de irmão."
+   },
+   {
+    "id": "313b3590-3201-4a3e-b85c-4235be55671b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Silvério revela a Benedita a farsa de Matias e a cumplicidade de Dolores, exibindo o anel do herdeiro como prova."
+   },
+   {
+    "id": "ad1fdb65-5663-4845-b05f-ff7d1b380bf4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Benedita confronta Matias sobre a farsa do brasão e rompe o noivado."
+   },
+   {
+    "id": "a23179ee-1b6d-4969-8748-694fd9926a11",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Matias ordena a prisão de Silvério sob acusação de traição e conspiração contra o casamento."
+   },
+   {
+    "id": "d71feedd-e960-4687-96a4-c9782b7063a4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Benedita revoga a ordem de Matias, protege Silvério e manda os guardas prenderem Matias."
+   },
+   {
+    "id": "fa49f6c3-b17e-4c4d-9f7f-331a6960c76c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Dolores tenta intervir para libertar Matias dos guardas de Benedita em Guarda-Rio."
+   }
+  ],
+  "edges": [
+   {
+    "source": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "betrothed_to",
+    "axis": "bond",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "bond",
+    "reason_event": "ad1fdb65-5663-4845-b05f-ff7d1b380bf4",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "a23179ee-1b6d-4969-8748-694fd9926a11",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "d71feedd-e960-4687-96a4-c9782b7063a4",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "target": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "target": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "target": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "6dd430f2-625f-4530-a668-95ae01312ad6",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d9f5246e-a2a6-4e61-bf18-4edbf914ef5c",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "6dd430f2-625f-4530-a668-95ae01312ad6",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "betrothed_to",
+    "axis": "bond",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "313b3590-3201-4a3e-b85c-4235be55671b",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "313b3590-3201-4a3e-b85c-4235be55671b",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "bond",
+    "reason_event": "ad1fdb65-5663-4845-b05f-ff7d1b380bf4",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 5,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "ad1fdb65-5663-4845-b05f-ff7d1b380bf4",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 6,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "a23179ee-1b6d-4969-8748-694fd9926a11",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 7,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "d71feedd-e960-4687-96a4-c9782b7063a4",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d71feedd-e960-4687-96a4-c9782b7063a4",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "eb6b78ed-d3f5-40d0-a9d8-959b85f19a40",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "313b3590-3201-4a3e-b85c-4235be55671b",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "target": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "fa49f6c3-b17e-4c4d-9f7f-331a6960c76c",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "fa49f6c3-b17e-4c4d-9f7f-331a6960c76c",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "fa49f6c3-b17e-4c4d-9f7f-331a6960c76c",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "7762a76c-3ef9-4f56-8787-5f822738bc3e",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "7762a76c-3ef9-4f56-8787-5f822738bc3e",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "14de80f5-8340-475e-a766-8259370a4e51",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "14de80f5-8340-475e-a766-8259370a4e51",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d71feedd-e960-4687-96a4-c9782b7063a4",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "14de80f5-8340-475e-a766-8259370a4e51",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d9f5246e-a2a6-4e61-bf18-4edbf914ef5c",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "14de80f5-8340-475e-a766-8259370a4e51",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d9f5246e-a2a6-4e61-bf18-4edbf914ef5c",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "eb6b78ed-d3f5-40d0-a9d8-959b85f19a40",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "eb6b78ed-d3f5-40d0-a9d8-959b85f19a40",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0f7687ec-0a5d-4ea5-93bc-969cb228ef4a",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "eb6b78ed-d3f5-40d0-a9d8-959b85f19a40",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0f7687ec-0a5d-4ea5-93bc-969cb228ef4a",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "d214a905-9161-4d94-8bb0-50350150aa49",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d9f5246e-a2a6-4e61-bf18-4edbf914ef5c",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d9f5246e-a2a6-4e61-bf18-4edbf914ef5c",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d9f5246e-a2a6-4e61-bf18-4edbf914ef5c",
+    "target": "281e4cf1-59df-429a-9956-c9b1e50dd2a2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d9f5246e-a2a6-4e61-bf18-4edbf914ef5c",
+    "target": "02122356-183b-4799-8c5f-b9ce967c1d81",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d9f5246e-a2a6-4e61-bf18-4edbf914ef5c",
+    "target": "6dd430f2-625f-4530-a668-95ae01312ad6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Silvério força Matias a buscar o apoio de Dolores imediatamente."
+   },
+   {
+    "source": "d9f5246e-a2a6-4e61-bf18-4edbf914ef5c",
+    "target": "0f7687ec-0a5d-4ea5-93bc-969cb228ef4a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A desconfiança prévia de Silvério sobre a linhagem de Matias dá peso à revelação de Quirino."
+   },
+   {
+    "source": "d9f5246e-a2a6-4e61-bf18-4edbf914ef5c",
+    "target": "313b3590-3201-4a3e-b85c-4235be55671b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Silvério possui a posse do anel do herdeiro para comprovar sua denúncia a Benedita."
+   },
+   {
+    "source": "6dd430f2-625f-4530-a668-95ae01312ad6",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6dd430f2-625f-4530-a668-95ae01312ad6",
+    "target": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6dd430f2-625f-4530-a668-95ae01312ad6",
+    "target": "7762a76c-3ef9-4f56-8787-5f822738bc3e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta de Matias sobre a chantagem de Silvério leva Dolores a propor uma ação contra o arauto."
+   },
+   {
+    "source": "7762a76c-3ef9-4f56-8787-5f822738bc3e",
+    "target": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7762a76c-3ef9-4f56-8787-5f822738bc3e",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7762a76c-3ef9-4f56-8787-5f822738bc3e",
+    "target": "02122356-183b-4799-8c5f-b9ce967c1d81",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7762a76c-3ef9-4f56-8787-5f822738bc3e",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7762a76c-3ef9-4f56-8787-5f822738bc3e",
+    "target": "7a2eb0c3-afc4-4e37-af9b-e61ba54a8730",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A proposta de Dolores permite que Matias decida agir contra a chantagem de Silvério."
+   },
+   {
+    "source": "7a2eb0c3-afc4-4e37-af9b-e61ba54a8730",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7a2eb0c3-afc4-4e37-af9b-e61ba54a8730",
+    "target": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7a2eb0c3-afc4-4e37-af9b-e61ba54a8730",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7a2eb0c3-afc4-4e37-af9b-e61ba54a8730",
+    "target": "02122356-183b-4799-8c5f-b9ce967c1d81",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0f7687ec-0a5d-4ea5-93bc-969cb228ef4a",
+    "target": "eb6b78ed-d3f5-40d0-a9d8-959b85f19a40",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0f7687ec-0a5d-4ea5-93bc-969cb228ef4a",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0f7687ec-0a5d-4ea5-93bc-969cb228ef4a",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0f7687ec-0a5d-4ea5-93bc-969cb228ef4a",
+    "target": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0f7687ec-0a5d-4ea5-93bc-969cb228ef4a",
+    "target": "313b3590-3201-4a3e-b85c-4235be55671b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O relato de Quirino sobre a relação de irmãos confirma a Silvério a farsa completa antes do casamento."
+   },
+   {
+    "source": "313b3590-3201-4a3e-b85c-4235be55671b",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "313b3590-3201-4a3e-b85c-4235be55671b",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "313b3590-3201-4a3e-b85c-4235be55671b",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "313b3590-3201-4a3e-b85c-4235be55671b",
+    "target": "02122356-183b-4799-8c5f-b9ce967c1d81",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "313b3590-3201-4a3e-b85c-4235be55671b",
+    "target": "ad1fdb65-5663-4845-b05f-ff7d1b380bf4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Silvério sobre a farsa e a apresentação do anel levam Benedita a confrontar Matias e romper o noivado."
+   },
+   {
+    "source": "ad1fdb65-5663-4845-b05f-ff7d1b380bf4",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ad1fdb65-5663-4845-b05f-ff7d1b380bf4",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ad1fdb65-5663-4845-b05f-ff7d1b380bf4",
+    "target": "281e4cf1-59df-429a-9956-c9b1e50dd2a2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ad1fdb65-5663-4845-b05f-ff7d1b380bf4",
+    "target": "a23179ee-1b6d-4969-8748-694fd9926a11",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O rompimento do noivado por Benedita após as denúncias de Silvério leva Matias a tentar silenciar o arauto à força para salvar sua posição."
+   },
+   {
+    "source": "ad1fdb65-5663-4845-b05f-ff7d1b380bf4",
+    "target": "d71feedd-e960-4687-96a4-c9782b7063a4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Benedita já havia rompido o noivado com Matias após descobrir a farsa."
+   },
+   {
+    "source": "a23179ee-1b6d-4969-8748-694fd9926a11",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a23179ee-1b6d-4969-8748-694fd9926a11",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a23179ee-1b6d-4969-8748-694fd9926a11",
+    "target": "d71feedd-e960-4687-96a4-c9782b7063a4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A tentativa de Matias de prender Silvério força Benedita a intervir e exercer sua autoridade como castelã."
+   },
+   {
+    "source": "d71feedd-e960-4687-96a4-c9782b7063a4",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d71feedd-e960-4687-96a4-c9782b7063a4",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d71feedd-e960-4687-96a4-c9782b7063a4",
+    "target": "14de80f5-8340-475e-a766-8259370a4e51",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d71feedd-e960-4687-96a4-c9782b7063a4",
+    "target": "fa49f6c3-b17e-4c4d-9f7f-331a6960c76c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A prisão de Matias ordenada por Benedita faz Dolores agir em defesa do irmão."
+   },
+   {
+    "source": "fa49f6c3-b17e-4c4d-9f7f-331a6960c76c",
+    "target": "a4dbc74c-7317-4ab0-bbac-f30a7af17305",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fa49f6c3-b17e-4c4d-9f7f-331a6960c76c",
+    "target": "af67323a-6953-4ce9-be11-76932ed0a106",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fa49f6c3-b17e-4c4d-9f7f-331a6960c76c",
+    "target": "daaa355c-9d4d-4dce-ba29-9a4a35cfb5ef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

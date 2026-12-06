@@ -1,0 +1,529 @@
+{
+  "versao": 1,
+  "criado_em": "2026-11-06",
+  "autoria": "redigidas por Claude (Opus 5.5) a partir do critério aprovado por Davi Reina em 6/11; revisão de Davi só contra o critério",
+  "eventos_por_narrativa": 10,
+  "nota_genero": "valores de 'genero' a conferir contra as opções de scripts/run_narrative.py antes de rodar",
+  "premissas": [
+    {
+      "id": "c01",
+      "genero": "fantasia",
+      "nucleo": "sucessão",
+      "premissa": "Na cidadela de Arvoredo, o regente Bastião será confirmado como regente perpétuo daqui a quatro dias, e sua sobrinha, a princesa Iolanda, confia nele. Bastião e a curandeira Brígida sabem que o velho rei não morreu de febre: Brígida lhe deu, a pedido de Bastião, uma dose de sonífero muito acima do normal. O mestre de armas Garcia, leal a Iolanda, sabe apenas que alguém entrou no quarto do rei naquela noite, mas não quem. Só o pajem Fausto viu o último decreto do rei, que declara Iolanda maior de idade e herdeira imediata; ele o escondeu e tem medo de falar.",
+      "densidade": {
+        "E1": "morte do rei (Bastião, Brígida) × decreto (Fausto)",
+        "E2": "compartilhado: morte do rei; solo: decreto",
+        "E3": "Garcia sabe da visita, não de quem",
+        "E4": "Iolanda precisa saber do decreto antes da confirmação",
+        "relacional": "parentesco (tio-sobrinha), aliança/lealdade (Garcia-Iolanda), hierarquia"
+      }
+    },
+    {
+      "id": "c02",
+      "genero": "fantasia",
+      "nucleo": "traição de aliança",
+      "premissa": "No planalto de Sarmento, os clãs do Lobo e das Garças renovam sua aliança na assembleia da lua cheia, em três dias. Úrsula, chefe do clã do Lobo, confia no irmão Dâmaso, casado com Cândida, filha de Elmo, chefe das Garças. Dâmaso e Elmo combinaram em segredo abrir o desfiladeiro aos cavaleiros do norte em troca das terras do rio. Cândida sabe que o pai pretende, depois do acordo, trair também Dâmaso e ficar com tudo. O batedor Rufino achou rastros de cavaleiros do norte no desfiladeiro, mas não sabe quem os chamou.",
+      "densidade": {
+        "E1": "pacto com o norte (Dâmaso, Elmo) × plano de Elmo contra Dâmaso (Cândida)",
+        "E2": "compartilhado: pacto; solo: plano contra Dâmaso",
+        "E3": "Rufino sabe dos rastros, não de quem chamou",
+        "E4": "Úrsula precisa saber do pacto antes de renovar a aliança",
+        "relacional": "parentesco (irmãos, casamento, pai-filha), aliança entre clãs"
+      }
+    },
+    {
+      "id": "c03",
+      "genero": "fantasia",
+      "nucleo": "documento forjado",
+      "premissa": "No mosteiro de Pedra Alta, a profecia que aponta o capitão Teodoro como traidor será lida ao povo em dois dias, e ele será exilado. A oráculo Severina e o abade Leopoldo sabem que a profecia não foi revelada: Leopoldo a escreveu, e Severina aceitou anunciá-la. O noviço Abel, discípulo de Leopoldo, percebeu que a tinta do pergaminho ainda estava fresca, mas não sabe quem o escreveu. A peregrina Rosália, recém-chegada, é a filha que Leopoldo abandonou antes de entrar no mosteiro; só ela sabe disso, e veio cobrá-lo.",
+      "densidade": {
+        "E1": "profecia forjada (Leopoldo, Severina) × filiação de Rosália (Rosália)",
+        "E2": "compartilhado: profecia; solo: filiação",
+        "E3": "Abel sabe da tinta fresca, não do autor",
+        "E4": "Teodoro precisa saber da fraude antes da leitura",
+        "relacional": "hierarquia (abade-noviço), parentesco oculto (pai-filha)"
+      }
+    },
+    {
+      "id": "c04",
+      "genero": "fantasia",
+      "nucleo": "dívida",
+      "premissa": "No porto de Brumal, o navio da mercadora Tereza e de seu sócio Anselmo parte em três dias com uma carga de sal de prata, e a partilha do lucro será assinada na véspera. Anselmo e o agiota Valério sabem que Anselmo empenhou a parte de Tereza no navio para cobrir uma dívida de jogo. O alquimista Ernesto sabe que o sal de prata é falso: ele mesmo o fabricou, por encomenda de Anselmo. A aprendiz de Tereza, Zuleica, viu Anselmo assinar um papel na casa de Valério, mas não sabe o que era.",
+      "densidade": {
+        "E1": "penhor da parte de Tereza (Anselmo, Valério) × carga falsa (Ernesto)",
+        "E2": "compartilhado: penhor; solo: carga falsa",
+        "E3": "Zuleica viu a assinatura, não sabe o conteúdo",
+        "E4": "Tereza precisa saber do penhor antes de assinar a partilha",
+        "relacional": "aliança (sócios), hierarquia (mestra-aprendiz)"
+      }
+    },
+    {
+      "id": "c05",
+      "genero": "fantasia",
+      "nucleo": "identidade falsa",
+      "premissa": "Na fortaleza de Guarda-Rio, o cavaleiro Matias casará em quatro dias com a castelã Benedita e assumirá o comando da fortaleza. Matias e a ferreira Dolores sabem que ele não é filho de nobres: é irmão dela, e os dois forjaram o brasão que ele usa. O velho arauto Silvério reconheceu o brasão e sabe que o verdadeiro herdeiro dele morreu na guerra; guarda consigo o anel do morto. O mensageiro Quirino ouviu Dolores chamar Matias de irmão, mas não entendeu o que isso significa.",
+      "densidade": {
+        "E1": "origem de Matias (Matias, Dolores) × morte do verdadeiro herdeiro (Silvério)",
+        "E2": "compartilhado: origem; solo: herdeiro morto",
+        "E3": "Quirino ouviu 'irmão', não entende",
+        "E4": "Benedita precisa saber antes do casamento",
+        "relacional": "afeto (noivos), parentesco oculto (irmãos), hierarquia"
+      }
+    },
+    {
+      "id": "c06",
+      "genero": "fantasia",
+      "nucleo": "prova vazada",
+      "premissa": "Na Academia de Lumiar, a prova de ascensão a mago pleno será em dois dias, e só um candidato passa: Heitor ou sua rival Lucinda. Heitor e o bibliotecário Amadeu sabem que Heitor recebeu de Amadeu as questões da prova. O zelador Bento sabe que Amadeu vende às escondidas cópias dos tomos proibidos da biblioteca. A arquimaga Filomena, que aplica a prova, sabe que as questões vazaram, mas não para quem. Lucinda quer denunciar qualquer irregularidade, mas ainda não sabe de nada.",
+      "densidade": {
+        "E1": "questões vazadas (Heitor, Amadeu) × venda dos tomos (Bento)",
+        "E2": "compartilhado: vazamento; solo: venda dos tomos",
+        "E3": "Filomena sabe do vazamento, não para quem",
+        "E4": "Lucinda precisa saber do vazamento antes da prova",
+        "relacional": "rivalidade (Heitor-Lucinda), hierarquia (arquimaga-candidatos)"
+      }
+    },
+    {
+      "id": "c07",
+      "genero": "fantasia",
+      "nucleo": "herança",
+      "premissa": "No solar de Cardoal, o grimório do feiticeiro morto se fecha para sempre na lua nova, em três dias, se ninguém o reclamar. As filhas dele, Glória e Vitória, disputam o livro. Glória e o mordomo Policarpo esconderam o testamento que deixa o grimório a Isidoro, o lenhador, filho do feiticeiro com a feiticeira da floresta, Albertina. Só Albertina sabe que o grimório obedece apenas a quem tem o sangue do feiticeiro; Isidoro não sabe de quem é filho. Vitória sabe que existe um segundo testamento, mas não onde está nem quem ele favorece.",
+      "densidade": {
+        "E1": "testamento escondido (Glória, Policarpo) × regra do sangue (Albertina)",
+        "E2": "compartilhado: testamento; solo: regra do sangue",
+        "E3": "Vitória sabe do segundo testamento, não do conteúdo",
+        "E4": "Isidoro precisa saber de quem é filho antes da lua nova",
+        "relacional": "parentesco (irmãs, meio-irmão oculto), hierarquia (mordomo)"
+      }
+    },
+    {
+      "id": "c08",
+      "genero": "fantasia",
+      "nucleo": "espionagem",
+      "premissa": "A cidade murada de Porto-Lume espera o exército inimigo em três dias, e a capitã da guarda Joana prepara a defesa. O embaixador Cirilo e a tecelã Amélia sabem que Amélia tece mensagens cifradas nos tapetes que Cirilo envia como presentes ao inimigo. Inácio, filho de Joana, entregou a Cirilo o mapa das muralhas, achando que era para reforçar a defesa; só ele sabe disso. O mendigo Simeão viu Cirilo receber um tapete de madrugada, mas não sabe o que há nele.",
+      "densidade": {
+        "E1": "tapetes cifrados (Cirilo, Amélia) × mapa entregue (Inácio)",
+        "E2": "compartilhado: tapetes; solo: mapa",
+        "E3": "Simeão viu o tapete, não sabe o conteúdo",
+        "E4": "Joana precisa saber da rota das mensagens antes do ataque",
+        "relacional": "parentesco (mãe-filho), aliança (Cirilo-Amélia), hierarquia"
+      }
+    },
+    {
+      "id": "c09",
+      "genero": "fantasia",
+      "nucleo": "pacto quebrado",
+      "premissa": "Na aldeia de Carvalhal, a assembleia vota em três dias se vai queimar o bosque, que culpam pela peste no gado. O pacto antigo com os espíritos proíbe cortar o carvalho grande; o caçador Lourenço o cortou no inverno, e a anciã Hermínia o acobertou. O moleiro Custódio sabe que a peste começou no moinho dele, com o grão estragado que deu ao gado. Aurélia sabe que o carvalho foi cortado, mas não por quem. Seu noivo, Gervásio, conduz a votação e precisa decidir com o que souber até lá.",
+      "densidade": {
+        "E1": "corte do carvalho (Lourenço, Hermínia) × origem da peste (Custódio)",
+        "E2": "compartilhado: corte; solo: origem da peste",
+        "E3": "Aurélia sabe do corte, não de quem",
+        "E4": "Gervásio precisa saber da origem da peste antes da votação",
+        "relacional": "afeto (noivos), hierarquia (anciã), aliança (Hermínia-Lourenço)"
+      }
+    },
+    {
+      "id": "c10",
+      "genero": "fantasia",
+      "nucleo": "paternidade",
+      "premissa": "Na torre de Vigiamar, o senhor Afonso proclama seu herdeiro em três dias. Sua esposa Leonor e a ama Clementina sabem que o jovem Martim não é filho de Afonso, mas do capelão Vicente, que não sabe disso. Afonso, por razões próprias, decidiu deserdar Martim e nomear o sobrinho Rogério; ainda não contou a ninguém. Martim sabe que a mãe esconde algo sobre seu nascimento, mas não o quê, e confia em Rogério como num irmão.",
+      "densidade": {
+        "E1": "pai de Martim (Leonor, Clementina) × plano de deserdar (Afonso)",
+        "E2": "compartilhado: paternidade; solo: plano de Afonso",
+        "E3": "Martim sabe que a mãe esconde algo, não o quê",
+        "E4": "Martim precisa saber do plano antes da proclamação",
+        "relacional": "parentesco (pais, primos), afeto (Martim-Rogério), hierarquia"
+      }
+    },
+    {
+      "id": "c11",
+      "genero": "fantasia",
+      "nucleo": "contrabando",
+      "premissa": "No passo de Montebranco, o inspetor do rei chega em dois dias para conferir o pedágio da guardiã Sabina. O sargento Bonifácio, subordinado de Sabina, deixa passar as carroças do mercador Euclides em troca de parte do lucro, e a estalajadeira Laura, namorada de Bonifácio, guarda a mercadoria no porão; os dois sabem do esquema. Só o monge Fabrício sabe que as carroças levam armas para rebeldes, e não especiarias. Sabina notou que as contas do pedágio não batem, mas não sabe quem as falsifica.",
+      "densidade": {
+        "E1": "esquema do pedágio (Bonifácio, Laura) × armas nas carroças (Fabrício)",
+        "E2": "compartilhado: esquema; solo: armas",
+        "E3": "Sabina sabe que as contas não batem, não quem",
+        "E4": "Sabina precisa saber do porão antes do inspetor",
+        "relacional": "hierarquia (Sabina-Bonifácio), afeto (Bonifácio-Laura), aliança (Bonifácio-Euclides)"
+      }
+    },
+    {
+      "id": "c12",
+      "genero": "fantasia",
+      "nucleo": "sucessão",
+      "premissa": "No arquipélago de Sargaço, o conselho da frota escolhe em três dias o sucessor do velho almirante Prudêncio entre suas sobrinhas, Constança e Marília. Constança e o cartógrafo Raimundo sabem que o mapa que ela apresentará como prova de suas viagens foi copiado das cartas de Marília. Prudêncio já escolheu Marília e escreveu isso num documento lacrado que só será aberto no conselho; ninguém mais sabe. O timoneiro Jacinto sabe que um mapa foi copiado, mas não de quem.",
+      "densidade": {
+        "E1": "mapa copiado (Constança, Raimundo) × escolha lacrada (Prudêncio)",
+        "E2": "compartilhado: cópia; solo: escolha",
+        "E3": "Jacinto sabe da cópia, não de quem",
+        "E4": "Marília precisa saber da cópia antes do conselho",
+        "relacional": "parentesco (tio, primas), rivalidade (primas), hierarquia"
+      }
+    },
+    {
+      "id": "c13",
+      "genero": "fantasia",
+      "nucleo": "fraqueza escondida",
+      "premissa": "Na cidade de Pedrafria, o rei Evaristo deve presidir em quatro dias o torneio diante dos embaixadores dos reinos vizinhos. O físico Abílio e a guarda Natália sabem que o rei está cego há um mês e governa apenas pelas aparências. O embaixador Félix, aliado de Pedrafria, sabe que o anel que deu ao rei no último inverno causa a cegueira. A princesa Ludmila percebeu que o pai esconde uma fraqueza, mas não sabe qual, e só ela pode tomar o lugar dele no torneio.",
+      "densidade": {
+        "E1": "cegueira do rei (Abílio, Natália) × anel (Félix)",
+        "E2": "compartilhado: cegueira; solo: anel",
+        "E3": "Ludmila sabe de uma fraqueza, não qual",
+        "E4": "Ludmila precisa saber da cegueira antes do torneio",
+        "relacional": "parentesco (pai-filha), aliança (Félix), hierarquia (guarda)"
+      }
+    },
+    {
+      "id": "c14",
+      "genero": "fantasia",
+      "nucleo": "espião infiltrado",
+      "premissa": "No acampamento de Monte Sereno, a general Adelaide lança em dois dias o ataque para devolver o trono ao príncipe exilado Rômulo. Rômulo e Graça, a escriba do acampamento, vivem um amor que escondem de todos. Só Graça sabe que foi enviada pelo usurpador para vigiar Rômulo e que ainda manda notícias. O conselheiro Pascoal interceptou uma carta cifrada saindo do acampamento, mas não sabe quem a escreveu nem para quem ia.",
+      "densidade": {
+        "E1": "romance (Rômulo, Graça) × espionagem (Graça)",
+        "E2": "compartilhado: romance; solo: espionagem",
+        "E3": "Pascoal tem a carta, não sabe autor nem destino",
+        "E4": "Adelaide precisa saber da espiã antes do ataque",
+        "relacional": "aliança (Adelaide-Rômulo), afeto (Rômulo-Graça), hierarquia (conselheiro)"
+      }
+    },
+    {
+      "id": "c15",
+      "genero": "drama",
+      "nucleo": "herança",
+      "premissa": "No sítio Boa Vista, em Garanhuns, a viúva Iracema e os filhos Wanderley e Socorro assinam a partilha das terras no cartório na segunda-feira, em três dias. Wanderley e o contador Edgar sabem que Wanderley já vendeu metade das terras, com uma procuração falsa, para pagar dívidas. O caseiro Damião guarda um papel em que o falecido lhe deixou o pedaço de terra onde mora; só ele sabe que o papel existe. Socorro viu chegar uma cobrança do cartório, mas não sabe do que se trata.",
+      "densidade": {
+        "E1": "venda com procuração falsa (Wanderley, Edgar) × papel do falecido (Damião)",
+        "E2": "compartilhado: venda; solo: papel",
+        "E3": "Socorro viu a cobrança, não sabe do quê",
+        "E4": "Iracema precisa saber da venda antes de assinar",
+        "relacional": "parentesco (mãe, irmãos), hierarquia (caseiro), aliança (Wanderley-Edgar)"
+      }
+    },
+    {
+      "id": "c16",
+      "genero": "drama",
+      "nucleo": "dívida",
+      "premissa": "Em Belém, a chef Marisa quer investir as economias no estande do festival de gastronomia de sábado, em três dias, para salvar seu restaurante. Seu sócio Gilson e seu irmão Luciano, que cuida do caixa, sabem que o restaurante deve três meses de aluguel e que o despejo pode sair antes do festival. Só a garçonete Pâmela sabe que Gilson recebeu de um concorrente uma proposta para vender a parte dele. Marisa sabe que algo não fecha nas contas, mas não o quê.",
+      "densidade": {
+        "E1": "aluguel atrasado (Gilson, Luciano) × proposta do concorrente (Pâmela)",
+        "E2": "compartilhado: dívida; solo: proposta",
+        "E3": "Marisa sabe que as contas não fecham, não o quê",
+        "E4": "Marisa precisa saber da dívida antes de investir",
+        "relacional": "parentesco (irmãos), aliança (sócios), hierarquia (garçonete)"
+      }
+    },
+    {
+      "id": "c17",
+      "genero": "drama",
+      "nucleo": "paternidade",
+      "premissa": "Em Olinda, Bianca casa no domingo e quer que o pai, Norberto, separado da mãe, a leve ao altar. Sua mãe, Graziela, e a tia Odete sabem que o pai biológico de Bianca é Anísio, amigo de juventude de Graziela, que chega de Lisboa na véspera. Norberto sabe que não é o pai: fez um exame anos atrás e nunca contou a ninguém. Bianca achou cartas antigas de amor para a mãe, sem data e assinadas só com a inicial A., mas não sabe quem as escreveu.",
+      "densidade": {
+        "E1": "pai biológico (Graziela, Odete) × exame de Norberto (Norberto)",
+        "E2": "compartilhado: paternidade; solo: exame",
+        "E3": "Bianca tem as cartas, não sabe o autor",
+        "E4": "Bianca precisa saber antes do casamento",
+        "relacional": "parentesco (pais, tia), afeto, amizade (Graziela-Anísio)"
+      }
+    },
+    {
+      "id": "c18",
+      "genero": "drama",
+      "nucleo": "acidente encoberto",
+      "premissa": "Em Joinville, a câmara vota em três dias a renovação da licença da fábrica de tintas de Reinaldo. Reinaldo e a técnica de segurança Ivone sabem que o vazamento que tingiu o rio no mês passado saiu da fábrica, e que o laudo foi refeito para esconder isso. O operário Jair guardou uma amostra da água do dia do vazamento; não contou a ninguém, nem ao primo Murilo, jornalista que investiga o caso. A gerente Patrícia sabe que um laudo foi refeito, mas não o motivo.",
+      "densidade": {
+        "E1": "laudo refeito para esconder o vazamento (Reinaldo, Ivone) × amostra (Jair)",
+        "E2": "compartilhado: laudo; solo: amostra",
+        "E3": "Patrícia sabe do laudo refeito, não o motivo",
+        "E4": "Murilo precisa saber da amostra antes da votação",
+        "relacional": "hierarquia (dono-empregados), parentesco (primos), aliança (Reinaldo-Ivone)"
+      }
+    },
+    {
+      "id": "c19",
+      "genero": "drama",
+      "nucleo": "contrato secreto",
+      "premissa": "No Rio de Janeiro, a escola de samba presidida por Eunice desfila em quatro dias, e o patrocínio do próximo ano será renovado logo depois. O carnavalesco Fabiano e o patrocinador Wellington sabem que Fabiano já assinou com a escola rival e levará o enredo do ano seguinte. O mestre-sala Diogo machucou o joelho e esconde a dor de todos, até da esposa, a porta-bandeira Kátia, para não sair do desfile. Eunice sabe que Wellington se reuniu com a rival, mas não sabe sobre o quê.",
+      "densidade": {
+        "E1": "contrato com a rival (Fabiano, Wellington) × joelho machucado (Diogo)",
+        "E2": "compartilhado: contrato; solo: joelho",
+        "E3": "Eunice sabe da reunião, não do assunto",
+        "E4": "Eunice precisa saber do contrato antes de renovar o patrocínio",
+        "relacional": "hierarquia (presidente), afeto (casal), aliança (Fabiano-Wellington)"
+      }
+    },
+    {
+      "id": "c20",
+      "genero": "drama",
+      "nucleo": "desvio",
+      "premissa": "No edifício Itaúba, em São Paulo, a assembleia de quinta-feira, em três dias, elege o novo síndico entre o atual, Jurandir, e a moradora Eliane. Jurandir e a tesoureira Rute sabem que o fundo de reserva foi gasto numa obra da garagem que nunca existiu. A zeladora Cida viu o empreiteiro devolver dinheiro a Jurandir na portaria; não contou a ninguém. Eliane sabe que falta dinheiro no fundo, mas não quanto nem quem o tirou. Hélio, marido de Rute, apoia Jurandir.",
+      "densidade": {
+        "E1": "obra fantasma (Jurandir, Rute) × devolução vista (Cida)",
+        "E2": "compartilhado: obra fantasma; solo: devolução",
+        "E3": "Eliane sabe que falta dinheiro, não quanto nem quem",
+        "E4": "Eliane precisa de prova antes da assembleia",
+        "relacional": "parentesco (Rute-Hélio), aliança (Jurandir-Rute, Hélio-Jurandir), rivalidade eleitoral"
+      }
+    },
+    {
+      "id": "c21",
+      "genero": "drama",
+      "nucleo": "fraqueza escondida",
+      "premissa": "Em Porto Alegre, o maestro Augusto rege no sábado o concerto de abertura da temporada, e o contrato dele com a orquestra é renovado na segunda. Augusto e seu médico, Gustavo, sabem que ele está perdendo a audição e não terá como reger por muito tempo. A empresária da orquestra, Débora, já decidiu substituí-lo pelo spalla Rubens e ainda não contou a ninguém, nem a Rubens. Marina, filha de Augusto e violinista da orquestra, percebeu que o pai erra entradas nos ensaios, mas não sabe por quê.",
+      "densidade": {
+        "E1": "perda auditiva (Augusto, Gustavo) × decisão de substituí-lo (Débora)",
+        "E2": "compartilhado: perda auditiva; solo: decisão de Débora",
+        "E3": "Marina percebe os erros, não sabe a causa",
+        "E4": "Marina precisa saber antes da renovação do contrato",
+        "relacional": "parentesco (pai-filha), hierarquia (maestro-músicos), aliança (Débora-Rubens)"
+      }
+    },
+    {
+      "id": "c22",
+      "genero": "drama",
+      "nucleo": "adoção",
+      "premissa": "Em Salvador, Jamile, filha adotiva de Lúcio e Vanda, viaja no domingo para estudar fora e ficará anos sem voltar. Lúcio e a assistente social Neide sabem que a adoção teve um papel irregular: a assinatura da mãe biológica foi colhida sem que ela entendesse o que assinava. Zélia, diarista da família há meses, sabe que é a mãe biológica de Jamile; arranjou o emprego para ficar perto dela e não contou a ninguém. Vanda percebeu que Zélia conhece algo do passado de Jamile, mas não sabe o quê.",
+      "densidade": {
+        "E1": "assinatura irregular (Lúcio, Neide) × identidade de Zélia (Zélia)",
+        "E2": "compartilhado: irregularidade; solo: identidade",
+        "E3": "Vanda sabe que Zélia sabe algo, não o quê",
+        "E4": "Jamile precisa saber de Zélia antes de viajar",
+        "relacional": "parentesco (adotivo e biológico), hierarquia (patroa-diarista), afeto"
+      }
+    },
+    {
+      "id": "c23",
+      "genero": "drama",
+      "nucleo": "chantagem",
+      "premissa": "Em Curitiba, a matrícula da escola técnica fecha na sexta-feira, em três dias, e só os aprovados no exame de seleção têm vaga. A diretora Silvana e a coordenadora Tânia sabem que as notas foram alteradas para aprovar o sobrinho de Silvana no lugar de outra candidata. O professor Márcio, ex-namorado de Tânia, guarda a folha original de notas e a usa para pressionar Tânia por uma promoção; só ele sabe que tem a folha. Rebeca sabe que a filha tirou nota maior do que a divulgada, mas não quem alterou.",
+      "densidade": {
+        "E1": "notas alteradas (Silvana, Tânia) × folha original (Márcio)",
+        "E2": "compartilhado: alteração; solo: posse da folha",
+        "E3": "Rebeca sabe da nota maior, não de quem alterou",
+        "E4": "Rebeca precisa saber quem alterou antes da matrícula",
+        "relacional": "hierarquia (diretora-coordenadora-professor), afeto passado (Márcio-Tânia)"
+      }
+    },
+    {
+      "id": "c24",
+      "genero": "drama",
+      "nucleo": "identidade falsa",
+      "premissa": "Em Florianópolis, a dona de pousada Lourdes assina em três dias a venda da pousada ao corretor Osvaldo. O hóspede Henrique, que namora a filha de Lourdes, Priscila, e o corretor sabem que Henrique é filho do antigo dono do terreno e voltou com outro sobrenome para recuperá-lo; Osvaldo o ajuda. O pescador Ademar guarda o recibo que prova que o pai de Henrique vendeu o terreno de verdade; só ele sabe disso. Priscila achou no quarto de Henrique um documento com outro sobrenome, mas não sabe o que significa.",
+      "densidade": {
+        "E1": "identidade de Henrique (Henrique, Osvaldo) × recibo (Ademar)",
+        "E2": "compartilhado: identidade; solo: recibo",
+        "E3": "Priscila viu o documento, não entende",
+        "E4": "Lourdes precisa saber quem é Henrique antes da venda",
+        "relacional": "afeto (Henrique-Priscila), parentesco (mãe-filha), aliança (Henrique-Osvaldo)"
+      }
+    },
+    {
+      "id": "c25",
+      "genero": "drama",
+      "nucleo": "apropriação de autoria",
+      "premissa": "Em Manaus, a cantora Simone faz o show de lançamento do disco em quatro dias e lá assina o contrato da turnê. Seu empresário, Abelardo, e a produtora Viviane sabem que venderam os direitos das músicas dela a uma gravadora sem avisá-la. O guitarrista Ronaldo, ex-namorado de Simone, compôs metade dessas músicas sem nunca ser creditado e guarda as gravações das composições; só ele sabe que elas existem. Elaine, irmã de Simone, viu na mesa de Abelardo um contrato com o nome de uma gravadora, mas não o leu.",
+      "densidade": {
+        "E1": "venda dos direitos (Abelardo, Viviane) × gravações de Ronaldo (Ronaldo)",
+        "E2": "compartilhado: venda; solo: gravações",
+        "E3": "Elaine viu o contrato, não leu",
+        "E4": "Simone precisa saber da venda antes de assinar a turnê",
+        "relacional": "parentesco (irmãs), hierarquia (empresário), afeto passado (Simone-Ronaldo)"
+      }
+    },
+    {
+      "id": "c26",
+      "genero": "drama",
+      "nucleo": "desvio",
+      "premissa": "Em Chapecó, a assembleia da cooperativa aprova em três dias o contrato de venda da safra de milho. O presidente Valdomiro e o comprador Arnaldo sabem que o preço do contrato está abaixo do mercado e que Valdomiro recebe a diferença por fora. Josiane, que trabalha no escritório da cooperativa, copiou as notas que comprovam os pagamentos e não contou a ninguém, nem ao pai, o produtor Nelson. A agrônoma Cristiane sabe que o preço está abaixo do mercado, mas não por quê.",
+      "densidade": {
+        "E1": "propina no contrato (Valdomiro, Arnaldo) × cópias das notas (Josiane)",
+        "E2": "compartilhado: propina; solo: cópias",
+        "E3": "Cristiane sabe do preço baixo, não do motivo",
+        "E4": "Nelson precisa saber antes de votar",
+        "relacional": "parentesco (pai-filha), hierarquia (presidente-funcionária), aliança (Valdomiro-Arnaldo)"
+      }
+    },
+    {
+      "id": "c27",
+      "genero": "drama",
+      "nucleo": "acidente encoberto",
+      "premissa": "Em Campinas, Fernando toma posse como juiz em três dias. Ele e o irmão mais velho, Clóvis, sabem que, vinte anos atrás, era Fernando quem dirigia o carro que atropelou um homem na estrada, e que Clóvis assumiu a culpa. Leandro, motorista da família há um ano, é filho do homem atropelado e aceitou o emprego para descobrir a verdade; ninguém sabe quem ele é. Sandra, esposa de Clóvis, sabe que o marido assumiu algo no lugar do irmão, mas não sabe o quê.",
+      "densidade": {
+        "E1": "quem dirigia (Fernando, Clóvis) × identidade de Leandro (Leandro)",
+        "E2": "compartilhado: quem dirigia; solo: identidade",
+        "E3": "Sandra sabe que Clóvis assumiu algo, não o quê",
+        "E4": "Leandro precisa saber quem dirigia antes da posse",
+        "relacional": "parentesco (irmãos, casamento), hierarquia (motorista)"
+      }
+    },
+    {
+      "id": "c28",
+      "genero": "ficcao_cientifica",
+      "nucleo": "sabotagem",
+      "premissa": "Na estação Vigília, em órbita de Ganímedes, comandada por Yara, a nave de evacuação chega em dois dias, e quem embarcar perde o acesso à estação e aos dados das pesquisas. O engenheiro Otto e sua companheira, a cientista Raquel, sabem que a falha no reator foi provocada por Otto, para forçar a evacuação antes da auditoria dos dados de Raquel. O técnico Ícaro apagou da rede o registro da sala de máquinas daquela noite, mas guardou uma cópia; só ele sabe disso. A médica Selma sabe que a falha não foi acidental, mas não sabe quem a causou.",
+      "densidade": {
+        "E1": "sabotagem (Otto, Raquel) × cópia do registro (Ícaro)",
+        "E2": "compartilhado: sabotagem; solo: cópia",
+        "E3": "Selma sabe que não foi acidente, não quem",
+        "E4": "a comandante Yara precisa saber antes da evacuação",
+        "relacional": "afeto (Otto-Raquel), hierarquia (comandante Yara), aliança"
+      }
+    },
+    {
+      "id": "c29",
+      "genero": "ficcao_cientifica",
+      "nucleo": "descoberta escondida",
+      "premissa": "No laboratório da cratera Jezero, em Marte, o relatório final da missão é enviado à Terra em três dias. O biólogo Saulo e sua assistente, Tainá, sabem que encontraram microfósseis numa amostra de rocha e esconderam o achado até poderem publicá-lo. Lázaro, representante da empresa que financia a base, sabe que a empresa fechará a base se houver sinal de vida, para evitar a quarentena; só ele sabe disso. A diretora Agnes sabe que uma amostra sumiu do inventário, mas não qual nem quem a tirou.",
+      "densidade": {
+        "E1": "microfósseis (Saulo, Tainá) × plano da empresa (Lázaro)",
+        "E2": "compartilhado: achado; solo: plano",
+        "E3": "Agnes sabe do sumiço, não qual nem quem",
+        "E4": "Saulo precisa saber do plano antes do relatório",
+        "relacional": "hierarquia (diretora, biólogo-assistente), aliança/oposição (empresa)"
+      }
+    },
+    {
+      "id": "c30",
+      "genero": "ficcao_cientifica",
+      "nucleo": "identidade falsa",
+      "premissa": "Na colônia submarina Abissal, no fundo do Atlântico, a vistoria de segurança da agência internacional acontece em três dias. O gerente Edson e o recém-chegado Dário, que se apresenta como inspetor, sabem que Dário é sócio de Edson e veio avaliar a venda da colônia. O mergulhador Caetano encontrou uma rachadura no casco do módulo B e não contou a ninguém, nem à irmã, a médica Lívia, com medo de perder o emprego. A engenheira Hilda sabe que os sensores do módulo B foram desligados, mas não por quem.",
+      "densidade": {
+        "E1": "falso inspetor (Edson, Dário) × rachadura (Caetano)",
+        "E2": "compartilhado: identidade; solo: rachadura",
+        "E3": "Hilda sabe dos sensores desligados, não quem",
+        "E4": "Hilda precisa saber da rachadura antes da vistoria",
+        "relacional": "hierarquia (gerente), parentesco (Caetano-Lívia), aliança (Edson-Dário)"
+      }
+    },
+    {
+      "id": "c31",
+      "genero": "ficcao_cientifica",
+      "nucleo": "motim",
+      "premissa": "O cargueiro Lúmen entra no ponto de salto em dois dias; depois disso, a rota não pode mais ser mudada. A imediata Sônia e o mecânico Juarez planejam tomar a nave do capitão Gregório e desviá-la para um porto livre. Só Gregório sabe que a carga é ilegal e que a companhia abandonará a tripulação se ela for apreendida. A navegadora Íris, namorada de Juarez, sabe que alguém alterou a rota no computador de bordo, mas não sabe quem.",
+      "densidade": {
+        "E1": "motim (Sônia, Juarez) × carga ilegal (Gregório)",
+        "E2": "compartilhado: motim; solo: carga",
+        "E3": "Íris sabe da rota alterada, não de quem",
+        "E4": "Sônia precisa saber da carga antes de desviar a nave",
+        "relacional": "hierarquia (capitão-imediata), afeto (Íris-Juarez), aliança (Sônia-Juarez)"
+      }
+    },
+    {
+      "id": "c32",
+      "genero": "ficcao_cientifica",
+      "nucleo": "documento forjado",
+      "premissa": "Em São Paulo, em 2081, o testamento em vídeo da fundadora de uma empresa de robótica, Antonieta, será exibido oficialmente em três dias. Sua neta Regina e a advogada Cecília sabem que o vídeo foi editado por síntese digital para tirar do testamento o irmão de Regina, Fábio. O engenheiro-chefe Renan, leal a Antonieta, guarda o arquivo original num servidor de backup; só ele sabe disso. Fábio sabe que a avó gravou dois vídeos, mas só viu um deles.",
+      "densidade": {
+        "E1": "vídeo editado (Regina, Cecília) × arquivo original (Renan)",
+        "E2": "compartilhado: edição; solo: backup",
+        "E3": "Fábio sabe de dois vídeos, só viu um",
+        "E4": "Fábio precisa saber do backup antes da exibição",
+        "relacional": "parentesco (irmãos, avó), aliança (Regina-Cecília; Renan-Antonieta)"
+      }
+    },
+    {
+      "id": "c33",
+      "genero": "ficcao_cientifica",
+      "nucleo": "contaminação escondida",
+      "premissa": "Na colônia Nova Esperança, em Calisto, o cargueiro de suprimentos parte em três dias, e é a última chance de pedir peças à Terra até o próximo ano. A governadora Paula e o médico Moisés sabem que o filtro de água falhou e que há contaminação leve; esconderam isso para evitar pânico. A técnica de água Daiane sabe que a peça de reposição vendida pela companhia é falsificada e não contou a ninguém, nem ao marido, Benício. Benício, que cuida da estufa, sabe que as plantas estão morrendo por causa da água, mas não sabe do filtro. A lista de peças será enviada pelo comunicador Alan.",
+      "densidade": {
+        "E1": "falha do filtro (Paula, Moisés) × peça falsificada (Daiane)",
+        "E2": "compartilhado: falha; solo: peça falsificada",
+        "E3": "Benício sabe da água ruim, não do filtro",
+        "E4": "o comunicador Alan precisa saber antes de enviar a lista de peças",
+        "relacional": "hierarquia (governadora), parentesco (Daiane-Benício), aliança (Paula-Moisés)"
+      }
+    },
+    {
+      "id": "c34",
+      "genero": "ficcao_cientifica",
+      "nucleo": "espionagem",
+      "premissa": "Na estação Lagrange 4, a negociadora Valéria assina em dois dias o tratado de mineração entre sua corporação e a de Arthur. Arthur e o técnico Péricles sabem que Arthur grava as reuniões e que Péricles vende as gravações a uma terceira corporação. A intérprete Mirela, namorada de Arthur, sabe que a proposta final de Valéria é um blefe; só ela sabe disso, porque traduziu as instruções da diretoria. O segurança Domingos sabe que um dispositivo de gravação entrou na sala, mas não sabe com quem.",
+      "densidade": {
+        "E1": "gravações vendidas (Arthur, Péricles) × blefe (Mirela)",
+        "E2": "compartilhado: gravações; solo: blefe",
+        "E3": "Domingos sabe do dispositivo, não de quem",
+        "E4": "Valéria precisa saber do vazamento antes de assinar",
+        "relacional": "afeto (Mirela-Arthur), oposição entre corporações, hierarquia (segurança)"
+      }
+    },
+    {
+      "id": "c35",
+      "genero": "ficcao_cientifica",
+      "nucleo": "acidente encoberto",
+      "premissa": "Na mina do asteroide Ceres, o inquérito da agência espacial sobre o desabamento que matou dois mineiros começa em três dias. O diretor Gilberto e a geóloga Olga sabem que o desabamento foi causado por explosivos acima do limite, que Gilberto autorizou. O jovem minerador Ezequiel é filho de um dos mortos e veio trabalhar na mina com outro nome; ninguém sabe quem ele é. O minerador Robson sabe que a carga de explosivos foi dobrada naquele dia, mas não sabe quem autorizou. Sua esposa, a chefe de turno Carla, depõe primeiro.",
+      "densidade": {
+        "E1": "explosivos autorizados (Gilberto, Olga) × identidade de Ezequiel (Ezequiel)",
+        "E2": "compartilhado: autorização; solo: identidade",
+        "E3": "Robson sabe da carga dobrada, não de quem autorizou",
+        "E4": "Carla precisa saber antes do depoimento",
+        "relacional": "hierarquia (diretor-chefe de turno), parentesco (Robson-Carla)"
+      }
+    },
+    {
+      "id": "c36",
+      "genero": "ficcao_cientifica",
+      "nucleo": "deserção",
+      "premissa": "Na base Fênix, na Antártida, em 2070, o último voo antes do inverno polar sai em dois dias. A cientista Lorena e o mecânico Vítor planejam embarcar levando os dados climáticos que o governo mandou destruir. O chefe da base, Mauro, antigo companheiro de Lorena, recebeu ordem de detê-los se tentarem sair com os dados; só ele sabe da ordem. A meteorologista Sueli sabe que alguém copiou os dados antes da destruição, mas não sabe quem.",
+      "densidade": {
+        "E1": "plano de fuga com os dados (Lorena, Vítor) × ordem de detenção (Mauro)",
+        "E2": "compartilhado: plano; solo: ordem",
+        "E3": "Sueli sabe da cópia, não de quem",
+        "E4": "Lorena precisa saber da ordem antes do voo",
+        "relacional": "hierarquia (chefe), afeto passado (Lorena-Mauro), aliança (Lorena-Vítor)"
+      }
+    },
+    {
+      "id": "c37",
+      "genero": "ficcao_cientifica",
+      "nucleo": "apropriação de autoria",
+      "premissa": "Em Recife, em 2052, a startup de biotecnologia fundada pela cientista Rosana e por Wilmar fecha em três dias uma rodada de investimento. Wilmar e o investidor Aurino sabem que Wilmar registrou em nome próprio a patente da vacina que Rosana criou, com dinheiro de Aurino. Kelly, sobrinha de Rosana e técnica do laboratório, guarda os cadernos datados que provam a autoria da tia; só ela sabe que eles existem. A advogada Alessandra sabe que há um pedido de patente concorrente, mas não sabe de quem.",
+      "densidade": {
+        "E1": "patente registrada (Wilmar, Aurino) × cadernos (Kelly)",
+        "E2": "compartilhado: registro; solo: cadernos",
+        "E3": "Alessandra sabe do pedido concorrente, não de quem",
+        "E4": "Rosana precisa saber antes da rodada",
+        "relacional": "aliança (sócios), parentesco (tia-sobrinha), hierarquia"
+      }
+    },
+    {
+      "id": "c38",
+      "genero": "ficcao_cientifica",
+      "nucleo": "fraude eleitoral",
+      "premissa": "Na cidade flutuante Vértice, nas nuvens de Vênus, a eleição para administrador é em dois dias, entre Ulisses e Celina. Ulisses e a técnica Neusa sabem que o sistema de votação tem um acesso escondido que Neusa instalou a pedido dele. O administrador atual, Abraão, sabe que as reservas de oxigênio da cidade não duram mais de seis meses e não contou a ninguém. O jornalista Plínio, irmão de Neusa, sabe que alguém acessou o sistema de votação de madrugada, mas não quem.",
+      "densidade": {
+        "E1": "acesso escondido (Ulisses, Neusa) × reservas de oxigênio (Abraão)",
+        "E2": "compartilhado: acesso; solo: reservas",
+        "E3": "Plínio sabe do acesso de madrugada, não de quem",
+        "E4": "Celina precisa saber do acesso antes da eleição",
+        "relacional": "rivalidade (candidatos), parentesco (Neusa-Plínio), aliança (Ulisses-Neusa)"
+      }
+    },
+    {
+      "id": "c39",
+      "genero": "ficcao_cientifica",
+      "nucleo": "contrabando",
+      "premissa": "No porto espacial de Fobos, o capitão Jonas decola em dois dias para Marte. Jonas e o mecânico Romeu sabem que escondem no casco da nave uma carga de sementes proibidas. A fiscal Ester recebeu uma denúncia anônima e vai revistar a nave antes da decolagem; só ela sabe disso. Bárbara, filha de Jonas e namorada de Romeu, sabe que o pai mandou abrir um compartimento novo no casco, mas não sabe para quê.",
+      "densidade": {
+        "E1": "carga escondida (Jonas, Romeu) × revista planejada (Ester)",
+        "E2": "compartilhado: carga; solo: revista",
+        "E3": "Bárbara sabe do compartimento, não para quê",
+        "E4": "Jonas precisa saber da revista antes de decolar",
+        "relacional": "parentesco (pai-filha), afeto (Bárbara-Romeu), aliança (Jonas-Romeu)"
+      }
+    },
+    {
+      "id": "c40",
+      "genero": "ficcao_cientifica",
+      "nucleo": "traição de aliança",
+      "premissa": "Na estação Anel, nos anéis de Saturno, a cúpula do consórcio das colônias se reúne em três dias. O almirante Hugo e a conselheira Magda sabem que Hugo prometeu entregar ao consórcio rival a frota da colônia governada por sua irmã, a embaixadora Lúcia. O piloto Nestor sabe que só metade das naves da frota está em condições de voar e escondeu isso dos relatórios. A técnica Flávia sabe que os códigos de comando da frota foram copiados, mas não sabe por quem.",
+      "densidade": {
+        "E1": "entrega da frota (Hugo, Magda) × frota pela metade (Nestor)",
+        "E2": "compartilhado: entrega; solo: frota pela metade",
+        "E3": "Flávia sabe da cópia dos códigos, não de quem",
+        "E4": "Lúcia precisa saber antes da cúpula",
+        "relacional": "parentesco (irmãos), aliança entre colônias, hierarquia (almirante-piloto)"
+      }
+    }
+  ]
+}

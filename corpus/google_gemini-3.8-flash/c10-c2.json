@@ -1,0 +1,820 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c10-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na torre de Vigiamar, o senhor Afonso proclama seu herdeiro em três dias. Sua esposa Leonor e a ama Clementina sabem que o jovem Martim não é filho de Afonso, mas do capelão Vicente, que não sabe disso. Afonso, por razões próprias, decidiu deserdar Martim e nomear o sobrinho Rogério; ainda não contou a ninguém. Martim sabe que a mãe esconde algo sobre seu nascimento, mas não o quê, e confia em Rogério como num irmão.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "757c318f-4758-4a24-821e-c1f0e0355220",
+   "name": "Martim",
+   "entity_type": "character"
+  },
+  {
+   "id": "6f29842b-d002-40f6-9e25-63ccb8331594",
+   "name": "Afonso",
+   "entity_type": "character"
+  },
+  {
+   "id": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+   "name": "Leonor",
+   "entity_type": "character"
+  },
+  {
+   "id": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+   "name": "Clementina",
+   "entity_type": "character"
+  },
+  {
+   "id": "e903db85-ae75-4d69-a618-e4bf5f855276",
+   "name": "Vicente",
+   "entity_type": "character"
+  },
+  {
+   "id": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+   "name": "Rogério",
+   "entity_type": "character"
+  },
+  {
+   "id": "a9bcac70-5a0d-4572-9625-566c2da66512",
+   "name": "Torre de Vigiamar",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+ "events": [
+  {
+   "event_id": "a2d43748-2c2d-47a0-bbc7-d54e60547d63",
+   "prose": "Afonso chamou o sobrinho a sós em seus aposentos na Torre de Vigiamar, indicando-lhe que se aproximasse. Diante do rapaz, revelou a escolha que havia tomado a respeito do futuro de ambos.\n— Em três dias, você será nomeado meu único herdeiro — declarou Afonso com firmeza. — Em troca, exijo a sua lealdade absoluta.\nRogério acolheu as palavras do tio, selando entre eles uma aliança formal diante da promessa assumida."
+  },
+  {
+   "event_id": "ade108e3-c025-4d5a-b49a-24093891bf1f",
+   "prose": "Ainda perturbado pelo peso da promessa feita ao tio, Rogério subiu às ameias da Torre de Vigiamar à procura de Martim. O primo o recebeu com a confiança habitual, ignorando a escolha que acabara de ser selada nos aposentos abaixo. Rogério calou a revelação sobre a nomeação iminente, guardando o segredo para si enquanto a angústia lhe apertava o peito. Aproximou-se de Martim e estendeu a mão, buscando firmar um compromisso próprio diante do que estava por vir.\n— Aconteça o que acontecer daqui em diante, eu juro que vou proteger você como a um irmão — declarou Rogério com fervor contido.\nMartim aceitou o juramento com um aceno sincero, unindo os dois em uma aliança mútua sobre o parapeito de pedra."
+  },
+  {
+   "event_id": "83e3926e-514e-4cfd-8f50-5ed98d47bbd7",
+   "prose": "Leonor procurou Clementina na penumbra da capela da Torre de Vigiamar, aproximando-se da ama com passos decididos entre os bancos de madeira. Ciente da proclamação iminente que Afonso pretendia realizar, a senhora deteve-se diante da mulher que a servia e impôs sua autoridade.\n— Exijo que guarde absoluto segredo sobre a verdadeira paternidade de Martim e não pronuncie uma só palavra a respeito — ordenou Leonor em tom categórico.\nClementina assentiu com gravidade, acolhendo a exigência de sua senhora e comprometendo-se com o silêncio ordenado. Com essa cumplicidade diante do mistério oculto, uma aliança formal se estabeleceu entre as duas diante do altar."
+  },
+  {
+   "event_id": "e387d07a-b7d9-41c7-8eea-732cf993f0e0",
+   "prose": "Martim adiantou-se pelas sombras da Torre de Vigiamar e barrou a passagem de Clementina logo após a saída de Leonor. Tendo flagrado a conversa sigilosa entre as duas, ele encarou a mulher com os olhos tomados por uma desconfiança imediata. A postura da ama diante da senhora desfez a certeza que ele mantinha sobre sua lealdade. Sem hesitar, Martim confrontou a serva em tom ríspido e cortante.\n— Diga-me agora mesmo toda a verdade sobre a minha origem — exigiu ele com impaciência."
+  },
+  {
+   "event_id": "de36a746-c1e9-43c9-8e9b-cb476ddf6514",
+   "prose": "Pressionada pelo tom inflexível do rapaz, Clementina vacilou e rompeu a aliança de silêncio que havia acabado de firmar com sua senhora. A serva baixou a fronte e confessou, em um murmúrio entrecortado, a verdade parcial que guardava:\n— Afonso não é o seu verdadeiro pai.\nEla calou qualquer menção ao envolvimento de Vicente, ocultando a outra parte da história enquanto sustentava a mentira por omissão. O impacto da revelação despedaçou o restante do que Martim sentia pela mãe, transformando a desconfiança em um profundo ressentimento contra Leonor por tê-lo enganado."
+  },
+  {
+   "event_id": "63921faa-023e-4115-94fa-af03c9de28f4",
+   "prose": "Abalado pela revelação, Martim procurou Rogério nos corredores de pedra da Torre de Vigiamar, movido pela confiança que depositava no aliado. Ao encontrar o primo, puxou-o para um canto reservado a fim de manter o assunto sob absoluto sigilo. A voz do rapaz soou tensa ao expor o que acabara de descobrir sobre si mesmo:\n— Afonso não é o meu pai biológico, Rogério, e preciso do seu apoio agora mais do que nunca.\nRogério acolheu as palavras com gravidade, sustentando o olhar do companheiro diante da inesperada confissão. A cumplicidade mútua fortaleceu a aliança existente entre os dois, unindo-os diante da incerteza que se abatia sobre a torre."
+  },
+  {
+   "event_id": "14572fa3-a175-4f62-959a-b410c6f2f091",
+   "prose": "Rogério dirigiu-se aos aposentos de Afonso na Torre de Vigiamar, disposto a pôr um fim àquela resolução. Encarando o tio sem recuar um passo, o sobrinho confrontou-o diretamente sobre a deserdação que pairava sobre a cabeça de Martim.\n— Não aceitarei essa herança se isso significar a ruína de meu primo — declarou Rogério com firmeza inabalável.\nA recusa direta caiu como um golpe sobre o senhor da torre, que viu a lealdade exigida se desfazer em desafio. A antiga aliança entre tio e sobrinho ruiu no mesmo instante, transformando o vínculo que mantinham em uma rivalidade declarada."
+  },
+  {
+   "event_id": "5a22a67e-adca-4025-bc0f-4982d9295b02",
+   "prose": "Afonso cerrou os punhos e deu um passo à frente, repreendendo com dureza a insubordinação de Rogério.\n— Você me deve obediência neste castelo, e não tolerarei tamanha petulância diante de minhas ordens — bradou o senhor da Torre de Vigiamar, antes de lançar o ultimato irrevogável: — Se recusar a nomeação como meu herdeiro, banirei Martim daqui para sempre.\nO peso daquela exigência rancorosa fez Afonso passar a se ressentir abertamente do sobrinho que ousara desafiá-lo. Ao encarar a rigidez fria do tio e absorver o alcance da ameaça, Rogério passou a desconfiar de cada intenção de seu rival."
+  },
+  {
+   "event_id": "68823d5e-5d6a-489e-9987-998b8edc3caf",
+   "prose": "Rogério encontrou Martim novamente na Torre de Vigiamar para alertá-lo sobre a conversa que tivera com o senhor do castelo. Sem rodeios, encarou o aliado e transmitiu a gravidade do ultimato:\n— Afonso ameaçou bani-lo daqui para sempre se eu recusar a nomeação como herdeiro.\nOuvir sobre a crueldade daquela chantagem despertou em Martim um profundo ressentimento por Afonso. Rogério, comovido com a aflição do primo diante do perigo iminente, passou a amá-lo. Juntos na fortaleza de pedra, os dois sustentaram o olhar em meio à certeza de que a provação que enfrentavam apenas selava o destino que compartilhavam."
+  },
+  {
+   "event_id": "bddf18b3-d346-4737-be4a-4ac0c372cd7b",
+   "prose": "Martim procurou Leonor na Torre de Vigiamar, movido pelo peso do segredo que acabara de desvendar. Encarando a mãe com o ressentimento que já lhe amargurava o peito, o jovem confrontou-a sem qualquer hesitação.\n— Eu já sei que Afonso não é meu pai — disparou ele com a voz tensa, cobrando a verdade diante do perigo iminente. — Diga-me quem ele é, pois estou sob a ameaça de ser banido daqui para sempre.\nLeonor sustentou o olhar do filho em meio ao choque daquela exigência direta e implacável. Diante daquela colisão de vontades, o laço que os unia rompeu-se de vez, e Martim passou a ver na própria mãe uma rival."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e903db85-ae75-4d69-a618-e4bf5f855276",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a9bcac70-5a0d-4572-9625-566c2da66512",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "a2d43748-2c2d-47a0-bbc7-d54e60547d63",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Afonso chama Rogério a sós em seus aposentos e revela a decisão de nomeá-lo seu único herdeiro em três dias, exigindo lealdade absoluta."
+   },
+   {
+    "id": "ade108e3-c025-4d5a-b49a-24093891bf1f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Rogério procura Martim nas ameias da Torre de Vigiamar e, angustiado com a promessa feita a Afonso, oculta a nomeação mas jura proteger o primo como a um irmão."
+   },
+   {
+    "id": "83e3926e-514e-4cfd-8f50-5ed98d47bbd7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Leonor procura Clementina na capela da Torre de Vigiamar e exige que a ama mantenha absoluto segredo sobre a paternidade de Martim diante da iminente proclamação de Afonso."
+   },
+   {
+    "id": "e387d07a-b7d9-41c7-8eea-732cf993f0e0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Martim confronta Clementina na Torre de Vigiamar, exigindo saber a verdade sobre sua origem após flagrar a conversa sigilosa com Leonor."
+   },
+   {
+    "id": "de36a746-c1e9-43c9-8e9b-cb476ddf6514",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Clementina cede à pressão e revela a Martim que Afonso não é seu verdadeiro pai, mas omite o envolvimento de Vicente."
+   },
+   {
+    "id": "63921faa-023e-4115-94fa-af03c9de28f4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Martim procura Rogério na Torre de Vigiamar e revela em segredo que descobriu não ser filho biológico de Afonso, pedindo seu apoio."
+   },
+   {
+    "id": "14572fa3-a175-4f62-959a-b410c6f2f091",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Rogério confronta Afonso na Torre de Vigiamar sobre a deserdação de Martim, recusando-se a aceitar a herança se isso significar a ruína do primo."
+   },
+   {
+    "id": "5a22a67e-adca-4025-bc0f-4982d9295b02",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Afonso repreende duramente Rogério por sua insubordinação e ameaça banir Martim da Torre de Vigiamar se Rogério não aceitar a nomeação como herdeiro."
+   },
+   {
+    "id": "68823d5e-5d6a-489e-9987-998b8edc3caf",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Rogério alerta Martim sobre a ameaça de Afonso de bani-lo da Torre de Vigiamar caso Rogério recuse a herança."
+   },
+   {
+    "id": "bddf18b3-d346-4737-be4a-4ac0c372cd7b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Martim confronta Leonor na Torre de Vigiamar, revelando saber que não é filho de Afonso e cobrando o nome de seu verdadeiro pai sob a ameaça de banimento."
+   }
+  ],
+  "edges": [
+   {
+    "source": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "target": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "son_of",
+    "axis": "kinship",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "target": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "target": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "de36a746-c1e9-43c9-8e9b-cb476ddf6514",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "target": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "bddf18b3-d346-4737-be4a-4ac0c372cd7b",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "target": "e903db85-ae75-4d69-a618-e4bf5f855276",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "biological_son_of",
+    "axis": "kinship",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "target": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "target": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "ade108e3-c025-4d5a-b49a-24093891bf1f",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "target": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "e387d07a-b7d9-41c7-8eea-732cf993f0e0",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "target": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "68823d5e-5d6a-489e-9987-998b8edc3caf",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "target": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "target": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "uncle_of",
+    "axis": "kinship",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "target": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a2d43748-2c2d-47a0-bbc7-d54e60547d63",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "target": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "14572fa3-a175-4f62-959a-b410c6f2f091",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "target": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "5a22a67e-adca-4025-bc0f-4982d9295b02",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "target": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "target": "e903db85-ae75-4d69-a618-e4bf5f855276",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "target": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "target": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "target": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "target": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "83e3926e-514e-4cfd-8f50-5ed98d47bbd7",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+    "target": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+    "target": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+    "target": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "83e3926e-514e-4cfd-8f50-5ed98d47bbd7",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+    "target": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "de36a746-c1e9-43c9-8e9b-cb476ddf6514",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "e903db85-ae75-4d69-a618-e4bf5f855276",
+    "target": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "biological_father_of",
+    "axis": "kinship",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e903db85-ae75-4d69-a618-e4bf5f855276",
+    "target": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "target": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "nephew_of",
+    "axis": "kinship",
+    "reason_event": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "target": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a2d43748-2c2d-47a0-bbc7-d54e60547d63",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "target": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "14572fa3-a175-4f62-959a-b410c6f2f091",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "target": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "5a22a67e-adca-4025-bc0f-4982d9295b02",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "target": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "ade108e3-c025-4d5a-b49a-24093891bf1f",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "target": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "68823d5e-5d6a-489e-9987-998b8edc3caf",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "80185d73-b764-4a14-9766-7d1b203a353c",
+    "target": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a2d43748-2c2d-47a0-bbc7-d54e60547d63",
+    "target": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a2d43748-2c2d-47a0-bbc7-d54e60547d63",
+    "target": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a2d43748-2c2d-47a0-bbc7-d54e60547d63",
+    "target": "ade108e3-c025-4d5a-b49a-24093891bf1f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação e a exigência de segredo de Afonso pesam na consciência de Rogério, levando-o a procurar Martim."
+   },
+   {
+    "source": "a2d43748-2c2d-47a0-bbc7-d54e60547d63",
+    "target": "83e3926e-514e-4cfd-8f50-5ed98d47bbd7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A iminência da proclamação do herdeiro por Afonso aumenta a aflição e urgência de Leonor em sufocar a verdade."
+   },
+   {
+    "source": "a2d43748-2c2d-47a0-bbc7-d54e60547d63",
+    "target": "14572fa3-a175-4f62-959a-b410c6f2f091",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Afonso havia revelado a Rogério em segredo sua intenção de torná-lo único herdeiro."
+   },
+   {
+    "source": "ade108e3-c025-4d5a-b49a-24093891bf1f",
+    "target": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ade108e3-c025-4d5a-b49a-24093891bf1f",
+    "target": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ade108e3-c025-4d5a-b49a-24093891bf1f",
+    "target": "63921faa-023e-4115-94fa-af03c9de28f4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A promessa anterior de proteção feita por Rogério encorajou Martim a se abrir com ele."
+   },
+   {
+    "source": "83e3926e-514e-4cfd-8f50-5ed98d47bbd7",
+    "target": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "83e3926e-514e-4cfd-8f50-5ed98d47bbd7",
+    "target": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "83e3926e-514e-4cfd-8f50-5ed98d47bbd7",
+    "target": "e387d07a-b7d9-41c7-8eea-732cf993f0e0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A conversa suspeita entre Leonor e Clementina impulsiona Martim a pressionar a ama sobre o segredo de seu nascimento."
+   },
+   {
+    "source": "e387d07a-b7d9-41c7-8eea-732cf993f0e0",
+    "target": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e387d07a-b7d9-41c7-8eea-732cf993f0e0",
+    "target": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e387d07a-b7d9-41c7-8eea-732cf993f0e0",
+    "target": "de36a746-c1e9-43c9-8e9b-cb476ddf6514",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto direto de Martim força Clementina a quebrar parte do voto de silêncio para aplacar a aflição do rapaz."
+   },
+   {
+    "source": "de36a746-c1e9-43c9-8e9b-cb476ddf6514",
+    "target": "80e92e8b-3e11-47fc-9b58-a88f7cf77487",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "de36a746-c1e9-43c9-8e9b-cb476ddf6514",
+    "target": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "de36a746-c1e9-43c9-8e9b-cb476ddf6514",
+    "target": "63921faa-023e-4115-94fa-af03c9de28f4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Clementina impulsiona Martim a buscar apoio naquele em quem mais confia."
+   },
+   {
+    "source": "de36a746-c1e9-43c9-8e9b-cb476ddf6514",
+    "target": "bddf18b3-d346-4737-be4a-4ac0c372cd7b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A revelação prévia de Clementina deu a Martim a certeza de que Afonso não é seu pai biológico."
+   },
+   {
+    "source": "63921faa-023e-4115-94fa-af03c9de28f4",
+    "target": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "63921faa-023e-4115-94fa-af03c9de28f4",
+    "target": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "63921faa-023e-4115-94fa-af03c9de28f4",
+    "target": "14572fa3-a175-4f62-959a-b410c6f2f091",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Martim sobre a falsa paternidade faz Rogério ligar os fatos e questionar a nomeação feita por Afonso."
+   },
+   {
+    "source": "63921faa-023e-4115-94fa-af03c9de28f4",
+    "target": "68823d5e-5d6a-489e-9987-998b8edc3caf",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A aliança prévia e a confiança mútua entre ambos permitem que Rogério compartilhe o ultimato de Afonso."
+   },
+   {
+    "source": "14572fa3-a175-4f62-959a-b410c6f2f091",
+    "target": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "14572fa3-a175-4f62-959a-b410c6f2f091",
+    "target": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "14572fa3-a175-4f62-959a-b410c6f2f091",
+    "target": "5a22a67e-adca-4025-bc0f-4982d9295b02",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Rogério confrontou Afonso e recusou a herança, enfurecendo o senhor de Vigiamar."
+   },
+   {
+    "source": "5a22a67e-adca-4025-bc0f-4982d9295b02",
+    "target": "6f29842b-d002-40f6-9e25-63ccb8331594",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5a22a67e-adca-4025-bc0f-4982d9295b02",
+    "target": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5a22a67e-adca-4025-bc0f-4982d9295b02",
+    "target": "68823d5e-5d6a-489e-9987-998b8edc3caf",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ameaça de Afonso compele Rogério a avisar o primo sobre o perigo iminente de banimento."
+   },
+   {
+    "source": "68823d5e-5d6a-489e-9987-998b8edc3caf",
+    "target": "89df5852-0426-40e1-b5f4-2d3b488100a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "68823d5e-5d6a-489e-9987-998b8edc3caf",
+    "target": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "68823d5e-5d6a-489e-9987-998b8edc3caf",
+    "target": "bddf18b3-d346-4737-be4a-4ac0c372cd7b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O aviso de Rogério sobre o iminente banimento compele Martim a exigir explicações imediatas de sua mãe."
+   },
+   {
+    "source": "bddf18b3-d346-4737-be4a-4ac0c372cd7b",
+    "target": "757c318f-4758-4a24-821e-c1f0e0355220",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bddf18b3-d346-4737-be4a-4ac0c372cd7b",
+    "target": "a0340a15-e598-415b-9657-5b2144fc9fa3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

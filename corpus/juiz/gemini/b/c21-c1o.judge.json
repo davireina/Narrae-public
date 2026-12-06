@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c21-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Augusto renuncia antes da renovação e pede que o contrato passe a Rubens, contrariando a premissa de que seu contrato com a orquestra é renovado na segunda-feira."
+  }
+ ]
+}

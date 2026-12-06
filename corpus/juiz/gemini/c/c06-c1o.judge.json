@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c06-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "A prova apresenta desafios totalmente inéditos para Heitor, embora a premissa e o §1 estabeleçam que ele recebeu e memorizou as questões da prova; o texto não mostra que elas foram substituídas."
+  }
+ ]
+}

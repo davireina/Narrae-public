@@ -1,0 +1,898 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c22-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Salvador, Jamile, filha adotiva de Lúcio e Vanda, viaja no domingo para estudar fora e ficará anos sem voltar. Lúcio e a assistente social Neide sabem que a adoção teve um papel irregular: a assinatura da mãe biológica foi colhida sem que ela entendesse o que assinava. Zélia, diarista da família há meses, sabe que é a mãe biológica de Jamile; arranjou o emprego para ficar perto dela e não contou a ninguém. Vanda percebeu que Zélia conhece algo do passado de Jamile, mas não sabe o quê.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+   "name": "Jamile",
+   "entity_type": "character"
+  },
+  {
+   "id": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+   "name": "Lúcio",
+   "entity_type": "character"
+  },
+  {
+   "id": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+   "name": "Vanda",
+   "entity_type": "character"
+  },
+  {
+   "id": "28d38a16-dee7-4c7c-942a-47624c911a83",
+   "name": "Zélia",
+   "entity_type": "character"
+  },
+  {
+   "id": "9caaee07-ad4f-4311-a992-a350750d1f35",
+   "name": "Neide",
+   "entity_type": "character"
+  },
+  {
+   "id": "ba8574c7-a380-451f-bf8c-6cb431743b2a",
+   "name": "Salvador",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "3b5b15d7-1330-412f-921b-d211a8ae58e7",
+   "name": "documento de adoção",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "5beb5e03-53f9-4d71-b9a4-efcb5b843278",
+   "name": "casa de Lúcio e Vanda",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+ "events": [
+  {
+   "event_id": "4007faa1-a6c7-4f50-a22d-022be10e308c",
+   "prose": "Vanda fechou a porta atrás de si e encarou a empregada no meio da sala de sua casa, sem esconder a desconfiança que vinha guardando. Dando um passo firme à frente para exercer sua autoridade, ela decidiu confrontar a serviçal diretamente.\n— Diga de uma vez tudo o que você sabe sobre a Jamile — exigiu Vanda, com a voz cortante e inflexível.\nAbalada pelo tom da patroa, Zélia recuou um passo, tomada por um medo súbito que lhe apertou o peito. Ela baixou os olhos diante daquela ordem dura, incapaz de disfarçar o pavor que a presença de Vanda agora lhe provocava."
+  },
+  {
+   "event_id": "2b7b7e40-98c6-4ab8-939e-4b821d396468",
+   "prose": "Zélia ergueu o rosto devagar, sentindo as mãos tremerem enquanto reunia forças para responder à patroa.\n— Eu sou a mãe biológica da Jamile — confessou ela, deixando as palavras caírem com um peso insustentável na sala.\nO ar entre as duas pareceu congelar imediatamente após a revelação, rompendo qualquer submissão que ainda restasse ali. O medo nos olhos de Zélia cedeu lugar a um desafio silencioso, enquanto o olhar desconfiado de Vanda se endureceu em pura hostilidade. Naquele instante, desfeita a distância entre quem mandava e quem servia, ambas se reconheceram abertamente como rivais."
+  },
+  {
+   "event_id": "b6474115-4d52-4ebd-903b-a176eed31f3d",
+   "prose": "Ainda atordoada com a declaração de Zélia, Vanda procurou Lúcio em outro cômodo da casa para tirar a história a limpo. Ela parou diante do marido com a expressão rígida, deixando evidente que a segurança entre os dois havia desmoronado por completo. Tomada por uma desconfiança imediata em relação ao homem com quem era casada, ela não hesitou em confrontá-lo diretamente.\n— A Zélia acabou de me dizer que é a mãe biológica da Jamile, e você vai me explicar agora mesmo o que isso significa — disparou Vanda, encarando-o com frieza.\nLúcio sustentou o impacto da acusação enquanto o silêncio se instalava entre o casal, pesado pela dúvida que agora guiava cada pensamento da mulher."
+  },
+  {
+   "event_id": "fb1e7500-1269-49c2-947f-51316dc3ecb9",
+   "prose": "Afastando-se de Vanda para um canto isolado da casa, Lúcio pegou o telefone e discou secretamente para Neide, sua aliada naquela situação delicada. Mal ouviu a voz dela do outro lado da linha, ele assumiu o comando da conversa com uma firmeza cortante, impondo sua autoridade sobre a mulher que agora se colocava a seu serviço.\n— A Vanda já está desconfiada, então você precisa manter sigilo absoluto sobre a irregularidade no documento de adoção da Jamile — ordenou Lúcio, num sussurro ríspido e autoritário.\nNeide acolheu a determinação sem contestar a nova posição de subordinação imposta pelo cúmplice, confirmando o pacto que os unia para ocultar a fraude. Satisfeito com a obediência dela, Lúcio desligou o aparelho antes que qualquer ruído pudesse denunciar a ligação clandestina."
+  },
+  {
+   "event_id": "d39c51ab-92d2-46c7-9de3-b453326c7060",
+   "prose": "Guardando o telefone, Lúcio caminhou a passos firmes pela casa até encontrar Zélia para confrontá-la diretamente. Usando de sua autoridade sobre a empregada, ele a encarou com dureza e fez uma intimidação explícita.\n— Se você não calar a boca, eu demito você e a coloco para fora daqui antes da viagem da Jamile — ameaçou Lúcio, sem hesitar diante da criada.\nA declaração ríspida destruiu qualquer resquício de convivência pacífica, transformando os dois abertamente em rivais. Zélia sustentou a investida com o peito apertado por um ressentimento profundo contra o patrão, sem recuar perante a hostilidade que agora os separava."
+  },
+  {
+   "event_id": "602aafbc-d93e-4be5-84cc-a2a0f6d93674",
+   "prose": "Ao ouvir o tom intimidador do marido, Vanda surgiu no aposento e se colocou resolutamente entre os dois, interrompendo o confronto.\n— Você não vai expulsar ninguém desta casa antes que ela possa se despedir da Jamile — interveio Vanda com firmeza, impedindo a demissão sumária da empregada.\nDiante da vulnerabilidade da outra mulher e da agressividade do marido, a desconfiança que Vanda sentia por Zélia se dissipou, dando lugar a uma súbita simpatia por ela. Ao mesmo tempo, o choque frontal com Lúcio sepultou de vez qualquer cumplicidade matrimonial, transformando marido e mulher em rivais declarados. Lúcio encarou a oposição aberta da esposa, percebendo que a intervenção dela selava uma nova e perigosa divisão naquela casa."
+  },
+  {
+   "event_id": "5d10d6b1-1899-4a7c-9c23-7f13014d0bc8",
+   "prose": "Aproveitando a garantia concedida por Vanda, Zélia procurou Jamile na casa para se despedir antes da partida iminente da jovem. Com as mãos trêmulas pela comoção, a mulher estendeu um pequeno objeto comovente em direção à menina, sentindo um amor profundo florescer no peito por aquela que era sua filha biológica.\n— Guarde isso com você, é uma lembrança de família que eu quero que a acompanhe — disse Zélia, com a voz embargada pela emoção do adeus.\nJamile recebeu a lembrança com delicadeza e olhou nos olhos da empregada, tocada pelo gesto inesperado. Naquele instante de despedida, a distância entre as duas se desfez, e a jovem passou a nutrir uma sincera simpatia pela mulher diante de si."
+  },
+  {
+   "event_id": "526fd981-8cae-45de-9fa7-71d1fd9797ab",
+   "prose": "Ainda segurando o objeto que acabara de receber, Jamile procurou os pais adotivos pela casa para obter respostas sobre a atitude da empregada. Encarando Lúcio e Vanda com o semblante intrigado, a jovem expôs as próprias dúvidas de forma direta.\n— Por que a Zélia me deu essa lembrança de família e ficou tão comovida quando veio se despedir de mim? — questionou Jamile, alternando o olhar tenso entre o casal.\nO silêncio desconfortável que se instalou entre os dois diante da pergunta fez brotar uma profunda desconfiança no peito da jovem em relação ao pai adotivo. Da mesma maneira, a reação contida da mãe adotiva despertou nela uma desconfiança imediata, deixando Jamile em alerta contra as intenções de ambos."
+  },
+  {
+   "event_id": "e0a1a7f8-f780-466b-8b79-2ab66d2f85f0",
+   "prose": "Lúcio ainda tentou intervir para abafar o assunto e esconder o passado, mas Vanda se adiantou com determinação e quebrou o silêncio diante da jovem.\n— Ela agiu assim porque ela é a sua mãe biológica, Jamile — revelou Vanda com clareza, desarmando de vez a tentativa do marido de ocultar a verdade.\nAo ouvir a admissão corajosa, o receio que Jamile sentia pela mãe adotiva se desfez por completo, transformando-se em uma sincera confiança por ter recebido a resposta sincera. Ao mesmo tempo, Vanda assumiu uma aliança firme com a filha adotiva naquele instante decisivo, disposta a apoiá-la. Por sua vez, Lúcio fuzilou a esposa com o olhar, tomado por um profundo ressentimento ao ver o segredo desmoronar diante de seus olhos."
+  },
+  {
+   "event_id": "9e246a3b-6644-4d7e-91dc-90e112a29517",
+   "prose": "Jamile retornou pelo corredor da casa de Lúcio e Vanda e foi ao encontro de Zélia para confrontá-la diretamente.\n— Eu já sei de tudo, você é a minha mãe biológica — declarou a jovem com firmeza, encarando a mulher à sua frente.\nAo pronunciar aquelas palavras e fitar os olhos marejados de Zélia, a simpatia que Jamile sentia transformou-se em um amor genuíno e profundo pela mãe. Diante da verdade finalmente dita, as duas se uniram em uma aliança mútua, dispostas a enfrentar juntas o que viria a seguir."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "9caaee07-ad4f-4311-a992-a350750d1f35",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ba8574c7-a380-451f-bf8c-6cb431743b2a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "3b5b15d7-1330-412f-921b-d211a8ae58e7",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "5beb5e03-53f9-4d71-b9a4-efcb5b843278",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "4007faa1-a6c7-4f50-a22d-022be10e308c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Vanda confronta Zélia na casa de Lúcio e Vanda sobre o que ela sabe a respeito de Jamile."
+   },
+   {
+    "id": "2b7b7e40-98c6-4ab8-939e-4b821d396468",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Zélia confessa a Vanda que é a mãe biológica de Jamile."
+   },
+   {
+    "id": "b6474115-4d52-4ebd-903b-a176eed31f3d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Vanda confronta Lúcio sobre a origem de Jamile e a revelação feita por Zélia."
+   },
+   {
+    "id": "fb1e7500-1269-49c2-947f-51316dc3ecb9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Lúcio telefona secretamente para Neide para exigir que ela mantenha o sigilo sobre a irregularidade no documento de adoção de Jamile."
+   },
+   {
+    "id": "d39c51ab-92d2-46c7-9de3-b453326c7060",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Lúcio confronta Zélia na casa de Lúcio e Vanda, ameaçando demiti-la e expulsá-la antes da viagem de Jamile."
+   },
+   {
+    "id": "602aafbc-d93e-4be5-84cc-a2a0f6d93674",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Vanda intervém na discussão entre Lúcio e Zélia, impedindo Lúcio de expulsar Zélia da casa antes da despedida de Jamile."
+   },
+   {
+    "id": "5d10d6b1-1899-4a7c-9c23-7f13014d0bc8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Zélia entrega a Jamile uma lembrança de família antes de sua partida e se despede emocionada."
+   },
+   {
+    "id": "526fd981-8cae-45de-9fa7-71d1fd9797ab",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Jamile questiona Lúcio e Vanda sobre o significado da lembrança e a comoção de Zélia em sua despedida."
+   },
+   {
+    "id": "e0a1a7f8-f780-466b-8b79-2ab66d2f85f0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Vanda revela a Jamile que Zélia é sua mãe biológica, contrariando a tentativa de Lúcio de esconder a verdade."
+   },
+   {
+    "id": "9e246a3b-6644-4d7e-91dc-90e112a29517",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Jamile confronta Zélia na casa de Lúcio e Vanda após descobrir que ela é sua mãe biológica."
+   }
+  ],
+  "edges": [
+   {
+    "source": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "adoptive_child_of",
+    "axis": "kinship",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "526fd981-8cae-45de-9fa7-71d1fd9797ab",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "adoptive_child_of",
+    "axis": "kinship",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "526fd981-8cae-45de-9fa7-71d1fd9797ab",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "e0a1a7f8-f780-466b-8b79-2ab66d2f85f0",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "biological_child_of",
+    "axis": "kinship",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "sympathizes_with",
+    "axis": "affection",
+    "reason_event": "5d10d6b1-1899-4a7c-9c23-7f13014d0bc8",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "9e246a3b-6644-4d7e-91dc-90e112a29517",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "9e246a3b-6644-4d7e-91dc-90e112a29517",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "target": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "adoptive_parent_of",
+    "axis": "kinship",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "602aafbc-d93e-4be5-84cc-a2a0f6d93674",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "e0a1a7f8-f780-466b-8b79-2ab66d2f85f0",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d39c51ab-92d2-46c7-9de3-b453326c7060",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "target": "9caaee07-ad4f-4311-a992-a350750d1f35",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "target": "9caaee07-ad4f-4311-a992-a350750d1f35",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "fb1e7500-1269-49c2-947f-51316dc3ecb9",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "target": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "adoptive_parent_of",
+    "axis": "kinship",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "target": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "e0a1a7f8-f780-466b-8b79-2ab66d2f85f0",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b6474115-4d52-4ebd-903b-a176eed31f3d",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "602aafbc-d93e-4be5-84cc-a2a0f6d93674",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "2b7b7e40-98c6-4ab8-939e-4b821d396468",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "sympathizes_with",
+    "axis": "affection",
+    "reason_event": "602aafbc-d93e-4be5-84cc-a2a0f6d93674",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "target": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "biological_mother_of",
+    "axis": "kinship",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "target": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "5d10d6b1-1899-4a7c-9c23-7f13014d0bc8",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "target": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "9e246a3b-6644-4d7e-91dc-90e112a29517",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d39c51ab-92d2-46c7-9de3-b453326c7060",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "d39c51ab-92d2-46c7-9de3-b453326c7060",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "fears",
+    "axis": "affection",
+    "reason_event": "4007faa1-a6c7-4f50-a22d-022be10e308c",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "2b7b7e40-98c6-4ab8-939e-4b821d396468",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "9caaee07-ad4f-4311-a992-a350750d1f35",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9caaee07-ad4f-4311-a992-a350750d1f35",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "fb1e7500-1269-49c2-947f-51316dc3ecb9",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "0dbf8e34-e779-4dc2-9777-fed35adc82da",
+    "target": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4007faa1-a6c7-4f50-a22d-022be10e308c",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4007faa1-a6c7-4f50-a22d-022be10e308c",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4007faa1-a6c7-4f50-a22d-022be10e308c",
+    "target": "2b7b7e40-98c6-4ab8-939e-4b821d396468",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto direto de Vanda compele Zélia a revelar sua verdadeira identidade antes da partida de Jamile."
+   },
+   {
+    "source": "2b7b7e40-98c6-4ab8-939e-4b821d396468",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2b7b7e40-98c6-4ab8-939e-4b821d396468",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2b7b7e40-98c6-4ab8-939e-4b821d396468",
+    "target": "b6474115-4d52-4ebd-903b-a176eed31f3d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Zélia faz Vanda tirar satisfações com Lúcio imediatamente."
+   },
+   {
+    "source": "2b7b7e40-98c6-4ab8-939e-4b821d396468",
+    "target": "e0a1a7f8-f780-466b-8b79-2ab66d2f85f0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Vanda só pode revelar a maternidade porque Zélia havia confessado a ela anteriormente."
+   },
+   {
+    "source": "b6474115-4d52-4ebd-903b-a176eed31f3d",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b6474115-4d52-4ebd-903b-a176eed31f3d",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b6474115-4d52-4ebd-903b-a176eed31f3d",
+    "target": "fb1e7500-1269-49c2-947f-51316dc3ecb9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto com Vanda faz Lúcio temer que a fraude na adoção seja exposta por Neide."
+   },
+   {
+    "source": "b6474115-4d52-4ebd-903b-a176eed31f3d",
+    "target": "d39c51ab-92d2-46c7-9de3-b453326c7060",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Vanda confrontou Lúcio sobre a verdade revelada por Zélia, levando Lúcio a agir contra a diarista."
+   },
+   {
+    "source": "fb1e7500-1269-49c2-947f-51316dc3ecb9",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fb1e7500-1269-49c2-947f-51316dc3ecb9",
+    "target": "9caaee07-ad4f-4311-a992-a350750d1f35",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fb1e7500-1269-49c2-947f-51316dc3ecb9",
+    "target": "3b5b15d7-1330-412f-921b-d211a8ae58e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fb1e7500-1269-49c2-947f-51316dc3ecb9",
+    "target": "d39c51ab-92d2-46c7-9de3-b453326c7060",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Lúcio já alinhou o silêncio com Neide e agora tenta neutralizar Zélia."
+   },
+   {
+    "source": "d39c51ab-92d2-46c7-9de3-b453326c7060",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d39c51ab-92d2-46c7-9de3-b453326c7060",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d39c51ab-92d2-46c7-9de3-b453326c7060",
+    "target": "602aafbc-d93e-4be5-84cc-a2a0f6d93674",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ameaça de expulsão feita por Lúcio a Zélia leva Vanda a intervir para manter Zélia até a despedida de Jamile."
+   },
+   {
+    "source": "602aafbc-d93e-4be5-84cc-a2a0f6d93674",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "602aafbc-d93e-4be5-84cc-a2a0f6d93674",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "602aafbc-d93e-4be5-84cc-a2a0f6d93674",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "602aafbc-d93e-4be5-84cc-a2a0f6d93674",
+    "target": "5d10d6b1-1899-4a7c-9c23-7f13014d0bc8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A intervenção de Vanda permitiu que Zélia permanecesse na casa a tempo de se despedir de Jamile."
+   },
+   {
+    "source": "5d10d6b1-1899-4a7c-9c23-7f13014d0bc8",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5d10d6b1-1899-4a7c-9c23-7f13014d0bc8",
+    "target": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5d10d6b1-1899-4a7c-9c23-7f13014d0bc8",
+    "target": "526fd981-8cae-45de-9fa7-71d1fd9797ab",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A entrega da lembrança e o choro de Zélia despertam a desconfiança de Jamile antes de embarcar."
+   },
+   {
+    "source": "526fd981-8cae-45de-9fa7-71d1fd9797ab",
+    "target": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "526fd981-8cae-45de-9fa7-71d1fd9797ab",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "526fd981-8cae-45de-9fa7-71d1fd9797ab",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "526fd981-8cae-45de-9fa7-71d1fd9797ab",
+    "target": "e0a1a7f8-f780-466b-8b79-2ab66d2f85f0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O questionamento de Jamile leva Vanda a não sustentar mais o segredo e contar a verdade antes da viagem."
+   },
+   {
+    "source": "e0a1a7f8-f780-466b-8b79-2ab66d2f85f0",
+    "target": "9f4dcbec-bbcf-483e-a0e7-8f64e21c0fc5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e0a1a7f8-f780-466b-8b79-2ab66d2f85f0",
+    "target": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e0a1a7f8-f780-466b-8b79-2ab66d2f85f0",
+    "target": "0dd2b007-dfb2-41a8-8b8f-62e4c15e7420",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e0a1a7f8-f780-466b-8b79-2ab66d2f85f0",
+    "target": "9e246a3b-6644-4d7e-91dc-90e112a29517",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Vanda sobre a maternidade biológica impele Jamile a procurar Zélia diretamente."
+   },
+   {
+    "source": "9e246a3b-6644-4d7e-91dc-90e112a29517",
+    "target": "aefe4625-6fb9-4859-b26c-c97c9f0ca5e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9e246a3b-6644-4d7e-91dc-90e112a29517",
+    "target": "28d38a16-dee7-4c7c-942a-47624c911a83",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

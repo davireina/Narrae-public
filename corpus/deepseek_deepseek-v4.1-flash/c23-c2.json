@@ -1,0 +1,885 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c23-c2",
+ "condition": "C2",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "Em Curitiba, a matrícula da escola técnica fecha na sexta-feira, em três dias, e só os aprovados no exame de seleção têm vaga. A diretora Silvana e a coordenadora Tânia sabem que as notas foram alteradas para aprovar o sobrinho de Silvana no lugar de outra candidata. O professor Márcio, ex-namorado de Tânia, guarda a folha original de notas e a usa para pressionar Tânia por uma promoção; só ele sabe que tem a folha. Rebeca sabe que a filha tirou nota maior do que a divulgada, mas não quem alterou.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+   "name": "Silvana",
+   "entity_type": "character"
+  },
+  {
+   "id": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+   "name": "Tânia",
+   "entity_type": "character"
+  },
+  {
+   "id": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+   "name": "Márcio",
+   "entity_type": "character"
+  },
+  {
+   "id": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+   "name": "Rebeca",
+   "entity_type": "character"
+  },
+  {
+   "id": "c67db0b1-c98e-4085-9a6d-69183ef5cd30",
+   "name": "o sobrinho de Silvana",
+   "entity_type": "character"
+  },
+  {
+   "id": "baa16acc-8e8c-4dd1-b4dc-7f2babc69bc2",
+   "name": "a filha de Rebeca",
+   "entity_type": "character"
+  },
+  {
+   "id": "113184ba-4f6b-4372-948e-0633e352d747",
+   "name": "Escola Técnica de Curitiba",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c01ab79a-3072-48a7-ad90-74a13c246170",
+   "name": "a folha original de notas",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+ "events": [
+  {
+   "event_id": "3943c2d9-809e-42d1-adf8-80a5bbcf7ed1",
+   "prose": "Márcio procurou Tânia na sala da coordenação da Escola Técnica de Curitiba e, sem sentar-se, colocou sobre a mesa a folha original de notas. — Promova-me a vice-diretor até sexta-feira — exigiu ele, com a voz baixa e firme. — Tenho aqui a prova da fraude da matrícula; se você não fizer o que eu digo, eu exponho tudo. Tânia olhou para o papel e depois para o antigo parceiro, sentindo o peso da chantagem. A partir daquele momento, passou a desconfiar de Márcio."
+  },
+  {
+   "event_id": "5656ce5c-9f40-48a7-81ed-3e982eac3de0",
+   "prose": "Tânia atravessou o corredor até a diretoria e encontrou Silvana junto à mesa. — Márcio está me chantageando com a folha original de notas — disse ela, com a voz contida. — Ele exige ser promovido a vice-diretor até sexta-feira e ameaça expor a fraude da matrícula. Preciso que você decida o que fazer. Silvana ergueu os olhos sem responder de imediato, e Tânia, ao fitá-la, sentiu a confiança que nutria por ela ceder lugar à desconfiança. Ainda assim, entregou o problema à superior e esperou, tensa, que alguma decisão viesse."
+  },
+  {
+   "event_id": "ed2a629c-bd8b-43a3-8b82-cdc88d1cb2c1",
+   "prose": "Silvana baixou os olhos para a mesa e, depois de um silêncio curto, falou. — Prepare a nomeação de Márcio para vice-diretor até sexta-feira — ordenou ela, com a voz baixa. — Vamos ceder à chantagem e comprar o silêncio dele sobre a folha. A ordem era para Tânia, mas atingia Márcio, e Silvana passou a nutrir ressentimento por ele, ainda que a decisão de ceder tivesse firmado uma aliança entre os dois. Tânia assentiu, sentindo a desconfiança por Silvana pesar-lhe no peito, e saiu da diretoria ciente de que precisaria preparar o documento antes do prazo."
+  },
+  {
+   "event_id": "5fae2f99-6477-4bc6-96ce-d66ab14221a6",
+   "prose": "Rebeca entrou na diretoria da Escola Técnica de Curitiba e parou diante da mesa de Silvana, com os ombros tensos e a voz controlada. — Quero a revisão da nota da minha filha no exame de seleção — exigiu ela. — Se a matrícula não for reavaliada, levo o caso à Secretaria de Educação. Silvana sustentou o olhar por um instante, e a desconfiança por Rebeca instalou-se nela. Rebeca, por sua vez, passou a desconfiar de Silvana, e cada uma enxergou na outra um risco a mais."
+  },
+  {
+   "event_id": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+   "prose": "Tânia encontrou Rebeca no corredor da Escola Técnica de Curitiba e a conduziu para um canto afastado da diretoria. — A nota da sua filha foi alterada a mando de Silvana — falou, com a voz baixa e firme. — Ela abriu vaga para o sobrinho dela, e Márcio está me chantageando com a folha original das notas. Se nos aliançarmos, podemos enfrentar Silvana e acabar com essa chantagem. Rebeca ouviu com os olhos fixos nela, e a desconfiança que já sentia por Silvana pareceu ganhar um novo peso. Tânia percebeu que a própria confiança em Silvana havia se rompido, e agora via nela uma rival. Rebeca assentiu devagar, e as duas selaram um acordo silencioso contra a diretora."
+  },
+  {
+   "event_id": "25e44206-c5a9-47d5-b075-4698bdf33e19",
+   "prose": "No corredor afastado, Rebeca deixou o silêncio durar mais um instante e então encarou Tânia. — Aceito a aliança — falou, baixinho. — Vou denunciar à Secretaria de Educação a fraude na nota da minha filha. Se Silvana mandou alterá-la, que responda por isso. Tânia assentiu de novo, e as duas passaram a agir como aliadas contra a diretora. Rebeca ainda desconfiava de Silvana, mas agora tinha em Tânia uma aliada, e a denúncia contra Silvana seguiria adiante."
+  },
+  {
+   "event_id": "adaa46ce-ba7d-479c-9d2f-b5d2af2269aa",
+   "prose": "Rebeca chegou à Secretaria de Educação com a pasta apertada contra o peito e pediu para protocolar uma denúncia. No documento, relatou a fraude na nota da filha no exame de seleção da Escola Técnica de Curitiba e apontou Silvana como responsável pela alteração. Entregou as páginas, recebeu o protocolo e o guardou consigo sem pressa. Ao sair, já não via Silvana apenas com desconfiança: passara a enxergá-la como rival. A aliança firmada com Tânia dava agora um rumo concreto à acusação que antes era apenas ameaça. Rebeca seguiu em frente, certa de que a denúncia contra a diretora não ficaria esquecida."
+  },
+  {
+   "event_id": "337fde62-67fb-4bcd-baa7-efa64eca09c7",
+   "prose": "Na diretoria da Escola Técnica de Curitiba, Silvana mandou que Tânia fechasse a porta e se aproximasse da mesa. — Você entregou a fraude à Rebeca — disse Silvana, com a voz cortante. — Nossa aliança acaba aqui. Se a denúncia foi protocolada, você vai responder por ela como coordenadora. Tânia sustentou o olhar e não recuou, embora soubesse que a ordem vinha de quem chefiava. A partir dali, Silvana passou a desconfiar dela e a tratá-la como rival, enquanto Tânia continuou a servi-la e a desconfiar de suas intenções."
+  },
+  {
+   "event_id": "f021750e-92fc-43c3-953e-2a5dde1edab4",
+   "prose": "Tânia saiu da diretoria e foi ao encontro de Márcio na Escola Técnica de Curitiba. Encontrou-o perto da sala da coordenação e, sem rodeios, propôs:\n— Eu apoio sua nomeação a vice-diretor e ajudo a expor a fraude da matrícula, mas você usa a folha original de notas para incriminar Silvana e me isentar da denúncia.\nMárcio a encarou, ainda segurando a folha que já usara para chantageá-la, e ouviu a proposta sem responder de imediato; antigos parceiros, agora negociavam sob pressão. Tânia sabia que ele a pressionava e desconfiava das intenções dele, mas precisava dele para se livrar da acusação. A partir dali, os dois passaram a agir como aliados contra Silvana, embora o acordo nascesse do interesse e da desconfiança."
+  },
+  {
+   "event_id": "4c243f51-20d6-42bb-b45b-258e12fa1832",
+   "prose": "Márcio alisou a folha sobre a mesa e assentiu devagar, sem desviar os olhos de Tânia. — Aceito o pacto — disse. — Uso a folha original para incriminar Silvana e livrar você da denúncia; em troca, você apoia minha nomeação a vice-diretor. E não volto a usar isso para chantagear você por causa da promoção. Tânia sustentou o olhar, sem baixar a guarda, pois continuava a desconfiar das intenções dele. A partir dali, Márcio passou a tratar Silvana como rival, e os dois mantiveram a aliança contra a diretora, ainda que ela nascesse do interesse e da desconfiança."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "c67db0b1-c98e-4085-9a6d-69183ef5cd30",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "baa16acc-8e8c-4dd1-b4dc-7f2babc69bc2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "113184ba-4f6b-4372-948e-0633e352d747",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c01ab79a-3072-48a7-ad90-74a13c246170",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "3943c2d9-809e-42d1-adf8-80a5bbcf7ed1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Márcio procura Tânia na sala da coordenação e exige ser promovido a vice-diretor até a sexta-feira, exibindo a folha original de notas como prova de que pode expor a fraude da matrícula."
+   },
+   {
+    "id": "5656ce5c-9f40-48a7-81ed-3e982eac3de0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Tânia vai até a diretoria e conta a Silvana que Márcio a está chantageando com a folha original de notas, exigindo ser promovido a vice-diretor até sexta-feira, e cobra que Silvana decida o que fazer."
+   },
+   {
+    "id": "ed2a629c-bd8b-43a3-8b82-cdc88d1cb2c1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Silvana decide ceder à chantagem e ordena a Tânia que prepare a nomeação de Márcio a vice-diretor até sexta-feira, para comprar o silêncio dele sobre a folha."
+   },
+   {
+    "id": "5fae2f99-6477-4bc6-96ce-d66ab14221a6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Rebeca vai à diretoria da Escola Técnica de Curitiba e exige de Silvana uma revisão da nota da filha no exame de seleção, ameaçando levar o caso à Secretaria de Educação se a matrícula não for reavaliada."
+   },
+   {
+    "id": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Tânia procura Rebeca e revela que a nota da filha dela foi alterada a mando de Silvana para abrir vaga ao sobrinho, propondo uma aliança contra a diretora para se livrar da chantagem de Márcio."
+   },
+   {
+    "id": "25e44206-c5a9-47d5-b075-4698bdf33e19",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Rebeca aceita a aliança oferecida por Tânia e decide denunciar à Secretaria de Educação a fraude na nota da filha, agora que sabe que Silvana mandou alterá-la."
+   },
+   {
+    "id": "adaa46ce-ba7d-479c-9d2f-b5d2af2269aa",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Rebeca vai à Secretaria de Educação e protocola a denúncia da fraude na nota da filha, nomeando Silvana como responsável pela alteração."
+   },
+   {
+    "id": "337fde62-67fb-4bcd-baa7-efa64eca09c7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Silvana chama Tânia à diretoria e a acusa de ter entregado a fraude a Rebeca, avisando que desfaz a aliança entre as duas e que responsabilizará a coordenadora pela denúncia"
+   },
+   {
+    "id": "f021750e-92fc-43c3-953e-2a5dde1edab4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Tânia procura Márcio e propõe um pacto: ela o apoia na nomeação a vice-diretor e o ajuda a expor a fraude da matrícula se ele usar a folha original de notas para incriminar Silvana e isentar Tânia da denúncia."
+   },
+   {
+    "id": "4c243f51-20d6-42bb-b45b-258e12fa1832",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Márcio aceita o pacto de Tânia: compromete-se a usar a folha original de notas para incriminar Silvana e isentar Tânia, e para de chantagear Tânia pela promoção."
+   }
+  ],
+  "edges": [
+   {
+    "source": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "337fde62-67fb-4bcd-baa7-efa64eca09c7",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "337fde62-67fb-4bcd-baa7-efa64eca09c7",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "target": "c67db0b1-c98e-4085-9a6d-69183ef5cd30",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "aunt_of",
+    "axis": "kinship",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "target": "113184ba-4f6b-4372-948e-0633e352d747",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "directs",
+    "axis": "hierarchy",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "target": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "ed2a629c-bd8b-43a3-8b82-cdc88d1cb2c1",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "target": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "ed2a629c-bd8b-43a3-8b82-cdc88d1cb2c1",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "target": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "5fae2f99-6477-4bc6-96ce-d66ab14221a6",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "5656ce5c-9f40-48a7-81ed-3e982eac3de0",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "target": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "former_partner_of",
+    "axis": "bond",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "target": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "3943c2d9-809e-42d1-adf8-80a5bbcf7ed1",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "target": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "f021750e-92fc-43c3-953e-2a5dde1edab4",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "target": "113184ba-4f6b-4372-948e-0633e352d747",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "works_for",
+    "axis": "hierarchy",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "target": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "former_partner_of",
+    "axis": "bond",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "blackmails",
+    "axis": "hierarchy",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "4c243f51-20d6-42bb-b45b-258e12fa1832",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "target": "113184ba-4f6b-4372-948e-0633e352d747",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "works_for",
+    "axis": "hierarchy",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "target": "c01ab79a-3072-48a7-ad90-74a13c246170",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "withholds",
+    "axis": "hierarchy",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4c243f51-20d6-42bb-b45b-258e12fa1832",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+    "target": "baa16acc-8e8c-4dd1-b4dc-7f2babc69bc2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "5fae2f99-6477-4bc6-96ce-d66ab14221a6",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "adaa46ce-ba7d-479c-9d2f-b5d2af2269aa",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "25e44206-c5a9-47d5-b075-4698bdf33e19",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "c67db0b1-c98e-4085-9a6d-69183ef5cd30",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "nephew_of",
+    "axis": "kinship",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c67db0b1-c98e-4085-9a6d-69183ef5cd30",
+    "target": "baa16acc-8e8c-4dd1-b4dc-7f2babc69bc2",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "baa16acc-8e8c-4dd1-b4dc-7f2babc69bc2",
+    "target": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "daughter_of",
+    "axis": "kinship",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "baa16acc-8e8c-4dd1-b4dc-7f2babc69bc2",
+    "target": "c67db0b1-c98e-4085-9a6d-69183ef5cd30",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "40563be4-c608-4282-8001-fe7c2e34c662",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3943c2d9-809e-42d1-adf8-80a5bbcf7ed1",
+    "target": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3943c2d9-809e-42d1-adf8-80a5bbcf7ed1",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3943c2d9-809e-42d1-adf8-80a5bbcf7ed1",
+    "target": "5656ce5c-9f40-48a7-81ed-3e982eac3de0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A chantagem de Márcio na sala da coordenação força Tânia a levar o problema para a diretora."
+   },
+   {
+    "source": "3943c2d9-809e-42d1-adf8-80a5bbcf7ed1",
+    "target": "ed2a629c-bd8b-43a3-8b82-cdc88d1cb2c1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A exigência de promoção feita por Márcio com a folha em mãos é o que torna a concessão de Silvana possível."
+   },
+   {
+    "source": "3943c2d9-809e-42d1-adf8-80a5bbcf7ed1",
+    "target": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A chantagem de Márcio prende Tânia e a empurra a buscar uma saída fora de Silvana."
+   },
+   {
+    "source": "3943c2d9-809e-42d1-adf8-80a5bbcf7ed1",
+    "target": "f021750e-92fc-43c3-953e-2a5dde1edab4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "É a posse da folha original por Márcio que torna o pacto capaz de incriminar Silvana."
+   },
+   {
+    "source": "5656ce5c-9f40-48a7-81ed-3e982eac3de0",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5656ce5c-9f40-48a7-81ed-3e982eac3de0",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5656ce5c-9f40-48a7-81ed-3e982eac3de0",
+    "target": "ed2a629c-bd8b-43a3-8b82-cdc88d1cb2c1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Tânia leva a chantagem ao conhecimento de Silvana e cobra uma decisão, forçando Silvana a escolher como responder."
+   },
+   {
+    "source": "ed2a629c-bd8b-43a3-8b82-cdc88d1cb2c1",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ed2a629c-bd8b-43a3-8b82-cdc88d1cb2c1",
+    "target": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ed2a629c-bd8b-43a3-8b82-cdc88d1cb2c1",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ed2a629c-bd8b-43a3-8b82-cdc88d1cb2c1",
+    "target": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem de Silvana para nomear Márcio faz Tânia sentir-se sacrificada, dispondo-a a trair a chefe."
+   },
+   {
+    "source": "5fae2f99-6477-4bc6-96ce-d66ab14221a6",
+    "target": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5fae2f99-6477-4bc6-96ce-d66ab14221a6",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5fae2f99-6477-4bc6-96ce-d66ab14221a6",
+    "target": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A ameaça de Rebeca à diretora oferece a Tânia uma aliada em potencial contra Silvana."
+   },
+   {
+    "source": "5fae2f99-6477-4bc6-96ce-d66ab14221a6",
+    "target": "25e44206-c5a9-47d5-b075-4698bdf33e19",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A exigência anterior de Rebeca por revisão da nota é o motivo que sustenta a decisão de denunciar."
+   },
+   {
+    "source": "5fae2f99-6477-4bc6-96ce-d66ab14221a6",
+    "target": "adaa46ce-ba7d-479c-9d2f-b5d2af2269aa",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A exigência anterior de revisão da nota já apontava para a escalada até a denúncia formal."
+   },
+   {
+    "source": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+    "target": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+    "target": "25e44206-c5a9-47d5-b075-4698bdf33e19",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Tânia revela a Rebeca que Silvana mandou alterar a nota e propõe aliança, levando Rebeca a aceitar e agir."
+   },
+   {
+    "source": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+    "target": "adaa46ce-ba7d-479c-9d2f-b5d2af2269aa",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Foi Tânia quem revelou que Silvana mandou alterar a nota, dando a Rebeca o que denunciar."
+   },
+   {
+    "source": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+    "target": "337fde62-67fb-4bcd-baa7-efa64eca09c7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Sem a revelação de Tânia a Rebeca, a denúncia não teria apontado Silvana e a acusação não teria base."
+   },
+   {
+    "source": "dac5c206-1340-4df7-ac85-b3ca293149bc",
+    "target": "f021750e-92fc-43c3-953e-2a5dde1edab4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "Tânia já havia costurado uma aliança contra Silvana quando se sentiu acuada."
+   },
+   {
+    "source": "25e44206-c5a9-47d5-b075-4698bdf33e19",
+    "target": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "25e44206-c5a9-47d5-b075-4698bdf33e19",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "25e44206-c5a9-47d5-b075-4698bdf33e19",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "25e44206-c5a9-47d5-b075-4698bdf33e19",
+    "target": "adaa46ce-ba7d-479c-9d2f-b5d2af2269aa",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Rebeca decide denunciar a fraude à Secretaria de Educação e agora executa essa decisão."
+   },
+   {
+    "source": "adaa46ce-ba7d-479c-9d2f-b5d2af2269aa",
+    "target": "fa125cea-a077-48d8-b12e-1b5c570631a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "adaa46ce-ba7d-479c-9d2f-b5d2af2269aa",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "adaa46ce-ba7d-479c-9d2f-b5d2af2269aa",
+    "target": "337fde62-67fb-4bcd-baa7-efa64eca09c7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A denúncia de Rebeca nomeia Silvana como responsável pela alteração e a faz deduzir que só Tânia poderia ter revelado."
+   },
+   {
+    "source": "adaa46ce-ba7d-479c-9d2f-b5d2af2269aa",
+    "target": "4c243f51-20d6-42bb-b45b-258e12fa1832",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A denúncia protocolada contra Silvana torna útil a Márcio usar a folha para incriminá-la em vez de chantagear Tânia."
+   },
+   {
+    "source": "337fde62-67fb-4bcd-baa7-efa64eca09c7",
+    "target": "c813c8ee-9ed8-43fa-b8e6-d797712a58cd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "337fde62-67fb-4bcd-baa7-efa64eca09c7",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "337fde62-67fb-4bcd-baa7-efa64eca09c7",
+    "target": "f021750e-92fc-43c3-953e-2a5dde1edab4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Silvana desfaz a aliança e ameaça responsabilizar Tânia pela denúncia, empurrando a coordenadora a buscar proteção em outro flanco."
+   },
+   {
+    "source": "f021750e-92fc-43c3-953e-2a5dde1edab4",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f021750e-92fc-43c3-953e-2a5dde1edab4",
+    "target": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f021750e-92fc-43c3-953e-2a5dde1edab4",
+    "target": "4c243f51-20d6-42bb-b45b-258e12fa1832",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A proposta de pacto de Tânia é o que Márcio aceita aqui."
+   },
+   {
+    "source": "4c243f51-20d6-42bb-b45b-258e12fa1832",
+    "target": "391bec9f-b0a1-480c-aa5d-f179d64fda43",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4c243f51-20d6-42bb-b45b-258e12fa1832",
+    "target": "dcde505c-0a63-4c9a-9a1c-94949a9a9223",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

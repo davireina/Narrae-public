@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c38-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Ulisses intercepta Plínio e manda tomar o dispositivo sabendo da traição de Neusa e da denúncia, mas os §§4–7 não mostram como ele soube desses acontecimentos."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c15-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "C",
+   "justification": "Socorro abre a porta do galpão com um empurrão, embora Wanderley a tenha trancado por dentro no §3 e o texto não mostre que ela foi destrancada."
+  }
+ ]
+}

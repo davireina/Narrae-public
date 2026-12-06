@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c30-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Hilda caminha para a saída da oficina mecânica, embora a cena estivesse no hangar de mergulho desde o §6 e nenhum deslocamento até a oficina tenha sido mostrado."
+  },
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Hilda fala de uma rachadura estrutural, mas, segundo a premissa, só Caetano sabia dela, e no §9 ele não revelou sua existência."
+  }
+ ]
+}

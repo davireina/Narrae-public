@@ -1,0 +1,955 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c39-c2",
+ "condition": "C2",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "No porto espacial de Fobos, o capitão Jonas decola em dois dias para Marte. Jonas e o mecânico Romeu sabem que escondem no casco da nave uma carga de sementes proibidas. A fiscal Ester recebeu uma denúncia anônima e vai revistar a nave antes da decolagem; só ela sabe disso. Bárbara, filha de Jonas e namorada de Romeu, sabe que o pai mandou abrir um compartimento novo no casco, mas não sabe para quê.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+   "name": "Capitão Jonas",
+   "entity_type": "character"
+  },
+  {
+   "id": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+   "name": "Romeu",
+   "entity_type": "character"
+  },
+  {
+   "id": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+   "name": "Ester",
+   "entity_type": "character"
+  },
+  {
+   "id": "291efdc7-0698-4770-ab61-aad5539cd901",
+   "name": "Bárbara",
+   "entity_type": "character"
+  },
+  {
+   "id": "da62eff3-c08a-4d55-ba9c-e1a462e519b0",
+   "name": "Porto espacial de Fobos",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "6a7127da-5830-415a-adc5-8dcef38ea0a9",
+   "name": "Marte",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+   "name": "a nave",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "7d760cfe-8fcc-46f6-90cc-9a22bd0ab657",
+   "name": "as sementes proibidas",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "535e1955-6e2b-442d-a47d-c46dd6310ae2",
+ "events": [
+  {
+   "event_id": "06e951f8-ced7-463c-bf5c-408b0cc9b807",
+   "prose": "Ester parou na doca de Fobos e passou o scanner de calor pelo casco da nave, detendo-se nas emendas e nas chapas frias. Sob uma delas, a leitura revelou um compartimento novo, soldado havia pouco, ainda vazio. Ela apoiou a mão na solda e ficou alguns instantes em silêncio, o zumbido do porto ao fundo. Ao se afastar, o afeto que sentia pelo Capitão Jonas cedeu lugar a uma desconfiança seca. A nave continuava ali, à espera da inspeção, mas Ester já não a olhava da mesma maneira."
+  },
+  {
+   "event_id": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+   "prose": "Ester ergueu o scanner, fotografou o compartimento vazio sob a chapa e guardou as imagens sem dizer nada. Recolocou a chapa com cuidado e disfarçou o fecho, deixando o casco com o mesmo aspecto de antes. A nave continuava sob sua inspeção, mas Ester decidiu não anunciar a revista a Romeu; o afeto que sentia por ele se tornou uma desconfiança reservada. Na doca de Fobos, armou uma vigia discreta para pegar quem viesse carregar as sementes. Manteve o scanner junto ao corpo e passou a observar as emendas de longe."
+  },
+  {
+   "event_id": "2efbb5ef-ea9b-434a-94f6-81650927d404",
+   "prose": "Romeu conduziu Bárbara até a doca de Fobos e parou diante da nave, os olhos fixos na chapa que Ester havia refechado. Ele baixou a voz, como se o zumbido do porto pudesse carregar palavras. — O compartimento novo no casco esconde as sementes proibidas. — Bárbara olhou para a emenda do casco e depois para ele, sem recuar. — Preciso que você me ajude a carregá-las antes da decolagem — completou Romeu, e a mão que apoiava no casco permaneceu imóvel. Ela assentiu, e entre os dois o afeto que já existia passou a sustentar também uma aliança."
+  },
+  {
+   "event_id": "a887b944-d831-44d6-84d8-d628cdeeb9e2",
+   "prose": "Bárbara atravessou a doca de Fobos e parou diante do Capitão Jonas, os dedos apertando o casaco. — Romeu me contou que o compartimento novo no casco esconde as sementes proibidas — disse ela, sem desviar os olhos. — Decole para Marte sem mim. O zumbido do porto pareceu engrossar enquanto ela esperava a resposta, e o afeto que sentia pelo pai cedeu a um ressentimento seco. O Capitão Jonas ouviu o nome de Romeu e, dali em diante, passou a desconfiar dele."
+  },
+  {
+   "event_id": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+   "prose": "Capitão Jonas não respondeu de imediato ao pedido da filha; virou-se para a nave e, com a voz baixa que fazia o porto parecer ainda mais vasto, ordenou: — Romeu, carregue as sementes proibidas no compartimento do casco agora mesmo. Depois, sem olhar para Bárbara, acrescentou: — E você sai da doca. Romeu permaneceu junto à chapa refechada, e Jonas sentiu o afeto por Bárbara endurecer em ressentimento, enquanto a autoridade sobre ela passou a se impor como comando. A decisão de antecipar a decolagem para Marte já estava tomada, e ele a transmitiu na mesma ordem seca, como se o zumbido do porto não deixasse espaço para réplica."
+  },
+  {
+   "event_id": "24c662a7-f644-4fe4-ae7e-061b14c16cb9",
+   "prose": "Ester saiu da vigia discreta quando Romeu empurrava as sementes proibidas para dentro do compartimento do casco e o interceptou diante da chapa. — Pare, Romeu — disse ela, a voz cortando o zumbido do porto. — Essas sementes não vão ficar na nave que eu inspecionei. Romeu girou o corpo para encará-la, ainda com as mãos sobre o volume das sementes. — Você não devia estar aqui — respondeu ele, e a aliança que os unira até ali se rompeu naquele instante, deixando cada um como rival do outro; Ester, que já desconfiava dele, manteve os olhos presos ao compartimento e à nave."
+  },
+  {
+   "event_id": "21b08fac-677f-4925-83e7-958de5652517",
+   "prose": "Romeu empurrou o último volume para dentro, bateu a chapa do casco com a palma da mão até que ela se fechasse e prendeu o fecho. — A carga é só minha responsabilidade — disse ele, virando-se para Ester. — O capitão deu a ordem, e eu cumpro. Prenda-me antes que a nave decole, se puder. O metal da chapa ainda vibrava sob seus dedos, e o ressentimento por Ester endureceu-lhe a voz, enquanto a lealdade ao capitão se firmava no gesto de guardar o fecho. Ester continuou com os olhos presos ao compartimento e à nave, sem recuar."
+  },
+  {
+   "event_id": "4d491259-2718-42bf-8723-01e894a8a6c6",
+   "prose": "No porto espacial de Fobos, Ester avançou sem afastar os olhos do compartimento, sacou as algemas e prendeu o pulso de Romeu ao suporte do casco, fechando o trinco com um estalo que correu pelo metal. Levou então o rádio à boca. — A nave está apreendida — disse Ester ao rádio. — Tranquem a doca antes que o Capitão Jonas decole. A ordem saiu seca, e a nave que ela inspecionara ficava, a partir daquele instante, apreendida, com a doca a ser trancada pelo rádio. Ester permaneceu junto ao suporte, mantendo Romeu sob custódia, enquanto o olhar dela seguia preso ao compartimento e à nave."
+  },
+  {
+   "event_id": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+   "prose": "Capitão Jonas entrou na doca trancada e parou diante de Ester, o olhar descendo do rosto dela até o pulso de Romeu preso ao suporte do casco. — As sementes proibidas são carga minha — disse ele. — Solte o Romeu e destranque a doca para eu decolar. A voz saiu sem pressa, mas a desconfiança endureceu-lhe o queixo, e ele passou a mirá-la como adversária, o peso do corpo plantado entre Ester e a nave. O zumbido do porto seguia além da chapa, e Jonas não afastou os olhos dela ao repetir que aquela carga era dele e que a doca se abriria."
+  },
+  {
+   "event_id": "f8782c8d-a852-496e-a010-23af68b735b8",
+   "prose": "Ester tirou do casaco as fotos que fizera antes do carregamento e as estendeu a Jonas por cima do pulso algemado de Romeu. — O compartimento estava vazio quando eu o revistei — disse ela. — Estas imagens são de antes de o senhor carregar as sementes. Jonas pegou-as, e o queixo dele endureceu enquanto o olhar subia de volta ao rosto dela. — O senhor está detido como dono da carga proibida — declarou Ester, plantando-se entre ele e o casco. — Afaste-se da nave. O rádio preso ao ombro dela mantinha a doca trancada, e a nave apreendida seguia atrás dos dois, com a chapa fechada sobre as sementes que ela agora atribuía a Jonas."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "291efdc7-0698-4770-ab61-aad5539cd901",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "da62eff3-c08a-4d55-ba9c-e1a462e519b0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "6a7127da-5830-415a-adc5-8dcef38ea0a9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "7d760cfe-8fcc-46f6-90cc-9a22bd0ab657",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "535e1955-6e2b-442d-a47d-c46dd6310ae2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "06e951f8-ced7-463c-bf5c-408b0cc9b807",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Ester para na doca de Fobos e revira o casco da nave com um scanner de calor, e encontra o compartimento novo soldado sob a chapa, ainda vazio"
+   },
+   {
+    "id": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Ester fotografa o compartimento vazio, refecha a chapa disfarçadamente e decide não anunciar a revista, armando uma vigia discreta na doca para pegar quem carregar as sementes"
+   },
+   {
+    "id": "2efbb5ef-ea9b-434a-94f6-81650927d404",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Romeu leva Bárbara até a doca e confessa que o compartimento novo no casco esconde as sementes proibidas, pedindo que ela o ajude a carregá-las na nave antes da decolagem."
+   },
+   {
+    "id": "a887b944-d831-44d6-84d8-d628cdeeb9e2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Bárbara entra na doca de Fobos e confronta o pai, o Capitão Jonas, contando que Romeu lhe revelou a carga de sementes e exigindo que ele decole sem ela."
+   },
+   {
+    "id": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Capitão Jonas decide antecipar a decolagem e ordena a Romeu carregar as sementes proibidas no compartimento do casco agora mesmo, mandando Bárbara sair da doca."
+   },
+   {
+    "id": "24c662a7-f644-4fe4-ae7e-061b14c16cb9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Ester sai da vigia discreta e intercepta Romeu no exato momento em que ele empurra as sementes proibidas para dentro do compartimento do casco."
+   },
+   {
+    "id": "21b08fac-677f-4925-83e7-958de5652517",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Romeu bate a chapa do casco até fechar sobre as sementes proibidas e diz a Ester que a carga é só dele, desafiando-a a prendê-lo antes que a nave decole."
+   },
+   {
+    "id": "4d491259-2718-42bf-8723-01e894a8a6c6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Ester algema Romeu ao suporte do casco da nave e, pelo rádio, manda apreender a nave e trancar a doca antes que o Capitão Jonas decole."
+   },
+   {
+    "id": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Capitão Jonas entra na doca trancada e encara Ester, declarando que as sementes proibidas são carga dele e exigindo que ela solte Romeu e destranque a doca para ele decolar."
+   },
+   {
+    "id": "f8782c8d-a852-496e-a010-23af68b735b8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Ester estende a Jonas as fotos do compartimento vazio que tirou antes do carregamento e prende o Capitão Jonas como dono das sementes proibidas, exigindo que ele se afaste do casco da nave."
+   }
+  ],
+  "edges": [
+   {
+    "source": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "535e1955-6e2b-442d-a47d-c46dd6310ae2",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "535e1955-6e2b-442d-a47d-c46dd6310ae2",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a887b944-d831-44d6-84d8-d628cdeeb9e2",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "target": "291efdc7-0698-4770-ab61-aad5539cd901",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "target": "291efdc7-0698-4770-ab61-aad5539cd901",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "target": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "target": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "target": "291efdc7-0698-4770-ab61-aad5539cd901",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "535e1955-6e2b-442d-a47d-c46dd6310ae2",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "target": "291efdc7-0698-4770-ab61-aad5539cd901",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2efbb5ef-ea9b-434a-94f6-81650927d404",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "target": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "535e1955-6e2b-442d-a47d-c46dd6310ae2",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "target": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "loyal_to",
+    "axis": "affection",
+    "reason_event": "21b08fac-677f-4925-83e7-958de5652517",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "target": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "24c662a7-f644-4fe4-ae7e-061b14c16cb9",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "target": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "21b08fac-677f-4925-83e7-958de5652517",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "target": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "inspects",
+    "axis": "hierarchy",
+    "reason_event": "535e1955-6e2b-442d-a47d-c46dd6310ae2",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "target": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "impounds",
+    "axis": "hierarchy",
+    "reason_event": "4d491259-2718-42bf-8723-01e894a8a6c6",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "target": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "06e951f8-ced7-463c-bf5c-408b0cc9b807",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "target": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "detains",
+    "axis": "hierarchy",
+    "reason_event": "f8782c8d-a852-496e-a010-23af68b735b8",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "24c662a7-f644-4fe4-ae7e-061b14c16cb9",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "detains",
+    "axis": "hierarchy",
+    "reason_event": "4d491259-2718-42bf-8723-01e894a8a6c6",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "291efdc7-0698-4770-ab61-aad5539cd901",
+    "target": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "daughter_of",
+    "axis": "kinship",
+    "reason_event": "535e1955-6e2b-442d-a47d-c46dd6310ae2",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "291efdc7-0698-4770-ab61-aad5539cd901",
+    "target": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "a887b944-d831-44d6-84d8-d628cdeeb9e2",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "291efdc7-0698-4770-ab61-aad5539cd901",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "535e1955-6e2b-442d-a47d-c46dd6310ae2",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "291efdc7-0698-4770-ab61-aad5539cd901",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "2efbb5ef-ea9b-434a-94f6-81650927d404",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "535e1955-6e2b-442d-a47d-c46dd6310ae2",
+    "target": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "06e951f8-ced7-463c-bf5c-408b0cc9b807",
+    "target": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "06e951f8-ced7-463c-bf5c-408b0cc9b807",
+    "target": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "06e951f8-ced7-463c-bf5c-408b0cc9b807",
+    "target": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ter encontrado o compartimento novo e vazio sob o casco leva Ester a suspeitar de que algo ainda será carregado e a montar a vigia."
+   },
+   {
+    "source": "06e951f8-ced7-463c-bf5c-408b0cc9b807",
+    "target": "2efbb5ef-ea9b-434a-94f6-81650927d404",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O compartimento novo e vazio sob a chapa está pronto para receber as sementes, mas Romeu não consegue fazer o transbordo sozinho sem ser visto."
+   },
+   {
+    "source": "06e951f8-ced7-463c-bf5c-408b0cc9b807",
+    "target": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "O compartimento novo já está soldado e vazio no casco, pronto para receber a carga que Jonas manda embarcar às pressas."
+   },
+   {
+    "source": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+    "target": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+    "target": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+    "target": "2efbb5ef-ea9b-434a-94f6-81650927d404",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A vigia discreta que Ester armou na doca ronda a cena do transbordo, ainda invisível para Romeu."
+   },
+   {
+    "source": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+    "target": "a887b944-d831-44d6-84d8-d628cdeeb9e2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A vigia discreta de Ester já está armada na doca quando Bárbara entra nela sem saber."
+   },
+   {
+    "source": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+    "target": "24c662a7-f644-4fe4-ae7e-061b14c16cb9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A vigia discreta armada por Ester na doca é o que lhe permite flagrar o carregamento."
+   },
+   {
+    "source": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+    "target": "21b08fac-677f-4925-83e7-958de5652517",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A vigia discreta que Ester armou é o que explica ela estar ali para flagrá-lo."
+   },
+   {
+    "source": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+    "target": "4d491259-2718-42bf-8723-01e894a8a6c6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A vigia discreta armada por Ester em t=2 é o que permite que ela esteja na doca para deter Romeu e chamar a fiscalização."
+   },
+   {
+    "source": "b8e2609e-42d2-454c-990b-2cbb643f7aea",
+    "target": "f8782c8d-a852-496e-a010-23af68b735b8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "As fotos do compartimento vazio, tiradas antes do carregamento, provam que houve preparação deliberada do esconderijo."
+   },
+   {
+    "source": "2efbb5ef-ea9b-434a-94f6-81650927d404",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2efbb5ef-ea9b-434a-94f6-81650927d404",
+    "target": "291efdc7-0698-4770-ab61-aad5539cd901",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2efbb5ef-ea9b-434a-94f6-81650927d404",
+    "target": "7d760cfe-8fcc-46f6-90cc-9a22bd0ab657",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2efbb5ef-ea9b-434a-94f6-81650927d404",
+    "target": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2efbb5ef-ea9b-434a-94f6-81650927d404",
+    "target": "a887b944-d831-44d6-84d8-d628cdeeb9e2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Sabendo do segredo por Romeu, Bárbara vai cobrar uma decisão do pai antes da decolagem."
+   },
+   {
+    "source": "2efbb5ef-ea9b-434a-94f6-81650927d404",
+    "target": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Foi a confissão de Romeu a Bárbara que abriu a brecha pela qual o segredo vazou, tornando possível o ultimato que Jonas agora tenta contornar."
+   },
+   {
+    "source": "a887b944-d831-44d6-84d8-d628cdeeb9e2",
+    "target": "291efdc7-0698-4770-ab61-aad5539cd901",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a887b944-d831-44d6-84d8-d628cdeeb9e2",
+    "target": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a887b944-d831-44d6-84d8-d628cdeeb9e2",
+    "target": "6a7127da-5830-415a-adc5-8dcef38ea0a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a887b944-d831-44d6-84d8-d628cdeeb9e2",
+    "target": "7d760cfe-8fcc-46f6-90cc-9a22bd0ab657",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a887b944-d831-44d6-84d8-d628cdeeb9e2",
+    "target": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Bárbara e a exigência de que ele decole sem ela forçam Jonas a agir rápido e mudar o plano."
+   },
+   {
+    "source": "a887b944-d831-44d6-84d8-d628cdeeb9e2",
+    "target": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "O confronto de Bárbara já tinha exposto a Jonas que o segredo podia vazar."
+   },
+   {
+    "source": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "target": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "target": "291efdc7-0698-4770-ab61-aad5539cd901",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "target": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "target": "7d760cfe-8fcc-46f6-90cc-9a22bd0ab657",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "target": "6a7127da-5830-415a-adc5-8dcef38ea0a9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "target": "24c662a7-f644-4fe4-ae7e-061b14c16cb9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem de Jonas para carregar as sementes agora mesmo põe Romeu em flagrante diante de Ester."
+   },
+   {
+    "source": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "target": "21b08fac-677f-4925-83e7-958de5652517",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A ordem de Jonas para carregar as sementes na hora é o que põe Romeu no casco no instante da interceptação."
+   },
+   {
+    "source": "2d8fd3e1-f29f-4003-a03c-7d82f9ea4aeb",
+    "target": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Jonas já havia ordenado carregar as sementes e antecipar a decolagem, então a apreensão o atinge diretamente."
+   },
+   {
+    "source": "24c662a7-f644-4fe4-ae7e-061b14c16cb9",
+    "target": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "24c662a7-f644-4fe4-ae7e-061b14c16cb9",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "24c662a7-f644-4fe4-ae7e-061b14c16cb9",
+    "target": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "24c662a7-f644-4fe4-ae7e-061b14c16cb9",
+    "target": "7d760cfe-8fcc-46f6-90cc-9a22bd0ab657",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "24c662a7-f644-4fe4-ae7e-061b14c16cb9",
+    "target": "21b08fac-677f-4925-83e7-958de5652517",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ester o intercepta com as mãos na carga, e Romeu reage selando o compartimento e assumindo a culpa sozinho."
+   },
+   {
+    "source": "24c662a7-f644-4fe4-ae7e-061b14c16cb9",
+    "target": "4d491259-2718-42bf-8723-01e894a8a6c6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A flagrante no momento em que as sementes entravam no compartimento dá a Ester a base para prender Romeu e apreender a nave."
+   },
+   {
+    "source": "21b08fac-677f-4925-83e7-958de5652517",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "21b08fac-677f-4925-83e7-958de5652517",
+    "target": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "21b08fac-677f-4925-83e7-958de5652517",
+    "target": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "21b08fac-677f-4925-83e7-958de5652517",
+    "target": "7d760cfe-8fcc-46f6-90cc-9a22bd0ab657",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "21b08fac-677f-4925-83e7-958de5652517",
+    "target": "4d491259-2718-42bf-8723-01e894a8a6c6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O desafio de Romeu, com a carga já fechada no casco, força Ester a agir na hora em vez de apenas vigiar."
+   },
+   {
+    "source": "4d491259-2718-42bf-8723-01e894a8a6c6",
+    "target": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4d491259-2718-42bf-8723-01e894a8a6c6",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4d491259-2718-42bf-8723-01e894a8a6c6",
+    "target": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4d491259-2718-42bf-8723-01e894a8a6c6",
+    "target": "7d760cfe-8fcc-46f6-90cc-9a22bd0ab657",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4d491259-2718-42bf-8723-01e894a8a6c6",
+    "target": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ester algema Romeu, apreende a nave e tranca a doca, forçando Jonas a vir em pessoa."
+   },
+   {
+    "source": "4d491259-2718-42bf-8723-01e894a8a6c6",
+    "target": "f8782c8d-a852-496e-a010-23af68b735b8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Com Romeu algemado e a doca trancada, Ester tem o capitão encurralado e mãos livres para prendê-lo."
+   },
+   {
+    "source": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+    "target": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+    "target": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+    "target": "1d9e866a-e791-4e11-a3da-a6e0d90f93d9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+    "target": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+    "target": "7d760cfe-8fcc-46f6-90cc-9a22bd0ab657",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "22b8ccbf-f8e6-41a0-ba0a-3ef5a93ee2e6",
+    "target": "f8782c8d-a852-496e-a010-23af68b735b8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Jonas assume a carga como sua diante de Ester, entregando-lhe a confissão de que precisava."
+   },
+   {
+    "source": "f8782c8d-a852-496e-a010-23af68b735b8",
+    "target": "8e45d827-d806-49f0-892f-a320b3de7ec3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f8782c8d-a852-496e-a010-23af68b735b8",
+    "target": "1ea7a842-c68d-4070-8d62-1cfb82f7fb0c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f8782c8d-a852-496e-a010-23af68b735b8",
+    "target": "c545a9c2-a783-4d9e-b0e4-7aec7ccb53d3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f8782c8d-a852-496e-a010-23af68b735b8",
+    "target": "7d760cfe-8fcc-46f6-90cc-9a22bd0ab657",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

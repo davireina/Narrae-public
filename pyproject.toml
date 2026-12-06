@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "narrae"
+version = "0.1.0"
+description = "Narrae: validação multicamada de coerência narrativa em arquiteturas de geração com LLMs"
+requires-python = ">=3.11"
+dependencies = [
+    "networkx>=3.2",
+    "pydantic>=2.0",
+    "openai",  # cliente OpenAI-compatível; aponta para o OpenRouter em src/llm
+    "python-dotenv",  # os scripts leem a chave do `.env`
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov",
+    "ruff",
+    "httpx",  # testes de src/llm importam direto; transitivo via openai
+]
+eval = [
+    # usados apenas na avaliação: estatística e planilhas dos avaliadores
+    "scipy",
+    "statsmodels",
+    "krippendorff",  # α de Krippendorff
+    "openpyxl",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "UP",
+    "B",
+    "C4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

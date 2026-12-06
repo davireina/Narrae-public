@@ -1,0 +1,1701 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c15-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No sítio Boa Vista, em Garanhuns, a viúva Iracema e os filhos Wanderley e Socorro assinam a partilha das terras no cartório na segunda-feira, em três dias. Wanderley e o contador Edgar sabem que Wanderley já vendeu metade das terras, com uma procuração falsa, para pagar dívidas. O caseiro Damião guarda um papel em que o falecido lhe deixou o pedaço de terra onde mora; só ele sabe que o papel existe. Socorro viu chegar uma cobrança do cartório, mas não sabe do que se trata.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+   "name": "Wanderley",
+   "entity_type": "character"
+  },
+  {
+   "id": "c8764166-6c83-4a46-a42b-400222193389",
+   "name": "Iracema",
+   "entity_type": "character"
+  },
+  {
+   "id": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+   "name": "Socorro",
+   "entity_type": "character"
+  },
+  {
+   "id": "0a88abea-ddfb-44b0-a6b1-42b00655e149",
+   "name": "Edgar",
+   "entity_type": "character"
+  },
+  {
+   "id": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+   "name": "Damião",
+   "entity_type": "character"
+  },
+  {
+   "id": "aab80926-d1ab-40aa-8691-8a1bedaaab20",
+   "name": "sítio Boa Vista",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c0ddc965-68ba-4650-ac6d-1954d68c9a4a",
+   "name": "cartório de Garanhuns",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "26d699e6-c5bf-4bc6-841f-86842d51240c",
+   "name": "documento de posse de Damião",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c5b7b227-78e3-4369-a38b-36cf2e87212b",
+   "name": "notificação de cobrança do cartório",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "40c39d89-d803-49b0-89d8-3faa0afad4ff",
+ "events": [
+  {
+   "event_id": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+   "prose": "Socorro encontrou Wanderley na sede do sítio Boa Vista e estendeu o papel timbrado em sua direção com firmeza. O documento do cartório de Garanhuns trazia uma notificação de cobrança entregue na propriedade, surpreendendo a mulher às vésperas do acordo de divisão de terras.\n— O que significa esta notificação de cobrança antes de assinarmos a partilha? — cobrou ela, encarando o irmão com os olhos carregados de desconfiança.\nWanderley fitou o papel nas mãos de Socorro, enquanto o silêncio pesado tomava o cômodo entre eles. A certeza familiar que ela mantinha até então ruiu naquele instante, substituída por uma cautela amarga diante da postura do rapaz."
+  },
+  {
+   "event_id": "74affe7d-c485-464e-b748-29c0775542e7",
+   "prose": "Wanderley foi ao encontro de Edgar assim que se desvencilhou da irmã, sentindo a urgência tomar conta de seus passos. Ao encontrar o aliado, relatou sem rodeios o confronto recente e a entrega do papel em Boa Vista.\n— Socorro descobriu a notificação do cartório de Garanhuns e veio me cobrar explicações; você precisa dar um jeito nisso antes da partilha — exigiu ele, encarando o cúmplice com a voz tensa.\nDiante da gravidade da situação, os dois concordaram em agir sem demora para conter o estrago iminente. Entre sussurros rápidos, Wanderley e Edgar combinaram manipular os documentos do cartório antes de segunda-feira para impedir que Socorro descobrisse a venda das terras."
+  },
+  {
+   "event_id": "8d0ef734-cef8-41bf-9e6b-a2ccbea187fc",
+   "prose": "Inquieta após o confronto na sede, Socorro foi atrás de Damião pelas dependências do sítio Boa Vista. Ao encontrar o empregado da mãe, ela conteve a ansiedade na voz para tentar extrair alguma certeza em meio à dúvida que a consumia.\n— Damião, você viu estranhos visitando estas terras ultimamente ou notou algo diferente no comportamento de Wanderley? — indagou ela com firmeza, buscando ler qualquer reação nos olhos dele.\nO homem apenas a escutou em silêncio enquanto Socorro media cada palavra, atenta à menor pista sobre a notificação do cartório que desestabilizara sua confiança no irmão."
+  },
+  {
+   "event_id": "42f05223-7a12-4739-9f3f-ba461205f271",
+   "prose": "Damião hesitou por um instante diante da pergunta, mas deu as costas para buscar algo guardado com cuidado entre seus pertences. Ao retornar, estendeu a Socorro uma folha amarelada com a caligrafia do falecido dono do sítio Boa Vista, concedendo-lhe o pedaço de terra onde morava. O empregado decidiu apresentar o documento de posse para resguardar seus direitos sobre o chão que ocupava antes que qualquer divisão fosse firmada. Socorro percorreu as linhas com atenção redobrada, compreendendo a importância daquele papel em meio às incertezas que rondavam a propriedade. Diante daquela revelação mútua, os dois selaram uma aliança silenciosa para enfrentar o que estava por vir."
+  },
+  {
+   "event_id": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+   "prose": "Determinada a esclarecer a situação antes da partilha marcada para segunda-feira, Socorro viajou até o cartório de Garanhuns levando consigo a notificação de cobrança entregue no sítio. Diante do balcão de atendimento, ela apresentou o papel para fundamentar suas dúvidas a respeito da propriedade da família. Socorro utilizou os dados do documento para protocolar formalmente um pedido de certidão, buscando apurar todas as pendências que recaíam sobre as terras de Boa Vista. Com o comprovante do requerimento em mãos, restava-lhe aguardar a resposta oficial para desvendar o que de fato pesava contra o patrimônio herdado."
+  },
+  {
+   "event_id": "da8fe8af-bf7d-4139-a46b-ec036fc517c2",
+   "prose": "Aproveitando o acesso às dependências internas do cartório de Garanhuns, Edgar agiu com rapidez para conter o avanço das buscas de Socorro. Ele localizou e retirou das prateleiras o livro de notas que continha o registro da procuração falsa utilizada na venda das terras. Movido pelo pacto firmado com Wanderley, Edgar ocultou o volume em um ponto inacessível para travar de imediato a emissão da certidão requerida. Ao intervir nos arquivos e sabotar a apuração formal, ele se colocou de vez como rival da mulher na disputa pelo destino de Boa Vista."
+  },
+  {
+   "event_id": "9e50e206-b21e-48d3-9989-a996a24a4634",
+   "prose": "Edgar procurou Wanderley no sítio Boa Vista para prestar contas do que havia feito no cartório. Diante do aliado, ele explicou a manobra com firmeza: — Dei sumiço no livro de registros que tem a procuração para travar a emissão da certidão que Socorro pediu. Wanderley ouviu o relato com alívio, ciente de que o plano conjunto para conter a irmã ganhava fôlego com a sabotagem documental. Diante do resultado obtido, os dois acertaram manter a mulher completamente desinformada a respeito dos papéis até a segunda-feira marcada para a assinatura da partilha."
+  },
+  {
+   "event_id": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+   "prose": "No sítio Boa Vista, Socorro procurou a mãe para tratar dos riscos que rondavam as terras da família. Firme diante de Iracema, ela revelou os fatos que havia reunido: — Entregaram aqui no sítio uma notificação de cobrança do cartório de Garanhuns, e Damião guarda um documento escrito pelo falecido que dá direito ao pedaço de terra onde ele mora. Em seguida, advertiu a mulher de que Wanderley ocultava pendências sobre a partilha marcada para segunda-feira. Ao tomar conhecimento das cobranças e do papel em mãos do empregado, Iracema passou a desconfiar do próprio filho. Diante do aviso e das incertezas levantadas, as duas se uniram formalmente para enfrentar as complicações da herança."
+  },
+  {
+   "event_id": "a8e149ac-1fc1-4640-b290-8e18508d7c2d",
+   "prose": "Determinada a esclarecer a situação da herança, Iracema foi ao encontro de Wanderley na sede do sítio Boa Vista. Com o peso da desconfiança estampado no rosto, ela o confrontou diretamente e assumiu o comando da conversa com severidade: — Quero explicações sobre as pendências dessa partilha e sobre o direito de posse que Damião tem nestas terras. O rapaz tentou reagir, mas a mãe o interrompeu sem abrir espaço para evasivas. Impaciente com as incertezas, Iracema impôs sua autoridade sobre o filho: — Você vai prestar contas de todas as certidões e de cada dívida existente antes de pisar naquele cartório na segunda-feira. Diante da ordem irrevogável, Wanderley se viu encurralado pela exigência maternal no próprio alpendre da casa."
+  },
+  {
+   "event_id": "44111d8a-8576-4748-aca1-e02be7ae08a6",
+   "prose": "Abalado pelas exigências da mãe, Wanderley caminhou pelas terras do sítio Boa Vista até encontrar Damião. Sem rodeios, o rapaz encurralou o empregado e fez a exigência em tom ríspido: — Entregue agora mesmo esse papel de posse que meu pai deixou com você, ou ponho você para fora destas terras hoje mesmo. Damião sustentou o olhar, recusando-se a ceder diante da intimação direta. O confronto aberto selou a rivalidade entre os dois, desfazendo qualquer convivência pacífica que restava na propriedade."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "c8764166-6c83-4a46-a42b-400222193389",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0a88abea-ddfb-44b0-a6b1-42b00655e149",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "aab80926-d1ab-40aa-8691-8a1bedaaab20",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c0ddc965-68ba-4650-ac6d-1954d68c9a4a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "26d699e6-c5bf-4bc6-841f-86842d51240c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c5b7b227-78e3-4369-a38b-36cf2e87212b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "40c39d89-d803-49b0-89d8-3faa0afad4ff",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A partilha das terras do sítio Boa Vista entre Iracema, Wanderley e Socorro está agendada para ser assinada no cartório de Garanhuns na próxima segunda-feira."
+   },
+   {
+    "id": "a29f9610-1e61-4eb4-8290-1651ec6a4bf8",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Wanderley vendeu metade das terras do sítio Boa Vista usando uma procuração falsa para quitar dívidas pessoais."
+   },
+   {
+    "id": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Damião guarda um documento escrito pelo falecido dono que lhe concede o pedaço de terra onde mora no sítio Boa Vista."
+   },
+   {
+    "id": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Uma notificação de cobrança emitida pelo cartório de Garanhuns foi entregue no sítio Boa Vista."
+   },
+   {
+    "id": "838022cf-82ca-44b6-ad68-95976dc8518e",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "901272be-112e-478a-a927-bb9ff276f904",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "20c50fd2-c0d6-4851-a35a-f01e77c8e33d",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "3ad0ae30-bd8d-41f4-956a-56ecba5fe90e",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "08273286-179c-4378-996b-b32bc7773878",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Socorro confronta Wanderley na sede do sítio Boa Vista com a notificação de cobrança do cartório"
+   },
+   {
+    "id": "83b1e069-29dd-491a-bac1-80fa39a4b69a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Socorro cobrou explicações de Wanderley sobre a notificação de cobrança do cartório de Garanhuns antes da assinatura da partilha."
+   },
+   {
+    "id": "74affe7d-c485-464e-b748-29c0775542e7",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Wanderley procura Edgar para alertá-lo de que Socorro descobriu a notificação do cartório e exigir uma solução antes da partilha."
+   },
+   {
+    "id": "4ae56b08-803d-459f-a2ab-2f94d5576c87",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Wanderley e Edgar combinam manipular os documentos do cartório antes de segunda-feira para impedir que Socorro descubra a venda das terras."
+   },
+   {
+    "id": "8d0ef734-cef8-41bf-9e6b-a2ccbea187fc",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Socorro procura Damião no sítio Boa Vista para perguntar sobre a movimentação recente de Wanderley e a notificação do cartório."
+   },
+   {
+    "id": "574da7a7-e685-4ec8-bfea-3f1bedba0af3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Socorro interroga Damião sobre estranhos visitando as terras e sobre o comportamento de Wanderley."
+   },
+   {
+    "id": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Damião mostra a Socorro o documento de posse deixado pelo falecido dono do sítio Boa Vista."
+   },
+   {
+    "id": "74ea88c1-3575-4b8e-96c6-d6dedd5c499f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Damião revela a Socorro a existência do documento de posse para assegurar seus direitos antes da partilha no cartório."
+   },
+   {
+    "id": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Socorro vai ao cartório de Garanhuns com a notificação de cobrança para investigar a situação das terras do sítio Boa Vista."
+   },
+   {
+    "id": "2693d3c8-d751-4505-a040-c38f57b6e4f2",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Socorro protocola um pedido de certidão no cartório de Garanhuns usando os dados da notificação de cobrança para apurar as pendências do sítio Boa Vista."
+   },
+   {
+    "id": "da8fe8af-bf7d-4139-a46b-ec036fc517c2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Edgar intercepta os registros do cartório de Garanhuns para ocultar a procuração falsa antes que a certidão pedida por Socorro seja emitida"
+   },
+   {
+    "id": "47bd713a-c61a-444d-82ea-516e08633f8b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Edgar retira e oculta o livro de notas com o registro da procuração falsa no cartório de Garanhuns para travar a emissão da certidão."
+   },
+   {
+    "id": "9e50e206-b21e-48d3-9989-a996a24a4634",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Edgar relata a Wanderley que sumiu com o livro de registros do cartório para impedir a emissão da certidão requerida por Socorro."
+   },
+   {
+    "id": "5ebcfa00-85d2-491a-9f2e-adbb6e8b0dcf",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Edgar e Wanderley combinam manter Socorro desinformada até a segunda-feira da assinatura da partilha."
+   },
+   {
+    "id": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Socorro avisa Iracema sobre a notificação de cobrança e o documento de posse apresentado por Damião."
+   },
+   {
+    "id": "eedf17f9-704d-4d4e-90a4-f205c9cf8cc5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Socorro adverte Iracema de que Wanderley oculta pendências sobre a partilha do sítio Boa Vista."
+   },
+   {
+    "id": "a8e149ac-1fc1-4640-b290-8e18508d7c2d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Iracema confronta Wanderley na sede do sítio Boa Vista exigindo explicações sobre as pendências da partilha e a posse de Damião."
+   },
+   {
+    "id": "c529afd3-0957-4ade-84de-790adec5e871",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Iracema exige que Wanderley preste contas de todas as certidões e dívidas antes de comparecer ao cartório na segunda-feira."
+   },
+   {
+    "id": "44111d8a-8576-4748-aca1-e02be7ae08a6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Wanderley confronta Damião nas terras do sítio Boa Vista e exige que ele entregue o documento de posse deixado pelo falecido pai."
+   },
+   {
+    "id": "156a8c97-53a7-4d5e-b845-1638bd14ae49",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Wanderley intima Damião a entregar o papel de posse deixado pelo falecido pai sob ameaça de expulsão do sítio Boa Vista."
+   }
+  ],
+  "edges": [
+   {
+    "source": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "target": "c8764166-6c83-4a46-a42b-400222193389",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "40c39d89-d803-49b0-89d8-3faa0afad4ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "40c39d89-d803-49b0-89d8-3faa0afad4ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "target": "0a88abea-ddfb-44b0-a6b1-42b00655e149",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "40c39d89-d803-49b0-89d8-3faa0afad4ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "target": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "44111d8a-8576-4748-aca1-e02be7ae08a6",
+    "time_index": 10,
+    "basis_facts": [
+     "156a8c97-53a7-4d5e-b845-1638bd14ae49"
+    ]
+   },
+   {
+    "source": "c8764166-6c83-4a46-a42b-400222193389",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "40c39d89-d803-49b0-89d8-3faa0afad4ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c8764166-6c83-4a46-a42b-400222193389",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "time_index": 8,
+    "basis_facts": [
+     "eedf17f9-704d-4d4e-90a4-f205c9cf8cc5"
+    ]
+   },
+   {
+    "source": "c8764166-6c83-4a46-a42b-400222193389",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "a8e149ac-1fc1-4640-b290-8e18508d7c2d",
+    "time_index": 9,
+    "basis_facts": [
+     "eedf17f9-704d-4d4e-90a4-f205c9cf8cc5",
+     "c529afd3-0957-4ade-84de-790adec5e871"
+    ]
+   },
+   {
+    "source": "c8764166-6c83-4a46-a42b-400222193389",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "40c39d89-d803-49b0-89d8-3faa0afad4ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "target": "c8764166-6c83-4a46-a42b-400222193389",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "40c39d89-d803-49b0-89d8-3faa0afad4ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "target": "c8764166-6c83-4a46-a42b-400222193389",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "time_index": 8,
+    "basis_facts": [
+     "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+     "1580a1c9-3070-4e4c-992f-67f15d930cc6"
+    ]
+   },
+   {
+    "source": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "40c39d89-d803-49b0-89d8-3faa0afad4ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "time_index": 1,
+    "basis_facts": [
+     "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce"
+    ]
+   },
+   {
+    "source": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "target": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "time_index": 4,
+    "basis_facts": [
+     "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+     "74ea88c1-3575-4b8e-96c6-d6dedd5c499f"
+    ]
+   },
+   {
+    "source": "0a88abea-ddfb-44b0-a6b1-42b00655e149",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "40c39d89-d803-49b0-89d8-3faa0afad4ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0a88abea-ddfb-44b0-a6b1-42b00655e149",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "da8fe8af-bf7d-4139-a46b-ec036fc517c2",
+    "time_index": 6,
+    "basis_facts": [
+     "4ae56b08-803d-459f-a2ab-2f94d5576c87",
+     "47bd713a-c61a-444d-82ea-516e08633f8b"
+    ]
+   },
+   {
+    "source": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "target": "c8764166-6c83-4a46-a42b-400222193389",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "40c39d89-d803-49b0-89d8-3faa0afad4ff",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "time_index": 4,
+    "basis_facts": [
+     "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+     "74ea88c1-3575-4b8e-96c6-d6dedd5c499f"
+    ]
+   },
+   {
+    "source": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "44111d8a-8576-4748-aca1-e02be7ae08a6",
+    "time_index": 10,
+    "basis_facts": [
+     "156a8c97-53a7-4d5e-b845-1638bd14ae49"
+    ]
+   },
+   {
+    "source": "40c39d89-d803-49b0-89d8-3faa0afad4ff",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "target": "aab80926-d1ab-40aa-8691-8a1bedaaab20",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "target": "c8764166-6c83-4a46-a42b-400222193389",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "target": "c0ddc965-68ba-4650-ac6d-1954d68c9a4a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a29f9610-1e61-4eb4-8290-1651ec6a4bf8",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a29f9610-1e61-4eb4-8290-1651ec6a4bf8",
+    "target": "aab80926-d1ab-40aa-8691-8a1bedaaab20",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "target": "26d699e6-c5bf-4bc6-841f-86842d51240c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "target": "aab80926-d1ab-40aa-8691-8a1bedaaab20",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "target": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "target": "c5b7b227-78e3-4369-a38b-36cf2e87212b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "target": "c0ddc965-68ba-4650-ac6d-1954d68c9a4a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "838022cf-82ca-44b6-ad68-95976dc8518e",
+    "target": "c8764166-6c83-4a46-a42b-400222193389",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "838022cf-82ca-44b6-ad68-95976dc8518e",
+    "target": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "838022cf-82ca-44b6-ad68-95976dc8518e",
+    "target": "eedf17f9-704d-4d4e-90a4-f205c9cf8cc5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "838022cf-82ca-44b6-ad68-95976dc8518e",
+    "target": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "838022cf-82ca-44b6-ad68-95976dc8518e",
+    "target": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "838022cf-82ca-44b6-ad68-95976dc8518e",
+    "target": "c529afd3-0957-4ade-84de-790adec5e871",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "901272be-112e-478a-a927-bb9ff276f904",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "901272be-112e-478a-a927-bb9ff276f904",
+    "target": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "901272be-112e-478a-a927-bb9ff276f904",
+    "target": "a29f9610-1e61-4eb4-8290-1651ec6a4bf8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "901272be-112e-478a-a927-bb9ff276f904",
+    "target": "83b1e069-29dd-491a-bac1-80fa39a4b69a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "901272be-112e-478a-a927-bb9ff276f904",
+    "target": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "901272be-112e-478a-a927-bb9ff276f904",
+    "target": "4ae56b08-803d-459f-a2ab-2f94d5576c87",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "901272be-112e-478a-a927-bb9ff276f904",
+    "target": "5ebcfa00-85d2-491a-9f2e-adbb6e8b0dcf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "901272be-112e-478a-a927-bb9ff276f904",
+    "target": "47bd713a-c61a-444d-82ea-516e08633f8b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "901272be-112e-478a-a927-bb9ff276f904",
+    "target": "c529afd3-0957-4ade-84de-790adec5e871",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "901272be-112e-478a-a927-bb9ff276f904",
+    "target": "156a8c97-53a7-4d5e-b845-1638bd14ae49",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "20c50fd2-c0d6-4851-a35a-f01e77c8e33d",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "20c50fd2-c0d6-4851-a35a-f01e77c8e33d",
+    "target": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "20c50fd2-c0d6-4851-a35a-f01e77c8e33d",
+    "target": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "20c50fd2-c0d6-4851-a35a-f01e77c8e33d",
+    "target": "83b1e069-29dd-491a-bac1-80fa39a4b69a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "20c50fd2-c0d6-4851-a35a-f01e77c8e33d",
+    "target": "574da7a7-e685-4ec8-bfea-3f1bedba0af3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "20c50fd2-c0d6-4851-a35a-f01e77c8e33d",
+    "target": "74ea88c1-3575-4b8e-96c6-d6dedd5c499f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "20c50fd2-c0d6-4851-a35a-f01e77c8e33d",
+    "target": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "20c50fd2-c0d6-4851-a35a-f01e77c8e33d",
+    "target": "2693d3c8-d751-4505-a040-c38f57b6e4f2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "20c50fd2-c0d6-4851-a35a-f01e77c8e33d",
+    "target": "eedf17f9-704d-4d4e-90a4-f205c9cf8cc5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "3ad0ae30-bd8d-41f4-956a-56ecba5fe90e",
+    "target": "0a88abea-ddfb-44b0-a6b1-42b00655e149",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "3ad0ae30-bd8d-41f4-956a-56ecba5fe90e",
+    "target": "a29f9610-1e61-4eb4-8290-1651ec6a4bf8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "3ad0ae30-bd8d-41f4-956a-56ecba5fe90e",
+    "target": "4ae56b08-803d-459f-a2ab-2f94d5576c87",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "3ad0ae30-bd8d-41f4-956a-56ecba5fe90e",
+    "target": "83b1e069-29dd-491a-bac1-80fa39a4b69a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "3ad0ae30-bd8d-41f4-956a-56ecba5fe90e",
+    "target": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "3ad0ae30-bd8d-41f4-956a-56ecba5fe90e",
+    "target": "47bd713a-c61a-444d-82ea-516e08633f8b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "3ad0ae30-bd8d-41f4-956a-56ecba5fe90e",
+    "target": "5ebcfa00-85d2-491a-9f2e-adbb6e8b0dcf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "08273286-179c-4378-996b-b32bc7773878",
+    "target": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "08273286-179c-4378-996b-b32bc7773878",
+    "target": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "08273286-179c-4378-996b-b32bc7773878",
+    "target": "574da7a7-e685-4ec8-bfea-3f1bedba0af3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "08273286-179c-4378-996b-b32bc7773878",
+    "target": "74ea88c1-3575-4b8e-96c6-d6dedd5c499f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "08273286-179c-4378-996b-b32bc7773878",
+    "target": "156a8c97-53a7-4d5e-b845-1638bd14ae49",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "target": "c5b7b227-78e3-4369-a38b-36cf2e87212b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "target": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "target": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "target": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "target": "83b1e069-29dd-491a-bac1-80fa39a4b69a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "target": "74affe7d-c485-464e-b748-29c0775542e7",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Socorro força Wanderley a buscar Edgar às pressas para encobrir a fraude antes de segunda-feira."
+   },
+   {
+    "source": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "target": "8d0ef734-cef8-41bf-9e6b-a2ccbea187fc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A resposta evasiva de Wanderley ao ser confrontado faz Socorro investigar com o caseiro Damião."
+   },
+   {
+    "source": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "target": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A falta de respostas convincentes de Wanderley sobre a notificação impulsiona Socorro a buscar informações diretamente na fonte."
+   },
+   {
+    "source": "8bd45e44-eb63-4186-b8c5-c528b97ab814",
+    "target": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A falta de respostas de Wanderley motiva Socorro a recorrer a Iracema."
+   },
+   {
+    "source": "83b1e069-29dd-491a-bac1-80fa39a4b69a",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "83b1e069-29dd-491a-bac1-80fa39a4b69a",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "83b1e069-29dd-491a-bac1-80fa39a4b69a",
+    "target": "c5b7b227-78e3-4369-a38b-36cf2e87212b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "74affe7d-c485-464e-b748-29c0775542e7",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "74affe7d-c485-464e-b748-29c0775542e7",
+    "target": "0a88abea-ddfb-44b0-a6b1-42b00655e149",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "74affe7d-c485-464e-b748-29c0775542e7",
+    "target": "83b1e069-29dd-491a-bac1-80fa39a4b69a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "74affe7d-c485-464e-b748-29c0775542e7",
+    "target": "83b1e069-29dd-491a-bac1-80fa39a4b69a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "74affe7d-c485-464e-b748-29c0775542e7",
+    "target": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "74affe7d-c485-464e-b748-29c0775542e7",
+    "target": "a29f9610-1e61-4eb4-8290-1651ec6a4bf8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "74affe7d-c485-464e-b748-29c0775542e7",
+    "target": "4ae56b08-803d-459f-a2ab-2f94d5576c87",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "74affe7d-c485-464e-b748-29c0775542e7",
+    "target": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "74affe7d-c485-464e-b748-29c0775542e7",
+    "target": "da8fe8af-bf7d-4139-a46b-ec036fc517c2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Wanderley e Edgar combinaram adulterar os documentos do cartório para encobrir a venda antes da partilha."
+   },
+   {
+    "source": "4ae56b08-803d-459f-a2ab-2f94d5576c87",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4ae56b08-803d-459f-a2ab-2f94d5576c87",
+    "target": "0a88abea-ddfb-44b0-a6b1-42b00655e149",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4ae56b08-803d-459f-a2ab-2f94d5576c87",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8d0ef734-cef8-41bf-9e6b-a2ccbea187fc",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8d0ef734-cef8-41bf-9e6b-a2ccbea187fc",
+    "target": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8d0ef734-cef8-41bf-9e6b-a2ccbea187fc",
+    "target": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8d0ef734-cef8-41bf-9e6b-a2ccbea187fc",
+    "target": "83b1e069-29dd-491a-bac1-80fa39a4b69a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8d0ef734-cef8-41bf-9e6b-a2ccbea187fc",
+    "target": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "8d0ef734-cef8-41bf-9e6b-a2ccbea187fc",
+    "target": "574da7a7-e685-4ec8-bfea-3f1bedba0af3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "8d0ef734-cef8-41bf-9e6b-a2ccbea187fc",
+    "target": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A insistência de Socorro em investigar as movimentações no sítio leva Damião a revelar o documento que protegia suas terras."
+   },
+   {
+    "source": "574da7a7-e685-4ec8-bfea-3f1bedba0af3",
+    "target": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "574da7a7-e685-4ec8-bfea-3f1bedba0af3",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "574da7a7-e685-4ec8-bfea-3f1bedba0af3",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "target": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "target": "26d699e6-c5bf-4bc6-841f-86842d51240c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "target": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "target": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "target": "574da7a7-e685-4ec8-bfea-3f1bedba0af3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "target": "74ea88c1-3575-4b8e-96c6-d6dedd5c499f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "target": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O documento apresentado por Damião reforça as suspeitas de Socorro sobre irregularidades na partilha das terras."
+   },
+   {
+    "source": "42f05223-7a12-4739-9f3f-ba461205f271",
+    "target": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação do papel de Damião faz Socorro procurar a mãe para esclarecer a posse antes da partilha."
+   },
+   {
+    "source": "74ea88c1-3575-4b8e-96c6-d6dedd5c499f",
+    "target": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "74ea88c1-3575-4b8e-96c6-d6dedd5c499f",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "74ea88c1-3575-4b8e-96c6-d6dedd5c499f",
+    "target": "26d699e6-c5bf-4bc6-841f-86842d51240c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+    "target": "c0ddc965-68ba-4650-ac6d-1954d68c9a4a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+    "target": "c5b7b227-78e3-4369-a38b-36cf2e87212b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+    "target": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+    "target": "83b1e069-29dd-491a-bac1-80fa39a4b69a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+    "target": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+    "target": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+    "target": "2693d3c8-d751-4505-a040-c38f57b6e4f2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "4b6707bb-0000-4ef3-b7b4-246a8200e1ce",
+    "target": "da8fe8af-bf7d-4139-a46b-ec036fc517c2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A busca de Socorro por certidões no cartório acelera a intervenção de Edgar para sumir com os registros."
+   },
+   {
+    "source": "2693d3c8-d751-4505-a040-c38f57b6e4f2",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2693d3c8-d751-4505-a040-c38f57b6e4f2",
+    "target": "c0ddc965-68ba-4650-ac6d-1954d68c9a4a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2693d3c8-d751-4505-a040-c38f57b6e4f2",
+    "target": "c5b7b227-78e3-4369-a38b-36cf2e87212b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "da8fe8af-bf7d-4139-a46b-ec036fc517c2",
+    "target": "0a88abea-ddfb-44b0-a6b1-42b00655e149",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "da8fe8af-bf7d-4139-a46b-ec036fc517c2",
+    "target": "c0ddc965-68ba-4650-ac6d-1954d68c9a4a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "da8fe8af-bf7d-4139-a46b-ec036fc517c2",
+    "target": "4ae56b08-803d-459f-a2ab-2f94d5576c87",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "da8fe8af-bf7d-4139-a46b-ec036fc517c2",
+    "target": "a29f9610-1e61-4eb4-8290-1651ec6a4bf8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "da8fe8af-bf7d-4139-a46b-ec036fc517c2",
+    "target": "47bd713a-c61a-444d-82ea-516e08633f8b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "da8fe8af-bf7d-4139-a46b-ec036fc517c2",
+    "target": "9e50e206-b21e-48d3-9989-a996a24a4634",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após ocultar o livro no cartório, Edgar vai prestar contas do plano a Wanderley."
+   },
+   {
+    "source": "47bd713a-c61a-444d-82ea-516e08633f8b",
+    "target": "0a88abea-ddfb-44b0-a6b1-42b00655e149",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "47bd713a-c61a-444d-82ea-516e08633f8b",
+    "target": "c0ddc965-68ba-4650-ac6d-1954d68c9a4a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "47bd713a-c61a-444d-82ea-516e08633f8b",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9e50e206-b21e-48d3-9989-a996a24a4634",
+    "target": "0a88abea-ddfb-44b0-a6b1-42b00655e149",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9e50e206-b21e-48d3-9989-a996a24a4634",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9e50e206-b21e-48d3-9989-a996a24a4634",
+    "target": "47bd713a-c61a-444d-82ea-516e08633f8b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9e50e206-b21e-48d3-9989-a996a24a4634",
+    "target": "47bd713a-c61a-444d-82ea-516e08633f8b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9e50e206-b21e-48d3-9989-a996a24a4634",
+    "target": "4ae56b08-803d-459f-a2ab-2f94d5576c87",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9e50e206-b21e-48d3-9989-a996a24a4634",
+    "target": "a29f9610-1e61-4eb4-8290-1651ec6a4bf8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9e50e206-b21e-48d3-9989-a996a24a4634",
+    "target": "5ebcfa00-85d2-491a-9f2e-adbb6e8b0dcf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "5ebcfa00-85d2-491a-9f2e-adbb6e8b0dcf",
+    "target": "0a88abea-ddfb-44b0-a6b1-42b00655e149",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5ebcfa00-85d2-491a-9f2e-adbb6e8b0dcf",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5ebcfa00-85d2-491a-9f2e-adbb6e8b0dcf",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "target": "c8764166-6c83-4a46-a42b-400222193389",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "target": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "target": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "target": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "target": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "target": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "target": "eedf17f9-704d-4d4e-90a4-f205c9cf8cc5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "d68dfaf8-73ca-465b-915f-2e5d514d538d",
+    "target": "a8e149ac-1fc1-4640-b290-8e18508d7c2d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Socorro informou Iracema sobre as cobranças e o documento de posse de Damião, levando Iracema a confrontar o filho."
+   },
+   {
+    "source": "eedf17f9-704d-4d4e-90a4-f205c9cf8cc5",
+    "target": "c8764166-6c83-4a46-a42b-400222193389",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "eedf17f9-704d-4d4e-90a4-f205c9cf8cc5",
+    "target": "f8710f83-14ba-4b85-86ce-d5089cfce034",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "eedf17f9-704d-4d4e-90a4-f205c9cf8cc5",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a8e149ac-1fc1-4640-b290-8e18508d7c2d",
+    "target": "c8764166-6c83-4a46-a42b-400222193389",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a8e149ac-1fc1-4640-b290-8e18508d7c2d",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a8e149ac-1fc1-4640-b290-8e18508d7c2d",
+    "target": "9ded3774-48dc-428e-9aba-8da698e480a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a8e149ac-1fc1-4640-b290-8e18508d7c2d",
+    "target": "1580a1c9-3070-4e4c-992f-67f15d930cc6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a8e149ac-1fc1-4640-b290-8e18508d7c2d",
+    "target": "eedf17f9-704d-4d4e-90a4-f205c9cf8cc5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a8e149ac-1fc1-4640-b290-8e18508d7c2d",
+    "target": "9f44a916-bb92-4a0b-abd7-f5a1d77d1dce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a8e149ac-1fc1-4640-b290-8e18508d7c2d",
+    "target": "c529afd3-0957-4ade-84de-790adec5e871",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a8e149ac-1fc1-4640-b290-8e18508d7c2d",
+    "target": "44111d8a-8576-4748-aca1-e02be7ae08a6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Iracema confrontou Wanderley exigindo explicações sobre a posse de Damião."
+   },
+   {
+    "source": "c529afd3-0957-4ade-84de-790adec5e871",
+    "target": "c8764166-6c83-4a46-a42b-400222193389",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c529afd3-0957-4ade-84de-790adec5e871",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "44111d8a-8576-4748-aca1-e02be7ae08a6",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "44111d8a-8576-4748-aca1-e02be7ae08a6",
+    "target": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "44111d8a-8576-4748-aca1-e02be7ae08a6",
+    "target": "26d699e6-c5bf-4bc6-841f-86842d51240c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "44111d8a-8576-4748-aca1-e02be7ae08a6",
+    "target": "c529afd3-0957-4ade-84de-790adec5e871",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "44111d8a-8576-4748-aca1-e02be7ae08a6",
+    "target": "a29f9610-1e61-4eb4-8290-1651ec6a4bf8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "44111d8a-8576-4748-aca1-e02be7ae08a6",
+    "target": "156a8c97-53a7-4d5e-b845-1638bd14ae49",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "156a8c97-53a7-4d5e-b845-1638bd14ae49",
+    "target": "d547a1ec-d6b6-42d1-8142-965fbebe1820",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "156a8c97-53a7-4d5e-b845-1638bd14ae49",
+    "target": "bbaf7b74-f9b0-468a-a7da-38dd893bf17c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "156a8c97-53a7-4d5e-b845-1638bd14ae49",
+    "target": "26d699e6-c5bf-4bc6-841f-86842d51240c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

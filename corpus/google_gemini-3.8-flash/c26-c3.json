@@ -1,0 +1,2119 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c26-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Chapecó, a assembleia da cooperativa aprova em três dias o contrato de venda da safra de milho. O presidente Valdomiro e o comprador Arnaldo sabem que o preço do contrato está abaixo do mercado e que Valdomiro recebe a diferença por fora. Josiane, que trabalha no escritório da cooperativa, copiou as notas que comprovam os pagamentos e não contou a ninguém, nem ao pai, o produtor Nelson. A agrônoma Cristiane sabe que o preço está abaixo do mercado, mas não por quê.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "9db84f93-ee41-4aab-878d-7541575e622e",
+   "name": "Josiane",
+   "entity_type": "character"
+  },
+  {
+   "id": "feaa441f-db21-403a-934b-e566d255786e",
+   "name": "Valdomiro",
+   "entity_type": "character"
+  },
+  {
+   "id": "f284b37d-82db-4264-bd27-cae13f69e5c7",
+   "name": "Arnaldo",
+   "entity_type": "character"
+  },
+  {
+   "id": "2a272a42-4806-411a-a893-105aeb3f5545",
+   "name": "Nelson",
+   "entity_type": "character"
+  },
+  {
+   "id": "232cb418-6a2d-48c2-8a93-47030ab15745",
+   "name": "Cristiane",
+   "entity_type": "character"
+  },
+  {
+   "id": "505a7875-d617-460a-bd30-538d8ba247e5",
+   "name": "Cooperativa de Chapecó",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "55cc0eb3-c49f-4a5b-a194-99c341068ec2",
+   "name": "Chapecó",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "adea7fb3-e38a-415b-896d-5747857aaea2",
+   "name": "Contrato de venda da safra de milho",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "82cb3f3b-adbc-4a9c-bc5d-407ee3fa02ce",
+   "name": "Cópias das notas de pagamento",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+ "events": [
+  {
+   "event_id": "2b93e999-19b1-44a2-8c29-2c64bcfdb901",
+   "prose": "Cristiane entrou no escritório da Cooperativa de Chapecó com os papéis em mãos e foi direto até a mesa de Josiane. Diante da colega, ela colocou os documentos sobre a mesa e apontou para os números destacados, incapaz de conter a inquietação com o que havia descoberto.\n— Por que o preço fixado no contrato de venda da safra de milho está tão abaixo do valor de mercado? — questionou Cristiane, encarando-a com firmeza.\nJosiane ergueu os olhos dos seus afazeres, mantendo a postura contida enquanto ouvia a cobrança. A constatação daquele valor rebaixado fez nascer em Cristiane uma desconfiança imediata em relação a Valdomiro, que comandava a instituição. Sem obter uma justificativa pronta, Cristiane sustentou o olhar, ciente de que a assembleia para votar a aprovação do termo ocorreria dali a três dias."
+  },
+  {
+   "event_id": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+   "prose": "Josiane abriu a gaveta com cautela e retirou um maço de papéis, deslizando-os até as mãos de Cristiane para que visse as cópias das notas fiscais e dos comprovantes de pagamentos ilícitos. Baixando a voz no escritório, ela contou que havia duplicado aqueles registros em segredo ao notar as irregularidades.\n— Valdomiro recebe por fora de Arnaldo a diferença do valor do milho — revelou Josiane, expondo o esquema de propina mantido pelos dois.\nAo examinar os comprovantes detalhados, Cristiane passou a confiar na colega diante daquela partilha arriscada. Com a cumplicidade selada pelas provas dispostas sobre a mesa, as duas se tornaram aliadas para enfrentar a situação."
+  },
+  {
+   "event_id": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+   "prose": "Em Chapecó, Cristiane e Josiane foram ao encontro de Nelson para expor as irregularidades que ameaçavam a cooperativa.\n— O preço fixado no contrato da safra de milho está abaixo do valor de mercado porque Valdomiro recebe a diferença por fora de Arnaldo — explicou Cristiane, enquanto a colega confirmava que havia copiado em segredo as notas fiscais e os comprovantes desses pagamentos ilícitos.\nDiante da gravidade dos fatos, Cristiane apelou diretamente à sua posição na entidade:\n— Precisamos do seu apoio e da sua intervenção como cooperado na assembleia.\nA revelação sobre o desvio fez com que Nelson passasse a desconfiar de Valdomiro imediatamente. Diante do apelo das duas mulheres, o produtor uniu forças com Cristiane e Josiane, tornando-se aliado de ambas para intervir na votação."
+  },
+  {
+   "event_id": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+   "prose": "Reunido com Cristiane e Josiane, Nelson ponderou a gravidade dos relatos e passou a depositar sua confiança nas duas para levar o plano adiante. Decidido a enfrentar a liderança da entidade, ele assumiu uma postura de rivalidade contra Valdomiro e aceitou encabeçar a resistência.\n— Eu vou articular os outros produtores para rejeitarmos o contrato de venda da safra de milho e denunciar Valdomiro na assembleia — garantiu Nelson, comprometendo-se formalmente com a filha e a colega.\nCom essa promessa de barrar a aprovação do termo fraudulento, o produtor estabeleceu os passos da oposição que seria deflagrada perante os cooperados."
+  },
+  {
+   "event_id": "7a38a0e0-52b6-4c43-9d8c-5ee1cf2d1173",
+   "prose": "Na sede da Cooperativa de Chapecó, Valdomiro recebeu Arnaldo a portas fechadas para acertar os últimos detalhes do pagamento por fora antes da votação da assembleia. Confiando no acordo que mantinham, os dois aliados repassaram as etapas finais da negociação e confirmaram os prazos exatos para a transferência da propina.\n— Assim que o contrato for aprovado pelos cooperados, o repasse da diferença precisa cair sem demora — exigiu Valdomiro, assegurando que o termo mantinha as condições combinadas.\nArnaldo concordou com os termos estabelecidos, garantindo que o dinheiro seria enviado logo após a votação sacramentar o negócio. Com o alinhamento concluído entre os comparsas, restava apenas aguardar a realização da assembleia para concretizar o esquema planejado."
+  },
+  {
+   "event_id": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+   "prose": "Na Cooperativa de Chapecó, Nelson abordou outros cooperados para mobilizá-los contra a aprovação do contrato de venda da safra de milho. Disposto a formar maioria antes da votação, ele entregou aos produtores as cópias das notas de pagamento que comprovavam as irregularidades.\n— Josiane copiou em segredo as notas fiscais e os comprovantes que registram os pagamentos ilícitos feitos a Valdomiro — revelou Nelson aos colegas, exibindo os papéis. — O valor da safra de milho foi negociado abaixo do mercado porque Valdomiro recebe a diferença por fora de Arnaldo.\nAo partilhar os documentos com os presentes, o cooperado expôs o esquema para consolidar a resistência e barrar a aprovação do termo fraudulento na assembleia."
+  },
+  {
+   "event_id": "95b1aa4b-e622-4fba-99b0-a68c40deefe5",
+   "prose": "Ao descobrir que cópias das notas de pagamento estavam circulando de mão em mão entre os cooperados, Valdomiro foi tirar satisfações com Josiane na Cooperativa de Chapecó. Tomado pela desconfiança e assumindo uma postura de rivalidade contra a subordinada, ele a encurralou para cobrar explicações imediatas sobre a divulgação dos registros.\n— Estão distribuindo cópias das nossas notas de pagamento pelos corredores, e eu sei que esses documentos internos vazaram por sua causa — acusou Valdomiro, confrontando-a asperamente.\nJosiane sustentou o olhar diante da investida do superior, enquanto a quebra de confiança consolidava o rompimento e a inimizade definitiva entre os dois."
+  },
+  {
+   "event_id": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+   "prose": "Sem recuar diante da tensão, Valdomiro dispensou Josiane de suas funções na Cooperativa de Chapecó e encerrou sumariamente o vínculo de trabalho dela. Tomado por desconfiança e hostilidade explícita, ele se impôs para vetar qualquer tentativa de aproximação da ex-funcionária nas dependências da entidade.\n— Você está demitida a partir de agora e, se ousar aparecer na assembleia, eu abro um processo contra você — ameaçou Valdomiro, em tom ríspido.\nDiante da intimação formal e das ameaças de represália judicial, Josiane encarou o superior destituído de sua autoridade sobre ela com desconfiança e rivalidade declarada. Consolidado o desligamento definitivo, a oposição entre ambos atingiu um ponto irreversível dentro da cooperativa."
+  },
+  {
+   "event_id": "885c2d40-3761-49e5-be60-d08d1234587d",
+   "prose": "Em Chapecó, Josiane reuniu-se com Nelson e Cristiane para relatar o desfecho de seu confronto na cooperativa.\n— Valdomiro descobriu que as cópias das notas de pagamento estavam circulando entre os cooperados, me acusou pelo vazamento e me demitiu — contou ela aos aliados, expondo a gravidade da situação. — Ele também me proibiu de pisar na assembleia e ameaçou me processar se eu aparecer por lá.\nDiante da intimidação, os três reafirmaram a aliança que mantinham e decidiram comparecer juntos à assembleia para desafiar as ameaças de Valdomiro. Determinados a não recuar, pai, filha e a colega acertaram que enfrentariam o dirigente para apresentar todas as denúncias perante os presentes."
+  },
+  {
+   "event_id": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+   "prose": "No instante em que a abertura da assembleia era anunciada na Cooperativa de Chapecó, Nelson deu um passo à frente e interrompeu os trabalhos diante de Valdomiro e Arnaldo. Erguendo as cópias das notas de pagamento diante dos presentes e ao lado de Josiane e Cristiane, ele interveio para impedir a votação do contrato de venda da safra de milho.\n— Josiane copiou em segredo estas notas fiscais e os comprovantes que registram pagamentos ilícitos feitos a Valdomiro, provando que ele recebe por fora de Arnaldo a diferença do valor do milho negociado abaixo do mercado — denunciou Nelson em tom firme. — Por isso, protocolo formalmente esta denúncia de fraude e exijo a suspensão imediata da votação deste contrato.\nO confronto expôs o esquema diante de todos e instaurou uma rivalidade aberta entre Nelson e Arnaldo, marcada por mútua desconfiança."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "feaa441f-db21-403a-934b-e566d255786e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "f284b37d-82db-4264-bd27-cae13f69e5c7",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "505a7875-d617-460a-bd30-538d8ba247e5",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "55cc0eb3-c49f-4a5b-a194-99c341068ec2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "adea7fb3-e38a-415b-896d-5747857aaea2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "82cb3f3b-adbc-4a9c-bc5d-407ee3fa02ce",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A assembleia da Cooperativa de Chapecó votará a aprovação do contrato de venda da safra de milho em três dias."
+   },
+   {
+    "id": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O preço fixado no contrato de venda da safra de milho está abaixo do valor de mercado."
+   },
+   {
+    "id": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Valdomiro recebe por fora de Arnaldo a diferença do valor da safra de milho negociada abaixo do mercado."
+   },
+   {
+    "id": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Josiane copiou em segredo as notas fiscais e comprovantes que registram os pagamentos ilícitos feitos a Valdomiro."
+   },
+   {
+    "id": "f4e32269-6eb0-4544-9ce3-166fda2e3194",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "89a0aa4a-2cdc-4171-a3a8-bfe8603c2712",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "2b93e999-19b1-44a2-8c29-2c64bcfdb901",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Cristiane procura Josiane no escritório da Cooperativa de Chapecó e questiona a discrepância no preço do contrato de venda da safra de milho."
+   },
+   {
+    "id": "4690a614-9109-453e-9870-a47d81bb9883",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Cristiane confrontou Josiane no escritório sobre o preço rebaixado no contrato de venda da safra de milho."
+   },
+   {
+    "id": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Josiane mostra as cópias das notas de pagamento a Cristiane e revela o esquema de propina de Valdomiro com Arnaldo."
+   },
+   {
+    "id": "42e6b26a-d284-4034-bbe5-c03606142019",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Josiane compartilhou com Cristiane as cópias das notas fiscais e comprovantes de pagamentos ilícitos a Valdomiro."
+   },
+   {
+    "id": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Cristiane e Josiane procuram Nelson para revelar o esquema de desvio de Valdomiro e pedir seu apoio na assembleia."
+   },
+   {
+    "id": "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Cristiane e Josiane relatam a Nelson a fraude na venda da safra de milho e pedem sua intervenção como produtor cooperado."
+   },
+   {
+    "id": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Nelson se reúne com Cristiane e Josiane e concorda em liderar a oposição a Valdomiro na assembleia da cooperativa para barrar a aprovação do contrato de venda da safra de milho."
+   },
+   {
+    "id": "bb3ff4c4-1d00-43c8-a10f-710b6496894f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Nelson compromete-se com Josiane e Cristiane a articular os produtores para rejeitar o contrato de venda da safra de milho e denunciar Valdomiro na assembleia da Cooperativa de Chapecó."
+   },
+   {
+    "id": "7a38a0e0-52b6-4c43-9d8c-5ee1cf2d1173",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Valdomiro se reúne com Arnaldo na Cooperativa de Chapecó para acertar os últimos detalhes do pagamento por fora antes da votação da assembleia."
+   },
+   {
+    "id": "a3843593-9efd-4d66-806f-ea89bec6ac00",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Valdomiro e Arnaldo confirmam os prazos para a transferência da propina logo após a aprovação do contrato de venda da safra de milho na assembleia."
+   },
+   {
+    "id": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Nelson entrega as cópias das notas de pagamento a outros cooperados na Cooperativa de Chapecó para mobilizá-los contra a aprovação do contrato de venda da safra de milho."
+   },
+   {
+    "id": "9bcba04f-1045-4d2a-9466-a436811e13b4",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Nelson distribui as provas documentadas do desvio aos cooperados para formar maioria contra o contrato na assembleia."
+   },
+   {
+    "id": "95b1aa4b-e622-4fba-99b0-a68c40deefe5",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Valdomiro confronta Josiane na Cooperativa de Chapecó sobre o vazamento de documentos internos e a circulação das cópias entre os cooperados."
+   },
+   {
+    "id": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Valdomiro descobre que cópias das notas de pagamento estão circulando entre os cooperados e acusa Josiane pelo vazamento."
+   },
+   {
+    "id": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Valdomiro demite Josiane de seu cargo na Cooperativa de Chapecó e a ameaça com processo caso ela compareça à assembleia."
+   },
+   {
+    "id": "e2d55736-47d1-4f18-aa82-fdb3f42aee21",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Valdomiro demite Josiane de seu emprego na Cooperativa de Chapecó e a proíbe de participar da assembleia."
+   },
+   {
+    "id": "885c2d40-3761-49e5-be60-d08d1234587d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Josiane relata a Nelson e Cristiane que foi demitida e ameaçada por Valdomiro após o vazamento das notas fiscais."
+   },
+   {
+    "id": "28c272ba-d201-4982-aa19-4da0055dcfa2",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Josiane, Nelson e Cristiane decidem comparecer juntos à assembleia para desafiar as ameaças de Valdomiro e apresentar as denúncias."
+   },
+   {
+    "id": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Nelson interrompe a abertura da assembleia na Cooperativa de Chapecó e apresenta publicamente as cópias das notas de pagamento diante de Valdomiro e Arnaldo para barrar a votação do contrato de venda da safra de milho."
+   },
+   {
+    "id": "5899a896-2de1-4728-a917-4af2840b2c2d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Nelson protocola formalmente a denúncia de fraude e exige a suspensão imediata da votação do contrato de venda da safra de milho na assembleia da Cooperativa de Chapecó."
+   }
+  ],
+  "edges": [
+   {
+    "source": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "target": "505a7875-d617-460a-bd30-538d8ba247e5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "target": "505a7875-d617-460a-bd30-538d8ba247e5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "time_index": 8,
+    "basis_facts": [
+     "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+     "e2d55736-47d1-4f18-aa82-fdb3f42aee21"
+    ]
+   },
+   {
+    "source": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "time_index": 2,
+    "basis_facts": [
+     "42e6b26a-d284-4034-bbe5-c03606142019",
+     "86ead19a-a2eb-4555-858d-7cc473d73a65"
+    ]
+   },
+   {
+    "source": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "time_index": 8,
+    "basis_facts": [
+     "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+     "e2d55736-47d1-4f18-aa82-fdb3f42aee21"
+    ]
+   },
+   {
+    "source": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "time_index": 8,
+    "basis_facts": [
+     "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+     "e2d55736-47d1-4f18-aa82-fdb3f42aee21"
+    ]
+   },
+   {
+    "source": "feaa441f-db21-403a-934b-e566d255786e",
+    "target": "505a7875-d617-460a-bd30-538d8ba247e5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "feaa441f-db21-403a-934b-e566d255786e",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "feaa441f-db21-403a-934b-e566d255786e",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "95b1aa4b-e622-4fba-99b0-a68c40deefe5",
+    "time_index": 7,
+    "basis_facts": [
+     "03d41c52-cd8f-419d-9929-5b7bbf282d82"
+    ]
+   },
+   {
+    "source": "feaa441f-db21-403a-934b-e566d255786e",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "95b1aa4b-e622-4fba-99b0-a68c40deefe5",
+    "time_index": 7,
+    "basis_facts": [
+     "03d41c52-cd8f-419d-9929-5b7bbf282d82"
+    ]
+   },
+   {
+    "source": "feaa441f-db21-403a-934b-e566d255786e",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "time_index": 8,
+    "basis_facts": [
+     "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+     "e2d55736-47d1-4f18-aa82-fdb3f42aee21"
+    ]
+   },
+   {
+    "source": "feaa441f-db21-403a-934b-e566d255786e",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "time_index": 8,
+    "basis_facts": [
+     "e2d55736-47d1-4f18-aa82-fdb3f42aee21"
+    ]
+   },
+   {
+    "source": "feaa441f-db21-403a-934b-e566d255786e",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "feaa441f-db21-403a-934b-e566d255786e",
+    "target": "f284b37d-82db-4264-bd27-cae13f69e5c7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f284b37d-82db-4264-bd27-cae13f69e5c7",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f284b37d-82db-4264-bd27-cae13f69e5c7",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "time_index": 10,
+    "basis_facts": [
+     "5899a896-2de1-4728-a917-4af2840b2c2d"
+    ]
+   },
+   {
+    "source": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "time_index": 3,
+    "basis_facts": [
+     "86ead19a-a2eb-4555-858d-7cc473d73a65",
+     "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072"
+    ]
+   },
+   {
+    "source": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "time_index": 4,
+    "basis_facts": [
+     "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072",
+     "ab4d4215-9ca7-42c3-864a-be0b73a89151"
+    ]
+   },
+   {
+    "source": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "target": "505a7875-d617-460a-bd30-538d8ba247e5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "member_of",
+    "axis": "bond",
+    "reason_event": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "time_index": 3,
+    "basis_facts": [
+     "86ead19a-a2eb-4555-858d-7cc473d73a65",
+     "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072"
+    ]
+   },
+   {
+    "source": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "time_index": 4,
+    "basis_facts": [
+     "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072",
+     "ab4d4215-9ca7-42c3-864a-be0b73a89151"
+    ]
+   },
+   {
+    "source": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "time_index": 3,
+    "basis_facts": [
+     "86ead19a-a2eb-4555-858d-7cc473d73a65"
+    ]
+   },
+   {
+    "source": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "time_index": 4,
+    "basis_facts": [
+     "86ead19a-a2eb-4555-858d-7cc473d73a65",
+     "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+     "bb3ff4c4-1d00-43c8-a10f-710b6496894f"
+    ]
+   },
+   {
+    "source": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "target": "f284b37d-82db-4264-bd27-cae13f69e5c7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "time_index": 10,
+    "basis_facts": [
+     "5899a896-2de1-4728-a917-4af2840b2c2d"
+    ]
+   },
+   {
+    "source": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "target": "f284b37d-82db-4264-bd27-cae13f69e5c7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "time_index": 10,
+    "basis_facts": [
+     "5899a896-2de1-4728-a917-4af2840b2c2d"
+    ]
+   },
+   {
+    "source": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "target": "505a7875-d617-460a-bd30-538d8ba247e5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "2b93e999-19b1-44a2-8c29-2c64bcfdb901",
+    "time_index": 1,
+    "basis_facts": [
+     "97011e30-40d2-4e8e-b4ff-a5c9257635ae"
+    ]
+   },
+   {
+    "source": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "time_index": 2,
+    "basis_facts": [
+     "42e6b26a-d284-4034-bbe5-c03606142019",
+     "86ead19a-a2eb-4555-858d-7cc473d73a65"
+    ]
+   },
+   {
+    "source": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "time_index": 2,
+    "basis_facts": [
+     "42e6b26a-d284-4034-bbe5-c03606142019"
+    ]
+   },
+   {
+    "source": "7ea39338-a9f9-4bcd-a255-b85ddc1ae3e0",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "target": "adea7fb3-e38a-415b-896d-5747857aaea2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "target": "505a7875-d617-460a-bd30-538d8ba247e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "target": "adea7fb3-e38a-415b-896d-5747857aaea2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "target": "f284b37d-82db-4264-bd27-cae13f69e5c7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "target": "adea7fb3-e38a-415b-896d-5747857aaea2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "target": "82cb3f3b-adbc-4a9c-bc5d-407ee3fa02ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f4e32269-6eb0-4544-9ce3-166fda2e3194",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "f4e32269-6eb0-4544-9ce3-166fda2e3194",
+    "target": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f4e32269-6eb0-4544-9ce3-166fda2e3194",
+    "target": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f4e32269-6eb0-4544-9ce3-166fda2e3194",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "f4e32269-6eb0-4544-9ce3-166fda2e3194",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "f4e32269-6eb0-4544-9ce3-166fda2e3194",
+    "target": "a3843593-9efd-4d66-806f-ea89bec6ac00",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "f4e32269-6eb0-4544-9ce3-166fda2e3194",
+    "target": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "f4e32269-6eb0-4544-9ce3-166fda2e3194",
+    "target": "e2d55736-47d1-4f18-aa82-fdb3f42aee21",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "f4e32269-6eb0-4544-9ce3-166fda2e3194",
+    "target": "5899a896-2de1-4728-a917-4af2840b2c2d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "f4e32269-6eb0-4544-9ce3-166fda2e3194",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "89a0aa4a-2cdc-4171-a3a8-bfe8603c2712",
+    "target": "f284b37d-82db-4264-bd27-cae13f69e5c7",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "89a0aa4a-2cdc-4171-a3a8-bfe8603c2712",
+    "target": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "89a0aa4a-2cdc-4171-a3a8-bfe8603c2712",
+    "target": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "89a0aa4a-2cdc-4171-a3a8-bfe8603c2712",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "89a0aa4a-2cdc-4171-a3a8-bfe8603c2712",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "89a0aa4a-2cdc-4171-a3a8-bfe8603c2712",
+    "target": "a3843593-9efd-4d66-806f-ea89bec6ac00",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "89a0aa4a-2cdc-4171-a3a8-bfe8603c2712",
+    "target": "5899a896-2de1-4728-a917-4af2840b2c2d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "89a0aa4a-2cdc-4171-a3a8-bfe8603c2712",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 2,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 2,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "4690a614-9109-453e-9870-a47d81bb9883",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "42e6b26a-d284-4034-bbe5-c03606142019",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "bb3ff4c4-1d00-43c8-a10f-710b6496894f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "e2d55736-47d1-4f18-aa82-fdb3f42aee21",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "28c272ba-d201-4982-aa19-4da0055dcfa2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "b1fa83b1-29df-42c5-9ed9-d53ff836e9f4",
+    "target": "5899a896-2de1-4728-a917-4af2840b2c2d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "target": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "target": "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "target": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "target": "bb3ff4c4-1d00-43c8-a10f-710b6496894f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "target": "9bcba04f-1045-4d2a-9466-a436811e13b4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "target": "28c272ba-d201-4982-aa19-4da0055dcfa2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "target": "e2d55736-47d1-4f18-aa82-fdb3f42aee21",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "target": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "d4c292c8-9c01-497f-a9d9-71616a6e6741",
+    "target": "5899a896-2de1-4728-a917-4af2840b2c2d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "4690a614-9109-453e-9870-a47d81bb9883",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "42e6b26a-d284-4034-bbe5-c03606142019",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "bb3ff4c4-1d00-43c8-a10f-710b6496894f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "28c272ba-d201-4982-aa19-4da0055dcfa2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "e2d55736-47d1-4f18-aa82-fdb3f42aee21",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "804d6500-355d-4456-90a7-4ea901e772b0",
+    "target": "5899a896-2de1-4728-a917-4af2840b2c2d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "2b93e999-19b1-44a2-8c29-2c64bcfdb901",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2b93e999-19b1-44a2-8c29-2c64bcfdb901",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2b93e999-19b1-44a2-8c29-2c64bcfdb901",
+    "target": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2b93e999-19b1-44a2-8c29-2c64bcfdb901",
+    "target": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2b93e999-19b1-44a2-8c29-2c64bcfdb901",
+    "target": "4690a614-9109-453e-9870-a47d81bb9883",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "2b93e999-19b1-44a2-8c29-2c64bcfdb901",
+    "target": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O questionamento de Cristiane faz Josiane decidir quebrar o silêncio e expor as provas da corrupção."
+   },
+   {
+    "source": "4690a614-9109-453e-9870-a47d81bb9883",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4690a614-9109-453e-9870-a47d81bb9883",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4690a614-9109-453e-9870-a47d81bb9883",
+    "target": "adea7fb3-e38a-415b-896d-5747857aaea2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "target": "82cb3f3b-adbc-4a9c-bc5d-407ee3fa02ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "target": "4690a614-9109-453e-9870-a47d81bb9883",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "target": "42e6b26a-d284-4034-bbe5-c03606142019",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "3c1c64f7-eddf-413b-947e-c4f22954f06a",
+    "target": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após Josiane mostrar as provas a Cristiane, as duas decidem envolver Nelson para impedir a aprovação do contrato na assembleia."
+   },
+   {
+    "source": "42e6b26a-d284-4034-bbe5-c03606142019",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "42e6b26a-d284-4034-bbe5-c03606142019",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "42e6b26a-d284-4034-bbe5-c03606142019",
+    "target": "82cb3f3b-adbc-4a9c-bc5d-407ee3fa02ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "target": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "target": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "target": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "target": "42e6b26a-d284-4034-bbe5-c03606142019",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "target": "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "fd3f10f6-d214-405c-ad2f-1ac19e0b2a43",
+    "target": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O relato e as provas apresentados por Cristiane e Josiane motivam Nelson a agir contra Valdomiro na assembleia."
+   },
+   {
+    "source": "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072",
+    "target": "adea7fb3-e38a-415b-896d-5747857aaea2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "target": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "target": "57a6d3a4-744f-4e90-aaff-0d1f1cb1f072",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "target": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "target": "bb3ff4c4-1d00-43c8-a10f-710b6496894f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "target": "7a38a0e0-52b6-4c43-9d8c-5ee1cf2d1173",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A aproximação da votação na assembleia leva Valdomiro a alinhar os detalhes finais com Arnaldo."
+   },
+   {
+    "source": "557aedf5-c4a3-4616-9f23-f5921ca1b1f1",
+    "target": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Nelson concordou em liderar a oposição a Valdomiro e articular os cooperados antes da assembleia."
+   },
+   {
+    "source": "bb3ff4c4-1d00-43c8-a10f-710b6496894f",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bb3ff4c4-1d00-43c8-a10f-710b6496894f",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bb3ff4c4-1d00-43c8-a10f-710b6496894f",
+    "target": "adea7fb3-e38a-415b-896d-5747857aaea2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bb3ff4c4-1d00-43c8-a10f-710b6496894f",
+    "target": "505a7875-d617-460a-bd30-538d8ba247e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7a38a0e0-52b6-4c43-9d8c-5ee1cf2d1173",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7a38a0e0-52b6-4c43-9d8c-5ee1cf2d1173",
+    "target": "f284b37d-82db-4264-bd27-cae13f69e5c7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7a38a0e0-52b6-4c43-9d8c-5ee1cf2d1173",
+    "target": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7a38a0e0-52b6-4c43-9d8c-5ee1cf2d1173",
+    "target": "97011e30-40d2-4e8e-b4ff-a5c9257635ae",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7a38a0e0-52b6-4c43-9d8c-5ee1cf2d1173",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7a38a0e0-52b6-4c43-9d8c-5ee1cf2d1173",
+    "target": "a3843593-9efd-4d66-806f-ea89bec6ac00",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a3843593-9efd-4d66-806f-ea89bec6ac00",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a3843593-9efd-4d66-806f-ea89bec6ac00",
+    "target": "f284b37d-82db-4264-bd27-cae13f69e5c7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a3843593-9efd-4d66-806f-ea89bec6ac00",
+    "target": "adea7fb3-e38a-415b-896d-5747857aaea2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "target": "82cb3f3b-adbc-4a9c-bc5d-407ee3fa02ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "target": "adea7fb3-e38a-415b-896d-5747857aaea2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "target": "bb3ff4c4-1d00-43c8-a10f-710b6496894f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "target": "9bcba04f-1045-4d2a-9466-a436811e13b4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "target": "95b1aa4b-e622-4fba-99b0-a68c40deefe5",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A distribuição das cópias das notas por Nelson aos cooperados chega aos ouvidos de Valdomiro, que confronta Josiane por ser a funcionária com acesso aos registros."
+   },
+   {
+    "source": "02cf3bb3-3698-4888-972a-c36751f2fd10",
+    "target": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A prévia mobilização dos cooperados permitiu o respaldo na assembleia para intervir contra o contrato."
+   },
+   {
+    "source": "9bcba04f-1045-4d2a-9466-a436811e13b4",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9bcba04f-1045-4d2a-9466-a436811e13b4",
+    "target": "82cb3f3b-adbc-4a9c-bc5d-407ee3fa02ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9bcba04f-1045-4d2a-9466-a436811e13b4",
+    "target": "adea7fb3-e38a-415b-896d-5747857aaea2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9bcba04f-1045-4d2a-9466-a436811e13b4",
+    "target": "505a7875-d617-460a-bd30-538d8ba247e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "95b1aa4b-e622-4fba-99b0-a68c40deefe5",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "95b1aa4b-e622-4fba-99b0-a68c40deefe5",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "95b1aa4b-e622-4fba-99b0-a68c40deefe5",
+    "target": "a3843593-9efd-4d66-806f-ea89bec6ac00",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "95b1aa4b-e622-4fba-99b0-a68c40deefe5",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "95b1aa4b-e622-4fba-99b0-a68c40deefe5",
+    "target": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "95b1aa4b-e622-4fba-99b0-a68c40deefe5",
+    "target": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "95b1aa4b-e622-4fba-99b0-a68c40deefe5",
+    "target": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto pelo vazamento dos documentos leva Valdomiro a retaliar demitindo Josiane para tentar silenciá-la antes da votação."
+   },
+   {
+    "source": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "target": "82cb3f3b-adbc-4a9c-bc5d-407ee3fa02ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "target": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "target": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "target": "e2d55736-47d1-4f18-aa82-fdb3f42aee21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c0a8e3e9-1091-469d-927f-91c96ff9ed6c",
+    "target": "885c2d40-3761-49e5-be60-d08d1234587d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A demissão e ameaça de Valdomiro levam Josiane a buscar apoio junto a Nelson e Cristiane."
+   },
+   {
+    "source": "e2d55736-47d1-4f18-aa82-fdb3f42aee21",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e2d55736-47d1-4f18-aa82-fdb3f42aee21",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e2d55736-47d1-4f18-aa82-fdb3f42aee21",
+    "target": "505a7875-d617-460a-bd30-538d8ba247e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "885c2d40-3761-49e5-be60-d08d1234587d",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "885c2d40-3761-49e5-be60-d08d1234587d",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "885c2d40-3761-49e5-be60-d08d1234587d",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "885c2d40-3761-49e5-be60-d08d1234587d",
+    "target": "e2d55736-47d1-4f18-aa82-fdb3f42aee21",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "885c2d40-3761-49e5-be60-d08d1234587d",
+    "target": "e2d55736-47d1-4f18-aa82-fdb3f42aee21",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "885c2d40-3761-49e5-be60-d08d1234587d",
+    "target": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "885c2d40-3761-49e5-be60-d08d1234587d",
+    "target": "03d41c52-cd8f-419d-9929-5b7bbf282d82",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "885c2d40-3761-49e5-be60-d08d1234587d",
+    "target": "bb3ff4c4-1d00-43c8-a10f-710b6496894f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "885c2d40-3761-49e5-be60-d08d1234587d",
+    "target": "28c272ba-d201-4982-aa19-4da0055dcfa2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "885c2d40-3761-49e5-be60-d08d1234587d",
+    "target": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A demissão e ameaça a Josiane reforçou a decisão do grupo de comparecer à assembleia e denunciar a fraude publicamente."
+   },
+   {
+    "source": "28c272ba-d201-4982-aa19-4da0055dcfa2",
+    "target": "9db84f93-ee41-4aab-878d-7541575e622e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "28c272ba-d201-4982-aa19-4da0055dcfa2",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "28c272ba-d201-4982-aa19-4da0055dcfa2",
+    "target": "232cb418-6a2d-48c2-8a93-47030ab15745",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "28c272ba-d201-4982-aa19-4da0055dcfa2",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "target": "adea7fb3-e38a-415b-896d-5747857aaea2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "target": "82cb3f3b-adbc-4a9c-bc5d-407ee3fa02ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "target": "2a080ae3-4a13-4a3f-8eb9-a1c5ef758423",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "target": "28c272ba-d201-4982-aa19-4da0055dcfa2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "target": "bb3ff4c4-1d00-43c8-a10f-710b6496894f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "target": "86ead19a-a2eb-4555-858d-7cc473d73a65",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "target": "ab4d4215-9ca7-42c3-864a-be0b73a89151",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "77d3d11a-2714-40a3-a440-4e4e6e45fccd",
+    "target": "5899a896-2de1-4728-a917-4af2840b2c2d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "5899a896-2de1-4728-a917-4af2840b2c2d",
+    "target": "2a272a42-4806-411a-a893-105aeb3f5545",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5899a896-2de1-4728-a917-4af2840b2c2d",
+    "target": "feaa441f-db21-403a-934b-e566d255786e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5899a896-2de1-4728-a917-4af2840b2c2d",
+    "target": "505a7875-d617-460a-bd30-538d8ba247e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5899a896-2de1-4728-a917-4af2840b2c2d",
+    "target": "adea7fb3-e38a-415b-896d-5747857aaea2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

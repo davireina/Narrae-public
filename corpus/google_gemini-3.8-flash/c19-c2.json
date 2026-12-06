@@ -1,0 +1,761 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c19-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No Rio de Janeiro, a escola de samba presidida por Eunice desfila em quatro dias, e o patrocínio do próximo ano será renovado logo depois. O carnavalesco Fabiano e o patrocinador Wellington sabem que Fabiano já assinou com a escola rival e levará o enredo do ano seguinte. O mestre-sala Diogo machucou o joelho e esconde a dor de todos, até da esposa, a porta-bandeira Kátia, para não sair do desfile. Eunice sabe que Wellington se reuniu com a rival, mas não sabe sobre o quê.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "312b438c-40de-4c34-aded-a2dc12240744",
+   "name": "Eunice",
+   "entity_type": "character"
+  },
+  {
+   "id": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+   "name": "Fabiano",
+   "entity_type": "character"
+  },
+  {
+   "id": "3aa0aabc-3634-4b71-aa80-a043645466c3",
+   "name": "Wellington",
+   "entity_type": "character"
+  },
+  {
+   "id": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+   "name": "Diogo",
+   "entity_type": "character"
+  },
+  {
+   "id": "3b21c44e-553c-466a-8b82-b4fd78705447",
+   "name": "Kátia",
+   "entity_type": "character"
+  },
+  {
+   "id": "050723b4-61d2-403e-bf9b-1286c0f288ac",
+   "name": "escola de samba de Eunice",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "45b3016e-d6db-43f5-a7c6-86c81cac50b0",
+   "name": "escola rival",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+ "events": [
+  {
+   "event_id": "de65c71a-d524-4182-a29e-d083a05dae88",
+   "prose": "Eunice interceptou Wellington no barracão da escola de samba e parou diante dele com os passos firmes. Sem rodeios, ela ergueu a voz para tirar a história a limpo ali mesmo.\n— Você foi visto reunido com a diretoria da nossa escola rival, e eu quero saber agora o que você estava fazendo lá — cobrou ela, fitando-o com severidade.\nDiante daquela aproximação, a certeza que antes guiava os passos de Eunice se desfez, dando lugar a uma desconfiança imediata em relação a ele. A resposta evasiva que se insinuava na postura de Wellington apenas confirmou as suspeitas que pairavam no ar."
+  },
+  {
+   "event_id": "d0bf2bee-be5f-4550-ba1b-cde91c963cc0",
+   "prose": "Wellington disfarçou o incômodo com um sorriso breve e desconversou sobre o encontro com os adversários, tratando o episódio como um mal-entendido qualquer. Assim que Eunice se afastou, no entanto, ele passou a vê-la com desconfiança e buscou Fabiano em outro canto da escola de samba. Ciente da posição subalterna do aliado em relação a ela, ele o puxou de lado para dar uma ordem urgente.\n— Acelere todos os preparativos agora mesmo para não levantar mais suspeitas nela — exigiu Wellington, em tom baixo e resoluto.\nFabiano assentiu com discrição, compreendendo a gravidade do alerta entre os dois."
+  },
+  {
+   "event_id": "419a8825-5b91-4e4b-a956-f633802dca6a",
+   "prose": "No barracão da escola de samba de Eunice, Diogo treinava os passos de mestre-sala sobre o piso batido. A cada giro mais brusco, uma pontada aguda subia por sua perna, mas ele cerrou os dentes e manteve o porte altivo para não transparecer o sofrimento. Diante dos olhos atentos de Kátia, sua esposa, ele disfarçou as dores intensas no joelho lesionado com um sorriso controlado. O medo de perder o cobiçado posto no desfile falou mais alto do que qualquer limite físico. Assim, sustentando o ritmo da dança, ele continuou a conduzir o ensaio como se estivesse plenamente são."
+  },
+  {
+   "event_id": "ee57cf5a-8e46-4afc-b106-00cd730b4fe8",
+   "prose": "Apesar do esforço de Diogo para sustentar a postura, a mínima hesitação em um dos giros não escapou ao olhar atento de Kátia. Ela se aproximou do marido no chão do barracão, interrompendo a sequência de passos com um gesto firme.\n— Por que você está escondendo essa dor no joelho e fingindo que aguenta o ensaio? — questionou Kátia, com a voz carregada de seriedade.\nDiante daquela tentativa evidente de camuflar a lesão, a segurança que ela depositava nele cedeu espaço a uma desconfiança imediata. Fixando os olhos no esposo, ela aguardou uma justificativa que pudesse desfazer a suspeita que acabara de se instalar entre os dois."
+  },
+  {
+   "event_id": "8f5252da-d5e9-4fa0-baed-2020ce0e18a1",
+   "prose": "Diogo respirou fundo, tentando recobrar a postura diante da interpelação da esposa.\n— Não há nada errado, foi apenas um pisão em falso passageiro e nós vamos continuar o ensaio agora mesmo — mentiu ele, forçando a voz a soar firme no espaço da quadra.\nAo sustentar o olhar inquisitivo de Kátia, porém, ele sentiu o peso da cobrança e passou a desconfiar das intenções dela. O receio de que ela usasse aquela fragilidade para afastá-lo do posto fez com que ele se fechasse ainda mais. Sem admitir qualquer fraqueza, Diogo deu as costas e se preparou para retomar a dança, determinado a não ceder."
+  },
+  {
+   "event_id": "ffccc7d9-d0a1-4247-ac86-028eb50db2da",
+   "prose": "Em outra ala do barracão, Eunice aproximou-se em silêncio da sala de Fabiano e espiou o interior do aposento por uma fresta entreaberta. Pela abertura, ela flagrou o carnavalesco escondendo apressadamente alguns croquis marcados com o símbolo da escola rival. Diante daquela cena oculta, a confiança que ela mantinha em seu subordinado desmoronou em uma desconfiança imediata. A cumplicidade que sustentavam no trabalho se rompeu no mesmo instante, transformando Fabiano em um adversário aos olhos da comandante. Sem fazer alarde de sua presença, Eunice permaneceu observando os movimentos dele, gravando a prova da traição que agora os colocava em lados opostos."
+  },
+  {
+   "event_id": "27dab00e-505f-4c66-8ccd-3a684bda8e10",
+   "prose": "Eunice empurrou a porta da sala com força e avançou sobre o subordinado, encurralando-o contra a mesa de trabalho no barracão de sua escola de samba.\n— Quero explicações imediatas sobre esses croquis da escola rival, ou você será demitido agora mesmo, muito antes de pisar na avenida! — confrontou ela, com a voz ríspida ecoando pelo espaço.\nA desconfiança que Eunice sentia por Fabiano deu lugar a um ressentimento amargo diante daquela traição evidente de quem estava sob seu comando. Ao encarar a postura firme de sua líder, o carnavalesco também assumiu a ruptura e passou a vê-la como sua rival. Sem recuar diante da ameaça, Fabiano sustentou o olhar furioso de Eunice, selando a inimizade definitiva entre os dois."
+  },
+  {
+   "event_id": "b19bb461-cbf4-4e15-bd0a-ff4ac873e61c",
+   "prose": "Fabiano encarou Eunice sem qualquer vestígio de submissão e ergueu o queixo, rompendo de vez o vínculo que o subordinava às ordens dela.\n— Não lhe devo explicação nenhuma sobre o meu trabalho, e você não manda mais em mim neste barracão — disparou ele com frieza, deixando transparecer o ressentimento acumulado contra a líder.\nIgnorando a fúria da rival, o carnavalesco apanhou o telefone sobre a mesa e acionou imediatamente seu aliado para conter os danos daquele confronto.\n— Eunice descobriu a minha ligação com a escola rival — avisou Fabiano a Wellington, expondo a situação sem rodeios.\nAo desligar o aparelho, ele sustentou a postura desafiadora diante da mulher, ciente de que a ruptura entre eles não tinha mais volta."
+  },
+  {
+   "event_id": "eee27381-e687-4e4a-96b7-0f29fe8e1f88",
+   "prose": "Pouco tempo depois, Wellington surgiu no barracão da escola de samba e caminhou decidido na direção de Eunice, intervindo na discussão. Com o olhar carregado pela desconfiança mútua que já marcava a convivência entre os dois, ele se colocou à frente da comandante para impor suas condições.\n— Se você afastar o Fabiano antes do desfile, retiro todo o patrocínio imediatamente e deixo a sua escola sem um centavo na avenida — ameaçou ele, pressionando-a com firmeza.\nDiante da chantagem declarada, qualquer resquício de concórdia se desfez, consolidando uma rivalidade aberta entre Wellington e Eunice. Sustentando a mútua desconfiança, os dois se encararam como adversários declarados em meio ao impasse que ameaçava o futuro da agremiação."
+  },
+  {
+   "event_id": "49e6d961-5a3d-41c4-bab5-33c0bd42e9d8",
+   "prose": "Na quadra da escola de samba de Eunice, Kátia aproximou-se do marido com passos firmes e o confrontou em meio à movimentação do ensaio.\n— Admita que esse joelho está gravemente lesionado e vá procurar atendimento médico agora mesmo, antes do desfile! — exigiu ela, recusando-se a aceitar qualquer desculpa.\nA postura teimosa do companheiro fez com que a desconfiança que Kátia sentia por Diogo se transformasse em um amargo ressentimento. Ele, por sua vez, sustentou a recusa enquanto mantinha o olhar vigilante e desconfiado sobre a esposa. Diante da insistência dela, o clima entre os dois permaneceu tenso, marcado pelo atrito conjugal que se aprofundava a poucos dias da apresentação."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "312b438c-40de-4c34-aded-a2dc12240744",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "3aa0aabc-3634-4b71-aa80-a043645466c3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "3b21c44e-553c-466a-8b82-b4fd78705447",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "050723b4-61d2-403e-bf9b-1286c0f288ac",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "45b3016e-d6db-43f5-a7c6-86c81cac50b0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "de65c71a-d524-4182-a29e-d083a05dae88",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Eunice confronta Wellington no barracão da escola sobre sua reunião com a diretoria da escola rival."
+   },
+   {
+    "id": "d0bf2bee-be5f-4550-ba1b-cde91c963cc0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Wellington dissimula suas intenções com a escola rival e exige que Fabiano acelere os preparativos para não levantar suspeitas em Eunice."
+   },
+   {
+    "id": "419a8825-5b91-4e4b-a956-f633802dca6a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Diogo treina os passos de mestre-sala no barracão da escola de samba de Eunice e disfarça as dores no joelho lesionado na frente de Kátia para não perder o posto no desfile."
+   },
+   {
+    "id": "ee57cf5a-8e46-4afc-b106-00cd730b4fe8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Kátia nota a hesitação nos passos de Diogo e o questiona sobre a dor no joelho."
+   },
+   {
+    "id": "8f5252da-d5e9-4fa0-baed-2020ce0e18a1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Diogo mente para Kátia, afirmando que foi apenas um pisão em falso passageiro e insistindo em continuar o ensaio na quadra da escola de samba de Eunice."
+   },
+   {
+    "id": "ffccc7d9-d0a1-4247-ac86-028eb50db2da",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Eunice espiona a sala de Fabiano no barracão da escola de samba de Eunice e flagra o carnavalesco escondendo croquis com o símbolo da escola rival."
+   },
+   {
+    "id": "27dab00e-505f-4c66-8ccd-3a684bda8e10",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Eunice confronta Fabiano no barracão da escola de samba de Eunice, exigindo explicações sobre os croquis da escola rival e ameaçando demiti-lo antes do desfile."
+   },
+   {
+    "id": "b19bb461-cbf4-4e15-bd0a-ff4ac873e61c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Fabiano desafia a autoridade de Eunice, recusa-se a dar explicações e avisa Wellington de que Eunice descobriu sua ligação com a escola rival."
+   },
+   {
+    "id": "eee27381-e687-4e4a-96b7-0f29fe8e1f88",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Wellington pressiona Eunice no barracão da escola de samba de Eunice, ameaçando retirar o patrocínio caso ela afaste Fabiano antes do desfile."
+   },
+   {
+    "id": "49e6d961-5a3d-41c4-bab5-33c0bd42e9d8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Kátia pressiona Diogo a admitir a gravidade da lesão no joelho durante o ensaio e exige que ele procure atendimento médico antes do desfile."
+   }
+  ],
+  "edges": [
+   {
+    "source": "312b438c-40de-4c34-aded-a2dc12240744",
+    "target": "050723b4-61d2-403e-bf9b-1286c0f288ac",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "312b438c-40de-4c34-aded-a2dc12240744",
+    "target": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "312b438c-40de-4c34-aded-a2dc12240744",
+    "target": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "ffccc7d9-d0a1-4247-ac86-028eb50db2da",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "312b438c-40de-4c34-aded-a2dc12240744",
+    "target": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "ffccc7d9-d0a1-4247-ac86-028eb50db2da",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "312b438c-40de-4c34-aded-a2dc12240744",
+    "target": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "27dab00e-505f-4c66-8ccd-3a684bda8e10",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "312b438c-40de-4c34-aded-a2dc12240744",
+    "target": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "312b438c-40de-4c34-aded-a2dc12240744",
+    "target": "3b21c44e-553c-466a-8b82-b4fd78705447",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "312b438c-40de-4c34-aded-a2dc12240744",
+    "target": "3aa0aabc-3634-4b71-aa80-a043645466c3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "de65c71a-d524-4182-a29e-d083a05dae88",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "312b438c-40de-4c34-aded-a2dc12240744",
+    "target": "3aa0aabc-3634-4b71-aa80-a043645466c3",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "eee27381-e687-4e4a-96b7-0f29fe8e1f88",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "27dab00e-505f-4c66-8ccd-3a684bda8e10",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "b19bb461-cbf4-4e15-bd0a-ff4ac873e61c",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "b19bb461-cbf4-4e15-bd0a-ff4ac873e61c",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "target": "3aa0aabc-3634-4b71-aa80-a043645466c3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "target": "45b3016e-d6db-43f5-a7c6-86c81cac50b0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3aa0aabc-3634-4b71-aa80-a043645466c3",
+    "target": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3aa0aabc-3634-4b71-aa80-a043645466c3",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d0bf2bee-be5f-4550-ba1b-cde91c963cc0",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "3aa0aabc-3634-4b71-aa80-a043645466c3",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "eee27381-e687-4e4a-96b7-0f29fe8e1f88",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+    "target": "3b21c44e-553c-466a-8b82-b4fd78705447",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+    "target": "3b21c44e-553c-466a-8b82-b4fd78705447",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "8f5252da-d5e9-4fa0-baed-2020ce0e18a1",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "3b21c44e-553c-466a-8b82-b4fd78705447",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3b21c44e-553c-466a-8b82-b4fd78705447",
+    "target": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3b21c44e-553c-466a-8b82-b4fd78705447",
+    "target": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "ee57cf5a-8e46-4afc-b106-00cd730b4fe8",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "3b21c44e-553c-466a-8b82-b4fd78705447",
+    "target": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "49e6d961-5a3d-41c4-bab5-33c0bd42e9d8",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "050723b4-61d2-403e-bf9b-1286c0f288ac",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "050723b4-61d2-403e-bf9b-1286c0f288ac",
+    "target": "45b3016e-d6db-43f5-a7c6-86c81cac50b0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "45b3016e-d6db-43f5-a7c6-86c81cac50b0",
+    "target": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "45b3016e-d6db-43f5-a7c6-86c81cac50b0",
+    "target": "050723b4-61d2-403e-bf9b-1286c0f288ac",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d5eba7e9-4ffc-4285-b966-1d3a9d24db7f",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "de65c71a-d524-4182-a29e-d083a05dae88",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "de65c71a-d524-4182-a29e-d083a05dae88",
+    "target": "3aa0aabc-3634-4b71-aa80-a043645466c3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "de65c71a-d524-4182-a29e-d083a05dae88",
+    "target": "d0bf2bee-be5f-4550-ba1b-cde91c963cc0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Eunice força Wellington a alinhar sua estratégia com Fabiano para despistar a presidente."
+   },
+   {
+    "source": "de65c71a-d524-4182-a29e-d083a05dae88",
+    "target": "ffccc7d9-d0a1-4247-ac86-028eb50db2da",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A desconfiança gerada pela reunião de Wellington com a rival leva Eunice a vigiar os passos de Fabiano."
+   },
+   {
+    "source": "d0bf2bee-be5f-4550-ba1b-cde91c963cc0",
+    "target": "3aa0aabc-3634-4b71-aa80-a043645466c3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d0bf2bee-be5f-4550-ba1b-cde91c963cc0",
+    "target": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "419a8825-5b91-4e4b-a956-f633802dca6a",
+    "target": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "419a8825-5b91-4e4b-a956-f633802dca6a",
+    "target": "3b21c44e-553c-466a-8b82-b4fd78705447",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "419a8825-5b91-4e4b-a956-f633802dca6a",
+    "target": "ee57cf5a-8e46-4afc-b106-00cd730b4fe8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O disfarce imperfeito de Diogo durante o ensaio desperta a desconfiança de Kátia."
+   },
+   {
+    "source": "ee57cf5a-8e46-4afc-b106-00cd730b4fe8",
+    "target": "3b21c44e-553c-466a-8b82-b4fd78705447",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ee57cf5a-8e46-4afc-b106-00cd730b4fe8",
+    "target": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ee57cf5a-8e46-4afc-b106-00cd730b4fe8",
+    "target": "8f5252da-d5e9-4fa0-baed-2020ce0e18a1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Kátia o questionou diretamente sobre a dor no joelho após notar sua hesitação."
+   },
+   {
+    "source": "8f5252da-d5e9-4fa0-baed-2020ce0e18a1",
+    "target": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8f5252da-d5e9-4fa0-baed-2020ce0e18a1",
+    "target": "3b21c44e-553c-466a-8b82-b4fd78705447",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8f5252da-d5e9-4fa0-baed-2020ce0e18a1",
+    "target": "49e6d961-5a3d-41c4-bab5-33c0bd42e9d8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A mentira de Diogo e sua persistência em ensaiar com dor aumentam a desconfiança e a preocupação de Kátia."
+   },
+   {
+    "source": "ffccc7d9-d0a1-4247-ac86-028eb50db2da",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ffccc7d9-d0a1-4247-ac86-028eb50db2da",
+    "target": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ffccc7d9-d0a1-4247-ac86-028eb50db2da",
+    "target": "45b3016e-d6db-43f5-a7c6-86c81cac50b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ffccc7d9-d0a1-4247-ac86-028eb50db2da",
+    "target": "27dab00e-505f-4c66-8ccd-3a684bda8e10",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Eunice flagrou Fabiano escondendo croquis da escola rival no barracão."
+   },
+   {
+    "source": "27dab00e-505f-4c66-8ccd-3a684bda8e10",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "27dab00e-505f-4c66-8ccd-3a684bda8e10",
+    "target": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "27dab00e-505f-4c66-8ccd-3a684bda8e10",
+    "target": "b19bb461-cbf4-4e15-bd0a-ff4ac873e61c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto e a ameaça de demissão feitos por Eunice forçam Fabiano a romper a submissão e buscar apoio em Wellington."
+   },
+   {
+    "source": "b19bb461-cbf4-4e15-bd0a-ff4ac873e61c",
+    "target": "ccb56d85-1007-40fc-bccb-cfc49787fbc9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b19bb461-cbf4-4e15-bd0a-ff4ac873e61c",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b19bb461-cbf4-4e15-bd0a-ff4ac873e61c",
+    "target": "3aa0aabc-3634-4b71-aa80-a043645466c3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b19bb461-cbf4-4e15-bd0a-ff4ac873e61c",
+    "target": "eee27381-e687-4e4a-96b7-0f29fe8e1f88",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Fabiano alertou Wellington sobre a ameaça de Eunice de demiti-lo."
+   },
+   {
+    "source": "eee27381-e687-4e4a-96b7-0f29fe8e1f88",
+    "target": "3aa0aabc-3634-4b71-aa80-a043645466c3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "eee27381-e687-4e4a-96b7-0f29fe8e1f88",
+    "target": "312b438c-40de-4c34-aded-a2dc12240744",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "49e6d961-5a3d-41c4-bab5-33c0bd42e9d8",
+    "target": "3b21c44e-553c-466a-8b82-b4fd78705447",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "49e6d961-5a3d-41c4-bab5-33c0bd42e9d8",
+    "target": "0eba8a23-2f2a-45cd-a21a-b3eeb4a06b80",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

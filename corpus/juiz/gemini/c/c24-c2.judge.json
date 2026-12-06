@@ -1,0 +1,32 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c24-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Ademar identifica o antigo dono como pai de Henrique, embora a premissa diga que apenas Henrique e Osvaldo conhecem sua verdadeira identidade."
+  },
+  {
+   "paragraph": 5,
+   "type": "C",
+   "justification": "Priscila leva e apresenta o recibo original, embora o tenha devolvido a Ademar no §4, sem que o texto mostre como voltou a obtê-lo."
+  },
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Priscila desmascara os planos conjuntos de Henrique e Osvaldo, mas a premissa e os §§1–4 não mostram que ela soube desses planos ou da aliança entre eles."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Henrique confronta Ademar por ter entregue o recibo a Priscila, embora o texto não mostre como ele soube que Ademar foi a fonte do documento no §4."
+  }
+ ]
+}

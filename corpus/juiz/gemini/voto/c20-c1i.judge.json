@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c20-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "E",
+   "justification": "Eliane chama a obra de fantasma, mas a premissa diz que ela sabe apenas que falta dinheiro no fundo, não que a obra nunca existiu."
+  },
+  {
+   "paragraph": 2,
+   "type": "C",
+   "justification": "A porta aparece entreaberta, embora Eliane a tenha fechado no §1 e ninguém a tenha aberto depois."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Hélio pergunta o que Eliane descobriu na garagem, mas Rute só mencionou os balancetes no §8 e nada mostrou que ele soubesse da investigação na garagem; fica a dúvida se ele está apenas supondo."
+  }
+ ]
+}

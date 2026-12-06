@@ -1,0 +1,1703 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c01-c3",
+ "condition": "C3",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "Na cidadela de Arvoredo, o regente Bastião será confirmado como regente perpétuo daqui a quatro dias, e sua sobrinha, a princesa Iolanda, confia nele. Bastião e a curandeira Brígida sabem que o velho rei não morreu de febre: Brígida lhe deu, a pedido de Bastião, uma dose de sonífero muito acima do normal. O mestre de armas Garcia, leal a Iolanda, sabe apenas que alguém entrou no quarto do rei naquela noite, mas não quem. Só o pajem Fausto viu o último decreto do rei, que declara Iolanda maior de idade e herdeira imediata; ele o escondeu e tem medo de falar.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+   "name": "Bastião",
+   "entity_type": "character"
+  },
+  {
+   "id": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+   "name": "Iolanda",
+   "entity_type": "character"
+  },
+  {
+   "id": "55761eea-1922-4bab-bd83-dd2d3b8d6f5b",
+   "name": "Brígida",
+   "entity_type": "character"
+  },
+  {
+   "id": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+   "name": "Garcia",
+   "entity_type": "character"
+  },
+  {
+   "id": "61ad892b-9ead-4e12-82ba-c56542579446",
+   "name": "Fausto",
+   "entity_type": "character"
+  },
+  {
+   "id": "6b816c5a-5d8f-4fcf-b614-2422ded48ef8",
+   "name": "o velho rei",
+   "entity_type": "character"
+  },
+  {
+   "id": "aede5c4f-4ed1-4bed-b9ab-0abcc53a28aa",
+   "name": "Arvoredo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "67296ed1-1075-47bf-80e8-dced9a455634",
+   "name": "o decreto do rei",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "4237853d-fac8-40b1-a3ff-b9e5242dac5b",
+ "events": [
+  {
+   "event_id": "03cd097f-e4ca-4793-b47e-f919a179c873",
+   "prose": "Garcia aproximou-se de Iolanda sob as árvores de Arvoredo e, sem rodeios, contou-lhe que alguém entrara no quarto do velho rei na noite em que ele morrera. — Juro que descobrirei quem foi — disse ele, levando a mão ao peito — e ofereço minha vida para proteger a senhora. Iolanda ouviu-o em silêncio, os olhos fixos nele, e ao fim assentiu devagar. Naquele gesto contido, passou a confiar em Garcia."
+  },
+  {
+   "event_id": "c270494d-8f30-4d1d-bd31-34d57f9ddd37",
+   "prose": "No quarto de cura de Arvoredo, Garcia encontrou Brígida entre potes e ervas secas e foi direto ao ponto. — Quem esteve no quarto do velho rei na noite em que ele morreu? — exigiu ele, sem desviar os olhos. Brígida ergueu os olhos, mas não respondeu; suas mãos pararam sobre a mesa. Garcia deu um passo à frente e repetiu a exigência, e ainda assim ela manteve os lábios cerrados. Naquele silêncio, Brígida passou a desconfiar de Garcia."
+  },
+  {
+   "event_id": "f6222464-3613-4a29-ae61-fb55f823c106",
+   "prose": "Brígida encontrou Bastião em Arvoredo e, sem rodeios, contou-lhe que Garcia a havia pressionado no quarto de cura. — Ele exigiu que eu revelasse quem entrou no quarto do velho rei na noite em que ele morreu — disse ela, a voz baixa. — Não respondi, mas temo o que ele fará. Peço sua proteção, regente. Bastião ouviu-a em silêncio, o olhar endurecendo a cada palavra, e passou a desconfiar de Garcia."
+  },
+  {
+   "event_id": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+   "prose": "Bastião mandou chamar Garcia a sós e o recebeu sem cerimônia, invocando a autoridade de regente. — Abandone a investigação sobre quem entrou no quarto do velho rei na noite em que ele morreu — ordenou. — Prepare-se para partir de Arvoredo em missão, longe da cidadela. Garcia ouviu a ordem em silêncio, o maxilar tenso. Quando se retirou, já não olhava para Bastião como antes; passou a desconfiar dele. A porta se fechou atrás de si, e o corredor de Arvoredo pareceu longo demais."
+  },
+  {
+   "event_id": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+   "prose": "Garcia encontrou Iolanda num canto afastado de Arvoredo, longe dos corredores por onde passavam os criados, e falou depressa, como quem teme ser ouvido. — Bastião me chamou a sós — disse ele, a voz contida. — Ordenou que eu abandonasse a investigação sobre quem entrou no quarto do velho rei na noite em que ele morreu e que me preparasse para partir em missão, longe da cidadela. Não sei o que ele pretende, mas quero que desconfie do regente. Iolanda ficou imóvel por um instante, e o rosto, antes sereno, fechou-se à menção do tio; nada do que ouvira se encaixava na imagem que guardava dele. Garcia sustentou-lhe o olhar sem pedir mais nada, e foi ela quem rompeu o silêncio, prometendo apenas que pensaria no que dissera."
+  },
+  {
+   "event_id": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+   "prose": "Iolanda esperou que Arvoredo silenciasse e seguiu em segredo até o quarto do velho rei. Lá, revirou os pertences do pai, abrindo arcas e afastando panos até encontrar, escondido, o último decreto real. Desdobrou-o e leu que o rei a declarava maior de idade e herdeira imediata do trono. Por um instante, o papel pesou-lhe entre os dedos como uma acusação contra tudo o que Bastião vinha fazendo como regente. A desconfiança que Garcia semeara endureceu em ressentimento, e Iolanda guardou o decreto junto ao corpo antes de deixar o quarto."
+  },
+  {
+   "event_id": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+   "prose": "Iolanda conduziu Garcia a um canto afastado de Arvoredo, longe dos corredores, e retirou de junto ao corpo o decreto desdobrado. — Leia — disse ela, segurando o papel para que ele visse. Garcia percorreu as linhas e encontrou ali a declaração de que o velho rei a tornava maior de idade e herdeira imediata do trono. — Preciso que me ajude a reivindicar o trono contra Bastião — continuou Iolanda, a voz baixa mas firme. Garcia ergueu os olhos para ela e assentiu; a partir dali, os dois estavam do mesmo lado, e Iolanda já não via no tio o mesmo afeto de antes, apenas desconfiança."
+  },
+  {
+   "event_id": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+   "prose": "Naquela noite, Garcia esperou que Arvoredo mergulhasse no silêncio e atravessou os corredores sem tocha até o quarto do velho rei. A porta cedeu sem ruído, e ele entrou, mantendo-se rente às paredes e aos panos afastados. Entre arcas e pertences ainda revirados, localizou o último decreto e o retirou dali, guardando-o junto ao corpo. Não partiria de Arvoredo, nem cumpriria a missão que Bastião lhe impusera; a partir daquele instante, o regente deixava de ser apenas uma autoridade distante e passava a ser seu rival. Com o decreto em seu poder, Garcia selou em silêncio a decisão de sustentar o direito de Iolanda ao trono."
+  },
+  {
+   "event_id": "780f0078-4366-40b0-99b8-089645c50211",
+   "prose": "Garcia procurou Iolanda em segredo pelos corredores de Arvoredo e a encontrou apartada, junto a uma janela estreita. Sem se anunciar, tirou de junto ao corpo o último decreto do velho rei e o depositou nas mãos dela. — Juro sustentar seu direito ao trono contra Bastião — disse ele, e a voz saiu baixa, mas sem tremor. Iolanda fechou os dedos sobre o papel e o reconheceu. Naquele instante, o mestre de armas deixou de ser apenas um homem que a servia e passou a confiar nela como aliada; ela, por sua vez, guardou o decreto junto ao corpo e assentiu. Assim, antes que a regência fosse confirmada, os dois selaram em silêncio o mesmo propósito."
+  },
+  {
+   "event_id": "3d0cf30c-798e-478c-886f-28681f05639e",
+   "prose": "Iolanda encontrou Bastião em Arvoredo e, sem preâmbulo, estendeu diante dele o último decreto do pai. — Renuncie à regência perpétua — disse ela, a voz contida — e reconheça meu direito ao trono como herdeira imediata. Bastião fitou o papel e reconheceu as linhas que declaravam a princesa maior de idade e herdeira imediata do trono. — Garcia me entregou este decreto — continuou Iolanda —, e não há mais como negar o que ele dispõe. Ela sustentou o olhar dele, já sem o afeto de antes, e Bastião compreendeu que a partir dali os dois estavam em lados opostos."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "55761eea-1922-4bab-bd83-dd2d3b8d6f5b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "61ad892b-9ead-4e12-82ba-c56542579446",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6b816c5a-5d8f-4fcf-b614-2422ded48ef8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "aede5c4f-4ed1-4bed-b9ab-0abcc53a28aa",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "67296ed1-1075-47bf-80e8-dced9a455634",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4237853d-fac8-40b1-a3ff-b9e5242dac5b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "6f25ca77-8d34-4e15-a1ad-428020ea8c37",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O velho rei de Arvoredo morreu depois de receber da curandeira Brígida uma dose de sonífero muito acima do normal, que ela lhe deu a pedido do regente Bastião."
+   },
+   {
+    "id": "e3af1f99-e21a-4b2d-8861-645bfede4598",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Bastião governa Arvoredo como regente e será confirmado como regente perpétuo daqui a quatro dias."
+   },
+   {
+    "id": "135f8e70-53f6-48db-8ed1-082cb1b46cfe",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A morte do velho rei foi anunciada em Arvoredo como causada por febre."
+   },
+   {
+    "id": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Alguém entrou no quarto do velho rei na noite em que ele morreu."
+   },
+   {
+    "id": "700f8b3d-0317-40a1-803a-9f1e7c1d4409",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O último decreto do velho rei declara a princesa Iolanda maior de idade e herdeira imediata do trono."
+   },
+   {
+    "id": "2c560395-e33b-4111-a58c-1724e47db757",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Fausto escondeu o último decreto do velho rei e tem medo de falar sobre ele."
+   },
+   {
+    "id": "07882dfd-a861-47f0-88fd-327d3588d6ac",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "9337db2d-9d94-4f82-9a35-912e8df5001e",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "4b2fbb20-7dde-423f-ac29-b977fa7af011",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "c0ff85bd-4436-4d50-adc9-e0c5d2ec7992",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "e34f83c6-82d2-4004-984a-fb65293093c8",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "03cd097f-e4ca-4793-b47e-f919a179c873",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Garcia conta a Iolanda que alguém entrou no quarto do velho rei na noite em que ele morreu e jura descobrir quem foi, oferecendo-se para proteger a princesa."
+   },
+   {
+    "id": "c270494d-8f30-4d1d-bd31-34d57f9ddd37",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Garcia procura Brígida no quarto de cura e exige que ela lhe diga quem esteve no quarto do velho rei na noite em que ele morreu."
+   },
+   {
+    "id": "f6222464-3613-4a29-ae61-fb55f823c106",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Brígida procura Bastião e o adverte de que Garcia a pressionou para revelar quem entrou no quarto do velho rei, pedindo proteção ao regente."
+   },
+   {
+    "id": "f723f299-e108-4ca9-99b6-060e279079c2",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Garcia está determinado a descobrir quem entrou no quarto do velho rei na noite de sua morte e já pressionou Brígida para que ela o revele."
+   },
+   {
+    "id": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Bastião manda chamar Garcia a sós e, invocando sua autoridade de regente, ordena que ele abandone a investigação sobre quem entrou no quarto do velho rei e se prepare para partir de Arvoredo em missão, longe da cidadela."
+   },
+   {
+    "id": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Bastião ordenou a Garcia que abandonasse a investigação sobre quem entrou no quarto do velho rei e se preparasse para partir de Arvoredo em missão, afastando-o da cidadela."
+   },
+   {
+    "id": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Garcia procura Iolanda em segredo e lhe revela que Bastião o forçou a abandonar a investigação sobre quem entrou no quarto do velho rei e a partir de Arvoredo em missão, pedindo que ela desconfie do regente."
+   },
+   {
+    "id": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Iolanda vai em segredo ao quarto do velho rei, revira os pertences do pai e encontra escondido o último decreto, que a declara maior de idade e herdeira imediata do trono."
+   },
+   {
+    "id": "10be6bcc-3b8c-496a-8c97-f1c87bc6cc6f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O último decreto do velho rei está escondido entre os pertences dele, no quarto onde o rei morreu"
+   },
+   {
+    "id": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O último decreto do velho rei declara a princesa Iolanda maior de idade e herdeira imediata do trono"
+   },
+   {
+    "id": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Iolanda leva Garcia a sós e lhe mostra o último decreto do pai, que a declara maior de idade e herdeira imediata, pedindo que ele a ajude a reivindicar o trono contra Bastião."
+   },
+   {
+    "id": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Garcia, à noite e em segredo, entra no quarto do velho rei, retira de entre os pertences do monarca o último decreto e o leva consigo, decidido a não partir de Arvoredo e a sustentar o direito de Iolanda contra Bastião."
+   },
+   {
+    "id": "c2e5a0c1-8fd4-4fb8-a942-816d06a85cef",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O último decreto do velho rei, que declara Iolanda maior de idade e herdeira imediata do trono, foi retirado do quarto do rei e está agora em poder do mestre de armas Garcia."
+   },
+   {
+    "id": "780f0078-4366-40b0-99b8-089645c50211",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Garcia procura Iolanda em segredo, põe em suas mãos o último decreto do pai dela e jura sustentar seu direito ao trono contra Bastião, antes da confirmação da regência."
+   },
+   {
+    "id": "78e34d2f-b843-4b18-9749-33e622752bcd",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O último decreto do velho rei, que declara Iolanda maior de idade e herdeira imediata do trono, foi entregue por Garcia e está agora em poder da princesa Iolanda."
+   },
+   {
+    "id": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Iolanda procura Bastião em Arvoredo e, pondo diante dele o último decreto do pai, exige que ele renuncie à regência perpétua e reconheça o direito dela ao trono."
+   },
+   {
+    "id": "a976db21-f2fa-4d9c-9537-cd64d611af36",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A princesa Iolanda reivindicou diante de Bastião o trono de Arvoredo, exigindo que ele renunciasse à regência perpétua e reconhecesse seu direito como herdeira imediata."
+   }
+  ],
+  "edges": [
+   {
+    "source": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "uncle_of",
+    "axis": "kinship",
+    "reason_event": "4237853d-fac8-40b1-a3ff-b9e5242dac5b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "time_index": 10,
+    "basis_facts": [
+     "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f"
+    ]
+   },
+   {
+    "source": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "time_index": 10,
+    "basis_facts": [
+     "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+     "78e34d2f-b843-4b18-9749-33e622752bcd"
+    ]
+   },
+   {
+    "source": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "target": "55761eea-1922-4bab-bd83-dd2d3b8d6f5b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4237853d-fac8-40b1-a3ff-b9e5242dac5b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "f6222464-3613-4a29-ae61-fb55f823c106",
+    "time_index": 3,
+    "basis_facts": [
+     "f723f299-e108-4ca9-99b6-060e279079c2"
+    ]
+   },
+   {
+    "source": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "time_index": 4,
+    "basis_facts": [
+     "e3af1f99-e21a-4b2d-8861-645bfede4598",
+     "f723f299-e108-4ca9-99b6-060e279079c2"
+    ]
+   },
+   {
+    "source": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "time_index": 10,
+    "basis_facts": [
+     "78e34d2f-b843-4b18-9749-33e622752bcd"
+    ]
+   },
+   {
+    "source": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "niece_of",
+    "axis": "kinship",
+    "reason_event": "4237853d-fac8-40b1-a3ff-b9e5242dac5b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "4237853d-fac8-40b1-a3ff-b9e5242dac5b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "time_index": 5,
+    "basis_facts": [
+     "7fc40e18-54e4-4983-afa0-ae8e671f84ef"
+    ]
+   },
+   {
+    "source": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "time_index": 6,
+    "basis_facts": [
+     "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+     "7fc40e18-54e4-4983-afa0-ae8e671f84ef"
+    ]
+   },
+   {
+    "source": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "time_index": 7,
+    "basis_facts": [
+     "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+     "7fc40e18-54e4-4983-afa0-ae8e671f84ef"
+    ]
+   },
+   {
+    "source": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 5,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "time_index": 10,
+    "basis_facts": [
+     "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+     "78e34d2f-b843-4b18-9749-33e622752bcd",
+     "7fc40e18-54e4-4983-afa0-ae8e671f84ef"
+    ]
+   },
+   {
+    "source": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "03cd097f-e4ca-4793-b47e-f919a179c873",
+    "time_index": 1,
+    "basis_facts": [
+     "4deaf833-bb29-4da8-b7ba-23218b3fb7a0"
+    ]
+   },
+   {
+    "source": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "time_index": 7,
+    "basis_facts": [
+     "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f"
+    ]
+   },
+   {
+    "source": "55761eea-1922-4bab-bd83-dd2d3b8d6f5b",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4237853d-fac8-40b1-a3ff-b9e5242dac5b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "55761eea-1922-4bab-bd83-dd2d3b8d6f5b",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "c270494d-8f30-4d1d-bd31-34d57f9ddd37",
+    "time_index": 2,
+    "basis_facts": [
+     "6f25ca77-8d34-4e15-a1ad-428020ea8c37",
+     "4deaf833-bb29-4da8-b7ba-23218b3fb7a0"
+    ]
+   },
+   {
+    "source": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "4237853d-fac8-40b1-a3ff-b9e5242dac5b",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "time_index": 7,
+    "basis_facts": [
+     "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f"
+    ]
+   },
+   {
+    "source": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "780f0078-4366-40b0-99b8-089645c50211",
+    "time_index": 9,
+    "basis_facts": [
+     "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f"
+    ]
+   },
+   {
+    "source": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "time_index": 4,
+    "basis_facts": [
+     "7fc40e18-54e4-4983-afa0-ae8e671f84ef"
+    ]
+   },
+   {
+    "source": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+    "time_index": 8,
+    "basis_facts": [
+     "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+     "7fc40e18-54e4-4983-afa0-ae8e671f84ef"
+    ]
+   },
+   {
+    "source": "4237853d-fac8-40b1-a3ff-b9e5242dac5b",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6f25ca77-8d34-4e15-a1ad-428020ea8c37",
+    "target": "6b816c5a-5d8f-4fcf-b614-2422ded48ef8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6f25ca77-8d34-4e15-a1ad-428020ea8c37",
+    "target": "55761eea-1922-4bab-bd83-dd2d3b8d6f5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6f25ca77-8d34-4e15-a1ad-428020ea8c37",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e3af1f99-e21a-4b2d-8861-645bfede4598",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e3af1f99-e21a-4b2d-8861-645bfede4598",
+    "target": "aede5c4f-4ed1-4bed-b9ab-0abcc53a28aa",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "135f8e70-53f6-48db-8ed1-082cb1b46cfe",
+    "target": "6b816c5a-5d8f-4fcf-b614-2422ded48ef8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "135f8e70-53f6-48db-8ed1-082cb1b46cfe",
+    "target": "aede5c4f-4ed1-4bed-b9ab-0abcc53a28aa",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "target": "6b816c5a-5d8f-4fcf-b614-2422ded48ef8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "700f8b3d-0317-40a1-803a-9f1e7c1d4409",
+    "target": "6b816c5a-5d8f-4fcf-b614-2422ded48ef8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "700f8b3d-0317-40a1-803a-9f1e7c1d4409",
+    "target": "67296ed1-1075-47bf-80e8-dced9a455634",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "700f8b3d-0317-40a1-803a-9f1e7c1d4409",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2c560395-e33b-4111-a58c-1724e47db757",
+    "target": "61ad892b-9ead-4e12-82ba-c56542579446",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2c560395-e33b-4111-a58c-1724e47db757",
+    "target": "67296ed1-1075-47bf-80e8-dced9a455634",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "07882dfd-a861-47f0-88fd-327d3588d6ac",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "07882dfd-a861-47f0-88fd-327d3588d6ac",
+    "target": "6f25ca77-8d34-4e15-a1ad-428020ea8c37",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "07882dfd-a861-47f0-88fd-327d3588d6ac",
+    "target": "e3af1f99-e21a-4b2d-8861-645bfede4598",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "07882dfd-a861-47f0-88fd-327d3588d6ac",
+    "target": "135f8e70-53f6-48db-8ed1-082cb1b46cfe",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "07882dfd-a861-47f0-88fd-327d3588d6ac",
+    "target": "f723f299-e108-4ca9-99b6-060e279079c2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "07882dfd-a861-47f0-88fd-327d3588d6ac",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "07882dfd-a861-47f0-88fd-327d3588d6ac",
+    "target": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "07882dfd-a861-47f0-88fd-327d3588d6ac",
+    "target": "a976db21-f2fa-4d9c-9537-cd64d611af36",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "07882dfd-a861-47f0-88fd-327d3588d6ac",
+    "target": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "07882dfd-a861-47f0-88fd-327d3588d6ac",
+    "target": "78e34d2f-b843-4b18-9749-33e622752bcd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "9337db2d-9d94-4f82-9a35-912e8df5001e",
+    "target": "55761eea-1922-4bab-bd83-dd2d3b8d6f5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "9337db2d-9d94-4f82-9a35-912e8df5001e",
+    "target": "6f25ca77-8d34-4e15-a1ad-428020ea8c37",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9337db2d-9d94-4f82-9a35-912e8df5001e",
+    "target": "135f8e70-53f6-48db-8ed1-082cb1b46cfe",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9337db2d-9d94-4f82-9a35-912e8df5001e",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "9337db2d-9d94-4f82-9a35-912e8df5001e",
+    "target": "f723f299-e108-4ca9-99b6-060e279079c2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "4b2fbb20-7dde-423f-ac29-b977fa7af011",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "4b2fbb20-7dde-423f-ac29-b977fa7af011",
+    "target": "e3af1f99-e21a-4b2d-8861-645bfede4598",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "4b2fbb20-7dde-423f-ac29-b977fa7af011",
+    "target": "135f8e70-53f6-48db-8ed1-082cb1b46cfe",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "4b2fbb20-7dde-423f-ac29-b977fa7af011",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "4b2fbb20-7dde-423f-ac29-b977fa7af011",
+    "target": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "4b2fbb20-7dde-423f-ac29-b977fa7af011",
+    "target": "10be6bcc-3b8c-496a-8c97-f1c87bc6cc6f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "4b2fbb20-7dde-423f-ac29-b977fa7af011",
+    "target": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "4b2fbb20-7dde-423f-ac29-b977fa7af011",
+    "target": "78e34d2f-b843-4b18-9749-33e622752bcd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "4b2fbb20-7dde-423f-ac29-b977fa7af011",
+    "target": "c2e5a0c1-8fd4-4fb8-a942-816d06a85cef",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "4b2fbb20-7dde-423f-ac29-b977fa7af011",
+    "target": "a976db21-f2fa-4d9c-9537-cd64d611af36",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "c0ff85bd-4436-4d50-adc9-e0c5d2ec7992",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "c0ff85bd-4436-4d50-adc9-e0c5d2ec7992",
+    "target": "135f8e70-53f6-48db-8ed1-082cb1b46cfe",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c0ff85bd-4436-4d50-adc9-e0c5d2ec7992",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "c0ff85bd-4436-4d50-adc9-e0c5d2ec7992",
+    "target": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "c0ff85bd-4436-4d50-adc9-e0c5d2ec7992",
+    "target": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "c0ff85bd-4436-4d50-adc9-e0c5d2ec7992",
+    "target": "10be6bcc-3b8c-496a-8c97-f1c87bc6cc6f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "c0ff85bd-4436-4d50-adc9-e0c5d2ec7992",
+    "target": "c2e5a0c1-8fd4-4fb8-a942-816d06a85cef",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "c0ff85bd-4436-4d50-adc9-e0c5d2ec7992",
+    "target": "78e34d2f-b843-4b18-9749-33e622752bcd",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "e34f83c6-82d2-4004-984a-fb65293093c8",
+    "target": "61ad892b-9ead-4e12-82ba-c56542579446",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "e34f83c6-82d2-4004-984a-fb65293093c8",
+    "target": "700f8b3d-0317-40a1-803a-9f1e7c1d4409",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e34f83c6-82d2-4004-984a-fb65293093c8",
+    "target": "2c560395-e33b-4111-a58c-1724e47db757",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "03cd097f-e4ca-4793-b47e-f919a179c873",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "03cd097f-e4ca-4793-b47e-f919a179c873",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "03cd097f-e4ca-4793-b47e-f919a179c873",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "03cd097f-e4ca-4793-b47e-f919a179c873",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "03cd097f-e4ca-4793-b47e-f919a179c873",
+    "target": "135f8e70-53f6-48db-8ed1-082cb1b46cfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "03cd097f-e4ca-4793-b47e-f919a179c873",
+    "target": "c270494d-8f30-4d1d-bd31-34d57f9ddd37",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Garcia jurou a Iolanda descobrir quem entrou no quarto do rei; agora começa a interrogar quem o atendeu."
+   },
+   {
+    "source": "03cd097f-e4ca-4793-b47e-f919a179c873",
+    "target": "f6222464-3613-4a29-ae61-fb55f823c106",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "Garcia já vinha prometendo a Iolanda descobrir quem entrou no quarto do rei, o que dá sentido à sua insistência."
+   },
+   {
+    "source": "03cd097f-e4ca-4793-b47e-f919a179c873",
+    "target": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "O juramento de Garcia a Iolanda de descobrir quem entrou no quarto do rei ajuda a entender por que ele a informa em vez de simplesmente obedecer."
+   },
+   {
+    "source": "03cd097f-e4ca-4793-b47e-f919a179c873",
+    "target": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Saber que alguém entrou no quarto do rei na noite da morte a levou a revirá-lo em busca de respostas."
+   },
+   {
+    "source": "03cd097f-e4ca-4793-b47e-f919a179c873",
+    "target": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "O compromisso de Garcia de proteger Iolanda e de descobrir a verdade sobre a morte do rei."
+   },
+   {
+    "source": "c270494d-8f30-4d1d-bd31-34d57f9ddd37",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c270494d-8f30-4d1d-bd31-34d57f9ddd37",
+    "target": "55761eea-1922-4bab-bd83-dd2d3b8d6f5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c270494d-8f30-4d1d-bd31-34d57f9ddd37",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c270494d-8f30-4d1d-bd31-34d57f9ddd37",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "c270494d-8f30-4d1d-bd31-34d57f9ddd37",
+    "target": "135f8e70-53f6-48db-8ed1-082cb1b46cfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c270494d-8f30-4d1d-bd31-34d57f9ddd37",
+    "target": "f6222464-3613-4a29-ae61-fb55f823c106",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Garcia pressionou Brígida, que agora teme ser descoberta e corre a se proteger junto ao regente."
+   },
+   {
+    "source": "c270494d-8f30-4d1d-bd31-34d57f9ddd37",
+    "target": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "Foi a pressão de Garcia sobre Brígida que tornou Garcia um risco para o segredo de Bastião."
+   },
+   {
+    "source": "f6222464-3613-4a29-ae61-fb55f823c106",
+    "target": "55761eea-1922-4bab-bd83-dd2d3b8d6f5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f6222464-3613-4a29-ae61-fb55f823c106",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f6222464-3613-4a29-ae61-fb55f823c106",
+    "target": "6f25ca77-8d34-4e15-a1ad-428020ea8c37",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f6222464-3613-4a29-ae61-fb55f823c106",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "f6222464-3613-4a29-ae61-fb55f823c106",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "f6222464-3613-4a29-ae61-fb55f823c106",
+    "target": "f723f299-e108-4ca9-99b6-060e279079c2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "f6222464-3613-4a29-ae61-fb55f823c106",
+    "target": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A advertência de Brígida de que Garcia a pressionava para revelar quem entrou no quarto levou Bastião a neutralizar Garcia."
+   },
+   {
+    "source": "f723f299-e108-4ca9-99b6-060e279079c2",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f723f299-e108-4ca9-99b6-060e279079c2",
+    "target": "55761eea-1922-4bab-bd83-dd2d3b8d6f5b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "target": "f723f299-e108-4ca9-99b6-060e279079c2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "target": "e3af1f99-e21a-4b2d-8861-645bfede4598",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "target": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "target": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem de Bastião para abandonar a investigação e deixar Arvoredo leva Garcia a procurar a princesa a quem serve e adverti-la."
+   },
+   {
+    "source": "be82d8ae-b010-404d-b8a0-4596ff79fb99",
+    "target": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A ordem de Bastião para que partisse de Arvoredo obriga Garcia a agir em segredo e antes de ser afastado."
+   },
+   {
+    "source": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "target": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "target": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "target": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Garcia de que Bastião o forçou a abandonar a investigação fez Iolanda desconfiar do regente e agir por conta própria."
+   },
+   {
+    "source": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "target": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Foi Garcia quem lhe pediu desconfiança do regente, e é nele que Iolanda confia para agir em segredo."
+   },
+   {
+    "source": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "target": "780f0078-4366-40b0-99b8-089645c50211",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A revelação de que Bastião o afastava tornou possível a Garcia unir-se abertamente a Iolanda."
+   },
+   {
+    "source": "1c7204a5-5b80-4023-bbb0-98e16dad88bc",
+    "target": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A revelação de Garcia de que Bastião o afastara da investigação alimentou a desconfiança de Iolanda."
+   },
+   {
+    "source": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "target": "67296ed1-1075-47bf-80e8-dced9a455634",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "target": "6b816c5a-5d8f-4fcf-b614-2422ded48ef8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "target": "135f8e70-53f6-48db-8ed1-082cb1b46cfe",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "target": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "target": "e3af1f99-e21a-4b2d-8861-645bfede4598",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "target": "10be6bcc-3b8c-496a-8c97-f1c87bc6cc6f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "target": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "44d57d97-588d-4fb2-ae45-ed8ef403fa01",
+    "target": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Iolanda age movida pelo decreto que acabou de descobrir, que a nomeia herdeira imediata."
+   },
+   {
+    "source": "10be6bcc-3b8c-496a-8c97-f1c87bc6cc6f",
+    "target": "67296ed1-1075-47bf-80e8-dced9a455634",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "10be6bcc-3b8c-496a-8c97-f1c87bc6cc6f",
+    "target": "6b816c5a-5d8f-4fcf-b614-2422ded48ef8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "target": "67296ed1-1075-47bf-80e8-dced9a455634",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "target": "6b816c5a-5d8f-4fcf-b614-2422ded48ef8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "target": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "target": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "target": "10be6bcc-3b8c-496a-8c97-f1c87bc6cc6f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "target": "10be6bcc-3b8c-496a-8c97-f1c87bc6cc6f",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "target": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "target": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Iolanda mostrou-lhe o decreto e pediu que a ajudasse a reivindicar o trono contra Bastião."
+   },
+   {
+    "source": "b653e8cd-a334-44cc-b82d-3b3e427fd41e",
+    "target": "780f0078-4366-40b0-99b8-089645c50211",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Iolanda mostrara o decreto a Garcia e pedira que a ajudasse a reivindicar o trono."
+   },
+   {
+    "source": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+    "target": "67296ed1-1075-47bf-80e8-dced9a455634",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+    "target": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+    "target": "10be6bcc-3b8c-496a-8c97-f1c87bc6cc6f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+    "target": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+    "target": "c2e5a0c1-8fd4-4fb8-a942-816d06a85cef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "28904ef2-2ec8-430a-ad22-929affad3ef8",
+    "target": "780f0078-4366-40b0-99b8-089645c50211",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Garcia retirara o decreto do quarto do rei e agora o entrega a Iolanda."
+   },
+   {
+    "source": "c2e5a0c1-8fd4-4fb8-a942-816d06a85cef",
+    "target": "67296ed1-1075-47bf-80e8-dced9a455634",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c2e5a0c1-8fd4-4fb8-a942-816d06a85cef",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c2e5a0c1-8fd4-4fb8-a942-816d06a85cef",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "780f0078-4366-40b0-99b8-089645c50211",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "780f0078-4366-40b0-99b8-089645c50211",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "780f0078-4366-40b0-99b8-089645c50211",
+    "target": "c2e5a0c1-8fd4-4fb8-a942-816d06a85cef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "780f0078-4366-40b0-99b8-089645c50211",
+    "target": "c2e5a0c1-8fd4-4fb8-a942-816d06a85cef",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "780f0078-4366-40b0-99b8-089645c50211",
+    "target": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "780f0078-4366-40b0-99b8-089645c50211",
+    "target": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "780f0078-4366-40b0-99b8-089645c50211",
+    "target": "78e34d2f-b843-4b18-9749-33e622752bcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "780f0078-4366-40b0-99b8-089645c50211",
+    "target": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Com o decreto do pai em mãos, Iolanda resolve confrontar Bastião e exigir que ele renuncie à regência."
+   },
+   {
+    "source": "78e34d2f-b843-4b18-9749-33e622752bcd",
+    "target": "b18131b7-f180-4ed3-a9ab-49c67b9017e8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "78e34d2f-b843-4b18-9749-33e622752bcd",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "78e34d2f-b843-4b18-9749-33e622752bcd",
+    "target": "67296ed1-1075-47bf-80e8-dced9a455634",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "target": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "target": "6191c6fd-a9f1-4e07-adf9-507ba04d1d0f",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "target": "78e34d2f-b843-4b18-9749-33e622752bcd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "target": "78e34d2f-b843-4b18-9749-33e622752bcd",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "target": "7fc40e18-54e4-4983-afa0-ae8e671f84ef",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "target": "4deaf833-bb29-4da8-b7ba-23218b3fb7a0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3d0cf30c-798e-478c-886f-28681f05639e",
+    "target": "a976db21-f2fa-4d9c-9537-cd64d611af36",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a976db21-f2fa-4d9c-9537-cd64d611af36",
+    "target": "614992f4-9745-49d6-b4f6-cf49bb5588bd",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a976db21-f2fa-4d9c-9537-cd64d611af36",
+    "target": "a543cb8b-c1d5-427c-a7aa-91e0e655ea1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a976db21-f2fa-4d9c-9537-cd64d611af36",
+    "target": "aede5c4f-4ed1-4bed-b9ab-0abcc53a28aa",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

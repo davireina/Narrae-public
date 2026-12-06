@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c10-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 2,
+   "type": "E",
+   "justification": "Martim afirma que sua mãe esconde a identidade de seu pai biológico, embora a premissa diga que ele sabe apenas que ela oculta algo sobre seu nascimento, sem saber o quê."
+  }
+ ]
+}

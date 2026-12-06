@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c32-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "C",
+   "justification": "A revogação das credenciais é apresentada como encerramento do vínculo funcional de Renan com a empresa, embora nenhum desligamento tenha sido mostrado."
+  },
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Fábio conclui que Regina cometeu a fraude, mas o texto não mostra como o testamento original revela a participação dela; pela premissa, Regina sabia da edição, o que não prova que a cometeu."
+  }
+ ]
+}

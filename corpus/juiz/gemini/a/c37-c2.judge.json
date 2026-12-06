@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c37-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Rosana percebe que os cadernos a protegem das ações de Wilmar, mas o pedido concorrente revelado no §1 não identificava seu titular."
+  },
+  {
+   "paragraph": 7,
+   "type": "C",
+   "justification": "A retirada do apoio financeiro de Aurino é apresentada como causa da extinção da dívida de Wilmar, embora não implique seu pagamento ou perdão."
+  }
+ ]
+}

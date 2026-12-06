@@ -1,0 +1,847 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "p01-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Corvelo, cidade-fortaleza nas montanhas, a rainha Odessa adoece um pouco mais a cada noite. O conselheiro Ferran viu o boticário Nuno entregar um frasco ao príncipe Aldric, irmão da rainha, e sabe que é do cálice de Aldric que Odessa bebe antes de dormir. Odessa confia no irmão e desconfia de Ferran, que a contrariou no último inverno. A princesa Liora, herdeira e aluna de Ferran desde menina, não sabe de nada. Nuno deve a Aldric mais do que consegue pagar. Em três dias o conselho de Corvelo se reúne para nomear um regente",
+ "genre": "",
+ "detail": "",
+ "entities": [
+  {
+   "id": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+   "name": "Ferran",
+   "entity_type": "character"
+  },
+  {
+   "id": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+   "name": "Odessa",
+   "entity_type": "character"
+  },
+  {
+   "id": "2c177c64-1833-452b-b367-54fd56b58eb9",
+   "name": "Aldric",
+   "entity_type": "character"
+  },
+  {
+   "id": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+   "name": "Liora",
+   "entity_type": "character"
+  },
+  {
+   "id": "fd56006b-1f7d-49f4-917b-767886e1ebc7",
+   "name": "Nuno",
+   "entity_type": "character"
+  },
+  {
+   "id": "d510881e-d556-426f-ad42-fcea200c9216",
+   "name": "Corvelo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "b4d9eacf-1914-4614-a208-47b47568654d",
+   "name": "Conselho de Corvelo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "094b91c7-4ca8-48b6-8fa1-3b4e2bce485f",
+   "name": "cálice de Aldric",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "e36f61f3-d81b-4ca0-ad62-a9b1ad17111c",
+   "name": "frasco de Nuno",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+ "events": [
+  {
+   "event_id": "97bffc9b-e3df-4f75-94b6-99de41e896eb",
+   "prose": "Em Corvelo, Ferran procurou Liora em segredo, aproximando-se de sua aluna com passos cautelosos. Sem rodeios, o tutor revelou a trama oculta que ameaçava o poder: — Aldric planeja envenenar Odessa para usurpar a regência. Ao ouvir a denúncia contra o próprio tio, a jovem sentiu a certeza familiar se desfazer em desconfiança imediata. Diante da gravidade da traição, Ferran firmou seu compromisso em deter o conspirador ao lado dela. Liora assentiu, unindo seus esforços aos dele para impedirem juntos as ambições de Aldric."
+  },
+  {
+   "event_id": "90a195a3-4703-487e-90a0-15869d39a77e",
+   "prose": "Ainda em Corvelo, Liora procurou Nuno em segredo, encurralando-o longe de quaisquer testemunhas. Tomada pela suspeita em relação ao homem, ela apontou para o frasco de Nuno que ele mantinha consigo. A sobrinha de Aldric posicionou-se abertamente contra as maquinações do tio, disposta a enfrentá-lo como adversária para conter seus avanços. Firme em sua postura combativa, Liora confrontou Nuno sem hesitar: — Exijo saber qual substância você forneceu a Aldric nesse frasco! Diante da hesitação do homem que devia favores a seu tio, os olhos dela endureceram com uma desconfiança irredutível."
+  },
+  {
+   "event_id": "09cc5e0b-b414-4bfe-bb1d-f72fdcf4b4af",
+   "prose": "Pressionado pela determinação de Liora, Nuno baixou a guarda e deixou os ombros caírem diante da jovem. Sem sustentar a mentira por mais tempo, ele confessou o seu papel na conspiração: — Foi veneno que entreguei a Aldric para tirar a vida de Odessa. Em seguida, buscando romper com os desígnios do irmão de Odessa, Nuno estendeu um pequeno recipiente lacrado para as mãos da filha da governante. — Pegue este antídoto para salvá-la antes que seja tarde demais — declarou ele, unindo suas ações às de Liora contra as ambições do conspirador. Diante do perigo iminente que cercava sua mãe, a jovem aceitou a substância salvadora, vendo nele um parceiro disposto a deter os planos de seu tio."
+  },
+  {
+   "event_id": "2e3cdc74-c083-4b2f-a1f3-1dd2cb71b28f",
+   "prose": "Liora alcançou os aposentos de Odessa em Corvelo e aproximou o frasco dos lábios da mãe, ministrando-lhe com firmeza o antídoto obtido com Nuno. Enquanto amparava a governante durante a ingestão do remédio, a jovem desfez o silêncio para denunciar a trama mortal que a cercava: — Aldric traiu você e forneceu veneno para tirar a sua vida. Ao ouvir a acusação direta e sentir os efeitos da substância que a salvava, Odessa depositou sua confiança na filha, buscando o apoio de Liora com um olhar aliviado. A certeza que a governante mantinha em relação ao irmão ruiu de imediato, dando lugar a uma desconfiança severa contra ele. Determinada a não ceder à trama do conspirador, Odessa ergueu a cabeça e assumiu uma postura de rivalidade aberta contra Aldric."
+  },
+  {
+   "event_id": "d1c5315b-925b-4a49-ad62-fa6a602210b1",
+   "prose": "Diante do Conselho de Corvelo, Odessa convocou Ferran para que se postasse à sua frente. Olhando nos olhos daquele que a servia, a governante afastou a antiga desconfiança e reafirmou publicamente que voltava a depositar sua confiança nele. Em seguida, voltando-se com severidade na direção do irmão, ela uniu suas forças às de Ferran para conter o traidor de vez. — Guardas, prendam Aldric imediatamente! — ordenou Odessa, selando o pacto mútuo com Ferran enquanto apontava para o rival comum. Ferran prontificou-se a cumprir o comando da governante, alinhando-se a ela contra as conspirações de Aldric."
+  },
+  {
+   "event_id": "0ef8bd50-88d5-49cf-8af1-d06568a88810",
+   "prose": "Avançando pelo recinto do Conselho de Corvelo, Ferran atendeu prontamente ao comando de Odessa e marchou em direção a Aldric. Com um movimento firme, ele segurou os braços do irmão da governante para contê-lo e declarou a voz de prisão: — Você está preso por alta traição. Sob a custódia imposta pelo rival, Aldric curvou-se à força que o subjugava, tornando-se submisso à autoridade de Ferran naquele momento. Enquanto era imobilizado, o conspirador lançou um olhar carregado de rancor contra Ferran pela execução da captura. O mesmo sentimento amargo transpareceu em sua postura ao encarar Odessa, guardando profundo ressentimento contra a própria irmã que ordenara sua ruína."
+  },
+  {
+   "event_id": "6ba54bac-c2c4-4c35-9645-e3a20cd8be28",
+   "prose": "Ainda diante do Conselho de Corvelo, Odessa voltou sua atenção para a filha e estendeu a mão em sua direção para trazê-la ao centro do recinto. Com a voz firme que ecoou por todo o salão, a governante oficializou a nova posição da jovem perante os presentes: — Declaro Liora regente de Corvelo a partir deste instante, investida de pleno poder para governar ao meu lado. Liora deu um passo à frente para aceitar a investidura, firmando um pacto conjunto com a mãe na condução do governo. Ao testemunhar a nomeação formal, Ferran curvou a cabeça em sinal de respeito e se colocou prontamente às ordens da jovem regente. Caberia agora a Liora dar as ordens àquele que antes a instruía, assumindo o comando absoluto de suas ações no conselho."
+  },
+  {
+   "event_id": "13712a6b-966b-420b-8f74-856eb0251258",
+   "prose": "Investida de sua nova autoridade no Conselho de Corvelo, Liora deu um passo firme à frente e fixou o olhar em Nuno. Deixando para trás qualquer desconfiança em relação a ele após a ajuda decisiva que recebera, a jovem regente passou a confiar plenamente em sua lealdade. Assumindo a posição de comando sobre as ações dele dali em diante, ela pronunciou seu primeiro decreto oficial com voz clara e resoluta. — Pela cooperação crucial que prestou a Corvelo, todas as dívidas que você possuía com Aldric estão formalmente perdoadas e extintas a partir deste momento — declarou Liora. Diante das palavras da regente, Nuno viu-se finalmente desobrigado de qualquer pendência financeira que antes o prendia às exigências do tio dela."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "fd56006b-1f7d-49f4-917b-767886e1ebc7",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d510881e-d556-426f-ad42-fcea200c9216",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "b4d9eacf-1914-4614-a208-47b47568654d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "094b91c7-4ca8-48b6-8fa1-3b4e2bce485f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "e36f61f3-d81b-4ca0-ad62-a9b1ad17111c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "97bffc9b-e3df-4f75-94b6-99de41e896eb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Ferran procura Liora em segredo e revela que Aldric planeja envenenar Odessa para usurpar a regência"
+   },
+   {
+    "id": "90a195a3-4703-487e-90a0-15869d39a77e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Liora confronta Nuno em segredo e exige saber qual substância ele forneceu a Aldric no frasco de Nuno."
+   },
+   {
+    "id": "09cc5e0b-b414-4bfe-bb1d-f72fdcf4b4af",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Nuno confessa a Liora que entregou veneno a Aldric e entrega um antídoto para salvar Odessa."
+   },
+   {
+    "id": "2e3cdc74-c083-4b2f-a1f3-1dd2cb71b28f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Liora ministra o antídoto de Nuno a Odessa e revela a traição de Aldric à rainha."
+   },
+   {
+    "id": "d1c5315b-925b-4a49-ad62-fa6a602210b1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Odessa convoca Ferran diante do Conselho de Corvelo para restaurar sua confiança nele e ordenar a prisão de Aldric."
+   },
+   {
+    "id": "0ef8bd50-88d5-49cf-8af1-d06568a88810",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Ferran executa a ordem de Odessa no Conselho de Corvelo e prende Aldric por alta traição."
+   },
+   {
+    "id": "6ba54bac-c2c4-4c35-9645-e3a20cd8be28",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Odessa nomeia Liora formalmente como regente de Corvelo perante o Conselho de Corvelo."
+   },
+   {
+    "id": "13712a6b-966b-420b-8f74-856eb0251258",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Liora assume o comando da regência e perdoa as dívidas de Nuno por sua cooperação crucial."
+   }
+  ],
+  "edges": [
+   {
+    "source": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "target": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "target": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d1c5315b-925b-4a49-ad62-fa6a602210b1",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "tutor_of",
+    "axis": "hierarchy",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "97bffc9b-e3df-4f75-94b6-99de41e896eb",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "6ba54bac-c2c4-4c35-9645-e3a20cd8be28",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "97bffc9b-e3df-4f75-94b6-99de41e896eb",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "2e3cdc74-c083-4b2f-a1f3-1dd2cb71b28f",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "2e3cdc74-c083-4b2f-a1f3-1dd2cb71b28f",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "2e3cdc74-c083-4b2f-a1f3-1dd2cb71b28f",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "6ba54bac-c2c4-4c35-9645-e3a20cd8be28",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "d1c5315b-925b-4a49-ad62-fa6a602210b1",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d1c5315b-925b-4a49-ad62-fa6a602210b1",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "target": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "target": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "0ef8bd50-88d5-49cf-8af1-d06568a88810",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "uncle_of",
+    "axis": "kinship",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "90a195a3-4703-487e-90a0-15869d39a77e",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "subordinate_to",
+    "axis": "hierarchy",
+    "reason_event": "0ef8bd50-88d5-49cf-8af1-d06568a88810",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "0ef8bd50-88d5-49cf-8af1-d06568a88810",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "target": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "target": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "6ba54bac-c2c4-4c35-9645-e3a20cd8be28",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "niece_of",
+    "axis": "kinship",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "97bffc9b-e3df-4f75-94b6-99de41e896eb",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "90a195a3-4703-487e-90a0-15869d39a77e",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "student_of",
+    "axis": "hierarchy",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "97bffc9b-e3df-4f75-94b6-99de41e896eb",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "6ba54bac-c2c4-4c35-9645-e3a20cd8be28",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "target": "fd56006b-1f7d-49f4-917b-767886e1ebc7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "90a195a3-4703-487e-90a0-15869d39a77e",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "target": "fd56006b-1f7d-49f4-917b-767886e1ebc7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "13712a6b-966b-420b-8f74-856eb0251258",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "target": "fd56006b-1f7d-49f4-917b-767886e1ebc7",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "13712a6b-966b-420b-8f74-856eb0251258",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "fd56006b-1f7d-49f4-917b-767886e1ebc7",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "fd56006b-1f7d-49f4-917b-767886e1ebc7",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "09cc5e0b-b414-4bfe-bb1d-f72fdcf4b4af",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "fd56006b-1f7d-49f4-917b-767886e1ebc7",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "13712a6b-966b-420b-8f74-856eb0251258",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "fd56006b-1f7d-49f4-917b-767886e1ebc7",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "09cc5e0b-b414-4bfe-bb1d-f72fdcf4b4af",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "c14f0cda-8ec5-404d-9070-2635cdc6e7a8",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "97bffc9b-e3df-4f75-94b6-99de41e896eb",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "97bffc9b-e3df-4f75-94b6-99de41e896eb",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "97bffc9b-e3df-4f75-94b6-99de41e896eb",
+    "target": "90a195a3-4703-487e-90a0-15869d39a77e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após o aviso de Ferran sobre Aldric, Liora vai investigar o boticário envolvido."
+   },
+   {
+    "source": "90a195a3-4703-487e-90a0-15869d39a77e",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "90a195a3-4703-487e-90a0-15869d39a77e",
+    "target": "fd56006b-1f7d-49f4-917b-767886e1ebc7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "90a195a3-4703-487e-90a0-15869d39a77e",
+    "target": "e36f61f3-d81b-4ca0-ad62-a9b1ad17111c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "90a195a3-4703-487e-90a0-15869d39a77e",
+    "target": "09cc5e0b-b414-4bfe-bb1d-f72fdcf4b4af",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto secreto de Liora força Nuno a admitir a conspiração de envenenamento."
+   },
+   {
+    "source": "09cc5e0b-b414-4bfe-bb1d-f72fdcf4b4af",
+    "target": "fd56006b-1f7d-49f4-917b-767886e1ebc7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "09cc5e0b-b414-4bfe-bb1d-f72fdcf4b4af",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "09cc5e0b-b414-4bfe-bb1d-f72fdcf4b4af",
+    "target": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "09cc5e0b-b414-4bfe-bb1d-f72fdcf4b4af",
+    "target": "2e3cdc74-c083-4b2f-a1f3-1dd2cb71b28f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Nuno forneceu o antídoto a Liora para curar Odessa."
+   },
+   {
+    "source": "09cc5e0b-b414-4bfe-bb1d-f72fdcf4b4af",
+    "target": "13712a6b-966b-420b-8f74-856eb0251258",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A confissão e a entrega do antídoto por Nuno motivaram o perdão de sua dívida."
+   },
+   {
+    "source": "2e3cdc74-c083-4b2f-a1f3-1dd2cb71b28f",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2e3cdc74-c083-4b2f-a1f3-1dd2cb71b28f",
+    "target": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2e3cdc74-c083-4b2f-a1f3-1dd2cb71b28f",
+    "target": "d1c5315b-925b-4a49-ad62-fa6a602210b1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após ser salva pelo antídoto e saber da traição de Aldric trazida por Liora e Ferran, Odessa reavalia a lealdade de Ferran."
+   },
+   {
+    "source": "2e3cdc74-c083-4b2f-a1f3-1dd2cb71b28f",
+    "target": "6ba54bac-c2c4-4c35-9645-e3a20cd8be28",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Liora salvou Odessa e provou sua lealdade e capacidade perante a mãe."
+   },
+   {
+    "source": "d1c5315b-925b-4a49-ad62-fa6a602210b1",
+    "target": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d1c5315b-925b-4a49-ad62-fa6a602210b1",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d1c5315b-925b-4a49-ad62-fa6a602210b1",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d1c5315b-925b-4a49-ad62-fa6a602210b1",
+    "target": "0ef8bd50-88d5-49cf-8af1-d06568a88810",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem direta de Odessa confere autoridade legal para Ferran prender o príncipe Aldric."
+   },
+   {
+    "source": "0ef8bd50-88d5-49cf-8af1-d06568a88810",
+    "target": "17105b5e-abf9-4ea2-9c44-67d053981bd5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0ef8bd50-88d5-49cf-8af1-d06568a88810",
+    "target": "2c177c64-1833-452b-b367-54fd56b58eb9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0ef8bd50-88d5-49cf-8af1-d06568a88810",
+    "target": "6ba54bac-c2c4-4c35-9645-e3a20cd8be28",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A prisão de Aldric por traição abre caminho para a nomeação segura de Liora como regente."
+   },
+   {
+    "source": "6ba54bac-c2c4-4c35-9645-e3a20cd8be28",
+    "target": "e33d91ec-23f1-48fc-8217-213b8cdbefd5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6ba54bac-c2c4-4c35-9645-e3a20cd8be28",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6ba54bac-c2c4-4c35-9645-e3a20cd8be28",
+    "target": "13712a6b-966b-420b-8f74-856eb0251258",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A nomeação como regente dá a Liora autoridade para deliberar sobre as pendências da coroa e do reino."
+   },
+   {
+    "source": "13712a6b-966b-420b-8f74-856eb0251258",
+    "target": "68c48214-ee62-48c0-aa2d-b6ac0c88b8e9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "13712a6b-966b-420b-8f74-856eb0251258",
+    "target": "fd56006b-1f7d-49f4-917b-767886e1ebc7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

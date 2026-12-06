@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c19-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Diogo sabe que Kátia já o procura com a bandeira, mas o texto não mostra como ele soube disso enquanto estava no banheiro."
+  },
+  {
+   "paragraph": 8,
+   "type": "C",
+   "justification": "A fisgada ocorre no joelho esquerdo, embora o joelho machucado examinado no §3 fosse o direito; não se apresenta uma causa para a dor no outro joelho."
+  }
+ ]
+}

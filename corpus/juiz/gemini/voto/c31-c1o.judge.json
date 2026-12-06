@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c31-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "C",
+   "justification": "As portas fecham e isolam a ponte, mas Juarez e Sônia entram em seguida sem que o texto mostre como atravessaram o bloqueio; o cortador de Juarez não é mostrado abrindo passagem."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Íris e Gregório restauram a rota pelos comandos da ponte, embora Sônia tenha cortado a energia dos controles primários no §7 e o texto não mostre sua restauração; fica a dúvida se usaram outros controles."
+  }
+ ]
+}

@@ -1,0 +1,1001 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "p02-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Na casa da Rua das Acácias, em Ouro Preto, Helena prepara a venda do imóvel onde criou os filhos, marcada para sábado. Antes de morrer, o marido dela, Otávio, deixou com o filho Rodrigo uma carta em que reconhece Tomás, o caseiro da casa, como seu filho. Helena e Tomás não sabem da carta. Rodrigo e a irmã, Júlia, não se falam desde que ela deixou de pagar um empréstimo que ele lhe fez. Júlia é quem mais insiste na venda, e Tomás mora nos fundos da casa há vinte anos",
+ "genre": "",
+ "detail": "",
+ "entities": [
+  {
+   "id": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+   "name": "Helena",
+   "entity_type": "character"
+  },
+  {
+   "id": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+   "name": "Rodrigo",
+   "entity_type": "character"
+  },
+  {
+   "id": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+   "name": "Júlia",
+   "entity_type": "character"
+  },
+  {
+   "id": "9b4009ca-3198-400c-981a-692dd7e49187",
+   "name": "Tomás",
+   "entity_type": "character"
+  },
+  {
+   "id": "e8d3ed98-dc36-4aa9-8532-35fb46cf8e47",
+   "name": "Otávio",
+   "entity_type": "character"
+  },
+  {
+   "id": "adf14c67-16f7-48b7-a6d2-2db609247099",
+   "name": "Casa da Rua das Acácias",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "82cdc012-57a2-4896-bd1d-d3ac6bf45039",
+   "name": "Carta de Otávio",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+ "events": [
+  {
+   "event_id": "9b4eae8f-2cc2-496b-8d4a-23474fd19863",
+   "prose": "Rodrigo entrou na Casa da Rua das Acácias sentindo o peso do papel dobrado no bolso, determinado a tirar a história a limpo. Encontrou a mãe e a irmã reunidas na sala, que se calaram assim que ele se aproximou com a mão repousada sobre a Carta de Otávio. O ressentimento que guardava por Júlia transpareceu no olhar tenso que lançou a ambas, ciente da dívida que a irmã tinha com ele. Sem hesitar, ele tirou a correspondência e encarou as duas para questioná-las: — Vocês precisam me explicar agora mesmo o que significa essa venda pelas minhas costas. Júlia o encarou de volta com desconfiança evidente, cruzou os braços e assumiu uma postura de desafio contra ele, deixando claro que os dois estavam em lados opostos daquela disputa."
+  },
+  {
+   "event_id": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+   "prose": "Rodrigo desdobrou as folhas da Carta de Otávio com um movimento brusco e estendeu o papel diante da mãe e da irmã, expondo as linhas que revelavam quem era o verdadeiro pai de Tomás. A revelação atingiu a sala em cheio, transformando a hesitação de Helena em um olhar duro e desconfiado contra o filho. Diante do choque das duas, ele não recuou e se colocou abertamente contra a mãe: — Vocês vão cancelar essa venda agora mesmo, ou essa história inteira vem a público. Helena ergueu o queixo, assumindo uma postura fria de confronto direto que rompeu qualquer entendimento prévio entre os dois. Ao ver a mãe cerrar fileiras ao lado de Júlia contra ele, Rodrigo sustentou a exigência, certo de que a disputa pela casa havia se tornado declarada."
+  },
+  {
+   "event_id": "0653ac58-a263-4f5c-9285-63e04b1bfa73",
+   "prose": "Helena fitou as folhas estendidas com desprezo e deu um passo à frente, tomada por um profundo rancor contra o filho diante daquela chantagem. Em vez de ceder, ela apontou para a correspondência e acusou Rodrigo com a voz cortante: — Você mesmo forjou essa carta patética só para tentar impedir o que é nosso por direito. Em seguida, ela se voltou para a filha e pousou a mão com firmeza sobre o ombro de Júlia, selando um pacto silencioso de mútua cumplicidade entre as duas. Júlia assentiu, unindo forças abertamente com a mãe naquela disputa contra o irmão. Virando-se de volta para Rodrigo, Helena reafirmou a decisão irredutível: — A venda está mantida para sábado, e nós duas vamos até o fim com esse negócio, quer você queira ou não."
+  },
+  {
+   "event_id": "bea079c3-b85a-420d-bd43-0363ff9f4934",
+   "prose": "Júlia deu um passo à frente e tomou as folhas das mãos do irmão, fitando os traços da caligrafia sob a luz da sala. Os olhos dela percorreram as linhas com atenção crescente até que ela reconheceu, com sobressalto, a letra inconfundível do pai. O impacto da constatação a fez recuar um passo, afastando-se do contato de Helena enquanto baixava o papel. Olhando da mãe para o documento, a certeza anterior deu lugar à dúvida e ela hesitou diante do negócio planejado. Sem sustentar a postura incondicional que assumira ao lado de Helena, ela rompeu o silêncio para frear a decisão: — Espere, mãe... nós não podemos seguir em frente com essa venda antes de esclarecer isso."
+  },
+  {
+   "event_id": "ef428b56-9e81-4638-ac79-0588a28283bc",
+   "prose": "Ao ouvir a discussão acalorada, Tomás entrou na sala da Casa da Rua das Acácias e estacou diante do grupo tenso. Seus olhos recaíram sobre as folhas abaixadas na mão de Júlia, e bastou ler algumas linhas do documento para compreender a verdade estarrecedora a respeito de sua própria paternidade. Sentindo uma mágoa profunda se erguer contra a mulher a quem sempre obedecera, ele deu passos decididos na direção dela, rompendo qualquer submissão para enfrentá-la de igual para igual. Sustentando um olhar firme e endurecido pela rivalidade que acabava de nascer, Tomás confrontou Helena com a voz carregada de revolta: — Como a senhora teve coragem de esconder isso de mim durante vinte anos de silêncio? Diante da pergunta, a autoridade de Helena vacilou enquanto ele exigia uma resposta, recusando-se a voltar a ser o mesmo subordinado de antes."
+  },
+  {
+   "event_id": "bf6dfe93-1f24-4b95-8e44-3876ab79ed3e",
+   "prose": "Helena ergueu o queixo diante dos três e encarou a afronta de Tomás com um ressentimento amargo, tratando-o a partir daquele instante como um adversário declarado. Olhando firmemente para Tomás, Rodrigo e Júlia, ela quebrou a postura defensiva e admitiu a verdade sem qualquer constrangimento na voz: — Eu sempre soube da infidelidade de Otávio, desde o primeiro instante. Em seguida, apontou para as paredes ao redor com frieza calculada, deixando claro que a descoberta não mudaria nada entre eles: — Mas você não vai colocar as mãos em um único centímetro desta casa, Tomás; nada aqui pertence ou pertencerá a você. Ao escutar a fria confissão da mãe sobre a traição que escondera por tanto tempo, Júlia recuou mais um passo, encarando-a com uma desconfiança profunda que desfez o que restava da cumplicidade entre as duas. Diante da recusa categórica, a cisão se instalou de vez na sala da Casa da Rua das Acácias, onde Helena se fechou em sua intransigência contra as reivindicações do rapaz."
+  },
+  {
+   "event_id": "8820d6d4-cdef-4d2a-bc0f-b0471fe46d7b",
+   "prose": "Júlia respirou fundo e deu um passo para o lado de Tomás, colocando-se deliberadamente entre ele e Helena. Com os olhos fixos na mãe, ela soltou os papéis sobre a mesa mais próxima e cruzou os braços em sinal de recusa definitiva. Rompendo os laços que a prendiam às ordens maternas, ela ergueu a voz com firmeza na sala da Casa da Rua das Acácias: — Eu não vou assinar autorização de venda nenhuma, mãe. Em seguida, voltou-se para o irmão recém-descoberto, estendendo-lhe a mão para selar a nova união diante de todos: — Se esta casa tiver que ser dividida, Tomás, você terá a sua parte legítima e eu estarei ao seu lado para garantir isso. Diante daquela declaração explícita de rivalidade, o silêncio pesado caiu sobre a sala, consolidando o rompimento irrevogável entre mãe e filha."
+  },
+  {
+   "event_id": "cc556ca9-165a-4ae4-b768-4b4622841334",
+   "prose": "Rodrigo deu um passo à frente no centro da sala e estendeu a Carta de Otávio, pousando o papel com firmeza nas mãos de Tomás. Em seguida, percorreu o olhar entre a irmã e o recém-chegado, quebrando a distância que até então mantivera em relação a ambos. Com a voz determinada e sem hesitação, ele lançou a proposta para consolidar uma resistência conjunta: — Nós três precisamos agir juntos em uma frente jurídica comum para anular de vez essa venda da casa. Júlia assentiu prontamente diante da sugestão, e Tomás segurou o documento com força, concordando em unir forças com o irmão para enfrentar o litígio que se desenhava. Diante da ameaça compartilhada, os três irmãos fecharam um pacto silencioso na Casa da Rua das Acácias, alinhando suas forças para travar a batalha legal que viria."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e8d3ed98-dc36-4aa9-8532-35fb46cf8e47",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "adf14c67-16f7-48b7-a6d2-2db609247099",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "82cdc012-57a2-4896-bd1d-d3ac6bf45039",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "9b4eae8f-2cc2-496b-8d4a-23474fd19863",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Rodrigo chega à Casa da Rua das Acácias com a Carta de Otávio no bolso para confrontar Helena e Júlia sobre a venda"
+   },
+   {
+    "id": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Rodrigo revela a Carta de Otávio diante de Helena e Júlia na sala da Casa da Rua das Acácias, expondo a paternidade de Tomás e exigindo a suspensão da venda."
+   },
+   {
+    "id": "0653ac58-a263-4f5c-9285-63e04b1bfa73",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Helena acusa Rodrigo de forjar a Carta de Otávio para impedir a venda e reafirma que manterá o negócio marcado para sábado com o apoio de Júlia."
+   },
+   {
+    "id": "bea079c3-b85a-420d-bd43-0363ff9f4934",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Júlia examina a caligrafia na Carta de Otávio, reconhece a letra do pai e hesita em prosseguir com a venda, rompendo a concordância irrestrita com Helena."
+   },
+   {
+    "id": "ef428b56-9e81-4638-ac79-0588a28283bc",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Tomás entra na sala da Casa da Rua das Acácias ao ouvir a discussão e descobre o conteúdo da carta sobre sua paternidade, confrontando Helena sobre os vinte anos de silêncio."
+   },
+   {
+    "id": "bf6dfe93-1f24-4b95-8e44-3876ab79ed3e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Helena admite diante de Tomás, Rodrigo e Júlia que sempre soube da infidelidade de Otávio, mas recusa-se a ceder qualquer parte da Casa da Rua das Acácias a Tomás."
+   },
+   {
+    "id": "8820d6d4-cdef-4d2a-bc0f-b0471fe46d7b",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Júlia se recusa a assinar a autorização de venda e declara apoio a Tomás na partilha da Casa da Rua das Acácias, rompendo com Helena."
+   },
+   {
+    "id": "cc556ca9-165a-4ae4-b768-4b4622841334",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Rodrigo entrega a Carta de Otávio nas mãos de Tomás e propõe a Júlia e ao irmão uma frente jurídica comum para anular a venda da Casa da Rua das Acácias."
+   }
+  ],
+  "edges": [
+   {
+    "source": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "0653ac58-a263-4f5c-9285-63e04b1bfa73",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0653ac58-a263-4f5c-9285-63e04b1bfa73",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "bea079c3-b85a-420d-bd43-0363ff9f4934",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "8820d6d4-cdef-4d2a-bc0f-b0471fe46d7b",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "target": "e8d3ed98-dc36-4aa9-8532-35fb46cf8e47",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "target": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "bf6dfe93-1f24-4b95-8e44-3876ab79ed3e",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "target": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "bf6dfe93-1f24-4b95-8e44-3876ab79ed3e",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "target": "e8d3ed98-dc36-4aa9-8532-35fb46cf8e47",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9b4eae8f-2cc2-496b-8d4a-23474fd19863",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "cc556ca9-165a-4ae4-b768-4b4622841334",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "target": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "target": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "cc556ca9-165a-4ae4-b768-4b4622841334",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "0653ac58-a263-4f5c-9285-63e04b1bfa73",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "bea079c3-b85a-420d-bd43-0363ff9f4934",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "bf6dfe93-1f24-4b95-8e44-3876ab79ed3e",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "8820d6d4-cdef-4d2a-bc0f-b0471fe46d7b",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "e8d3ed98-dc36-4aa9-8532-35fb46cf8e47",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9b4eae8f-2cc2-496b-8d4a-23474fd19863",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "cc556ca9-165a-4ae4-b768-4b4622841334",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "target": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "8820d6d4-cdef-4d2a-bc0f-b0471fe46d7b",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "target": "e8d3ed98-dc36-4aa9-8532-35fb46cf8e47",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "cc556ca9-165a-4ae4-b768-4b4622841334",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "ef428b56-9e81-4638-ac79-0588a28283bc",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "ef428b56-9e81-4638-ac79-0588a28283bc",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "ef428b56-9e81-4638-ac79-0588a28283bc",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "e8d3ed98-dc36-4aa9-8532-35fb46cf8e47",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e8d3ed98-dc36-4aa9-8532-35fb46cf8e47",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "father_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e8d3ed98-dc36-4aa9-8532-35fb46cf8e47",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "father_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e8d3ed98-dc36-4aa9-8532-35fb46cf8e47",
+    "target": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "father_of",
+    "axis": "kinship",
+    "reason_event": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "2dc98753-e632-4fb5-9b35-63c6fd12f015",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9b4eae8f-2cc2-496b-8d4a-23474fd19863",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9b4eae8f-2cc2-496b-8d4a-23474fd19863",
+    "target": "adf14c67-16f7-48b7-a6d2-2db609247099",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9b4eae8f-2cc2-496b-8d4a-23474fd19863",
+    "target": "82cdc012-57a2-4896-bd1d-d3ac6bf45039",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9b4eae8f-2cc2-496b-8d4a-23474fd19863",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9b4eae8f-2cc2-496b-8d4a-23474fd19863",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9b4eae8f-2cc2-496b-8d4a-23474fd19863",
+    "target": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Rodrigo chegou à casa munido da carta com o objetivo de confrontar Helena e Júlia sobre a venda."
+   },
+   {
+    "source": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+    "target": "82cdc012-57a2-4896-bd1d-d3ac6bf45039",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+    "target": "0653ac58-a263-4f5c-9285-63e04b1bfa73",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação da carta por Rodrigo provoca a reação defensiva e de rejeição imediata de Helena."
+   },
+   {
+    "source": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+    "target": "bea079c3-b85a-420d-bd43-0363ff9f4934",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Rodrigo colocou a carta diante da família na sala."
+   },
+   {
+    "source": "739a52c7-51db-4ead-987c-c8d29baf61cf",
+    "target": "ef428b56-9e81-4638-ac79-0588a28283bc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A carta deixada à vista sobre a mesa possibilita a Tomás tomar conhecimento da revelação."
+   },
+   {
+    "source": "0653ac58-a263-4f5c-9285-63e04b1bfa73",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0653ac58-a263-4f5c-9285-63e04b1bfa73",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0653ac58-a263-4f5c-9285-63e04b1bfa73",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0653ac58-a263-4f5c-9285-63e04b1bfa73",
+    "target": "82cdc012-57a2-4896-bd1d-d3ac6bf45039",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0653ac58-a263-4f5c-9285-63e04b1bfa73",
+    "target": "bea079c3-b85a-420d-bd43-0363ff9f4934",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A insistência de Helena em tratar a carta como falsificação leva Júlia a verificar o documento por si mesma."
+   },
+   {
+    "source": "bea079c3-b85a-420d-bd43-0363ff9f4934",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bea079c3-b85a-420d-bd43-0363ff9f4934",
+    "target": "82cdc012-57a2-4896-bd1d-d3ac6bf45039",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bea079c3-b85a-420d-bd43-0363ff9f4934",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bea079c3-b85a-420d-bd43-0363ff9f4934",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bea079c3-b85a-420d-bd43-0363ff9f4934",
+    "target": "ef428b56-9e81-4638-ac79-0588a28283bc",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A discussão e a constatação da caligrafia por Júlia atraem Tomás dos fundos para o interior da sala."
+   },
+   {
+    "source": "bea079c3-b85a-420d-bd43-0363ff9f4934",
+    "target": "8820d6d4-cdef-4d2a-bc0f-b0471fe46d7b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Júlia já havia reconhecido a caligrafia do pai e vacilado em relação à venda da casa."
+   },
+   {
+    "source": "ef428b56-9e81-4638-ac79-0588a28283bc",
+    "target": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ef428b56-9e81-4638-ac79-0588a28283bc",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ef428b56-9e81-4638-ac79-0588a28283bc",
+    "target": "82cdc012-57a2-4896-bd1d-d3ac6bf45039",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ef428b56-9e81-4638-ac79-0588a28283bc",
+    "target": "bf6dfe93-1f24-4b95-8e44-3876ab79ed3e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto direto de Tomás sobre o segredo da paternidade força Helena a admitir o que sabia."
+   },
+   {
+    "source": "bf6dfe93-1f24-4b95-8e44-3876ab79ed3e",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bf6dfe93-1f24-4b95-8e44-3876ab79ed3e",
+    "target": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bf6dfe93-1f24-4b95-8e44-3876ab79ed3e",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bf6dfe93-1f24-4b95-8e44-3876ab79ed3e",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bf6dfe93-1f24-4b95-8e44-3876ab79ed3e",
+    "target": "8820d6d4-cdef-4d2a-bc0f-b0471fe46d7b",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A admissão intransigente de Helena em negar qualquer direito a Tomás leva Júlia a romper de vez com a mãe e defender o irmão recém-reconhecido."
+   },
+   {
+    "source": "8820d6d4-cdef-4d2a-bc0f-b0471fe46d7b",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8820d6d4-cdef-4d2a-bc0f-b0471fe46d7b",
+    "target": "ec177ce6-4d84-4d63-a30a-d8af33bd6f88",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8820d6d4-cdef-4d2a-bc0f-b0471fe46d7b",
+    "target": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8820d6d4-cdef-4d2a-bc0f-b0471fe46d7b",
+    "target": "adf14c67-16f7-48b7-a6d2-2db609247099",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8820d6d4-cdef-4d2a-bc0f-b0471fe46d7b",
+    "target": "cc556ca9-165a-4ae4-b768-4b4622841334",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa de Júlia em assinar a venda e seu apoio a Tomás abrem caminho para Rodrigo se aliar aos irmãos contra a venda de Helena."
+   },
+   {
+    "source": "cc556ca9-165a-4ae4-b768-4b4622841334",
+    "target": "032e8d4b-8114-4c09-b8c4-8b7d81f7757a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "cc556ca9-165a-4ae4-b768-4b4622841334",
+    "target": "9b4009ca-3198-400c-981a-692dd7e49187",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "cc556ca9-165a-4ae4-b768-4b4622841334",
+    "target": "ecea7295-a846-4f6a-a779-590ca8d25ce8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "cc556ca9-165a-4ae4-b768-4b4622841334",
+    "target": "82cdc012-57a2-4896-bd1d-d3ac6bf45039",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

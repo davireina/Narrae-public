@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c33-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Daiane intercepta Alan para impedir o envio das instruções confidenciais, mas o texto não mostra como ela soube da lista entregue a ele em particular no §3; é possível que tenha deduzido algo, mas isso não é mostrado."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Moisés diz que Daiane alertou Alan, embora no §5 Alan tenha falado da peça falsificada sem revelar quem o informou."
+  }
+ ]
+}

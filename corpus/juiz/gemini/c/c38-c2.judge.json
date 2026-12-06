@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c38-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "E",
+   "justification": "Plínio afirma que o usuário de Neusa fez o acesso, mas a premissa diz que ele não sabia quem o fez, e o texto não mostra que o relatório identificava o usuário."
+  },
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Ulisses ameaça revelar a crise de oxigênio, embora a premissa diga que apenas Abraão sabia dela e não a tivesse contado a ninguém."
+  }
+ ]
+}

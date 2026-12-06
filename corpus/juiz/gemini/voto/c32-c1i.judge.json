@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c32-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Fábio afirma conhecer a manipulação do vídeo para excluí-lo da herança, mas a premissa atribui esse segredo a Regina e Cecília e nada mostra que ele o descobriu."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Cecília afirma que Fábio obteve uma cópia bruta, mas Renan lhe disse apenas que ele fugiu com dados criptografados da diretoria (§6)."
+  }
+ ]
+}

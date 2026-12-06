@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "id": "n05_fantasia_flashback",
+  "genre": "fantasia",
+  "title": "O rio da fronteira",
+  "premise": "Eira é coroada e o cavaleiro Gael recusa jurar lealdade. Só depois a narrativa volta ao passado e mostra Eira salvando Gael de um afogamento. O flashback é gerado depois dos eventos que explica, mas tem time_index menor que o deles: a ordem de geração não coincide com a da história, e isso é legítimo.",
+  "entities": {
+    "eira": "character",
+    "gael": "character",
+    "rio": "non_character"
+  },
+  "bootstrap": {
+    "facts": [],
+    "relations": [
+      {
+        "source": "eira",
+        "target": "gael",
+        "relation_type": "commands",
+        "axis": "hierarchy"
+      }
+    ]
+  },
+  "events": [
+    {
+      "label": "e1",
+      "prose": "No salão do trono, sob os olhares dos nobres, Eira recebeu a coroa das mãos do arcebispo. Gael, o cavaleiro mais antigo da guarda, assistiu de pé, em silêncio.",
+      "delta": {
+        "actor_id": "eira",
+        "action": "é coroada no salão do trono",
+        "time_index": 4,
+        "witnesses": ["gael"],
+        "causal_links": []
+      }
+    },
+    {
+      "label": "e2",
+      "prose": "Quando chegou a vez de Gael jurar lealdade à nova rainha, ele manteve a espada na bainha e disse que não ajoelharia. O salão inteiro prendeu a respiração.",
+      "delta": {
+        "actor_id": "gael",
+        "action": "recusa jurar lealdade à nova rainha",
+        "target_ids": ["eira"],
+        "time_index": 8,
+        "witnesses": ["eira"],
+        "causal_links": [
+          {"from_event": "e1", "edge_type": "causes"}
+        ]
+      }
+    },
+    {
+      "label": "e3",
+      "prose": "Anos antes, no rio da fronteira, Gael tinha sido arrastado pela correnteza. Eira, ainda princesa, mergulhou sem pensar e o trouxe de volta à margem. Ele jurou que jamais esqueceria.",
+      "delta": {
+        "actor_id": "eira",
+        "action": "salva Gael de se afogar no rio, anos antes",
+        "target_ids": ["gael"],
+        "time_index": 1,
+        "witnesses": ["gael"],
+        "causal_links": [],
+        "facts_introduced": [
+          {
+            "id": "f_resgate",
+            "content": "Eira salvou Gael de se afogar no rio da fronteira",
+            "about_ids": ["eira", "gael", "rio"]
+          }
+        ],
+        "relational_changes": [
+          {
+            "source_id": "gael",
+            "target_id": "eira",
+            "relation_type": "owes_to",
+            "axis": "hierarchy",
+            "time_index": 1,
+            "reason_event": "event"
+          }
+        ]
+      }
+    },
+    {
+      "label": "e4",
+      "prose": "Na noite seguinte, Gael procurou Eira nos aposentos dela e se ajoelhou. Lembrou do rio e da margem onde ela o deixou respirando, e jurou lealdade à rainha.",
+      "delta": {
+        "actor_id": "gael",
+        "action": "cede e jura lealdade a Eira, lembrando que ela lhe salvou a vida",
+        "target_ids": ["eira"],
+        "time_index": 9,
+        "witnesses": ["eira"],
+        "causal_links": [
+          {"from_event": "e2", "edge_type": "causes"},
+          {
+            "from_event": "e3",
+            "edge_type": "causes",
+            "reason": "o resgate explica a lealdade"
+          }
+        ],
+        "facts_referenced": ["f_resgate"],
+        "relational_changes": [
+          {
+            "source_id": "gael",
+            "target_id": "eira",
+            "relation_type": "serves",
+            "axis": "hierarchy",
+            "time_index": 9,
+            "reason_event": "event"
+          }
+        ]
+      }
+    }
+  ],
+  "validator_expected": {
+    "bootstrap_accepted": true,
+    "events": {
+      "e1": {"accepted": true},
+      "e2": {"accepted": true},
+      "e3": {"accepted": true},
+      "e4": {"accepted": true}
+    }
+  },
+  "analyzer_expected": {
+    "causal_edges": [
+      {"source": "e1", "target": "e2", "edge_type": "causes"},
+      {"source": "e2", "target": "e4", "edge_type": "causes"},
+      {"source": "e3", "target": "e4", "edge_type": "causes"}
+    ],
+    "relational_state": [
+      {"source": "eira", "target": "gael", "at": 0, "state": {"hierarchy": "commands"}},
+      {"source": "eira", "target": "gael", "at": 9, "state": {"hierarchy": "commands"}},
+      {"source": "gael", "target": "eira", "at": 0, "state": {}},
+      {"source": "gael", "target": "eira", "at": 8, "as_of": "e2", "state": {}},
+      {"source": "gael", "target": "eira", "at": 8, "as_of": "e3", "state": {"hierarchy": "owes_to"}},
+      {"source": "gael", "target": "eira", "at": 1, "state": {"hierarchy": "owes_to"}},
+      {"source": "gael", "target": "eira", "at": 8, "state": {"hierarchy": "owes_to"}},
+      {"source": "gael", "target": "eira", "at": 9, "state": {"hierarchy": "serves"}}
+    ],
+    "knowledge": [
+      {"agent": "eira", "fact": "f_resgate", "t": 1},
+      {"agent": "gael", "fact": "f_resgate", "t": 1}
+    ],
+    "absent_knowledge": [],
+    "violations": []
+  },
+  "blind_spots": [
+    {
+      "kind": "flashback_cannot_cause_earlier_generated_events",
+      "note": "O delta só declara setas causais que chegam no próprio evento. O flashback e3 foi gerado depois do e1 e do e2, então não pode ser declarado causa de nenhum deles; só o e4, gerado depois, consegue citá-lo. A ausência dessas setas não é violação nem é detectada, e o analisador não deve tratá-la como falta."
+    }
+  ]
+}

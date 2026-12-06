@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c34-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Mirela age para impedir que Arthur seja desmascarado, embora a premissa não diga que ela sabe das gravações e o texto não mostre que ela descobriu isso."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Valéria é apresentada como alguém que finge estar pronta para ceder e sustenta o blefe, embora a premissa diga que só Mirela sabe que a proposta é um blefe."
+  }
+ ]
+}

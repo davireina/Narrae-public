@@ -1,0 +1,1750 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c29-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No laboratório da cratera Jezero, em Marte, o relatório final da missão é enviado à Terra em três dias. O biólogo Saulo e sua assistente, Tainá, sabem que encontraram microfósseis numa amostra de rocha e esconderam o achado até poderem publicá-lo. Lázaro, representante da empresa que financia a base, sabe que a empresa fechará a base se houver sinal de vida, para evitar a quarentena; só ele sabe disso. A diretora Agnes sabe que uma amostra sumiu do inventário, mas não qual nem quem a tirou.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+   "name": "Saulo",
+   "entity_type": "character"
+  },
+  {
+   "id": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+   "name": "Tainá",
+   "entity_type": "character"
+  },
+  {
+   "id": "7e701a55-7f8a-4b97-aebb-850606fc7614",
+   "name": "Lázaro",
+   "entity_type": "character"
+  },
+  {
+   "id": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+   "name": "Agnes",
+   "entity_type": "character"
+  },
+  {
+   "id": "fe777994-ed9d-4ac5-8dd2-04928a1879e7",
+   "name": "laboratório da cratera Jezero",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+   "name": "amostra com microfósseis",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "5ad67be7-224d-4928-8f64-bb15d66fd977",
+   "name": "empresa financiadora",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "90273153-4a01-4eac-b87b-455228b9c994",
+   "name": "relatório final da missão",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "f22d8fd1-d5aa-40ff-bb58-0de77edb715c",
+ "events": [
+  {
+   "event_id": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+   "prose": "No laboratório da cratera Jezero, Agnes chamou Saulo à sua frente com uma postura rígida de comando. Sem esconder a desconfiança que agora nutria por ele, ela confrontou o subordinado sobre a falta registrada nos registros oficiais. — Uma amostra não identificada desapareceu do inventário oficial e o relatório final da missão está programado para ser transmitido à Terra em três dias — afirmou ela com firmeza, encarando-o nos olhos. Diante do silêncio do colega, Agnes formalizou sua exigência sem abrir margem para evasivas. — Quero explicações formais sobre esse sumiço e ordeno que você realize uma auditoria completa para localizar essa amostra antes do fechamento do relatório — sentenciou a comandante."
+  },
+  {
+   "event_id": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+   "prose": "Saulo afastou-se de Agnes e procurou Tainá em um canto reservado do laboratório para falar em segredo. Com a voz contida para não atrair atenção, ele relatou a exigência que acabara de receber de sua superior. — Agnes me ordenou formalmente que eu realize uma auditoria e localize a amostra desaparecida antes do fechamento do relatório da missão — revelou ele, encarando a aliada. Diante da urgência do prazo, Saulo propôs acelerarem a preparação do artigo científico antes que a auditoria os descubra. Em meio àquela pressão compartilhada, uma confiança mútua se consolidou entre os dois pesquisadores, que concordaram em manter o material oculto e finalizar o trabalho a tempo."
+  },
+  {
+   "event_id": "a235e77b-cd9b-4464-a1f8-9aedf41188eb",
+   "prose": "Pouco depois, Lázaro interceptou Agnes ainda no laboratório da cratera Jezero, adotando um tom incisivo para enquadrar a comandante. Sem rodeios, ele confrontou a pesquisadora sobre o andamento dos trabalhos e fixou sua cobrança diante do prazo iminente. — Exijo que você garanta a integridade absoluta do inventário antes da transmissão do relatório final à Terra — declarou ele, encarando-a com severidade. Antes de se afastar, Lázaro lançou uma ameaça velada que deixou clara a gravidade da situação: — Qualquer anomalia não resolvida nesses registros custará o financiamento de toda a nossa operação. Diante daquela pressão direta e das insinuações financeiras, Agnes passou a nutrir uma profunda desconfiança em relação a Lázaro."
+  },
+  {
+   "event_id": "aafee61e-34cf-4b1a-aa39-31ae389cfd51",
+   "prose": "Movida pela desconfiança e pela urgência em resolver a pendência do inventário, Agnes dirigiu-se até a bancada de trabalho de Saulo no laboratório da cratera Jezero. Ela começou a revistar minuciosamente os arquivos e gavetas do subordinado, decidida a descobrir o paradeiro do material sumido. Entre os pertences dele, a comandante deparou-se com anotações confidenciais detalhadas a respeito da análise de microfósseis. Ao ler os papéis, Agnes comprovou que a amostra desaparecida continha fósseis microscópicos marcianos e vinha sendo analisada em absoluto segredo. Diante daquela evidência de dissimulação deliberada, qualquer laço restante se rompeu, e Agnes passou a enxergar Saulo como um verdadeiro rival em sua missão."
+  },
+  {
+   "event_id": "59155094-d6fd-4912-a48b-63621b969edb",
+   "prose": "Com as anotações confiscadas em mãos, Agnes avançou em direção a Saulo no laboratório da cratera Jezero para confrontá-lo diretamente. Ela ergueu os papéis diante do subordinado, revelando que havia descoberto a análise clandestina dos microfósseis marcianos. — Encontrei suas anotações sobre esses microfósseis e exijo a entrega imediata da amostra que você ocultou — ordenou a comandante com firmeza incontestável. Diante daquela cobrança direta, o ressentimento de Agnes pelo subordinado transpareceu abertamente, consolidando entre eles uma rivalidade irreversível que Saulo agora compartilhava."
+  },
+  {
+   "event_id": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+   "prose": "Saulo sustentou o olhar de Agnes sem recuar um milímetro diante das anotações expostas. Em vez de acatar a determinação da comandante, ele cruzou os braços e negou categoricamente a devolução do material no laboratório da cratera Jezero. — Não vou entregar a amostra com microfósseis, pois a posse dela é prerrogativa científica exclusiva da minha equipe — declarou ele com firmeza, rompendo de vez a subordinação hierárquica que devia a ela. A recusa formal desafiou abertamente a autoridade de Agnes no local, consolidando no pesquisador uma profunda desconfiança em relação às intenções da comandante."
+  },
+  {
+   "event_id": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+   "prose": "A expressão de Agnes endureceu de imediato diante da recusa acintosa de Saulo no laboratório da cratera Jezero. Sem hesitar perante o desafio aberto, a comandante exerceu sua autoridade para punir a quebra de protocolo. — Você está formalmente destituído de suas funções neste laboratório e confinado aos seus aposentos por insubordinação — declarou ela em tom ríspido e irrevogável. Com a perda do cargo de chefia científica, Saulo deixou de exercer qualquer comando sobre Tainá e a equipe de pesquisa. Diante do rival agora destituído, Agnes apontou firmemente para a saída, exigindo o cumprimento imediato do confinamento."
+  },
+  {
+   "event_id": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+   "prose": "Ainda no laboratório da cratera Jezero, Agnes caminhou decidida até a bancada onde Tainá trabalhava para confrontá-la diretamente. Fazendo valer sua autoridade sobre a subordinada, a comandante não hesitou em fazer cobranças ríspidas sobre o material desaparecido. — Diga-me agora mesmo onde está a amostra com microfósseis que Saulo escondeu e entregue-a imediatamente, ou sofrerá uma punição semelhante à dele — ordenou Agnes em tom severo. O interrogatório agressivo gerou uma tensão palpável entre as duas pesquisadoras durante o confronto. A partir daquela exigência impositiva e da ameaça explícita de sanções, uma mútua desconfiança se instalou em definitivo entre Agnes e Tainá."
+  },
+  {
+   "event_id": "a01f441c-f189-401a-9cb0-aaae481443f2",
+   "prose": "Ameaçada pela punição iminente, Tainá vacilou diante da postura inflexível de Agnes e não sustentou a pressão exercida pela comandante. Ao ceder à exigência formal da superior, a pesquisadora rompeu a aliança que mantinha com Saulo para submeter-se de vez às ordens da comandante. — A rocha está no compartimento de contenção sob a bancada auxiliar, e os microfósseis nela comprovam a existência de vida em Marte — confessou Tainá em voz baixa, indicando o esconderijo exato no laboratório da cratera Jezero. Com o gesto de rendição, ela passou a acatar a autoridade de Agnes, entregando a localização do material que vinha ocultando."
+  },
+  {
+   "event_id": "df08481c-8a9c-41f9-b4fd-48d51c226bb3",
+   "prose": "Sem desviar o olhar desconfiado de Tainá, Agnes aproximou-se da bancada auxiliar no laboratório da cratera Jezero. A comandante abriu o compartimento de contenção indicado e retirou com firmeza a amostra de rocha que abrigava os microfósseis. Sob a vigilância silenciosa da subordinada, ela verificou a integridade do invólucro para assegurar o resgate definitivo daquele material. Em seguida, Agnes transportou a peça lacrada para o seu próprio gabinete, assumindo a custódia física e direta da descoberta sob sua inteira responsabilidade."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7e701a55-7f8a-4b97-aebb-850606fc7614",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "fe777994-ed9d-4ac5-8dd2-04928a1879e7",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "5ad67be7-224d-4928-8f64-bb15d66fd977",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "90273153-4a01-4eac-b87b-455228b9c994",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "f22d8fd1-d5aa-40ff-bb58-0de77edb715c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "4cb43808-bca5-487c-a73e-de9a6480931b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A amostra de rocha contém microfósseis que comprovam a existência de vida em Marte."
+   },
+   {
+    "id": "9179d8ab-b3f1-4040-9286-74b35c4738c5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Saulo e Tainá esconderam a amostra com microfósseis para garantir a publicação científica da descoberta antes de comunicá-la à base."
+   },
+   {
+    "id": "8ddc8923-c3e7-4838-841b-55c16f978c1e",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Uma amostra não identificada desapareceu do inventário oficial do laboratório."
+   },
+   {
+    "id": "b6f02632-b32d-4357-ad4e-0c8e56af8e70",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A empresa financiadora fechará a base e encerrará as operações se qualquer evidência de vida for confirmada, visando evitar os protocolos de quarentena."
+   },
+   {
+    "id": "ed6e5725-95f2-44e7-a6ac-e9789c9a7964",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O relatório final da missão está programado para ser transmitido à Terra em três dias."
+   },
+   {
+    "id": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "6ecd3a8c-1156-41a6-8f99-f3d2db74177b",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "1b1137e0-7aa1-4695-9a59-1d907ec576e7",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Agnes convoca Saulo e exige explicações formais sobre o desaparecimento da amostra do inventário antes do envio do relatório final."
+   },
+   {
+    "id": "9290ba8e-8ada-4a58-89c6-25c0f18e2a6c",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Agnes ordenou formalmente que Saulo realize uma auditoria e localize a amostra desaparecida antes do fechamento do relatório da missão."
+   },
+   {
+    "id": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Saulo procura Tainá em segredo no laboratório e relata a ordem de Agnes, propondo acelerar a preparação do artigo antes que a auditoria os descubra."
+   },
+   {
+    "id": "f486be05-f469-4a80-8930-a25451aa8e3f",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Saulo e Tainá decidiram manter a amostra com microfósseis oculta e antecipar os dados da publicação antes que a auditoria da diretoria localize o material."
+   },
+   {
+    "id": "a235e77b-cd9b-4464-a1f8-9aedf41188eb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Lázaro aborda Agnes na cratera Jezero e exige que ela garanta a integridade do inventário antes da transmissão do relatório final, insinuando corte de financiamento caso haja anomalias não resolvidas."
+   },
+   {
+    "id": "b48e98fb-a2f5-47e0-9909-8b8f8593ad45",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lázaro pressionou Agnes a resolver qualquer inconformidade no inventário antes do prazo de transmissão sob pena de sanções da empresa financiadora."
+   },
+   {
+    "id": "aafee61e-34cf-4b1a-aa39-31ae389cfd51",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Agnes vasculha a bancada de Saulo no laboratório da cratera Jezero e encontra anotações confidenciais sobre a análise dos microfósseis."
+   },
+   {
+    "id": "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Agnes encontrou anotações de Saulo comprovando que a amostra desaparecida contém microfósseis marcianos e está sendo analisada em segredo."
+   },
+   {
+    "id": "59155094-d6fd-4912-a48b-63621b969edb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Agnes confronta Saulo no laboratório da cratera Jezero com as anotações confiscadas e exige a entrega imediata da amostra com microfósseis."
+   },
+   {
+    "id": "8972dd70-c01c-4595-8a74-79683cd64c91",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Agnes confrontou Saulo diretamente com as anotações sobre os microfósseis e ordenou a entrega imediata da amostra escondida."
+   },
+   {
+    "id": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Saulo se recusa a entregar a amostra com microfósseis a Agnes e afirma que a posse do material é prerrogativa científica de sua equipe."
+   },
+   {
+    "id": "de913292-0d0c-4406-a473-8ac10c420027",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Saulo recusou formalmente a ordem de Agnes de entregar a amostra com microfósseis, desafiando sua autoridade no laboratório."
+   },
+   {
+    "id": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Agnes destitui Saulo de suas funções no laboratório da cratera Jezero e ordena seu confinamento aos aposentos por insubordinação."
+   },
+   {
+    "id": "f5f42380-d29a-421b-a2d7-22e67d27b7e5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Agnes destituiu formalmente Saulo da chefia científica do laboratório e ordenou seu confinamento por insubordinação."
+   },
+   {
+    "id": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Agnes procura Tainá no laboratório da cratera Jezero e exige que ela revele o paradeiro da amostra com microfósseis escondida por Saulo."
+   },
+   {
+    "id": "9a15ee5d-1f49-4df6-9ebb-79d62f8053b5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Agnes interrogou Tainá e ordenou a entrega imediata da amostra com microfósseis sob pena de punição semelhante à de Saulo."
+   },
+   {
+    "id": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Tainá cede à pressão de Agnes e revela a localização exata da amostra com microfósseis escondida no laboratório."
+   },
+   {
+    "id": "7f6a24fd-b67e-4d25-9474-8abbb2360eff",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Tainá indicou a Agnes o local onde a amostra com microfósseis estava oculta dentro do laboratório."
+   },
+   {
+    "id": "df08481c-8a9c-41f9-b4fd-48d51c226bb3",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Agnes recupera a amostra com microfósseis no esconderijo do laboratório e a coloca sob custódia direta em seu gabinete."
+   },
+   {
+    "id": "a6291f2a-56fe-4e4d-a16e-d5bcfcdf5760",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Agnes resgatou a amostra com microfósseis de seu esconderijo e assumiu sua custódia física no laboratório da cratera Jezero."
+   }
+  ],
+  "edges": [
+   {
+    "source": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "f22d8fd1-d5aa-40ff-bb58-0de77edb715c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "f22d8fd1-d5aa-40ff-bb58-0de77edb715c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+    "time_index": 2,
+    "basis_facts": [
+     "9179d8ab-b3f1-4040-9286-74b35c4738c5"
+    ]
+   },
+   {
+    "source": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "time_index": 7,
+    "basis_facts": [
+     "de913292-0d0c-4406-a473-8ac10c420027",
+     "f5f42380-d29a-421b-a2d7-22e67d27b7e5"
+    ]
+   },
+   {
+    "source": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "59155094-d6fd-4912-a48b-63621b969edb",
+    "time_index": 5,
+    "basis_facts": [
+     "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+     "8972dd70-c01c-4595-8a74-79683cd64c91"
+    ]
+   },
+   {
+    "source": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+    "time_index": 6,
+    "basis_facts": [
+     "8972dd70-c01c-4595-8a74-79683cd64c91",
+     "de913292-0d0c-4406-a473-8ac10c420027"
+    ]
+   },
+   {
+    "source": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "f22d8fd1-d5aa-40ff-bb58-0de77edb715c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "f22d8fd1-d5aa-40ff-bb58-0de77edb715c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+    "time_index": 2,
+    "basis_facts": [
+     "9179d8ab-b3f1-4040-9286-74b35c4738c5"
+    ]
+   },
+   {
+    "source": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "time_index": 9,
+    "basis_facts": [
+     "7f6a24fd-b67e-4d25-9474-8abbb2360eff"
+    ]
+   },
+   {
+    "source": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "df08481c-8a9c-41f9-b4fd-48d51c226bb3",
+    "time_index": 10,
+    "basis_facts": [
+     "7f6a24fd-b67e-4d25-9474-8abbb2360eff"
+    ]
+   },
+   {
+    "source": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+    "time_index": 8,
+    "basis_facts": [
+     "9a15ee5d-1f49-4df6-9ebb-79d62f8053b5"
+    ]
+   },
+   {
+    "source": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "time_index": 9,
+    "basis_facts": [
+     "7f6a24fd-b67e-4d25-9474-8abbb2360eff"
+    ]
+   },
+   {
+    "source": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "f22d8fd1-d5aa-40ff-bb58-0de77edb715c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+    "time_index": 1,
+    "basis_facts": [
+     "8ddc8923-c3e7-4838-841b-55c16f978c1e"
+    ]
+   },
+   {
+    "source": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "aafee61e-34cf-4b1a-aa39-31ae389cfd51",
+    "time_index": 4,
+    "basis_facts": [
+     "be159610-3c9a-451b-a6b6-b42a99ad8a8b"
+    ]
+   },
+   {
+    "source": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "59155094-d6fd-4912-a48b-63621b969edb",
+    "time_index": 5,
+    "basis_facts": [
+     "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+     "8972dd70-c01c-4595-8a74-79683cd64c91"
+    ]
+   },
+   {
+    "source": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+    "time_index": 6,
+    "basis_facts": [
+     "8972dd70-c01c-4595-8a74-79683cd64c91",
+     "de913292-0d0c-4406-a473-8ac10c420027"
+    ]
+   },
+   {
+    "source": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 5,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "time_index": 7,
+    "basis_facts": [
+     "de913292-0d0c-4406-a473-8ac10c420027",
+     "f5f42380-d29a-421b-a2d7-22e67d27b7e5"
+    ]
+   },
+   {
+    "source": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "f22d8fd1-d5aa-40ff-bb58-0de77edb715c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+    "time_index": 8,
+    "basis_facts": [
+     "be159610-3c9a-451b-a6b6-b42a99ad8a8b"
+    ]
+   },
+   {
+    "source": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "target": "7e701a55-7f8a-4b97-aebb-850606fc7614",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a235e77b-cd9b-4464-a1f8-9aedf41188eb",
+    "time_index": 3,
+    "basis_facts": [
+     "b48e98fb-a2f5-47e0-9909-8b8f8593ad45"
+    ]
+   },
+   {
+    "source": "f22d8fd1-d5aa-40ff-bb58-0de77edb715c",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4cb43808-bca5-487c-a73e-de9a6480931b",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9179d8ab-b3f1-4040-9286-74b35c4738c5",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9179d8ab-b3f1-4040-9286-74b35c4738c5",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9179d8ab-b3f1-4040-9286-74b35c4738c5",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8ddc8923-c3e7-4838-841b-55c16f978c1e",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b6f02632-b32d-4357-ad4e-0c8e56af8e70",
+    "target": "5ad67be7-224d-4928-8f64-bb15d66fd977",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b6f02632-b32d-4357-ad4e-0c8e56af8e70",
+    "target": "fe777994-ed9d-4ac5-8dd2-04928a1879e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ed6e5725-95f2-44e7-a6ac-e9789c9a7964",
+    "target": "90273153-4a01-4eac-b87b-455228b9c994",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "4cb43808-bca5-487c-a73e-de9a6480931b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "9179d8ab-b3f1-4040-9286-74b35c4738c5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "8ddc8923-c3e7-4838-841b-55c16f978c1e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "8ddc8923-c3e7-4838-841b-55c16f978c1e",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "ed6e5725-95f2-44e7-a6ac-e9789c9a7964",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "ed6e5725-95f2-44e7-a6ac-e9789c9a7964",
+    "key": 1,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "9290ba8e-8ada-4a58-89c6-25c0f18e2a6c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "f486be05-f469-4a80-8930-a25451aa8e3f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "8972dd70-c01c-4595-8a74-79683cd64c91",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "de913292-0d0c-4406-a473-8ac10c420027",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "12e875bf-4ada-4365-aaca-f6ee57abfed4",
+    "target": "f5f42380-d29a-421b-a2d7-22e67d27b7e5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "6ecd3a8c-1156-41a6-8f99-f3d2db74177b",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "6ecd3a8c-1156-41a6-8f99-f3d2db74177b",
+    "target": "4cb43808-bca5-487c-a73e-de9a6480931b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "6ecd3a8c-1156-41a6-8f99-f3d2db74177b",
+    "target": "9179d8ab-b3f1-4040-9286-74b35c4738c5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "6ecd3a8c-1156-41a6-8f99-f3d2db74177b",
+    "target": "8ddc8923-c3e7-4838-841b-55c16f978c1e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "6ecd3a8c-1156-41a6-8f99-f3d2db74177b",
+    "target": "ed6e5725-95f2-44e7-a6ac-e9789c9a7964",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "6ecd3a8c-1156-41a6-8f99-f3d2db74177b",
+    "target": "f486be05-f469-4a80-8930-a25451aa8e3f",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "6ecd3a8c-1156-41a6-8f99-f3d2db74177b",
+    "target": "9290ba8e-8ada-4a58-89c6-25c0f18e2a6c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "6ecd3a8c-1156-41a6-8f99-f3d2db74177b",
+    "target": "9a15ee5d-1f49-4df6-9ebb-79d62f8053b5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "6ecd3a8c-1156-41a6-8f99-f3d2db74177b",
+    "target": "7f6a24fd-b67e-4d25-9474-8abbb2360eff",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "6ecd3a8c-1156-41a6-8f99-f3d2db74177b",
+    "target": "a6291f2a-56fe-4e4d-a16e-d5bcfcdf5760",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "8ddc8923-c3e7-4838-841b-55c16f978c1e",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "ed6e5725-95f2-44e7-a6ac-e9789c9a7964",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "9290ba8e-8ada-4a58-89c6-25c0f18e2a6c",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "b48e98fb-a2f5-47e0-9909-8b8f8593ad45",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "8972dd70-c01c-4595-8a74-79683cd64c91",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "de913292-0d0c-4406-a473-8ac10c420027",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "f5f42380-d29a-421b-a2d7-22e67d27b7e5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "9a15ee5d-1f49-4df6-9ebb-79d62f8053b5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "7f6a24fd-b67e-4d25-9474-8abbb2360eff",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "4cb43808-bca5-487c-a73e-de9a6480931b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "b26802fe-c4e8-4ff1-b8c6-9af5e02ab08a",
+    "target": "a6291f2a-56fe-4e4d-a16e-d5bcfcdf5760",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "1b1137e0-7aa1-4695-9a59-1d907ec576e7",
+    "target": "7e701a55-7f8a-4b97-aebb-850606fc7614",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "1b1137e0-7aa1-4695-9a59-1d907ec576e7",
+    "target": "b6f02632-b32d-4357-ad4e-0c8e56af8e70",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "1b1137e0-7aa1-4695-9a59-1d907ec576e7",
+    "target": "ed6e5725-95f2-44e7-a6ac-e9789c9a7964",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "1b1137e0-7aa1-4695-9a59-1d907ec576e7",
+    "target": "b48e98fb-a2f5-47e0-9909-8b8f8593ad45",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+    "target": "8ddc8923-c3e7-4838-841b-55c16f978c1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+    "target": "8ddc8923-c3e7-4838-841b-55c16f978c1e",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+    "target": "ed6e5725-95f2-44e7-a6ac-e9789c9a7964",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+    "target": "ed6e5725-95f2-44e7-a6ac-e9789c9a7964",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+    "target": "9290ba8e-8ada-4a58-89c6-25c0f18e2a6c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+    "target": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência de Agnes faz com que Saulo alerte sua cúmplice Tainá sobre a auditoria iminente."
+   },
+   {
+    "source": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+    "target": "a235e77b-cd9b-4464-a1f8-9aedf41188eb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A cobrança de Agnes sobre o inventário alerta a fiscalização da empresa financiadora sobre possíveis irregularidades antes do envio do relatório."
+   },
+   {
+    "source": "d50e3e4d-3d88-4ab3-b0f8-4a8da565cc5c",
+    "target": "aafee61e-34cf-4b1a-aa39-31ae389cfd51",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A suspeita levantada na convocação inicial direcionou o foco da investigação de Agnes para Saulo."
+   },
+   {
+    "source": "9290ba8e-8ada-4a58-89c6-25c0f18e2a6c",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9290ba8e-8ada-4a58-89c6-25c0f18e2a6c",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9290ba8e-8ada-4a58-89c6-25c0f18e2a6c",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+    "target": "9290ba8e-8ada-4a58-89c6-25c0f18e2a6c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+    "target": "9290ba8e-8ada-4a58-89c6-25c0f18e2a6c",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+    "target": "9179d8ab-b3f1-4040-9286-74b35c4738c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+    "target": "4cb43808-bca5-487c-a73e-de9a6480931b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+    "target": "ed6e5725-95f2-44e7-a6ac-e9789c9a7964",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "472074e5-9c54-495f-8fea-c9fdd973e63c",
+    "target": "f486be05-f469-4a80-8930-a25451aa8e3f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "f486be05-f469-4a80-8930-a25451aa8e3f",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f486be05-f469-4a80-8930-a25451aa8e3f",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f486be05-f469-4a80-8930-a25451aa8e3f",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a235e77b-cd9b-4464-a1f8-9aedf41188eb",
+    "target": "7e701a55-7f8a-4b97-aebb-850606fc7614",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a235e77b-cd9b-4464-a1f8-9aedf41188eb",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a235e77b-cd9b-4464-a1f8-9aedf41188eb",
+    "target": "b6f02632-b32d-4357-ad4e-0c8e56af8e70",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a235e77b-cd9b-4464-a1f8-9aedf41188eb",
+    "target": "ed6e5725-95f2-44e7-a6ac-e9789c9a7964",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a235e77b-cd9b-4464-a1f8-9aedf41188eb",
+    "target": "b48e98fb-a2f5-47e0-9909-8b8f8593ad45",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a235e77b-cd9b-4464-a1f8-9aedf41188eb",
+    "target": "aafee61e-34cf-4b1a-aa39-31ae389cfd51",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A pressão e ameaça de sanções por Lázaro levaram Agnes a inspecionar diretamente o posto de Saulo."
+   },
+   {
+    "source": "a235e77b-cd9b-4464-a1f8-9aedf41188eb",
+    "target": "59155094-d6fd-4912-a48b-63621b969edb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A pressão de Lázaro sobre Agnes acelera sua exigência pela amostra antes do envio do relatório."
+   },
+   {
+    "source": "b48e98fb-a2f5-47e0-9909-8b8f8593ad45",
+    "target": "7e701a55-7f8a-4b97-aebb-850606fc7614",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b48e98fb-a2f5-47e0-9909-8b8f8593ad45",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b48e98fb-a2f5-47e0-9909-8b8f8593ad45",
+    "target": "5ad67be7-224d-4928-8f64-bb15d66fd977",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "aafee61e-34cf-4b1a-aa39-31ae389cfd51",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "aafee61e-34cf-4b1a-aa39-31ae389cfd51",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "aafee61e-34cf-4b1a-aa39-31ae389cfd51",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "aafee61e-34cf-4b1a-aa39-31ae389cfd51",
+    "target": "8ddc8923-c3e7-4838-841b-55c16f978c1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "aafee61e-34cf-4b1a-aa39-31ae389cfd51",
+    "target": "b48e98fb-a2f5-47e0-9909-8b8f8593ad45",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "aafee61e-34cf-4b1a-aa39-31ae389cfd51",
+    "target": "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "aafee61e-34cf-4b1a-aa39-31ae389cfd51",
+    "target": "59155094-d6fd-4912-a48b-63621b969edb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Agnes confronta Saulo após descobrir as anotações sobre microfósseis em sua bancada."
+   },
+   {
+    "source": "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "59155094-d6fd-4912-a48b-63621b969edb",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "59155094-d6fd-4912-a48b-63621b969edb",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "59155094-d6fd-4912-a48b-63621b969edb",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "59155094-d6fd-4912-a48b-63621b969edb",
+    "target": "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "59155094-d6fd-4912-a48b-63621b969edb",
+    "target": "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "59155094-d6fd-4912-a48b-63621b969edb",
+    "target": "8ddc8923-c3e7-4838-841b-55c16f978c1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "59155094-d6fd-4912-a48b-63621b969edb",
+    "target": "ed6e5725-95f2-44e7-a6ac-e9789c9a7964",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "59155094-d6fd-4912-a48b-63621b969edb",
+    "target": "b48e98fb-a2f5-47e0-9909-8b8f8593ad45",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "59155094-d6fd-4912-a48b-63621b969edb",
+    "target": "8972dd70-c01c-4595-8a74-79683cd64c91",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "59155094-d6fd-4912-a48b-63621b969edb",
+    "target": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência direta e o confronto de Agnes forçam Saulo a tomar uma posição explícita de recusa."
+   },
+   {
+    "source": "59155094-d6fd-4912-a48b-63621b969edb",
+    "target": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O confronto direto estabeleceu a quebra irreparável de subordinação."
+   },
+   {
+    "source": "8972dd70-c01c-4595-8a74-79683cd64c91",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8972dd70-c01c-4595-8a74-79683cd64c91",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8972dd70-c01c-4595-8a74-79683cd64c91",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+    "target": "8972dd70-c01c-4595-8a74-79683cd64c91",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+    "target": "4cb43808-bca5-487c-a73e-de9a6480931b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+    "target": "9179d8ab-b3f1-4040-9286-74b35c4738c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+    "target": "de913292-0d0c-4406-a473-8ac10c420027",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "705fbf9c-0a98-4b87-b0cb-7744a60cb1e5",
+    "target": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa formal e aberta de Saulo em entregar a amostra leva Agnes a aplicar sanções imediatas de comando."
+   },
+   {
+    "source": "de913292-0d0c-4406-a473-8ac10c420027",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "de913292-0d0c-4406-a473-8ac10c420027",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "de913292-0d0c-4406-a473-8ac10c420027",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "target": "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "target": "8972dd70-c01c-4595-8a74-79683cd64c91",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "target": "de913292-0d0c-4406-a473-8ac10c420027",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "target": "b48e98fb-a2f5-47e0-9909-8b8f8593ad45",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "target": "f5f42380-d29a-421b-a2d7-22e67d27b7e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "7d628f72-7c8a-4b17-8762-b7a3313ce720",
+    "target": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confinamento de Saulo sem a entrega da amostra leva Agnes a pressionar sua assistente direta."
+   },
+   {
+    "source": "f5f42380-d29a-421b-a2d7-22e67d27b7e5",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f5f42380-d29a-421b-a2d7-22e67d27b7e5",
+    "target": "c15ce3e7-723e-48da-b73e-d959d72e1da5",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f5f42380-d29a-421b-a2d7-22e67d27b7e5",
+    "target": "fe777994-ed9d-4ac5-8dd2-04928a1879e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+    "target": "be159610-3c9a-451b-a6b6-b42a99ad8a8b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+    "target": "de913292-0d0c-4406-a473-8ac10c420027",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+    "target": "f5f42380-d29a-421b-a2d7-22e67d27b7e5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+    "target": "9a15ee5d-1f49-4df6-9ebb-79d62f8053b5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0c01a9be-25fe-4156-a462-62d01157f6cd",
+    "target": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A intimação e a ameaça de punição feitas por Agnes forçam Tainá a entregar o paradeiro da amostra."
+   },
+   {
+    "source": "9a15ee5d-1f49-4df6-9ebb-79d62f8053b5",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9a15ee5d-1f49-4df6-9ebb-79d62f8053b5",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9a15ee5d-1f49-4df6-9ebb-79d62f8053b5",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "target": "9a15ee5d-1f49-4df6-9ebb-79d62f8053b5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "target": "4cb43808-bca5-487c-a73e-de9a6480931b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "target": "4cb43808-bca5-487c-a73e-de9a6480931b",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "target": "9179d8ab-b3f1-4040-9286-74b35c4738c5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "target": "7f6a24fd-b67e-4d25-9474-8abbb2360eff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a01f441c-f189-401a-9cb0-aaae481443f2",
+    "target": "df08481c-8a9c-41f9-b4fd-48d51c226bb3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Tainá revelou a localização exata da amostra escondida a Agnes."
+   },
+   {
+    "source": "7f6a24fd-b67e-4d25-9474-8abbb2360eff",
+    "target": "b0267e33-a89f-46ed-84d0-23f2732f872e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7f6a24fd-b67e-4d25-9474-8abbb2360eff",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7f6a24fd-b67e-4d25-9474-8abbb2360eff",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "df08481c-8a9c-41f9-b4fd-48d51c226bb3",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "df08481c-8a9c-41f9-b4fd-48d51c226bb3",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "df08481c-8a9c-41f9-b4fd-48d51c226bb3",
+    "target": "7f6a24fd-b67e-4d25-9474-8abbb2360eff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "df08481c-8a9c-41f9-b4fd-48d51c226bb3",
+    "target": "4cb43808-bca5-487c-a73e-de9a6480931b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "df08481c-8a9c-41f9-b4fd-48d51c226bb3",
+    "target": "a6291f2a-56fe-4e4d-a16e-d5bcfcdf5760",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a6291f2a-56fe-4e4d-a16e-d5bcfcdf5760",
+    "target": "fc886ed9-6b22-40f3-a749-cce985ccfaf1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a6291f2a-56fe-4e4d-a16e-d5bcfcdf5760",
+    "target": "9d93f6cf-eb2e-4304-9734-00f9a4e14b19",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a6291f2a-56fe-4e4d-a16e-d5bcfcdf5760",
+    "target": "fe777994-ed9d-4ac5-8dd2-04928a1879e7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

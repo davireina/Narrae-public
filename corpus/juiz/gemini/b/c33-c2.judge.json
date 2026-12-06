@@ -1,0 +1,32 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c33-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Daiane intercepta Alan para impedir o envio das instruções confidenciais, mas o §3 não mostra que ela soube da entrega da lista ou da transmissão iminente; há dúvida porque a premissa informa que ela conhece a função de Alan."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Moisés diz que Daiane alertou Alan, mas no §5 Alan contou apenas que sabia da falsificação, sem identificar sua fonte."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Benício exige a denúncia da omissão deliberada de Paula, mas a premissa não diz que ele sabia que ela conhecia e ocultava a contaminação, e o §8 não mostra Daiane lhe contando isso."
+  },
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Paula ordena o cancelamento do envio da denúncia, mas o §9 não mostra que ela soube da denúncia proposta por Benício."
+  }
+ ]
+}

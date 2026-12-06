@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c09-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Há uma possível contradição: no §9, Lourenço consolida a aliança com Custódio por uma decisão partilhada com Hermínia, mas ela reage imediatamente ao relato ordenando que ele a rejeite."
+  }
+ ]
+}

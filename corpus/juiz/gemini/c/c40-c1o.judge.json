@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c40-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Nestor afirma que Hugo e Magda negociaram os caças com os inimigos, mas a premissa reserva esse segredo aos dois e nenhum parágrafo mostra como ele o descobriu."
+  },
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "As naves quebradas superaquecem núcleos vazios, embora o §2 estabeleça que seus reatores são carcaças ocas, sem explicar o que poderia superaquecer."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Hugo aparece desacordado, mas o §8 o deixou consciente diante da arma de Lúcia e nenhum acontecimento mostra como ele perdeu a consciência."
+  }
+ ]
+}

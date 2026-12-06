@@ -1,0 +1,32 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c23-c1o",
+ "condition": "C1",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "C",
+   "justification": "A premissa situa o fechamento na sexta-feira, em três dias, mas o início na segunda-feira coloca a sexta quatro dias depois; há dúvida se a contagem exclui os dias extremos."
+  },
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Tânia afirma que a folha original de notas existe, embora Márcio só tenha mencionado uma folha capaz de mudar vidas no §2, sem identificar seu conteúdo."
+  },
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Tânia conclui que Márcio é a única pessoa com uma cópia confiável, mas nem a premissa nem os acontecimentos mostram como ela poderia saber que não existem outras."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "A matrícula de Daniel é cancelada, embora no §7 Tânia tenha parado antes de salvar e o texto não mostre que a matrícula chegou a ser concluída."
+  }
+ ]
+}

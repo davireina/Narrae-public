@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c36-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "E",
+   "justification": "Mauro exige de Lorena a cópia dos dados, mas a premissa não diz que ele sabe que ela a possui, nem mostra como ele teria descoberto isso."
+  },
+  {
+   "paragraph": 8,
+   "type": "C",
+   "justification": "O texto diz que a brecha permite a Lorena finalmente embarcar, mas o §3 já afirmou que ela e Vítor embarcaram, sem mostrar que ela saiu da aeronave."
+  }
+ ]
+}

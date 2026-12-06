@@ -1,0 +1,37 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c11-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Sabina passa a considerar Euclides rival após a denúncia, mas Fabrício não o identifica e a premissa não diz que ela conhece sua ligação com as carroças."
+  },
+  {
+   "paragraph": 4,
+   "type": "E",
+   "justification": "Sabina vai diretamente ao porão de Laura para interceptar as carroças, embora a premissa reserve o conhecimento do esquema a Bonifácio e Laura e ninguém lhe tenha revelado onde está a mercadoria."
+  },
+  {
+   "paragraph": 6,
+   "type": "C",
+   "justification": "A descoberta no porão faz Bonifácio deixar de servir a Sabina e ela perder o comando sobre ele, mas nenhum acontecimento mostrado provoca essa mudança de subordinação."
+  },
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Sabina passa a considerar Bonifácio seu rival, embora ainda não tenha descoberto seu envolvimento no esquema, conhecido por ele e Laura na premissa."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Laura afirma que Sabina encontrou armas no porão, mas no §6 não é mostrado que Laura viu a descoberta ou soube dela."
+  }
+ ]
+}

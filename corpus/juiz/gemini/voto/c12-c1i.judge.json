@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c12-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Raimundo age como se soubesse que Jacinto foi ao cais, mas a decisão de procurar Marília nas docas só é revelada pelo narrador no §5, sem que Raimundo a conheça."
+  }
+ ]
+}

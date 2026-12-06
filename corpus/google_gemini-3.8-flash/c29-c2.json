@@ -1,0 +1,849 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c29-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No laboratório da cratera Jezero, em Marte, o relatório final da missão é enviado à Terra em três dias. O biólogo Saulo e sua assistente, Tainá, sabem que encontraram microfósseis numa amostra de rocha e esconderam o achado até poderem publicá-lo. Lázaro, representante da empresa que financia a base, sabe que a empresa fechará a base se houver sinal de vida, para evitar a quarentena; só ele sabe disso. A diretora Agnes sabe que uma amostra sumiu do inventário, mas não qual nem quem a tirou.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+   "name": "Saulo",
+   "entity_type": "character"
+  },
+  {
+   "id": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+   "name": "Tainá",
+   "entity_type": "character"
+  },
+  {
+   "id": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+   "name": "Lázaro",
+   "entity_type": "character"
+  },
+  {
+   "id": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+   "name": "Agnes",
+   "entity_type": "character"
+  },
+  {
+   "id": "82c7ccb6-c6a9-4be4-8d47-d6eb0f0691b6",
+   "name": "laboratório da cratera Jezero",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "eb29ad8e-a005-4b16-9633-eec15da1ea1e",
+   "name": "amostra de rocha com microfósseis",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "efda5c63-f886-4319-90d3-dc64574bf11a",
+   "name": "relatório final da missão",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "e3161a1a-d4b3-4d67-9679-2e3544679194",
+   "name": "empresa financiadora",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "13663942-ef30-4874-b38c-f94ffa6dd455",
+ "events": [
+  {
+   "event_id": "b7086935-7a00-4e94-948e-6a18591bfea1",
+   "prose": "Agnes entrou a passos firmes no laboratório da cratera Jezero e postou-se diante de Saulo e de Tainá, que interromperam a conferência dos terminais para fitar a comandante. Com o registro digital aberto na tela portátil, ela encarou os dois subordinados sem disfarçar a rigidez na postura. — Uma das amostras desapareceu do inventário e os registros indicam que o acesso partiu deste setor — declarou Agnes, medindo as reações da dupla. Saulo manteve o olhar fixo e deu um passo sutil à frente de Tainá, enquanto ela sustentava o silêncio ao lado do superior imediato, compartilhando uma mútua cumplicidade. Diante das evasivas tácitas e da postura defensiva que ambos assumiram juntos, a confiança que Agnes depositava em Saulo e em Tainá ruiu por completo, dando lugar a uma nítida desconfiança quanto à lealdade dos dois."
+  },
+  {
+   "event_id": "5298863d-5735-472e-aa7b-71daa4b61351",
+   "prose": "Diante da interpelação no laboratório da cratera Jezero, Tainá deu um passo ao lado de Saulo para encarar Agnes diretamente. — A amostra que sumiu era apenas um controle geológico estéril que precisei descartar por contaminação — mentiu ela, dirigindo as palavras à comandante e ao superior imediato com uma firmeza ensaiada. Saulo acompanhou a explicação em silêncio, mantendo a postura alinhada à da subordinada. Enquanto sustentava a versão fabricada sob o escrutínio de Agnes, Tainá deixou que uma profunda desconfiança em relação à comandante tomasse conta de seus pensamentos. A tensão entre as duas se consolidou no ar rarefeito da sala, sem que nenhuma recuasse na troca de olhares."
+  },
+  {
+   "event_id": "b9563dc0-8665-4c87-a734-78b0956c2d91",
+   "prose": "Pouco depois, Lázaro encontrou Saulo sozinho junto aos consoles do laboratório da cratera Jezero e se aproximou para encurralá-lo em particular. — Preciso revisar todos os dados brutos dessa amostra descartada antes que o relatório final seja fechado — exigiu Lázaro, fixando o olhar no colega com severidade. Saulo conteve um gesto defensivo ao ouvir a cobrança direta e cruzou os braços, sustentando a postura sem recuar um milímetro. A exigência incisiva fez ruir qualquer harmonia restante, e Lázaro passou a desconfiar abertamente de Saulo. Da mesma forma, diante da intimação inesperada, Saulo passou a nutrir uma profunda desconfiança em relação a Lázaro, transformando o silêncio entre eles em um muro intransponível."
+  },
+  {
+   "event_id": "0195771d-da52-4e4e-ad91-ff660c9e6c6f",
+   "prose": "— Você não vai colocar as mãos nesses registros — respondeu Saulo secamente, negando a entrega dos dados e dando as costas a Lázaro. A recusa categórica rompeu os laços entre os dois, transformando-os abertamente em rivais no laboratório da cratera Jezero. Sem perder tempo, Saulo afastou-se do console e foi ao encontro de sua aliada e subordinada para conter a ameaça iminente. Ao encontrar Tainá em um dos corredores adjacentes, ele a puxou de lado com urgência evidente no semblante. — Lázaro está farejando os arquivos brutos, então precisamos garantir que tudo fique oculto até que o relatório final seja transmitido — instruiu Saulo, traçando com ela o plano para blindar as informações da amostra."
+  },
+  {
+   "event_id": "52558aec-226a-42a8-a2c7-77722a36b504",
+   "prose": "De volta ao laboratório da cratera Jezero, Lázaro procurou Agnes diante de Saulo para expor a postura do rival. — Saulo se recusou a abrir os dados da amostra descartada, diretora, e sugiro que a senhora bloqueie o acesso da equipe biológica aos sistemas de transmissão imediatamente — relatou Lázaro, encarando a comandante e o colega com firmeza. A denúncia formal selou uma aliança mútua entre Lázaro e Agnes, que acolheu a intervenção com um aceno austero. Ao mesmo tempo, o confronto instaurou uma rivalidade irrevogável de Agnes em relação a Saulo, aprofundando o abismo que já os separava. Sob o peso da acusação proferida abertamente, a tensão se consolidou de vez naquele espaço de comando."
+  },
+  {
+   "event_id": "037f4353-6fd8-4c36-ad75-1ef4bc068be0",
+   "prose": "Agnes aproximou-se do painel central do laboratório da cratera Jezero e digitou comandos rápidos no sistema para neutralizar qualquer envio não autorizado. Com toques firmes na interface, ela revogou de imediato as credenciais de transmissão de Saulo e de Tainá nos terminais da base. Diante de Saulo e convocando a atenção de sua subordinada, a diretora anunciou o bloqueio com autoridade irredutível: — O acesso de vocês dois às comunicações externas está formalmente cancelado até segunda ordem. A decisão categórica contra a dupla selou uma rivalidade definitiva de Agnes em relação a Tainá, alinhando a pesquisadora ao mesmo lado adverso ocupado por Saulo. Sob as luzes frias do laboratório, o corte de privilégios encerrou qualquer possibilidade de envio dos dados e aprofundou a ruptura entre a liderança e a equipe biológica."
+  },
+  {
+   "event_id": "502eed84-0eca-43f3-b434-22bc9ac9193f",
+   "prose": "Assim que Agnes se afastou, Tainá deu um passo em direção a Saulo no laboratório da cratera Jezero, falando em tom contido. — Nós podemos burlar o bloqueio da diretora usando um canal de telemetria secundário para transmitir as evidências da amostra de rocha com microfósseis — sugeriu ela com firmeza. A proposta audaciosa diante do corte de acessos fez com que uma confiança mútua se firmasse entre a pesquisadora e seu superior, fortalecendo a cumplicidade que já compartilhavam. Saulo sustentou o olhar de sua subordinada e aliada, avaliando o risco da manobra técnica proposta. Unidos pelo mesmo objetivo secreto, os dois se voltaram discretamente para o console secundário, prontos para agir contra a barreira imposta pela liderança."
+  },
+  {
+   "event_id": "5ee13597-5c16-435d-8394-98659b6f3547",
+   "prose": "Saulo assentiu diante de Tainá e posicionou as mãos sobre os controles do console no laboratório da cratera Jezero. — Vamos usar a sua rota alternativa agora mesmo — declarou ele, aceitando o plano proposto pela colega. Em seguida, o pesquisador iniciou a transferência clandestina dos dados da amostra de rocha com microfósseis por meio do canal de telemetria secundário. A transgressão deliberada rompeu a subordinação de Saulo a Agnes, fazendo com que ele deixasse de servir à diretora e passasse a ser seu rival declarado. Conforme os pacotes de informação fluíam pela brecha do sistema, o envio não autorizado consolidou de vez a insubordinação contra o comando da base."
+  },
+  {
+   "event_id": "86a058f0-c173-4043-a285-78b9e27f34fa",
+   "prose": "Em outro ponto do laboratório da cratera Jezero, Lázaro acompanhava a atividade de rede em sua própria tela, atento a qualquer oscilação suspeita. Ao monitorar picos incomuns de largura de banda que percorriam os canais secundários, ele rastreou a origem do fluxo anômalo no sistema. Bastaram alguns comandos para que ele descobrisse a transmissão clandestina que Saulo realizava pelas rotas alternativas de comunicação. A constatação imediata manteve em evidência a rivalidade entre os dois, marcada pela desconfiança mútua que já os afastava. Diante dos gráficos luminosos que confirmavam o envio não autorizado, Lázaro fixou os olhos nos dados transferidos pelo rival."
+  },
+  {
+   "event_id": "21693c96-e4c9-4d3c-81ec-5e8ed0e9c061",
+   "prose": "Sem hesitar, Lázaro marchou até o painel central do laboratório da cratera Jezero e desconectou com firmeza o enlace da antena secundária, cortando o sinal no mesmo instante. Em seguida, ele se voltou diretamente para os dois cúmplices, confrontando-os em tom ríspido. — Vocês acharam mesmo que essa transmissão clandestina passaria despercebida por mim? — disparou ele, encarando Saulo e Tainá. O ato de sabotagem e a acusação imediata fizeram com que Lázaro e Tainá passassem a nutrir desconfiança mútua, tornando-se rivais a partir daquele instante. Diante do console agora mudo, o embate consolidou a hostilidade declarada que cindiu de vez a equipe naquele setor."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "82c7ccb6-c6a9-4be4-8d47-d6eb0f0691b6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "eb29ad8e-a005-4b16-9633-eec15da1ea1e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "efda5c63-f886-4319-90d3-dc64574bf11a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "e3161a1a-d4b3-4d67-9679-2e3544679194",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "13663942-ef30-4874-b38c-f94ffa6dd455",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "b7086935-7a00-4e94-948e-6a18591bfea1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Agnes confronta Saulo e Tainá no laboratório sobre a amostra que desapareceu do inventário."
+   },
+   {
+    "id": "5298863d-5735-472e-aa7b-71daa4b61351",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Tainá mente para Agnes afirmando que a amostra perdida era apenas um controle geológico estéril descartado por contaminação."
+   },
+   {
+    "id": "b9563dc0-8665-4c87-a734-78b0956c2d91",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Lázaro aborda Saulo em particular no laboratório e exige revisar os dados brutos da amostra supostamente descartada antes do fechamento do relatório final."
+   },
+   {
+    "id": "0195771d-da52-4e4e-ad91-ff660c9e6c6f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Saulo recusa entregar os registros da amostra a Lázaro e busca Tainá para planejar a ocultação dos dados brutos até o envio do relatório."
+   },
+   {
+    "id": "52558aec-226a-42a8-a2c7-77722a36b504",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Lázaro relata a Agnes a recusa de Saulo em abrir os dados da amostra descartada e sugere que a diretora bloqueie o acesso da equipe biológica aos sistemas de transmissão."
+   },
+   {
+    "id": "037f4353-6fd8-4c36-ad75-1ef4bc068be0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Agnes revoga as credenciais de transmissão de Saulo e Tainá nos terminais do laboratório da cratera Jezero."
+   },
+   {
+    "id": "502eed84-0eca-43f3-b434-22bc9ac9193f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Tainá propõe a Saulo burlar o bloqueio de Agnes usando um canal de telemetria secundário para transmitir as evidências da amostra de rocha com microfósseis."
+   },
+   {
+    "id": "5ee13597-5c16-435d-8394-98659b6f3547",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Saulo aceita o plano de Tainá e inicia a transferência clandestina dos dados da amostra de rocha com microfósseis pelo canal de telemetria secundário."
+   },
+   {
+    "id": "86a058f0-c173-4043-a285-78b9e27f34fa",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Lázaro monitora picos de largura de banda nos canais secundários do laboratório da cratera Jezero e descobre a transmissão clandestina de Saulo."
+   },
+   {
+    "id": "21693c96-e4c9-4d3c-81ec-5e8ed0e9c061",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Lázaro interrompe fisicamente o enlace da antena secundária no laboratório da cratera Jezero e confronta Saulo e Tainá sobre a transmissão clandestina."
+   }
+  ],
+  "edges": [
+   {
+    "source": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "13663942-ef30-4874-b38c-f94ffa6dd455",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "13663942-ef30-4874-b38c-f94ffa6dd455",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "502eed84-0eca-43f3-b434-22bc9ac9193f",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "target": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "13663942-ef30-4874-b38c-f94ffa6dd455",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "target": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "5ee13597-5c16-435d-8394-98659b6f3547",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "target": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "5ee13597-5c16-435d-8394-98659b6f3547",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "target": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b9563dc0-8665-4c87-a734-78b0956c2d91",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "target": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "0195771d-da52-4e4e-ad91-ff660c9e6c6f",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "13663942-ef30-4874-b38c-f94ffa6dd455",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "13663942-ef30-4874-b38c-f94ffa6dd455",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "502eed84-0eca-43f3-b434-22bc9ac9193f",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "target": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "13663942-ef30-4874-b38c-f94ffa6dd455",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "target": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "5298863d-5735-472e-aa7b-71daa4b61351",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "target": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "21693c96-e4c9-4d3c-81ec-5e8ed0e9c061",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "target": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "21693c96-e4c9-4d3c-81ec-5e8ed0e9c061",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "target": "e3161a1a-d4b3-4d67-9679-2e3544679194",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "13663942-ef30-4874-b38c-f94ffa6dd455",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b9563dc0-8665-4c87-a734-78b0956c2d91",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "0195771d-da52-4e4e-ad91-ff660c9e6c6f",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "target": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "52558aec-226a-42a8-a2c7-77722a36b504",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "21693c96-e4c9-4d3c-81ec-5e8ed0e9c061",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "21693c96-e4c9-4d3c-81ec-5e8ed0e9c061",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "13663942-ef30-4874-b38c-f94ffa6dd455",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b7086935-7a00-4e94-948e-6a18591bfea1",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "52558aec-226a-42a8-a2c7-77722a36b504",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "13663942-ef30-4874-b38c-f94ffa6dd455",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b7086935-7a00-4e94-948e-6a18591bfea1",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "037f4353-6fd8-4c36-ad75-1ef4bc068be0",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "target": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "52558aec-226a-42a8-a2c7-77722a36b504",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "13663942-ef30-4874-b38c-f94ffa6dd455",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b7086935-7a00-4e94-948e-6a18591bfea1",
+    "target": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b7086935-7a00-4e94-948e-6a18591bfea1",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b7086935-7a00-4e94-948e-6a18591bfea1",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b7086935-7a00-4e94-948e-6a18591bfea1",
+    "target": "5298863d-5735-472e-aa7b-71daa4b61351",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto direto de Agnes força Tainá a inventar uma justificativa para acobertar o sumiço da rocha com microfósseis."
+   },
+   {
+    "source": "b7086935-7a00-4e94-948e-6a18591bfea1",
+    "target": "52558aec-226a-42a8-a2c7-77722a36b504",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A desconfiança prévia de Agnes sobre o sumiço da amostra torna crível a acusação de Lázaro contra Saulo."
+   },
+   {
+    "source": "5298863d-5735-472e-aa7b-71daa4b61351",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5298863d-5735-472e-aa7b-71daa4b61351",
+    "target": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5298863d-5735-472e-aa7b-71daa4b61351",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5298863d-5735-472e-aa7b-71daa4b61351",
+    "target": "b9563dc0-8665-4c87-a734-78b0956c2d91",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A justificativa suspeita dada por Tainá sobre o descarte da amostra faz Lázaro temer sinais de vida que acionem quarentena e encerrem a missão."
+   },
+   {
+    "source": "b9563dc0-8665-4c87-a734-78b0956c2d91",
+    "target": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b9563dc0-8665-4c87-a734-78b0956c2d91",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b9563dc0-8665-4c87-a734-78b0956c2d91",
+    "target": "efda5c63-f886-4319-90d3-dc64574bf11a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b9563dc0-8665-4c87-a734-78b0956c2d91",
+    "target": "0195771d-da52-4e4e-ad91-ff660c9e6c6f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência de Lázaro sobre os dados da amostra descartada força Saulo a resistir e conspirar com Tainá."
+   },
+   {
+    "source": "0195771d-da52-4e4e-ad91-ff660c9e6c6f",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "0195771d-da52-4e4e-ad91-ff660c9e6c6f",
+    "target": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0195771d-da52-4e4e-ad91-ff660c9e6c6f",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "0195771d-da52-4e4e-ad91-ff660c9e6c6f",
+    "target": "52558aec-226a-42a8-a2c7-77722a36b504",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A negativa direta de Saulo em entregar os dados força Lázaro a recorrer à autoridade de Agnes para neutralizar o biólogo."
+   },
+   {
+    "source": "52558aec-226a-42a8-a2c7-77722a36b504",
+    "target": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "52558aec-226a-42a8-a2c7-77722a36b504",
+    "target": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "52558aec-226a-42a8-a2c7-77722a36b504",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "52558aec-226a-42a8-a2c7-77722a36b504",
+    "target": "037f4353-6fd8-4c36-ad75-1ef4bc068be0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Lázaro sugeriu a Agnes bloquear o acesso da equipe biológica após a recusa de Saulo."
+   },
+   {
+    "source": "037f4353-6fd8-4c36-ad75-1ef4bc068be0",
+    "target": "186707e1-5d3b-43b1-b4d1-c0c12835f13d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "037f4353-6fd8-4c36-ad75-1ef4bc068be0",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "037f4353-6fd8-4c36-ad75-1ef4bc068be0",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "037f4353-6fd8-4c36-ad75-1ef4bc068be0",
+    "target": "502eed84-0eca-43f3-b434-22bc9ac9193f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revogação das credenciais força Tainá a buscar uma rota clandestina para enviar os dados."
+   },
+   {
+    "source": "037f4353-6fd8-4c36-ad75-1ef4bc068be0",
+    "target": "5ee13597-5c16-435d-8394-98659b6f3547",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revogação de credenciais por Agnes força Saulo a recorrer a canais clandestinos."
+   },
+   {
+    "source": "502eed84-0eca-43f3-b434-22bc9ac9193f",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "502eed84-0eca-43f3-b434-22bc9ac9193f",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "502eed84-0eca-43f3-b434-22bc9ac9193f",
+    "target": "eb29ad8e-a005-4b16-9633-eec15da1ea1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "502eed84-0eca-43f3-b434-22bc9ac9193f",
+    "target": "5ee13597-5c16-435d-8394-98659b6f3547",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A proposta de Tainá oferece o método viável para contornar o bloqueio de Agnes."
+   },
+   {
+    "source": "5ee13597-5c16-435d-8394-98659b6f3547",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5ee13597-5c16-435d-8394-98659b6f3547",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5ee13597-5c16-435d-8394-98659b6f3547",
+    "target": "eb29ad8e-a005-4b16-9633-eec15da1ea1e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "5ee13597-5c16-435d-8394-98659b6f3547",
+    "target": "86a058f0-c173-4043-a285-78b9e27f34fa",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A transferência clandestina iniciada por Saulo gera tráfego detectável no canal secundário."
+   },
+   {
+    "source": "5ee13597-5c16-435d-8394-98659b6f3547",
+    "target": "21693c96-e4c9-4d3c-81ec-5e8ed0e9c061",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A transmissão em andamento de Saulo fornece o alvo direto da intervenção de Lázaro."
+   },
+   {
+    "source": "86a058f0-c173-4043-a285-78b9e27f34fa",
+    "target": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "86a058f0-c173-4043-a285-78b9e27f34fa",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "86a058f0-c173-4043-a285-78b9e27f34fa",
+    "target": "82c7ccb6-c6a9-4be4-8d47-d6eb0f0691b6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "86a058f0-c173-4043-a285-78b9e27f34fa",
+    "target": "21693c96-e4c9-4d3c-81ec-5e8ed0e9c061",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Lázaro age imediatamente após detectar o pico de largura de banda e identificar a transmissão clandestina de Saulo."
+   },
+   {
+    "source": "21693c96-e4c9-4d3c-81ec-5e8ed0e9c061",
+    "target": "36747eeb-b758-4872-b9ae-23d2d403e6b0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "21693c96-e4c9-4d3c-81ec-5e8ed0e9c061",
+    "target": "7a16990c-8944-4cf2-8cb0-4cfa150212c9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "21693c96-e4c9-4d3c-81ec-5e8ed0e9c061",
+    "target": "e415313b-bc3e-42e7-bc6a-75556ad9433c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

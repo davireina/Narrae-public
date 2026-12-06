@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c32-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "O dispositivo físico entregue a Fábio no §5 aparece de volta com Renan por um canal cifrado, que poderia transmitir dados, mas não o próprio objeto; fica a dúvida se o texto pretendia mencionar apenas o arquivo."
+  }
+ ]
+}

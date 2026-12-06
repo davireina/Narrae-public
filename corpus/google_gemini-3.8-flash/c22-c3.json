@@ -1,0 +1,1757 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c22-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Salvador, Jamile, filha adotiva de Lúcio e Vanda, viaja no domingo para estudar fora e ficará anos sem voltar. Lúcio e a assistente social Neide sabem que a adoção teve um papel irregular: a assinatura da mãe biológica foi colhida sem que ela entendesse o que assinava. Zélia, diarista da família há meses, sabe que é a mãe biológica de Jamile; arranjou o emprego para ficar perto dela e não contou a ninguém. Vanda percebeu que Zélia conhece algo do passado de Jamile, mas não sabe o quê.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+   "name": "Jamile",
+   "entity_type": "character"
+  },
+  {
+   "id": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+   "name": "Lúcio",
+   "entity_type": "character"
+  },
+  {
+   "id": "81208594-92e5-4f30-a749-3b6c90b0e249",
+   "name": "Vanda",
+   "entity_type": "character"
+  },
+  {
+   "id": "181e966e-449a-4c4f-bbf1-757481c032d6",
+   "name": "Zélia",
+   "entity_type": "character"
+  },
+  {
+   "id": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+   "name": "Neide",
+   "entity_type": "character"
+  },
+  {
+   "id": "35bd7160-0153-4ce4-953e-8b0198c22528",
+   "name": "Salvador",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "51e1f62e-9a28-46d5-a451-bc391e7f1a26",
+   "name": "casa de Lúcio e Vanda",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "76cd4815-eb31-4224-8f0d-22040c63868e",
+   "name": "documento de adoção",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+ "events": [
+  {
+   "event_id": "14de461b-ea52-4c0a-8573-8987d71440a9",
+   "prose": "Aproveitando um momento a sós na casa que dividia com Lúcio, Vanda encurralou a funcionária em um canto discreto. A desconfiança que vinha nutrindo contra Zélia finalmente se converteu em um ressentimento amargo diante da postura esquiva da outra mulher. Fixando o olhar com severidade, a dona da casa decidiu que não toleraria mais rodeios antes da despedida da filha adotiva.\n— Você vai me dizer agora mesmo tudo o que anda escondendo sobre o passado de Jamile — exigiu Vanda, com a voz firme e cortante.\nZélia recuou um passo sob o peso daquela ordem, sustentando o silêncio enquanto a patroa aguardava uma resposta definitiva."
+  },
+  {
+   "event_id": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+   "prose": "Zélia baixou os olhos por um instante, respirou fundo e ergueu o rosto para encarar a patroa. \n— Eu sou a mãe biológica da Jamile — confessou Zélia, quebrando o silêncio com a voz embargada. — Só procurei esse trabalho de diarista aqui para conseguir ficar perto da minha filha antes da partida dela.\nO ressentimento de Vanda deu lugar a uma desconfiança imediata diante daquela declaração estarrecedora. Atônita, a dona da casa absorveu a verdade que a funcionária acabara de expor, sem desviar a atenção da mulher à sua frente."
+  },
+  {
+   "event_id": "bc1504e4-1c51-4777-a6a2-c58cb33ab952",
+   "prose": "Ainda impactada pela confissão, Vanda procurou o marido pelos cômodos da residência e o encontrou sozinho. A certeza de que havia algo oculto fez ruir a segurança que ela depositava nele, dando lugar a uma desconfiança imediata. Sem rodeios, ela encarou Lúcio com o semblante rígido para tirar a história a limpo.\n— A Zélia acabou de me dizer que é a mãe biológica da Jamile — disparou Vanda, cobrando explicações dele diante daquela revelação.\nLúcio sustentou o impacto da abordagem, enquanto o silêncio pesado tomava conta do espaço entre o casal."
+  },
+  {
+   "event_id": "6a318239-0d22-44d1-bdf4-56edbb564040",
+   "prose": "Pressionado pela esposa, Lúcio vacilou sob o peso daquele confronto e cedeu à verdade que guardava em segredo.\n— A adoção foi irregular, Vanda, e a assinatura da mãe biológica foi colhida sem que ela entendesse o que estava assinando — confessou Lúcio, admitindo ter ocultado a fraude durante toda a vida da filha.\nOuvir a confirmação do próprio marido transformou a desconfiança de Vanda em um ressentimento profundo e imediato contra ele. Diante daquela admissão estarrecedora, ela permaneceu encarando o companheiro, tomada pela gravidade do engano que sustentou a criação de Jamile."
+  },
+  {
+   "event_id": "4ed5ef52-d3ff-4195-8cdc-c86b5385eb4a",
+   "prose": "Vanda deu um passo à frente, rompendo qualquer resquício de aliança que ainda mantinha com o marido e colocando-se abertamente contra ele. O ressentimento endureceu sua voz, tornando-a inflexível diante da covardia demonstrada por Lúcio. \n— Você vai contar toda a verdade para a Jamile antes de ela viajar no domingo — exigiu Vanda, sustentando o olhar sobre ele sem hesitar. — Ela precisa saber da origem biológica dela e dessa fraude na adoção antes de entrar naquele avião.\nLúcio permaneceu imóvel sob a ordem categórica da esposa, enquanto a tensão entre os dois se tornava irremediável dentro daquela casa."
+  },
+  {
+   "event_id": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+   "prose": "Abalado pelas exigências da esposa, Lúcio foi atrás de Neide em busca de uma saída para conter o escândalo iminente. Ao encontrar a aliada, ele expôs o confronto recente e relatou que Vanda havia descoberto que Zélia afirmava ser a mãe biológica de Jamile, fato que ele mesmo reconhecia ser verdade. Aflito, Lúcio explicou que a mulher exigira que ele confessasse toda a fraude na adoção e a verdadeira origem biológica à jovem antes do embarque previsto para domingo.\n— Preciso da sua ajuda para conter essa crise e impedir que essa história sobre a adoção venha à tona antes da partida da Jamile — pediu Lúcio, recorrendo à cumplicidade dela para silenciar a ameaça. Neide ouviu o apelo atenta à gravidade da situação, enquanto Lúcio aguardava uma resposta para resguardar o segredo até a viagem."
+  },
+  {
+   "event_id": "9eabea63-19f2-4c5f-a0c5-2cbba0571303",
+   "prose": "Determinada a agir, Neide foi até a casa de Lúcio e Vanda para enquadrar Zélia sem rodeios. Encarando a mulher a sós, Neide exibiu uma quantia em dinheiro e elevou o tom para impor sua vontade de forma intimidadora.\n— Pegue esse dinheiro e vá embora de Salvador antes que a Jamile descubra a verdade — ordenou Neide, pressionando-a a aceitar a oferta para sumir da cidade.\nDiante daquela investida hostil e da tentativa explícita de suborno, Zélia recuou, tomada por uma desconfiança imediata em relação a Neide. A postura ameaçadora colocou as duas em lados opostos, transformando a recém-chegada em sua rival declarada dentro daquela residência."
+  },
+  {
+   "event_id": "bfa4ad16-2ac9-45e5-953b-82b2f3c74ca9",
+   "prose": "Zélia fitou as notas estendidas com desprezo e deu um passo firme para trás, recusando a quantia oferecida pela rival. Um ressentimento profundo tomou conta de seu peito diante da audácia de Neide em tentar comprá-la para afastá-la da própria filha.\n— Eu não quero esse dinheiro e não vou a lugar nenhum — disparou Zélia, mantendo a voz resoluta ao confrontar a mulher. — Não vou abandonar a Jamile antes da partida dela.\nNeide recolheu a mão sob a recusa categórica, enquanto Zélia sustentava uma postura inabalável para deixar claro que permaneceria ao lado da jovem até o embarque."
+  },
+  {
+   "event_id": "c8190321-646f-4011-80e6-377977a9fd81",
+   "prose": "Após o embate com a mulher, Neide procurou Lúcio em outro cômodo da casa para prestar contas do que havia acabado de acontecer. Aproximando-se do aliado a sós, ela não escondeu a frustração pelo desfecho da tentativa de acordo.\n— Zélia recusou o dinheiro e não aceitou ir embora antes da partida da Jamile — relatou Neide, expondo o fracasso da investida.\nLúcio recebeu a notícia em silêncio tenso, absorvendo o peso de saber que a diarista permaneceria por perto até o embarque da jovem. Diante daquela resistência imprevista, os dois aliados se viram com o plano comprometido e o risco do segredo ainda mais iminente."
+  },
+  {
+   "event_id": "72c77052-a706-44c3-bc14-6e636e7729a5",
+   "prose": "Lúcio caminhou até onde Zélia estava e encarou a mulher com frieza, decidido a cortar qualquer chance de proximidade com Jamile. Sem rodeios, ele impôs o encerramento do vínculo de trabalho para tirá-la de seu caminho.\n— Você está demitida, Zélia, e eu quero que saia imediatamente da minha casa — ordenou Lúcio, apontando em direção à porta com rispidez.\nA diarista sustentou o olhar do patrão, absorvendo a ordem direta com uma indignação contida que rompeu qualquer laço de subordinação restante entre os dois. A postura hostil de Lúcio consolidou a rivalidade mútua, transformando a demissão em uma declaração aberta de inimizade sob aquele teto."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "35bd7160-0153-4ce4-953e-8b0198c22528",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "51e1f62e-9a28-46d5-a451-bc391e7f1a26",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "76cd4815-eb31-4224-8f0d-22040c63868e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "ffb2490f-bb2c-410a-97f1-dbaa09a5fdeb",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Jamile viajará no domingo para estudar fora e passará anos sem voltar."
+   },
+   {
+    "id": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Zélia é a mãe biológica de Jamile."
+   },
+   {
+    "id": "c030242a-acc9-4b2b-876b-c0c2bf831cb0",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Zélia arranjou o emprego de diarista na casa de Lúcio e Vanda para ficar perto de Jamile."
+   },
+   {
+    "id": "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "A assinatura da mãe biológica no documento de adoção de Jamile foi colhida sem que ela entendesse o que assinava."
+   },
+   {
+    "id": "cee73aba-6821-4f64-ae9c-b3256230eeb2",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Zélia guarda segredos a respeito do passado de Jamile."
+   },
+   {
+    "id": "49eb6784-677f-4b32-b1b8-8a1fd7a099dc",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "ea3d2971-39ae-496b-8ede-1d250049ad23",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "54d62f45-1ed8-4115-b7ae-f31d85892684",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "9b49f9c9-e2b4-4755-a813-dbf935de76d5",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "6696fa14-96f2-433e-a64a-419ac609c9de",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "14de461b-ea52-4c0a-8573-8987d71440a9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Vanda confronta Zélia a sós na casa de Lúcio e Vanda, exigindo saber o que ela esconde sobre Jamile antes da partida da jovem"
+   },
+   {
+    "id": "59cdf919-870e-4056-b95e-847a3c799929",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Vanda confrontou Zélia diretamente exigindo revelações sobre o passado de Jamile"
+   },
+   {
+    "id": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Zélia revela a Vanda que é a mãe biológica de Jamile, explicando que trabalhou como diarista apenas para ficar perto da filha antes de sua partida."
+   },
+   {
+    "id": "bc1504e4-1c51-4777-a6a2-c58cb33ab952",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Vanda confronta Lúcio na casa de Lúcio e Vanda sobre a verdadeira maternidade de Jamile após a revelação de Zélia."
+   },
+   {
+    "id": "804f1453-c06e-4ffc-a564-3d63d52e63b2",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Vanda confrontou Lúcio ao descobrir que Zélia afirma ser a mãe biológica de Jamile."
+   },
+   {
+    "id": "6a318239-0d22-44d1-bdf4-56edbb564040",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Lúcio confessa a Vanda que a adoção foi irregular e que a assinatura da mãe biológica foi colhida sem seu pleno entendimento"
+   },
+   {
+    "id": "f18b68d0-ef27-4d80-96d1-d33be6ab5409",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lúcio admitiu a Vanda que ocultou a fraude na adoção de Jamile durante toda a vida da filha."
+   },
+   {
+    "id": "4ed5ef52-d3ff-4195-8cdc-c86b5385eb4a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Vanda exige que Lúcio conte a verdade a Jamile antes que a jovem viaje no domingo."
+   },
+   {
+    "id": "fb0e44ad-cf70-40b3-99aa-c78de7819bda",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Vanda exigiu que Lúcio revele a Jamile a verdade sobre sua origem biológica e a irregularidade da adoção antes do embarque no domingo."
+   },
+   {
+    "id": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Lúcio procura Neide para pedir ajuda a fim de conter o escândalo e impedir que a verdade sobre a adoção venha à tona antes da partida de Jamile."
+   },
+   {
+    "id": "9d585219-a6fe-44cf-8289-6a68fbfcedc3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lúcio pediu auxílio a Neide para silenciar a crise desencadeada pela ameaça de Vanda e proteger o segredo da adoção até o embarque de Jamile."
+   },
+   {
+    "id": "9eabea63-19f2-4c5f-a0c5-2cbba0571303",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Neide pressiona Zélia na casa de Lúcio e Vanda a aceitar uma quantia em dinheiro e ir embora de Salvador antes de Jamile descobrir a verdade."
+   },
+   {
+    "id": "a8a09f34-2f31-46af-90bd-e034b766c6e9",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Neide tentou subornar e intimidar Zélia para que ela se afaste de Jamile e saia da cidade antes do embarque."
+   },
+   {
+    "id": "bfa4ad16-2ac9-45e5-953b-82b2f3c74ca9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Zélia recusa a oferta de dinheiro de Neide e afirma que não abandonará Jamile antes de sua partida"
+   },
+   {
+    "id": "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Zélia rejeitou a quantia oferecida por Neide e declarou que permanecerá perto de Jamile até seu embarque."
+   },
+   {
+    "id": "c8190321-646f-4011-80e6-377977a9fd81",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Neide relata a Lúcio na casa de Lúcio e Vanda que Zélia recusou o suborno e se recusa a ir embora antes da partida de Jamile."
+   },
+   {
+    "id": "2a8bc32b-4dd3-4336-afd4-e4b289baf04b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Neide informou a Lúcio que a tentativa de afastar Zélia com dinheiro falhou e que Zélia pretende continuar perto de Jamile."
+   },
+   {
+    "id": "72c77052-a706-44c3-bc14-6e636e7729a5",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Lúcio demite Zélia e ordena que ela saia imediatamente de sua casa."
+   },
+   {
+    "id": "91b105f9-2f3d-4ebd-9931-a00ba84fe715",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lúcio demitiu Zélia de suas funções de diarista e ordenou que ela deixe a casa imediatamente."
+   }
+  ],
+  "edges": [
+   {
+    "source": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "adoptive_daughter_of",
+    "axis": "kinship",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "adoptive_daughter_of",
+    "axis": "kinship",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "biological_daughter_of",
+    "axis": "kinship",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "adoptive_father_of",
+    "axis": "kinship",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "72c77052-a706-44c3-bc14-6e636e7729a5",
+    "time_index": 10,
+    "basis_facts": [
+     "91b105f9-2f3d-4ebd-9931-a00ba84fe715"
+    ]
+   },
+   {
+    "source": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "72c77052-a706-44c3-bc14-6e636e7729a5",
+    "time_index": 10,
+    "basis_facts": [
+     "2a8bc32b-4dd3-4336-afd4-e4b289baf04b"
+    ]
+   },
+   {
+    "source": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "bc1504e4-1c51-4777-a6a2-c58cb33ab952",
+    "time_index": 3,
+    "basis_facts": [
+     "c12a745d-1c8c-4dba-8242-8b8bda825cab"
+    ]
+   },
+   {
+    "source": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "6a318239-0d22-44d1-bdf4-56edbb564040",
+    "time_index": 4,
+    "basis_facts": [
+     "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+     "f18b68d0-ef27-4d80-96d1-d33be6ab5409"
+    ]
+   },
+   {
+    "source": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4ed5ef52-d3ff-4195-8cdc-c86b5385eb4a",
+    "time_index": 5,
+    "basis_facts": [
+     "f18b68d0-ef27-4d80-96d1-d33be6ab5409",
+     "45dfd9b5-fff6-4783-b0d0-0e855513eeb4"
+    ]
+   },
+   {
+    "source": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "adoptive_mother_of",
+    "axis": "kinship",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "14de461b-ea52-4c0a-8573-8987d71440a9",
+    "time_index": 1,
+    "basis_facts": [
+     "cee73aba-6821-4f64-ae9c-b3256230eeb2",
+     "ffb2490f-bb2c-410a-97f1-dbaa09a5fdeb"
+    ]
+   },
+   {
+    "source": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+    "time_index": 2,
+    "basis_facts": [
+     "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+     "c030242a-acc9-4b2b-876b-c0c2bf831cb0"
+    ]
+   },
+   {
+    "source": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "biological_mother_of",
+    "axis": "kinship",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "72c77052-a706-44c3-bc14-6e636e7729a5",
+    "time_index": 10,
+    "basis_facts": [
+     "91b105f9-2f3d-4ebd-9931-a00ba84fe715"
+    ]
+   },
+   {
+    "source": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "72c77052-a706-44c3-bc14-6e636e7729a5",
+    "time_index": 10,
+    "basis_facts": [
+     "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731"
+    ]
+   },
+   {
+    "source": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9eabea63-19f2-4c5f-a0c5-2cbba0571303",
+    "time_index": 7,
+    "basis_facts": [
+     "a8a09f34-2f31-46af-90bd-e034b766c6e9"
+    ]
+   },
+   {
+    "source": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "9eabea63-19f2-4c5f-a0c5-2cbba0571303",
+    "time_index": 7,
+    "basis_facts": [
+     "a8a09f34-2f31-46af-90bd-e034b766c6e9"
+    ]
+   },
+   {
+    "source": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "bfa4ad16-2ac9-45e5-953b-82b2f3c74ca9",
+    "time_index": 8,
+    "basis_facts": [
+     "a8a09f34-2f31-46af-90bd-e034b766c6e9",
+     "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731"
+    ]
+   },
+   {
+    "source": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "703f4eeb-1c7a-4679-bb80-48d46a6d2525",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ffb2490f-bb2c-410a-97f1-dbaa09a5fdeb",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c030242a-acc9-4b2b-876b-c0c2bf831cb0",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c030242a-acc9-4b2b-876b-c0c2bf831cb0",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c030242a-acc9-4b2b-876b-c0c2bf831cb0",
+    "target": "51e1f62e-9a28-46d5-a451-bc391e7f1a26",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+    "target": "76cd4815-eb31-4224-8f0d-22040c63868e",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cee73aba-6821-4f64-ae9c-b3256230eeb2",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cee73aba-6821-4f64-ae9c-b3256230eeb2",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "49eb6784-677f-4b32-b1b8-8a1fd7a099dc",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "49eb6784-677f-4b32-b1b8-8a1fd7a099dc",
+    "target": "ffb2490f-bb2c-410a-97f1-dbaa09a5fdeb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ea3d2971-39ae-496b-8ede-1d250049ad23",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "ea3d2971-39ae-496b-8ede-1d250049ad23",
+    "target": "ffb2490f-bb2c-410a-97f1-dbaa09a5fdeb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ea3d2971-39ae-496b-8ede-1d250049ad23",
+    "target": "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ea3d2971-39ae-496b-8ede-1d250049ad23",
+    "target": "804f1453-c06e-4ffc-a564-3d63d52e63b2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "ea3d2971-39ae-496b-8ede-1d250049ad23",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "ea3d2971-39ae-496b-8ede-1d250049ad23",
+    "target": "f18b68d0-ef27-4d80-96d1-d33be6ab5409",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "ea3d2971-39ae-496b-8ede-1d250049ad23",
+    "target": "fb0e44ad-cf70-40b3-99aa-c78de7819bda",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "ea3d2971-39ae-496b-8ede-1d250049ad23",
+    "target": "9d585219-a6fe-44cf-8289-6a68fbfcedc3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "ea3d2971-39ae-496b-8ede-1d250049ad23",
+    "target": "2a8bc32b-4dd3-4336-afd4-e4b289baf04b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "ea3d2971-39ae-496b-8ede-1d250049ad23",
+    "target": "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "ea3d2971-39ae-496b-8ede-1d250049ad23",
+    "target": "91b105f9-2f3d-4ebd-9931-a00ba84fe715",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "54d62f45-1ed8-4115-b7ae-f31d85892684",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "54d62f45-1ed8-4115-b7ae-f31d85892684",
+    "target": "ffb2490f-bb2c-410a-97f1-dbaa09a5fdeb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "54d62f45-1ed8-4115-b7ae-f31d85892684",
+    "target": "cee73aba-6821-4f64-ae9c-b3256230eeb2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "54d62f45-1ed8-4115-b7ae-f31d85892684",
+    "target": "59cdf919-870e-4056-b95e-847a3c799929",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "54d62f45-1ed8-4115-b7ae-f31d85892684",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "54d62f45-1ed8-4115-b7ae-f31d85892684",
+    "target": "c030242a-acc9-4b2b-876b-c0c2bf831cb0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "54d62f45-1ed8-4115-b7ae-f31d85892684",
+    "target": "804f1453-c06e-4ffc-a564-3d63d52e63b2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "54d62f45-1ed8-4115-b7ae-f31d85892684",
+    "target": "f18b68d0-ef27-4d80-96d1-d33be6ab5409",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "54d62f45-1ed8-4115-b7ae-f31d85892684",
+    "target": "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "54d62f45-1ed8-4115-b7ae-f31d85892684",
+    "target": "fb0e44ad-cf70-40b3-99aa-c78de7819bda",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "9b49f9c9-e2b4-4755-a813-dbf935de76d5",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "9b49f9c9-e2b4-4755-a813-dbf935de76d5",
+    "target": "ffb2490f-bb2c-410a-97f1-dbaa09a5fdeb",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9b49f9c9-e2b4-4755-a813-dbf935de76d5",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9b49f9c9-e2b4-4755-a813-dbf935de76d5",
+    "target": "c030242a-acc9-4b2b-876b-c0c2bf831cb0",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9b49f9c9-e2b4-4755-a813-dbf935de76d5",
+    "target": "cee73aba-6821-4f64-ae9c-b3256230eeb2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "9b49f9c9-e2b4-4755-a813-dbf935de76d5",
+    "target": "59cdf919-870e-4056-b95e-847a3c799929",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "9b49f9c9-e2b4-4755-a813-dbf935de76d5",
+    "target": "a8a09f34-2f31-46af-90bd-e034b766c6e9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "9b49f9c9-e2b4-4755-a813-dbf935de76d5",
+    "target": "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "9b49f9c9-e2b4-4755-a813-dbf935de76d5",
+    "target": "91b105f9-2f3d-4ebd-9931-a00ba84fe715",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "6696fa14-96f2-433e-a64a-419ac609c9de",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "6696fa14-96f2-433e-a64a-419ac609c9de",
+    "target": "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "6696fa14-96f2-433e-a64a-419ac609c9de",
+    "target": "9d585219-a6fe-44cf-8289-6a68fbfcedc3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "6696fa14-96f2-433e-a64a-419ac609c9de",
+    "target": "804f1453-c06e-4ffc-a564-3d63d52e63b2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "6696fa14-96f2-433e-a64a-419ac609c9de",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "6696fa14-96f2-433e-a64a-419ac609c9de",
+    "target": "fb0e44ad-cf70-40b3-99aa-c78de7819bda",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "6696fa14-96f2-433e-a64a-419ac609c9de",
+    "target": "a8a09f34-2f31-46af-90bd-e034b766c6e9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "6696fa14-96f2-433e-a64a-419ac609c9de",
+    "target": "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "6696fa14-96f2-433e-a64a-419ac609c9de",
+    "target": "2a8bc32b-4dd3-4336-afd4-e4b289baf04b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "14de461b-ea52-4c0a-8573-8987d71440a9",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "14de461b-ea52-4c0a-8573-8987d71440a9",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "14de461b-ea52-4c0a-8573-8987d71440a9",
+    "target": "cee73aba-6821-4f64-ae9c-b3256230eeb2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "14de461b-ea52-4c0a-8573-8987d71440a9",
+    "target": "ffb2490f-bb2c-410a-97f1-dbaa09a5fdeb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "14de461b-ea52-4c0a-8573-8987d71440a9",
+    "target": "59cdf919-870e-4056-b95e-847a3c799929",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "14de461b-ea52-4c0a-8573-8987d71440a9",
+    "target": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto direto e a exigência de Vanda forçam Zélia a quebrar o silêncio diante da iminente partida de Jamile."
+   },
+   {
+    "source": "59cdf919-870e-4056-b95e-847a3c799929",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "59cdf919-870e-4056-b95e-847a3c799929",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "59cdf919-870e-4056-b95e-847a3c799929",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+    "target": "59cdf919-870e-4056-b95e-847a3c799929",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+    "target": "c030242a-acc9-4b2b-876b-c0c2bf831cb0",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+    "target": "c030242a-acc9-4b2b-876b-c0c2bf831cb0",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+    "target": "ffb2490f-bb2c-410a-97f1-dbaa09a5fdeb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b2717e7e-9d0d-48fb-8dfa-39fda80b4cdd",
+    "target": "bc1504e4-1c51-4777-a6a2-c58cb33ab952",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação de Zélia faz com que Vanda procure Lúcio imediatamente para tirar satisfações sobre o processo de adoção."
+   },
+   {
+    "source": "bc1504e4-1c51-4777-a6a2-c58cb33ab952",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bc1504e4-1c51-4777-a6a2-c58cb33ab952",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bc1504e4-1c51-4777-a6a2-c58cb33ab952",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bc1504e4-1c51-4777-a6a2-c58cb33ab952",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "bc1504e4-1c51-4777-a6a2-c58cb33ab952",
+    "target": "804f1453-c06e-4ffc-a564-3d63d52e63b2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "bc1504e4-1c51-4777-a6a2-c58cb33ab952",
+    "target": "6a318239-0d22-44d1-bdf4-56edbb564040",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Vanda força Lúcio a admitir a verdade sobre a fraude no processo de adoção."
+   },
+   {
+    "source": "804f1453-c06e-4ffc-a564-3d63d52e63b2",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "804f1453-c06e-4ffc-a564-3d63d52e63b2",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "804f1453-c06e-4ffc-a564-3d63d52e63b2",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6a318239-0d22-44d1-bdf4-56edbb564040",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6a318239-0d22-44d1-bdf4-56edbb564040",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6a318239-0d22-44d1-bdf4-56edbb564040",
+    "target": "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6a318239-0d22-44d1-bdf4-56edbb564040",
+    "target": "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "6a318239-0d22-44d1-bdf4-56edbb564040",
+    "target": "804f1453-c06e-4ffc-a564-3d63d52e63b2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6a318239-0d22-44d1-bdf4-56edbb564040",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6a318239-0d22-44d1-bdf4-56edbb564040",
+    "target": "f18b68d0-ef27-4d80-96d1-d33be6ab5409",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6a318239-0d22-44d1-bdf4-56edbb564040",
+    "target": "4ed5ef52-d3ff-4195-8cdc-c86b5385eb4a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Lúcio sobre a adoção irregular faz Vanda exigir que a filha saiba da verdade antes de partir."
+   },
+   {
+    "source": "f18b68d0-ef27-4d80-96d1-d33be6ab5409",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "f18b68d0-ef27-4d80-96d1-d33be6ab5409",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4ed5ef52-d3ff-4195-8cdc-c86b5385eb4a",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4ed5ef52-d3ff-4195-8cdc-c86b5385eb4a",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4ed5ef52-d3ff-4195-8cdc-c86b5385eb4a",
+    "target": "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4ed5ef52-d3ff-4195-8cdc-c86b5385eb4a",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4ed5ef52-d3ff-4195-8cdc-c86b5385eb4a",
+    "target": "f18b68d0-ef27-4d80-96d1-d33be6ab5409",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4ed5ef52-d3ff-4195-8cdc-c86b5385eb4a",
+    "target": "ffb2490f-bb2c-410a-97f1-dbaa09a5fdeb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "4ed5ef52-d3ff-4195-8cdc-c86b5385eb4a",
+    "target": "fb0e44ad-cf70-40b3-99aa-c78de7819bda",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "4ed5ef52-d3ff-4195-8cdc-c86b5385eb4a",
+    "target": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência de Vanda para que a verdade seja contada faz Lúcio buscar sua cúmplice Neide para tentar uma saída."
+   },
+   {
+    "source": "fb0e44ad-cf70-40b3-99aa-c78de7819bda",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fb0e44ad-cf70-40b3-99aa-c78de7819bda",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fb0e44ad-cf70-40b3-99aa-c78de7819bda",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "target": "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "target": "ffb2490f-bb2c-410a-97f1-dbaa09a5fdeb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "target": "804f1453-c06e-4ffc-a564-3d63d52e63b2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "target": "804f1453-c06e-4ffc-a564-3d63d52e63b2",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "target": "fb0e44ad-cf70-40b3-99aa-c78de7819bda",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "target": "fb0e44ad-cf70-40b3-99aa-c78de7819bda",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "target": "9d585219-a6fe-44cf-8289-6a68fbfcedc3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "a219c739-b541-413f-81c2-fa8c8e3bc618",
+    "target": "9eabea63-19f2-4c5f-a0c5-2cbba0571303",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Lúcio pediu ajuda a Neide para conter a crise e impedir que a verdade viesse à tona antes da partida de Jamile."
+   },
+   {
+    "source": "9d585219-a6fe-44cf-8289-6a68fbfcedc3",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9d585219-a6fe-44cf-8289-6a68fbfcedc3",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9d585219-a6fe-44cf-8289-6a68fbfcedc3",
+    "target": "81208594-92e5-4f30-a749-3b6c90b0e249",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9eabea63-19f2-4c5f-a0c5-2cbba0571303",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9eabea63-19f2-4c5f-a0c5-2cbba0571303",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9eabea63-19f2-4c5f-a0c5-2cbba0571303",
+    "target": "45dfd9b5-fff6-4783-b0d0-0e855513eeb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9eabea63-19f2-4c5f-a0c5-2cbba0571303",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9eabea63-19f2-4c5f-a0c5-2cbba0571303",
+    "target": "9d585219-a6fe-44cf-8289-6a68fbfcedc3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9eabea63-19f2-4c5f-a0c5-2cbba0571303",
+    "target": "a8a09f34-2f31-46af-90bd-e034b766c6e9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9eabea63-19f2-4c5f-a0c5-2cbba0571303",
+    "target": "bfa4ad16-2ac9-45e5-953b-82b2f3c74ca9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Neide tentou subornar e intimidar Zélia para que deixasse a cidade."
+   },
+   {
+    "source": "a8a09f34-2f31-46af-90bd-e034b766c6e9",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a8a09f34-2f31-46af-90bd-e034b766c6e9",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a8a09f34-2f31-46af-90bd-e034b766c6e9",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bfa4ad16-2ac9-45e5-953b-82b2f3c74ca9",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bfa4ad16-2ac9-45e5-953b-82b2f3c74ca9",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bfa4ad16-2ac9-45e5-953b-82b2f3c74ca9",
+    "target": "a8a09f34-2f31-46af-90bd-e034b766c6e9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bfa4ad16-2ac9-45e5-953b-82b2f3c74ca9",
+    "target": "c12a745d-1c8c-4dba-8242-8b8bda825cab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bfa4ad16-2ac9-45e5-953b-82b2f3c74ca9",
+    "target": "ffb2490f-bb2c-410a-97f1-dbaa09a5fdeb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bfa4ad16-2ac9-45e5-953b-82b2f3c74ca9",
+    "target": "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "bfa4ad16-2ac9-45e5-953b-82b2f3c74ca9",
+    "target": "c8190321-646f-4011-80e6-377977a9fd81",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa de Zélia em aceitar o dinheiro e se afastar faz Neide reportar o fracasso a Lúcio."
+   },
+   {
+    "source": "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731",
+    "target": "27c9269d-7f25-4609-b983-dd953fef6d3b",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c8190321-646f-4011-80e6-377977a9fd81",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c8190321-646f-4011-80e6-377977a9fd81",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c8190321-646f-4011-80e6-377977a9fd81",
+    "target": "9d585219-a6fe-44cf-8289-6a68fbfcedc3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c8190321-646f-4011-80e6-377977a9fd81",
+    "target": "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "c8190321-646f-4011-80e6-377977a9fd81",
+    "target": "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "c8190321-646f-4011-80e6-377977a9fd81",
+    "target": "2a8bc32b-4dd3-4336-afd4-e4b289baf04b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "c8190321-646f-4011-80e6-377977a9fd81",
+    "target": "72c77052-a706-44c3-bc14-6e636e7729a5",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Neide avisou Lúcio de que Zélia recusou a oferta de dinheiro e se recusa a ir embora, levando Lúcio a expulsá-la."
+   },
+   {
+    "source": "2a8bc32b-4dd3-4336-afd4-e4b289baf04b",
+    "target": "20ee2a50-7c50-474d-b84f-a8b8ff6df34c",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2a8bc32b-4dd3-4336-afd4-e4b289baf04b",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "2a8bc32b-4dd3-4336-afd4-e4b289baf04b",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "72c77052-a706-44c3-bc14-6e636e7729a5",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "72c77052-a706-44c3-bc14-6e636e7729a5",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "72c77052-a706-44c3-bc14-6e636e7729a5",
+    "target": "2a8bc32b-4dd3-4336-afd4-e4b289baf04b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "72c77052-a706-44c3-bc14-6e636e7729a5",
+    "target": "fc96b2f9-d8f3-44e5-9b05-a429c5cb0731",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "72c77052-a706-44c3-bc14-6e636e7729a5",
+    "target": "fb0e44ad-cf70-40b3-99aa-c78de7819bda",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "72c77052-a706-44c3-bc14-6e636e7729a5",
+    "target": "91b105f9-2f3d-4ebd-9931-a00ba84fe715",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "91b105f9-2f3d-4ebd-9931-a00ba84fe715",
+    "target": "93ba49e3-5c92-4ea9-a03a-4ef65300a5a1",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "91b105f9-2f3d-4ebd-9931-a00ba84fe715",
+    "target": "181e966e-449a-4c4f-bbf1-757481c032d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "91b105f9-2f3d-4ebd-9931-a00ba84fe715",
+    "target": "51e1f62e-9a28-46d5-a451-bc391e7f1a26",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

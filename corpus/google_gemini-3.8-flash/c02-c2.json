@@ -1,0 +1,931 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c02-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No planalto de Sarmento, os clãs do Lobo e das Garças renovam sua aliança na assembleia da lua cheia, em três dias. Úrsula, chefe do clã do Lobo, confia no irmão Dâmaso, casado com Cândida, filha de Elmo, chefe das Garças. Dâmaso e Elmo combinaram em segredo abrir o desfiladeiro aos cavaleiros do norte em troca das terras do rio. Cândida sabe que o pai pretende, depois do acordo, trair também Dâmaso e ficar com tudo. O batedor Rufino achou rastros de cavaleiros do norte no desfiladeiro, mas não sabe quem os chamou.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+   "name": "Úrsula",
+   "entity_type": "character"
+  },
+  {
+   "id": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+   "name": "Dâmaso",
+   "entity_type": "character"
+  },
+  {
+   "id": "21bef26c-cf30-4e93-8e50-23f21a449def",
+   "name": "Elmo",
+   "entity_type": "character"
+  },
+  {
+   "id": "dc90942d-736d-4013-874c-4447798335d6",
+   "name": "Cândida",
+   "entity_type": "character"
+  },
+  {
+   "id": "d2dc402d-c333-44cd-abe4-bee0d5f45692",
+   "name": "Rufino",
+   "entity_type": "character"
+  },
+  {
+   "id": "44aff1d1-b6f0-4513-a3d0-13bac52281ed",
+   "name": "Clã do Lobo",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "89ddb6a5-bfac-4f9c-a53f-76d12025f3ea",
+   "name": "Clã das Garças",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "d7643708-d6c9-47dc-9e67-2156518cf3ce",
+   "name": "Cavaleiros do norte",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "2bd85f23-a17d-48c1-86dc-487a64cdfee6",
+   "name": "Planalto de Sarmento",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "21bf1cb6-de68-41a8-9a35-78fc25b010dd",
+   "name": "Desfiladeiro",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "8c6864a0-a6eb-41f9-957d-3f9f98e3761f",
+   "name": "Terras do rio",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+ "events": [
+  {
+   "event_id": "bb2c32ba-025d-4e03-874c-7c1aa529489c",
+   "prose": "O vento soprava com força pela extensão aberta do Planalto de Sarmento quando Rufino se aproximou de Úrsula para dar seu informe. Ele conteve o passo diante dela e apontou brevemente na direção da garganta de pedra que cortava a região. — Encontrei rastros dos cavaleiros do norte no desfiladeiro — relatou ele, com a voz firme apesar da aragem constante. Úrsula manteve o olhar fixo nele enquanto escutava o aviso sobre as marcas deixadas entre as rochas. Diante da novidade trazida pelo companheiro, o silêncio se instalou por um instante sobre a vastidão do planalto."
+  },
+  {
+   "event_id": "30fc53e3-8a37-48b7-b53a-21be7c75bcaa",
+   "prose": "Úrsula virou-se então para Dâmaso, em quem confiava para a tarefa que se desenhava. Diante da notícia recém-ouvida, ela assumiu o comando sobre o irmão, decidida a agir sem hesitação sobre o planalto. — Vá até o desfiladeiro e averigue a presença desses cavaleiros do norte — ordenou ela com firmeza. Dâmaso acolheu a determinação e passou a servi-la prontamente naquela missão. Ele assentiu em silêncio, pronto para descer em direção à garganta de pedra conforme a instrução recebida."
+  },
+  {
+   "event_id": "b839bf44-801c-48c7-b877-848522fb354f",
+   "prose": "Antes que Dâmaso partisse pelo Planalto de Sarmento, Cândida interceptou o marido para lhe dar um alerta urgente. Ela sustentou o olhar dele enquanto trazia à tona a intenção sombria de seu próprio pai. — Tenha cuidado com Elmo, pois ele planeja traí-lo assim que tomarmos as terras do rio — avisou ela, que já não conseguia mais confiar no genitor. As palavras caíram com peso sobre Dâmaso, rompendo a segurança que ele mantinha no aliado. Tomado por uma súbita desconfiança em relação a Elmo, ele absorveu a revelação da esposa em meio à aragem do planalto."
+  },
+  {
+   "event_id": "67298e74-0edc-41be-aa43-becc5400b6e9",
+   "prose": "Ainda no Planalto de Sarmento, Dâmaso buscou Elmo e encarou o homem com a frieza de quem já não via nele qualquer sombra de confiança. O peso da revelação recente guiou o tom áspero com que quebrou em definitivo o pacto oculto mantido entre os dois. — Nosso acordo secreto termina agora, Elmo; não cumprirei mais nenhuma das promessas que fizemos — declarou ele, pondo fim à aliança que os unia. Elmo recebeu as palavras com um sobressalto contido, assistindo à desintegração do vínculo firmado em segredo. Assim, a antiga parceria entre eles se desfez de forma irrevogável sob o vento que varria a terra batida."
+  },
+  {
+   "event_id": "340d284a-b9f3-4bcb-bec3-87cc3f9503ac",
+   "prose": "Dâmaso retornou a passos firmes até onde Úrsula aguardava no Planalto de Sarmento, disposto a submeter-se à verdade diante da irmã que comandava suas ações. Ao parar diante dela, quebrou a reserva e expôs a conspiração que antes mantivera oculta. — Eu havia tramado com Elmo para abrir o desfiladeiro aos cavaleiros do norte, mas rompi esse plano e agora somos rivais — confessou ele com voz tensa. O impacto da revelação desfez de imediato a segurança que a líder depositava no irmão, deixando apenas uma fria desconfiança em seu lugar. Diante da confissão, Úrsula encarou-o com severidade, absorvendo a dimensão da traição enquanto o vento soprava sobre a terra batida."
+  },
+  {
+   "event_id": "983ba318-253c-495b-90f9-acd6d3b983e2",
+   "prose": "Determinada a acertar as contas antes da assembleia, Úrsula marchou pelo Planalto de Sarmento até confrontar Elmo diretamente. Diante do homem que comandava o Clã das Garças, ela ergueu a voz para desfazer os laços que uniam suas gentes, tomada por uma desconfiança irremediável em relação a ele. — Não haverá mais pacto entre nós: o Clã do Lobo rompe toda aliança com o Clã das Garças a partir deste instante — declarou ela com firmeza cortante. As palavras selaram a ruptura imediata, transformando a antiga cooperação entre os dois grupos em uma aberta rivalidade. Elmo sustentou a tensão do embate sob a aragem do planalto, vendo sepultada qualquer possibilidade de conciliação entre seus clãs."
+  },
+  {
+   "event_id": "c45e5b29-4e48-460f-83c8-4d5bbcd192b0",
+   "prose": "Impelido pela recente ruptura, Elmo desceu até o desfiladeiro e colocou-se diante dos Cavaleiros do norte para obter as forças de que necessitava. Encarando a tropa disposta entre as paredes de pedra, ele buscou o apoio direto dos guerreiros para marchar contra o Clã do Lobo. — O pacto com Úrsula desmoronou; peço que unam suas armas às minhas para marcharmos contra a gente do lobo — propôs ele, sustentando a gravidade do momento. A resposta favorável dos cavaleiros selou o entendimento militar naquele mesmo instante, unindo os dois lados sob um objetivo comum. Com o compromisso firmado em meio à garganta rochosa, Elmo e os Cavaleiros do norte tornaram-se aliados contra o antigo clã parceiro."
+  },
+  {
+   "event_id": "a6fdd988-d2bd-4ca1-9671-0b323f879dfa",
+   "prose": "Ciente do perigo iminente, Úrsula marchou com sua gente até o desfiladeiro e assumiu o comando sobre Rufino e os demais combatentes que ali se reuniam. Diante da ameaça que se aproximava pelas passagens de pedra, a líder estabeleceu sua autoridade sobre o subordinado com ordens diretas. — Bloqueiem esta passagem imediatamente com todas as forças do clã, pois não permitiremos que Elmo e os Cavaleiros do norte atravessem — determinou ela, com a voz ecoando pelas paredes rochosas. Com essa medida, os Cavaleiros do norte e Úrsula tornaram-se rivais declarados na disputa pelo território. Rufino e os guerreiros do Clã do Lobo moveram-se sob o comando dela para fechar a garganta estreita, preparando a resistência contra os novos adversários."
+  },
+  {
+   "event_id": "a15865c2-17cf-4c5b-bbf3-90990cc1d56a",
+   "prose": "Posicionado nas sombras das encostas rochosas, Rufino liderou a emboscada contra a aproximação das forças inimigas pelo desfiladeiro. O ataque fulminante caiu sobre a vanguarda formada por Elmo e pelos Cavaleiros do norte, desorganizando as primeiras fileiras com uma violência precisa. Sob o impacto da investida repentina, os cavaleiros e o líder do Clã das Garças foram rechaçados e forçados a recuar pela garganta estreita. O choque direto das armas sacramentou uma nova inimizade no desfiladeiro, transformando Elmo e Rufino em rivais abertos. Entre o eco dos passos em retirada e a poeira que baixava nas pedras, a passagem permaneceu sob o controle dos defensores."
+  },
+  {
+   "event_id": "70d02072-4976-4224-b569-465132181f70",
+   "prose": "Após o recuo forçado da vanguarda pelas pedras do desfiladeiro, Cândida adiantou-se em meio à poeira restante para confrontar Elmo diretamente. A desconfiança que mantinha em relação ao pai transformou-se em profundo ressentimento diante do desfecho daquele avanço precipitado. — Suas escolhas nos trouxeram a esta ruína, e daqui em diante não marcho mais ao seu lado nem reconheço sua liderança sobre mim — disparou ela, encarando-o com firmeza entre as paredes rochosas. A declaração cortou qualquer possibilidade de conciliação familiar e selou a fratura definitiva entre os dois, tornando Cândida e Elmo rivais a partir daquele confronto. Com as palavras proferidas e os laços paternos desfeitos na garganta estreita, a separação política e pessoal estabeleceu-se irrevogavelmente entre pai e filha."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "dc90942d-736d-4013-874c-4447798335d6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "d2dc402d-c333-44cd-abe4-bee0d5f45692",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "44aff1d1-b6f0-4513-a3d0-13bac52281ed",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "89ddb6a5-bfac-4f9c-a53f-76d12025f3ea",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "d7643708-d6c9-47dc-9e67-2156518cf3ce",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "2bd85f23-a17d-48c1-86dc-487a64cdfee6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "21bf1cb6-de68-41a8-9a35-78fc25b010dd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "8c6864a0-a6eb-41f9-957d-3f9f98e3761f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "bb2c32ba-025d-4e03-874c-7c1aa529489c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Rufino relata a Úrsula que encontrou rastros dos cavaleiros do norte no desfiladeiro."
+   },
+   {
+    "id": "30fc53e3-8a37-48b7-b53a-21be7c75bcaa",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Úrsula encarrega Dâmaso de averiguar a presença dos cavaleiros do norte no desfiladeiro."
+   },
+   {
+    "id": "b839bf44-801c-48c7-b877-848522fb354f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Cândida avisa Dâmaso de que Elmo planeja traí-lo após a tomada das terras do rio."
+   },
+   {
+    "id": "67298e74-0edc-41be-aa43-becc5400b6e9",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Dâmaso rompe seu acordo secreto com Elmo após ser alertado por Cândida."
+   },
+   {
+    "id": "340d284a-b9f3-4bcb-bec3-87cc3f9503ac",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Dâmaso confessa a Úrsula a trama com Elmo para abrir o desfiladeiro aos cavaleiros do norte."
+   },
+   {
+    "id": "983ba318-253c-495b-90f9-acd6d3b983e2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Úrsula confronta Elmo e rompe a aliança com o Clã das Garças antes da assembleia."
+   },
+   {
+    "id": "c45e5b29-4e48-460f-83c8-4d5bbcd192b0",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Elmo busca o apoio direto dos Cavaleiros do norte para marchar contra o Clã do Lobo após a ruptura com Úrsula."
+   },
+   {
+    "id": "a6fdd988-d2bd-4ca1-9671-0b323f879dfa",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Úrsula ordena a Rufino e aos guerreiros do Clã do Lobo que bloqueiem o desfiladeiro para deter o avanço de Elmo e dos Cavaleiros do norte."
+   },
+   {
+    "id": "a15865c2-17cf-4c5b-bbf3-90990cc1d56a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Rufino lidera a emboscada no desfiladeiro e repele a vanguarda de Elmo e dos Cavaleiros do norte."
+   },
+   {
+    "id": "70d02072-4976-4224-b569-465132181f70",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Cândida confronta Elmo no desfiladeiro após a derrota da vanguarda e rompe laços com o pai."
+   }
+  ],
+  "edges": [
+   {
+    "source": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "target": "44aff1d1-b6f0-4513-a3d0-13bac52281ed",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "target": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "target": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "target": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "30fc53e3-8a37-48b7-b53a-21be7c75bcaa",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "target": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "340d284a-b9f3-4bcb-bec3-87cc3f9503ac",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "983ba318-253c-495b-90f9-acd6d3b983e2",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "target": "d2dc402d-c333-44cd-abe4-bee0d5f45692",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "a6fdd988-d2bd-4ca1-9671-0b323f879dfa",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "target": "d7643708-d6c9-47dc-9e67-2156518cf3ce",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a6fdd988-d2bd-4ca1-9671-0b323f879dfa",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "target": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "target": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "30fc53e3-8a37-48b7-b53a-21be7c75bcaa",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "target": "dc90942d-736d-4013-874c-4447798335d6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b839bf44-801c-48c7-b877-848522fb354f",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "67298e74-0edc-41be-aa43-becc5400b6e9",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "340d284a-b9f3-4bcb-bec3-87cc3f9503ac",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "target": "89ddb6a5-bfac-4f9c-a53f-76d12025f3ea",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "target": "dc90942d-736d-4013-874c-4447798335d6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "parent_of",
+    "axis": "kinship",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "target": "dc90942d-736d-4013-874c-4447798335d6",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "70d02072-4976-4224-b569-465132181f70",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "target": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "target": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "67298e74-0edc-41be-aa43-becc5400b6e9",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "target": "d7643708-d6c9-47dc-9e67-2156518cf3ce",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c45e5b29-4e48-460f-83c8-4d5bbcd192b0",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "target": "d2dc402d-c333-44cd-abe4-bee0d5f45692",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a15865c2-17cf-4c5b-bbf3-90990cc1d56a",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "dc90942d-736d-4013-874c-4447798335d6",
+    "target": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "married_to",
+    "axis": "bond",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dc90942d-736d-4013-874c-4447798335d6",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "child_of",
+    "axis": "kinship",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dc90942d-736d-4013-874c-4447798335d6",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "b839bf44-801c-48c7-b877-848522fb354f",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "dc90942d-736d-4013-874c-4447798335d6",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "70d02072-4976-4224-b569-465132181f70",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "dc90942d-736d-4013-874c-4447798335d6",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "70d02072-4976-4224-b569-465132181f70",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "d2dc402d-c333-44cd-abe4-bee0d5f45692",
+    "target": "44aff1d1-b6f0-4513-a3d0-13bac52281ed",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "d2dc402d-c333-44cd-abe4-bee0d5f45692",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a15865c2-17cf-4c5b-bbf3-90990cc1d56a",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "44aff1d1-b6f0-4513-a3d0-13bac52281ed",
+    "target": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "44aff1d1-b6f0-4513-a3d0-13bac52281ed",
+    "target": "89ddb6a5-bfac-4f9c-a53f-76d12025f3ea",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "44aff1d1-b6f0-4513-a3d0-13bac52281ed",
+    "target": "89ddb6a5-bfac-4f9c-a53f-76d12025f3ea",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "983ba318-253c-495b-90f9-acd6d3b983e2",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "89ddb6a5-bfac-4f9c-a53f-76d12025f3ea",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "89ddb6a5-bfac-4f9c-a53f-76d12025f3ea",
+    "target": "44aff1d1-b6f0-4513-a3d0-13bac52281ed",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "89ddb6a5-bfac-4f9c-a53f-76d12025f3ea",
+    "target": "44aff1d1-b6f0-4513-a3d0-13bac52281ed",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "983ba318-253c-495b-90f9-acd6d3b983e2",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "d7643708-d6c9-47dc-9e67-2156518cf3ce",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "c45e5b29-4e48-460f-83c8-4d5bbcd192b0",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "d7643708-d6c9-47dc-9e67-2156518cf3ce",
+    "target": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a6fdd988-d2bd-4ca1-9671-0b323f879dfa",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "4a74283a-75b2-4aee-9ebf-e0d856ff16e4",
+    "target": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bb2c32ba-025d-4e03-874c-7c1aa529489c",
+    "target": "d2dc402d-c333-44cd-abe4-bee0d5f45692",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bb2c32ba-025d-4e03-874c-7c1aa529489c",
+    "target": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bb2c32ba-025d-4e03-874c-7c1aa529489c",
+    "target": "30fc53e3-8a37-48b7-b53a-21be7c75bcaa",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O relato de Rufino sobre os rastros faz Úrsula enviar seu irmão de confiança para investigar."
+   },
+   {
+    "source": "30fc53e3-8a37-48b7-b53a-21be7c75bcaa",
+    "target": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "30fc53e3-8a37-48b7-b53a-21be7c75bcaa",
+    "target": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "30fc53e3-8a37-48b7-b53a-21be7c75bcaa",
+    "target": "21bf1cb6-de68-41a8-9a35-78fc25b010dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "30fc53e3-8a37-48b7-b53a-21be7c75bcaa",
+    "target": "b839bf44-801c-48c7-b877-848522fb354f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "O encargo dado por Úrsula a Dâmaso faz com que ele se prepare para agir junto ao desfiladeiro, levando Cândida a intervir antes que seja tarde."
+   },
+   {
+    "source": "b839bf44-801c-48c7-b877-848522fb354f",
+    "target": "dc90942d-736d-4013-874c-4447798335d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b839bf44-801c-48c7-b877-848522fb354f",
+    "target": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b839bf44-801c-48c7-b877-848522fb354f",
+    "target": "67298e74-0edc-41be-aa43-becc5400b6e9",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O aviso de Cândida sobre a iminente traição de Elmo leva Dâmaso a desfazer a aliança com o sogro."
+   },
+   {
+    "source": "67298e74-0edc-41be-aa43-becc5400b6e9",
+    "target": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "67298e74-0edc-41be-aa43-becc5400b6e9",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "67298e74-0edc-41be-aa43-becc5400b6e9",
+    "target": "340d284a-b9f3-4bcb-bec3-87cc3f9503ac",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após romper com Elmo, Dâmaso decide revelar a conspiração à irmã Úrsula."
+   },
+   {
+    "source": "340d284a-b9f3-4bcb-bec3-87cc3f9503ac",
+    "target": "8b9435c3-eccc-4b07-9576-adbd39923e83",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "340d284a-b9f3-4bcb-bec3-87cc3f9503ac",
+    "target": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "340d284a-b9f3-4bcb-bec3-87cc3f9503ac",
+    "target": "983ba318-253c-495b-90f9-acd6d3b983e2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Dâmaso revela a Úrsula a traição de Elmo com os cavaleiros do norte."
+   },
+   {
+    "source": "983ba318-253c-495b-90f9-acd6d3b983e2",
+    "target": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "983ba318-253c-495b-90f9-acd6d3b983e2",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "983ba318-253c-495b-90f9-acd6d3b983e2",
+    "target": "89ddb6a5-bfac-4f9c-a53f-76d12025f3ea",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "983ba318-253c-495b-90f9-acd6d3b983e2",
+    "target": "c45e5b29-4e48-460f-83c8-4d5bbcd192b0",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ruptura pública da aliança por Úrsula força Elmo a recorrer aos cavaleiros do norte para concretizar seus planos."
+   },
+   {
+    "source": "983ba318-253c-495b-90f9-acd6d3b983e2",
+    "target": "a6fdd988-d2bd-4ca1-9671-0b323f879dfa",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A ruptura com as Garças tornou iminente o confronto armado."
+   },
+   {
+    "source": "c45e5b29-4e48-460f-83c8-4d5bbcd192b0",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "c45e5b29-4e48-460f-83c8-4d5bbcd192b0",
+    "target": "d7643708-d6c9-47dc-9e67-2156518cf3ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "c45e5b29-4e48-460f-83c8-4d5bbcd192b0",
+    "target": "a6fdd988-d2bd-4ca1-9671-0b323f879dfa",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A aliança de Elmo com os Cavaleiros do norte força Úrsula a tomar uma posição defensiva."
+   },
+   {
+    "source": "c45e5b29-4e48-460f-83c8-4d5bbcd192b0",
+    "target": "a15865c2-17cf-4c5b-bbf3-90990cc1d56a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Elmo avançou com os cavaleiros do norte pelo desfiladeiro."
+   },
+   {
+    "source": "a6fdd988-d2bd-4ca1-9671-0b323f879dfa",
+    "target": "b57b1363-6557-476b-b3e6-882c5bf41bea",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a6fdd988-d2bd-4ca1-9671-0b323f879dfa",
+    "target": "d2dc402d-c333-44cd-abe4-bee0d5f45692",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a6fdd988-d2bd-4ca1-9671-0b323f879dfa",
+    "target": "21bf1cb6-de68-41a8-9a35-78fc25b010dd",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a6fdd988-d2bd-4ca1-9671-0b323f879dfa",
+    "target": "a15865c2-17cf-4c5b-bbf3-90990cc1d56a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Úrsula ordenou a Rufino que bloqueasse o desfiladeiro."
+   },
+   {
+    "source": "a15865c2-17cf-4c5b-bbf3-90990cc1d56a",
+    "target": "d2dc402d-c333-44cd-abe4-bee0d5f45692",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a15865c2-17cf-4c5b-bbf3-90990cc1d56a",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a15865c2-17cf-4c5b-bbf3-90990cc1d56a",
+    "target": "d7643708-d6c9-47dc-9e67-2156518cf3ce",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a15865c2-17cf-4c5b-bbf3-90990cc1d56a",
+    "target": "70d02072-4976-4224-b569-465132181f70",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A derrota da vanguarda de Elmo pelas forças do Lobo precipita o confronto aberto entre Cândida e seu pai."
+   },
+   {
+    "source": "70d02072-4976-4224-b569-465132181f70",
+    "target": "dc90942d-736d-4013-874c-4447798335d6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "70d02072-4976-4224-b569-465132181f70",
+    "target": "21bef26c-cf30-4e93-8e50-23f21a449def",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1587 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c24-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Florianópolis, a dona de pousada Lourdes assina em três dias a venda da pousada ao corretor Osvaldo. O hóspede Henrique, que namora a filha de Lourdes, Priscila, e o corretor sabem que Henrique é filho do antigo dono do terreno e voltou com outro sobrenome para recuperá-lo; Osvaldo o ajuda. O pescador Ademar guarda o recibo que prova que o pai de Henrique vendeu o terreno de verdade; só ele sabe disso. Priscila achou no quarto de Henrique um documento com outro sobrenome, mas não sabe o que significa.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+   "name": "Lourdes",
+   "entity_type": "character"
+  },
+  {
+   "id": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+   "name": "Henrique",
+   "entity_type": "character"
+  },
+  {
+   "id": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+   "name": "Osvaldo",
+   "entity_type": "character"
+  },
+  {
+   "id": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+   "name": "Priscila",
+   "entity_type": "character"
+  },
+  {
+   "id": "ca91c6b3-665b-4da1-8ca7-360bfbc7a032",
+   "name": "Ademar",
+   "entity_type": "character"
+  },
+  {
+   "id": "84a24540-c971-4713-98be-db0e64b5a538",
+   "name": "Pousada de Lourdes",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "d0b3e85a-f222-4492-a300-e980f3f9259a",
+   "name": "Recibo original de venda",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "ec02adf7-fc8a-44b1-ab24-1cfcf77edd6a",
+   "name": "Documento com outro sobrenome",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "5ab6e60f-8c03-4bac-b065-f179a253a379",
+   "name": "Florianópolis",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "46a57dd6-3196-4de2-a2fb-b2386236f497",
+ "events": [
+  {
+   "event_id": "ea716313-a3af-437e-9f41-96db3d361be4",
+   "prose": "Priscila entrou no quarto de Henrique na Pousada de Lourdes segurando o papel que havia encontrado ali momentos antes. Ao se aproximar do namorado, ela estendeu o papel em sua direção, sentindo a certeza dar lugar a uma súbita desconfiança. Olhando-o nos olhos, ela o confrontou sem rodeios sobre o que tinha em mãos.\n— Por que você está guardando um documento com outro sobrenome? — questionou ela, exigindo uma explicação imediata. Henrique permaneceu imóvel diante da pergunta direta da namorada, enquanto a tensão se instalava entre os dois no silêncio que se seguiu."
+  },
+  {
+   "event_id": "81dac733-71bf-4c53-a62a-6ee6557b8adb",
+   "prose": "Henrique sustentou o olhar de Priscila e forçou uma expressão serena para tentar dissipar a desconfiança da namorada. Ele soltou o ar devagar antes de responder, medindo com cuidado as palavras que usaria.\n— Esse documento pertencia a um parente falecido de quem herdei alguns pertences — afirmou ele, mentindo com firmeza para acalmar a situação. Priscila permaneceu em silêncio diante dele, ainda segurando o papel enquanto avaliava a justificativa que acabara de ouvir."
+  },
+  {
+   "event_id": "6fca4d1c-7954-42bc-8b36-525a7973a6ce",
+   "prose": "Ainda inquieta com a explicação que ouvira, Priscila foi até a praia de Florianópolis à procura de Ademar. Ao encontrá-lo à beira do mar, ela se aproximou sem hesitar, decidida a esclarecer as dúvidas que a perturbavam. Olhando nos olhos dele, foi direto ao assunto que a levara até ali.\n— Você se lembra de quem era o antigo dono do terreno da Pousada de Lourdes e da família dele? — perguntou ela, buscando no homem qualquer pista sobre o passado da propriedade. Ademar a encarou com surpresa diante daquela indagação repentina."
+  },
+  {
+   "event_id": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+   "prose": "Ademar respirou fundo diante da pergunta e enfiou a mão no bolso da jaqueta, tirando um papel dobrado e desgastado pelo tempo. Ele desdobrou o documento com cuidado e o estendeu para que ela pudesse ver de perto.\n— O antigo dono vendeu o terreno legitimamente, e eu guardei o recibo original de venda comigo — revelou ele, apontando para as assinaturas no papel. Priscila fixou os olhos no comprovante que ele lhe mostrava, sentindo uma onda de confiança se firmar em relação àquele homem. A partir daquela confirmação inesperada, os dois selaram uma aliança silenciosa sob a brisa da praia."
+  },
+  {
+   "event_id": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+   "prose": "Priscila retornou depressa à Pousada de Lourdes e encontrou a mãe a sós, decidida a interromper os planos que estavam em andamento. Aproximando-se com urgência, ela segurou as mãos de Lourdes para chamar sua atenção antes de falar com firmeza sobre o que descobrira.\n— O Ademar guarda o recibo original que comprova que o pai do Henrique vendeu legitimamente o terreno da pousada, e essa venda para o Osvaldo pode ser um golpe — avisou ela, encarando a mãe nos olhos. Diante do espanto de Lourdes, a jovem completou o alerta sem hesitar:\n— Suspenda as negociações de venda com o Osvaldo até que essa história do antigo dono seja totalmente esclarecida.\nAbalada pelas revelações, Lourdes sentiu a desconfiança em relação a Osvaldo se instalar em seu peito e assentiu, unindo-se à filha em uma nova aliança para proteger a propriedade."
+  },
+  {
+   "event_id": "29115387-b101-40f2-8e1a-ea2371154c8e",
+   "prose": "Pouco tempo depois, Lourdes encontrou Osvaldo na Pousada de Lourdes e resolveu confrontá-lo sem rodeios. Olhando-o com firmeza, ela deixou clara a sua decisão e colocou um ponto final no acordo em andamento.\n— Eu não vou assinar a venda do imóvel e cancelo todo o negócio por suspeitar de irregularidades no processo — declarou ela, encarando o homem com evidente frieza.\nOsvaldo reagiu com contrariedade ao anúncio repentino, percebendo que a negociação havia ruído por completo. Com a recusa definitiva e a desconfiança declarada, os dois romperam qualquer possibilidade de acordo e passaram a ser rivais."
+  },
+  {
+   "event_id": "cc73bab3-1804-4d45-9ab8-447302cbfa89",
+   "prose": "Transtornado com o desfecho da conversa, Osvaldo seguiu diretamente para o quarto de Henrique na Pousada de Lourdes a fim de alertar o aliado. Ele fechou a porta atrás de si para garantir a privacidade e encarou o comparsa com o semblante pesado diante do revés inesperado.\n— A Lourdes cancelou a venda da pousada por suspeitar de irregularidades no processo — relatou Osvaldo, sem rodeios sobre o fracasso da negociação.\nHenrique ouviu a notícia em silêncio tenso, absorvendo o impacto daquela recusa definitiva sobre seus planos. Diante da nova realidade, os dois aliados permaneceram no quarto avaliando o colapso do negócio que pretendiam concretizar."
+  },
+  {
+   "event_id": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+   "prose": "Após a conversa com Osvaldo, Henrique procurou Priscila nas dependências da Pousada de Lourdes, determinado a pôr as cartas na mesa. Encarando a jovem com seriedade, ele decidiu confessar a verdade sobre a sua identidade e os seus reais propósitos no local.\n— Eu menti sobre aquele documento: sou filho do antigo dono do terreno e usei outro sobrenome para reaver a propriedade da minha família — admitiu ele, sustentando o olhar diante do choque dela.\nDiante da revelação e da farsa exposta, o ressentimento tomou conta de Priscila, que não pôde aceitar a sucessão de mentiras mantidas durante o tempo em que estiveram juntos. Com a quebra definitiva da confiança entre os dois, o namoro chegou imediatamente ao fim."
+  },
+  {
+   "event_id": "013bf717-97ed-4348-a15d-5f9ab54dc96a",
+   "prose": "Tomada pelo ressentimento com a confissão, Priscila deu um passo à frente e confrontou Henrique sem hesitar sobre a armação que ele tramara. Ela sustentou o olhar com firmeza para desarmar de vez a farsa do rapaz ali mesmo na Pousada de Lourdes.\n— A sua reivindicação sobre esta propriedade é ilegítima, porque o Ademar guarda o recibo original comprovando que o seu pai vendeu o terreno legalmente — disparou ela, expondo a verdade documental diante dele.\nHenrique acusou o golpe ao perceber que sua justificativa para reaver as terras ruíra por completo com a menção daquela prova. Diante do confronto aberto e da denúncia do golpe, qualquer vestígio de união se desfez, e Priscila passou a tratá-lo abertamente como rival."
+  },
+  {
+   "event_id": "3a82febb-b861-452a-947c-7c80143ffd9c",
+   "prose": "Pouco depois do confronto com Priscila, Henrique viajou até Florianópolis para encontrar Osvaldo a sós e tratar do futuro da empreitada. Ao ficar frente a frente com o aliado, ele expôs sem rodeios o obstáculo fatal que tornava inviável a retomada da pousada.\n— O Ademar guarda o recibo original comprovando que meu pai vendeu o terreno legitimamente, e isso arruinou o nosso plano — declarou Henrique, admitindo que a investida contra a propriedade havia fracassado por completo.\nOsvaldo recebeu a notícia com gravidade, absorvendo o golpe definitivo contra a estratégia que os dois haviam traçado. Diante da existência de um comprovante incontestável, os comparsas viram ruir qualquer possibilidade de sustentar a fraude que vinham arquitetando."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ca91c6b3-665b-4da1-8ca7-360bfbc7a032",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "84a24540-c971-4713-98be-db0e64b5a538",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "d0b3e85a-f222-4492-a300-e980f3f9259a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "ec02adf7-fc8a-44b1-ab24-1cfcf77edd6a",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "5ab6e60f-8c03-4bac-b065-f179a253a379",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "46a57dd6-3196-4de2-a2fb-b2386236f497",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "3b26c465-3c0e-46ef-b941-1ca472ff3355",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lourdes está programada para assinar a venda da Pousada de Lourdes para Osvaldo em três dias."
+   },
+   {
+    "id": "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Henrique é filho do antigo proprietário do terreno da Pousada de Lourdes e usa um sobrenome falso para recuperar a propriedade."
+   },
+   {
+    "id": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ademar guarda o recibo original que comprova que o pai de Henrique vendeu legitimamente o terreno da Pousada de Lourdes."
+   },
+   {
+    "id": "3d480686-f28d-491c-b651-57295ba130c6",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O documento com outro sobrenome de Henrique foi encontrado por Priscila no quarto dele na Pousada de Lourdes."
+   },
+   {
+    "id": "d7381374-ff29-401c-a902-cacb7dbfa4f1",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "ac04caac-ffae-4d93-99b2-b599e818eb6f",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "791a2228-15ef-49d5-8bbf-ebde71c9187b",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "62f13474-fed0-4600-b209-f8d54ccfab89",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "084aea2a-274f-4275-ba5a-715b64082aa4",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "ea716313-a3af-437e-9f41-96db3d361be4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Priscila confronta Henrique no quarto da pousada sobre o documento com outro sobrenome que encontrou"
+   },
+   {
+    "id": "095116da-3bca-473d-915d-77ee0e6a2122",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Priscila questionou Henrique diretamente sobre o motivo de ele guardar um documento com outro sobrenome"
+   },
+   {
+    "id": "81dac733-71bf-4c53-a62a-6ee6557b8adb",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Henrique mente para Priscila afirmando que o documento com outro sobrenome pertencia a um parente falecido, tentando dissipar as suspeitas dela."
+   },
+   {
+    "id": "fb559064-025b-4af8-8f83-c27aa0f2cd05",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Henrique alegou a Priscila que o documento com outro sobrenome pertencia a um parente falecido de quem herdou pertences."
+   },
+   {
+    "id": "6fca4d1c-7954-42bc-8b36-525a7973a6ce",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Priscila procura Ademar na praia de Florianópolis e pergunta se ele se lembra do antigo dono do terreno da Pousada de Lourdes e da família dele."
+   },
+   {
+    "id": "b4dfb8ff-7e2b-4832-aaff-3e57d61ddfe5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Priscila questionou Ademar sobre as origens do terreno da Pousada de Lourdes e a identidade dos antigos proprietários."
+   },
+   {
+    "id": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Ademar revela a Priscila que o antigo dono vendeu o terreno legitimamente e mostra o recibo original de venda que guardava."
+   },
+   {
+    "id": "fd56bb1c-6d0f-4af9-81e1-cef8305ce1ee",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Ademar exibiu fisicamente o recibo original de venda do terreno da pousada para Priscila."
+   },
+   {
+    "id": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Priscila avisa sua mãe, Lourdes, na Pousada de Lourdes, que Ademar tem o recibo comprovando a venda legítima do terreno e que a venda para Osvaldo pode ser um golpe."
+   },
+   {
+    "id": "39fb8123-e347-4125-a101-53b90b95211a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Priscila alertou Lourdes para suspender as negociações de venda da pousada com Osvaldo até esclarecer a história do antigo dono."
+   },
+   {
+    "id": "29115387-b101-40f2-8e1a-ea2371154c8e",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Lourdes confronta Osvaldo na Pousada de Lourdes e cancela a assinatura da venda do imóvel."
+   },
+   {
+    "id": "b0593b83-0e32-4bc1-ab81-948ddb45894a",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Lourdes cancelou a venda da Pousada de Lourdes para Osvaldo após desconfiar de irregularidades no processo."
+   },
+   {
+    "id": "cc73bab3-1804-4d45-9ab8-447302cbfa89",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Osvaldo procura Henrique em seu quarto na Pousada de Lourdes e relata que Lourdes cancelou a venda do imóvel após desconfianças levantadas por Priscila."
+   },
+   {
+    "id": "8f23b6ae-6634-4fb0-8b7c-2520810aa59b",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Osvaldo avisou Henrique sobre o cancelamento formal da negociação de compra da Pousada de Lourdes."
+   },
+   {
+    "id": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Henrique confessa a Priscila na Pousada de Lourdes que é filho do antigo dono do terreno e que usou outro sobrenome para reaver a propriedade da família."
+   },
+   {
+    "id": "c1fb791c-b2c0-4575-98e4-14eda54d086d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Henrique admitiu expressamente a Priscila que mentiu sobre o documento e revelou sua verdadeira linhagem."
+   },
+   {
+    "id": "013bf717-97ed-4348-a15d-5f9ab54dc96a",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Priscila confronta Henrique sobre o golpe e revela que Ademar possui o recibo legítimo da venda feita pelo pai dele."
+   },
+   {
+    "id": "c64213f6-d958-4b28-ac6c-4254e7a682ff",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Priscila declarou a Henrique que a reivindicação dele sobre a pousada é ilegítima devido ao recibo em posse de Ademar."
+   },
+   {
+    "id": "3a82febb-b861-452a-947c-7c80143ffd9c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Henrique procura Osvaldo em Florianópolis e conta que Ademar guarda o recibo comprovando a venda legítima do terreno por seu pai, arruinando o plano."
+   },
+   {
+    "id": "787f3dd4-72f1-4b4b-9991-850354c9b06d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Henrique admitiu a Osvaldo que o plano de retomada da pousada fracassou diante da prova mantida por Ademar."
+   }
+  ],
+  "edges": [
+   {
+    "source": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "46a57dd6-3196-4de2-a2fb-b2386236f497",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+    "time_index": 5,
+    "basis_facts": [
+     "5b37c1c4-d758-4468-a879-5755451d9ac4",
+     "39fb8123-e347-4125-a101-53b90b95211a"
+    ]
+   },
+   {
+    "source": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "target": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+    "time_index": 5,
+    "basis_facts": [
+     "5b37c1c4-d758-4468-a879-5755451d9ac4",
+     "39fb8123-e347-4125-a101-53b90b95211a"
+    ]
+   },
+   {
+    "source": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "target": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "29115387-b101-40f2-8e1a-ea2371154c8e",
+    "time_index": 6,
+    "basis_facts": [
+     "b0593b83-0e32-4bc1-ab81-948ddb45894a",
+     "5b37c1c4-d758-4468-a879-5755451d9ac4"
+    ]
+   },
+   {
+    "source": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "dating",
+    "axis": "bond",
+    "reason_event": "46a57dd6-3196-4de2-a2fb-b2386236f497",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "bond",
+    "reason_event": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "time_index": 8,
+    "basis_facts": [
+     "c1fb791c-b2c0-4575-98e4-14eda54d086d"
+    ]
+   },
+   {
+    "source": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "target": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "46a57dd6-3196-4de2-a2fb-b2386236f497",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "46a57dd6-3196-4de2-a2fb-b2386236f497",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "target": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "29115387-b101-40f2-8e1a-ea2371154c8e",
+    "time_index": 6,
+    "basis_facts": [
+     "b0593b83-0e32-4bc1-ab81-948ddb45894a"
+    ]
+   },
+   {
+    "source": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "target": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "daughter_of",
+    "axis": "kinship",
+    "reason_event": "46a57dd6-3196-4de2-a2fb-b2386236f497",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "target": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+    "time_index": 5,
+    "basis_facts": [
+     "5b37c1c4-d758-4468-a879-5755451d9ac4",
+     "39fb8123-e347-4125-a101-53b90b95211a"
+    ]
+   },
+   {
+    "source": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "dating",
+    "axis": "bond",
+    "reason_event": "46a57dd6-3196-4de2-a2fb-b2386236f497",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "ea716313-a3af-437e-9f41-96db3d361be4",
+    "time_index": 1,
+    "basis_facts": [
+     "3d480686-f28d-491c-b651-57295ba130c6"
+    ]
+   },
+   {
+    "source": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "bond",
+    "reason_event": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "time_index": 8,
+    "basis_facts": [
+     "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+     "c1fb791c-b2c0-4575-98e4-14eda54d086d"
+    ]
+   },
+   {
+    "source": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "time_index": 8,
+    "basis_facts": [
+     "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+     "c1fb791c-b2c0-4575-98e4-14eda54d086d"
+    ]
+   },
+   {
+    "source": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "013bf717-97ed-4348-a15d-5f9ab54dc96a",
+    "time_index": 9,
+    "basis_facts": [
+     "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+     "c1fb791c-b2c0-4575-98e4-14eda54d086d"
+    ]
+   },
+   {
+    "source": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "target": "ca91c6b3-665b-4da1-8ca7-360bfbc7a032",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+    "time_index": 4,
+    "basis_facts": [
+     "fd56bb1c-6d0f-4af9-81e1-cef8305ce1ee"
+    ]
+   },
+   {
+    "source": "ca91c6b3-665b-4da1-8ca7-360bfbc7a032",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+    "time_index": 4,
+    "basis_facts": [
+     "5b37c1c4-d758-4468-a879-5755451d9ac4"
+    ]
+   },
+   {
+    "source": "46a57dd6-3196-4de2-a2fb-b2386236f497",
+    "target": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3b26c465-3c0e-46ef-b941-1ca472ff3355",
+    "target": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3b26c465-3c0e-46ef-b941-1ca472ff3355",
+    "target": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3b26c465-3c0e-46ef-b941-1ca472ff3355",
+    "target": "84a24540-c971-4713-98be-db0e64b5a538",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "target": "ca91c6b3-665b-4da1-8ca7-360bfbc7a032",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "target": "d0b3e85a-f222-4492-a300-e980f3f9259a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "target": "84a24540-c971-4713-98be-db0e64b5a538",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3d480686-f28d-491c-b651-57295ba130c6",
+    "target": "ec02adf7-fc8a-44b1-ab24-1cfcf77edd6a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3d480686-f28d-491c-b651-57295ba130c6",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3d480686-f28d-491c-b651-57295ba130c6",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d7381374-ff29-401c-a902-cacb7dbfa4f1",
+    "target": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "d7381374-ff29-401c-a902-cacb7dbfa4f1",
+    "target": "3b26c465-3c0e-46ef-b941-1ca472ff3355",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "d7381374-ff29-401c-a902-cacb7dbfa4f1",
+    "target": "39fb8123-e347-4125-a101-53b90b95211a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "d7381374-ff29-401c-a902-cacb7dbfa4f1",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "d7381374-ff29-401c-a902-cacb7dbfa4f1",
+    "target": "b0593b83-0e32-4bc1-ab81-948ddb45894a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "ac04caac-ffae-4d93-99b2-b599e818eb6f",
+    "target": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "ac04caac-ffae-4d93-99b2-b599e818eb6f",
+    "target": "3b26c465-3c0e-46ef-b941-1ca472ff3355",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ac04caac-ffae-4d93-99b2-b599e818eb6f",
+    "target": "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "ac04caac-ffae-4d93-99b2-b599e818eb6f",
+    "target": "b0593b83-0e32-4bc1-ab81-948ddb45894a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "ac04caac-ffae-4d93-99b2-b599e818eb6f",
+    "target": "8f23b6ae-6634-4fb0-8b7c-2520810aa59b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "ac04caac-ffae-4d93-99b2-b599e818eb6f",
+    "target": "787f3dd4-72f1-4b4b-9991-850354c9b06d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "ac04caac-ffae-4d93-99b2-b599e818eb6f",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "791a2228-15ef-49d5-8bbf-ebde71c9187b",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "791a2228-15ef-49d5-8bbf-ebde71c9187b",
+    "target": "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "791a2228-15ef-49d5-8bbf-ebde71c9187b",
+    "target": "095116da-3bca-473d-915d-77ee0e6a2122",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "791a2228-15ef-49d5-8bbf-ebde71c9187b",
+    "target": "fb559064-025b-4af8-8f83-c27aa0f2cd05",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "791a2228-15ef-49d5-8bbf-ebde71c9187b",
+    "target": "8f23b6ae-6634-4fb0-8b7c-2520810aa59b",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "791a2228-15ef-49d5-8bbf-ebde71c9187b",
+    "target": "b0593b83-0e32-4bc1-ab81-948ddb45894a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "791a2228-15ef-49d5-8bbf-ebde71c9187b",
+    "target": "c1fb791c-b2c0-4575-98e4-14eda54d086d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "791a2228-15ef-49d5-8bbf-ebde71c9187b",
+    "target": "c64213f6-d958-4b28-ac6c-4254e7a682ff",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "791a2228-15ef-49d5-8bbf-ebde71c9187b",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "791a2228-15ef-49d5-8bbf-ebde71c9187b",
+    "target": "787f3dd4-72f1-4b4b-9991-850354c9b06d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "62f13474-fed0-4600-b209-f8d54ccfab89",
+    "target": "ca91c6b3-665b-4da1-8ca7-360bfbc7a032",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "62f13474-fed0-4600-b209-f8d54ccfab89",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "62f13474-fed0-4600-b209-f8d54ccfab89",
+    "target": "b4dfb8ff-7e2b-4832-aaff-3e57d61ddfe5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "62f13474-fed0-4600-b209-f8d54ccfab89",
+    "target": "fd56bb1c-6d0f-4af9-81e1-cef8305ce1ee",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "084aea2a-274f-4275-ba5a-715b64082aa4",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "084aea2a-274f-4275-ba5a-715b64082aa4",
+    "target": "3d480686-f28d-491c-b651-57295ba130c6",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "084aea2a-274f-4275-ba5a-715b64082aa4",
+    "target": "095116da-3bca-473d-915d-77ee0e6a2122",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "084aea2a-274f-4275-ba5a-715b64082aa4",
+    "target": "fb559064-025b-4af8-8f83-c27aa0f2cd05",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "084aea2a-274f-4275-ba5a-715b64082aa4",
+    "target": "b4dfb8ff-7e2b-4832-aaff-3e57d61ddfe5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "084aea2a-274f-4275-ba5a-715b64082aa4",
+    "target": "fd56bb1c-6d0f-4af9-81e1-cef8305ce1ee",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "084aea2a-274f-4275-ba5a-715b64082aa4",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "084aea2a-274f-4275-ba5a-715b64082aa4",
+    "target": "39fb8123-e347-4125-a101-53b90b95211a",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "084aea2a-274f-4275-ba5a-715b64082aa4",
+    "target": "c1fb791c-b2c0-4575-98e4-14eda54d086d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "084aea2a-274f-4275-ba5a-715b64082aa4",
+    "target": "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "084aea2a-274f-4275-ba5a-715b64082aa4",
+    "target": "c64213f6-d958-4b28-ac6c-4254e7a682ff",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "ea716313-a3af-437e-9f41-96db3d361be4",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ea716313-a3af-437e-9f41-96db3d361be4",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ea716313-a3af-437e-9f41-96db3d361be4",
+    "target": "ec02adf7-fc8a-44b1-ab24-1cfcf77edd6a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ea716313-a3af-437e-9f41-96db3d361be4",
+    "target": "3d480686-f28d-491c-b651-57295ba130c6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ea716313-a3af-437e-9f41-96db3d361be4",
+    "target": "095116da-3bca-473d-915d-77ee0e6a2122",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ea716313-a3af-437e-9f41-96db3d361be4",
+    "target": "81dac733-71bf-4c53-a62a-6ee6557b8adb",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Priscila sobre o documento força Henrique a inventar uma justificativa imediata."
+   },
+   {
+    "source": "095116da-3bca-473d-915d-77ee0e6a2122",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "095116da-3bca-473d-915d-77ee0e6a2122",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "095116da-3bca-473d-915d-77ee0e6a2122",
+    "target": "ec02adf7-fc8a-44b1-ab24-1cfcf77edd6a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "81dac733-71bf-4c53-a62a-6ee6557b8adb",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "81dac733-71bf-4c53-a62a-6ee6557b8adb",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "81dac733-71bf-4c53-a62a-6ee6557b8adb",
+    "target": "095116da-3bca-473d-915d-77ee0e6a2122",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "81dac733-71bf-4c53-a62a-6ee6557b8adb",
+    "target": "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "81dac733-71bf-4c53-a62a-6ee6557b8adb",
+    "target": "fb559064-025b-4af8-8f83-c27aa0f2cd05",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "81dac733-71bf-4c53-a62a-6ee6557b8adb",
+    "target": "6fca4d1c-7954-42bc-8b36-525a7973a6ce",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A desculpa de Henrique sobre o documento com outro sobrenome aumenta a desconfiança de Priscila, levando-a a investigar o passado do terreno da pousada com o antigo morador Ademar."
+   },
+   {
+    "source": "fb559064-025b-4af8-8f83-c27aa0f2cd05",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fb559064-025b-4af8-8f83-c27aa0f2cd05",
+    "target": "ec02adf7-fc8a-44b1-ab24-1cfcf77edd6a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "6fca4d1c-7954-42bc-8b36-525a7973a6ce",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "6fca4d1c-7954-42bc-8b36-525a7973a6ce",
+    "target": "ca91c6b3-665b-4da1-8ca7-360bfbc7a032",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "6fca4d1c-7954-42bc-8b36-525a7973a6ce",
+    "target": "fb559064-025b-4af8-8f83-c27aa0f2cd05",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6fca4d1c-7954-42bc-8b36-525a7973a6ce",
+    "target": "3d480686-f28d-491c-b651-57295ba130c6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "6fca4d1c-7954-42bc-8b36-525a7973a6ce",
+    "target": "b4dfb8ff-7e2b-4832-aaff-3e57d61ddfe5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "6fca4d1c-7954-42bc-8b36-525a7973a6ce",
+    "target": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A pergunta de Priscila sobre o antigo dono fez Ademar decidir revelar a verdade e mostrar o recibo."
+   },
+   {
+    "source": "b4dfb8ff-7e2b-4832-aaff-3e57d61ddfe5",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b4dfb8ff-7e2b-4832-aaff-3e57d61ddfe5",
+    "target": "ca91c6b3-665b-4da1-8ca7-360bfbc7a032",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b4dfb8ff-7e2b-4832-aaff-3e57d61ddfe5",
+    "target": "84a24540-c971-4713-98be-db0e64b5a538",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+    "target": "ca91c6b3-665b-4da1-8ca7-360bfbc7a032",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+    "target": "d0b3e85a-f222-4492-a300-e980f3f9259a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+    "target": "b4dfb8ff-7e2b-4832-aaff-3e57d61ddfe5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+    "target": "fd56bb1c-6d0f-4af9-81e1-cef8305ce1ee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ce040ffe-e2da-4dab-a12c-2aa8af11259e",
+    "target": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após ver o recibo com Ademar, Priscila corre para alertar a mãe sobre a legitimidade da posse e o perigo da negociação."
+   },
+   {
+    "source": "fd56bb1c-6d0f-4af9-81e1-cef8305ce1ee",
+    "target": "ca91c6b3-665b-4da1-8ca7-360bfbc7a032",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fd56bb1c-6d0f-4af9-81e1-cef8305ce1ee",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "fd56bb1c-6d0f-4af9-81e1-cef8305ce1ee",
+    "target": "d0b3e85a-f222-4492-a300-e980f3f9259a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+    "target": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+    "target": "fd56bb1c-6d0f-4af9-81e1-cef8305ce1ee",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+    "target": "39fb8123-e347-4125-a101-53b90b95211a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9ff6a2f0-9ad6-418d-89d3-68e66d38cb39",
+    "target": "29115387-b101-40f2-8e1a-ea2371154c8e",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Lourdes decide cancelar a venda para Osvaldo após ser alertada por Priscila sobre o recibo com Ademar."
+   },
+   {
+    "source": "39fb8123-e347-4125-a101-53b90b95211a",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "39fb8123-e347-4125-a101-53b90b95211a",
+    "target": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "39fb8123-e347-4125-a101-53b90b95211a",
+    "target": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "29115387-b101-40f2-8e1a-ea2371154c8e",
+    "target": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "29115387-b101-40f2-8e1a-ea2371154c8e",
+    "target": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "29115387-b101-40f2-8e1a-ea2371154c8e",
+    "target": "3b26c465-3c0e-46ef-b941-1ca472ff3355",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "29115387-b101-40f2-8e1a-ea2371154c8e",
+    "target": "39fb8123-e347-4125-a101-53b90b95211a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "29115387-b101-40f2-8e1a-ea2371154c8e",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "29115387-b101-40f2-8e1a-ea2371154c8e",
+    "target": "b0593b83-0e32-4bc1-ab81-948ddb45894a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "29115387-b101-40f2-8e1a-ea2371154c8e",
+    "target": "cc73bab3-1804-4d45-9ab8-447302cbfa89",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O cancelamento da venda por Lourdes força Osvaldo a alertar seu cúmplice Henrique sobre o fracasso iminente do plano."
+   },
+   {
+    "source": "b0593b83-0e32-4bc1-ab81-948ddb45894a",
+    "target": "1c958e4a-42e5-4b4e-b7cb-042304fb77a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b0593b83-0e32-4bc1-ab81-948ddb45894a",
+    "target": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b0593b83-0e32-4bc1-ab81-948ddb45894a",
+    "target": "84a24540-c971-4713-98be-db0e64b5a538",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cc73bab3-1804-4d45-9ab8-447302cbfa89",
+    "target": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "cc73bab3-1804-4d45-9ab8-447302cbfa89",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "cc73bab3-1804-4d45-9ab8-447302cbfa89",
+    "target": "b0593b83-0e32-4bc1-ab81-948ddb45894a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "cc73bab3-1804-4d45-9ab8-447302cbfa89",
+    "target": "b0593b83-0e32-4bc1-ab81-948ddb45894a",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "cc73bab3-1804-4d45-9ab8-447302cbfa89",
+    "target": "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "cc73bab3-1804-4d45-9ab8-447302cbfa89",
+    "target": "8f23b6ae-6634-4fb0-8b7c-2520810aa59b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "cc73bab3-1804-4d45-9ab8-447302cbfa89",
+    "target": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após saber por Osvaldo que o negócio ruiu por desconfiança de Priscila, Henrique decide se explicar a ela."
+   },
+   {
+    "source": "8f23b6ae-6634-4fb0-8b7c-2520810aa59b",
+    "target": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8f23b6ae-6634-4fb0-8b7c-2520810aa59b",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "8f23b6ae-6634-4fb0-8b7c-2520810aa59b",
+    "target": "84a24540-c971-4713-98be-db0e64b5a538",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "target": "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "target": "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "target": "8f23b6ae-6634-4fb0-8b7c-2520810aa59b",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "target": "b0593b83-0e32-4bc1-ab81-948ddb45894a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "target": "c1fb791c-b2c0-4575-98e4-14eda54d086d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "ecc4eb0e-4fd7-439c-b5ba-d746371a2ac3",
+    "target": "013bf717-97ed-4348-a15d-5f9ab54dc96a",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A confissão de Henrique sobre sua identidade motiva Priscila a rebater sua reivindicação apresentando a prova de Ademar."
+   },
+   {
+    "source": "c1fb791c-b2c0-4575-98e4-14eda54d086d",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c1fb791c-b2c0-4575-98e4-14eda54d086d",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "013bf717-97ed-4348-a15d-5f9ab54dc96a",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "013bf717-97ed-4348-a15d-5f9ab54dc96a",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "013bf717-97ed-4348-a15d-5f9ab54dc96a",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "013bf717-97ed-4348-a15d-5f9ab54dc96a",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "013bf717-97ed-4348-a15d-5f9ab54dc96a",
+    "target": "c1fb791c-b2c0-4575-98e4-14eda54d086d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "013bf717-97ed-4348-a15d-5f9ab54dc96a",
+    "target": "54135fe9-a63b-4188-ad7b-9331916bdcb4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "013bf717-97ed-4348-a15d-5f9ab54dc96a",
+    "target": "c64213f6-d958-4b28-ac6c-4254e7a682ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "013bf717-97ed-4348-a15d-5f9ab54dc96a",
+    "target": "3a82febb-b861-452a-947c-7c80143ffd9c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Priscila revelou a Henrique que Ademar tem o recibo legítimo da venda, forçando-o a avisar seu cúmplice Osvaldo."
+   },
+   {
+    "source": "c64213f6-d958-4b28-ac6c-4254e7a682ff",
+    "target": "6516e7d7-24a4-47ab-97f0-26bc7cd259ab",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "c64213f6-d958-4b28-ac6c-4254e7a682ff",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3a82febb-b861-452a-947c-7c80143ffd9c",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3a82febb-b861-452a-947c-7c80143ffd9c",
+    "target": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3a82febb-b861-452a-947c-7c80143ffd9c",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3a82febb-b861-452a-947c-7c80143ffd9c",
+    "target": "5b37c1c4-d758-4468-a879-5755451d9ac4",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "3a82febb-b861-452a-947c-7c80143ffd9c",
+    "target": "c64213f6-d958-4b28-ac6c-4254e7a682ff",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3a82febb-b861-452a-947c-7c80143ffd9c",
+    "target": "787f3dd4-72f1-4b4b-9991-850354c9b06d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "787f3dd4-72f1-4b4b-9991-850354c9b06d",
+    "target": "aa7d825e-4285-44ee-a1c4-6390cd1ac90a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "787f3dd4-72f1-4b4b-9991-850354c9b06d",
+    "target": "4dce3159-0da8-41cb-a0a9-0d06afeda68a",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

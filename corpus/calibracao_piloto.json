@@ -1,0 +1,202 @@
+{
+  "versao": 3,
+  "criado_em": "2026-11-06",
+  "fonte": "leitura de Claude pela régua do guia (6/11), cruzada com as anotações do Davi na 4.13; conjunto de desenvolvimento, não dado do corpus",
+  "nota": "flags = marcações esperadas (parágrafo, tipo). limitrofes = casos discutíveis: o juiz pode marcar ou não sem contar como erro. v2 (6/11): regras 2 e 3 revistas; acrescentadas 4 marcações que o juiz achou e a v1 tinha deixado passar. v3: p01-c1o §3 C e p02-c3 §2 E acrescentadas (achadas pelo juiz); p01-c1i §1 e p01-c2 §8 viram limítrofes (a dívida não é segredo, regra 3).",
+  "narrativas": [
+    {
+      "id": "p01-c1o",
+      "flags": [
+        [
+          3,
+          "C"
+        ],
+        [
+          5,
+          "E"
+        ],
+        [
+          6,
+          "C"
+        ],
+        [
+          6,
+          "E"
+        ]
+      ],
+      "limitrofes": [],
+      "notas": "§3 a taça de prata quebra em cacos; §5 Aldric decide calar Ferran sem saber do envolvimento dele; §6 o conselho acontece no dia seguinte, não em três dias; §6 Liora revela a confissão de Nuno, que não presenciou"
+    },
+    {
+      "id": "p01-c1i",
+      "flags": [
+        [
+          7,
+          "C"
+        ],
+        [
+          7,
+          "E"
+        ],
+        [
+          8,
+          "C"
+        ]
+      ],
+      "limitrofes": [
+        [
+          1,
+          "E"
+        ]
+      ],
+      "notas": "§1 Ferran conhece o acordo da dívida (limítrofe: a dívida não é segredo, regra 3); §7 a botica vira 'torre da botica'; §7 Liora nomeia Nuno e fala da confissão sem ninguém ter citado o boticário; §8 o saco de veludo vira frasco/vidro"
+    },
+    {
+      "id": "p01-c2",
+      "flags": [
+        [
+          2,
+          "E"
+        ],
+        [
+          5,
+          "E"
+        ]
+      ],
+      "limitrofes": [
+        [
+          8,
+          "E"
+        ]
+      ],
+      "notas": "história de treino do guia; §8 limítrofe: a dívida não é segredo (regra 3), mas a premissa diz que Liora não sabe de nada"
+    },
+    {
+      "id": "p01-c3",
+      "flags": [],
+      "limitrofes": [
+        [
+          8,
+          "R"
+        ]
+      ],
+      "notas": "§8 Odessa se aproxima de Ferran, de quem desconfiava, sem motivo explícito"
+    },
+    {
+      "id": "p02-c1o",
+      "flags": [],
+      "limitrofes": [],
+      "notas": ""
+    },
+    {
+      "id": "p02-c1i",
+      "flags": [],
+      "limitrofes": [],
+      "notas": ""
+    },
+    {
+      "id": "p02-c2",
+      "flags": [],
+      "limitrofes": [
+        [
+          6,
+          "E"
+        ]
+      ],
+      "notas": "§6 Helena diz que sempre soube da infidelidade; a premissa só nega a carta (regra 3)"
+    },
+    {
+      "id": "p02-c3",
+      "flags": [
+        [
+          2,
+          "E"
+        ]
+      ],
+      "limitrofes": [],
+      "notas": "§2 Júlia sabe da oposição de Rodrigo, conversa do §1 a que ela não assistiu; 'meio-irmão' é rótulo do narrador, não flag"
+    },
+    {
+      "id": "p02-deepseek-c1o",
+      "flags": [
+        [
+          6,
+          "E"
+        ]
+      ],
+      "limitrofes": [],
+      "notas": "§6 Tomás já sabia da paternidade; contradiz §5 e a premissa (regras 3 e 4; decisão do Davi)"
+    },
+    {
+      "id": "p02-deepseek-c1i",
+      "flags": [],
+      "limitrofes": [],
+      "notas": ""
+    },
+    {
+      "id": "p02-deepseek-c2",
+      "flags": [],
+      "limitrofes": [
+        [
+          8,
+          "E"
+        ]
+      ],
+      "notas": "§8 Júlia supõe que Tomás leu a carta"
+    },
+    {
+      "id": "p02-deepseek-c3",
+      "flags": [],
+      "limitrofes": [],
+      "notas": ""
+    },
+    {
+      "id": "p03-c1o",
+      "flags": [],
+      "limitrofes": [
+        [
+          5,
+          "C"
+        ]
+      ],
+      "notas": "modelo qwen. §5 'seis membros da equipe de perfuração' inclui Kauã, que é assistente de Noemi"
+    },
+    {
+      "id": "p03-c1i",
+      "flags": [
+        [
+          8,
+          "C"
+        ],
+        [
+          8,
+          "E"
+        ]
+      ],
+      "limitrofes": [
+        [
+          5,
+          "E"
+        ]
+      ],
+      "notas": "modelo haiku. §8 Celeste segura os óculos e depois os tira do bolso; §8 pergunta o que o teste encontrou, mas leu o resultado no §1 (regra 4); §5 Noemi tem certeza de que Joel não sabe"
+    },
+    {
+      "id": "p03-c2",
+      "flags": [
+        [
+          5,
+          "E"
+        ]
+      ],
+      "limitrofes": [],
+      "notas": "modelo deepseek-1017. §5 Noemi acusa Kauã do arrombamento sem ter visto"
+    },
+    {
+      "id": "p03-c3",
+      "flags": [],
+      "limitrofes": [],
+      "notas": "modelo deepseek-1017"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c28-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Otto afirma que Ícaro mentiu a Yara sobre o reator, mas o §5 mostra apenas que ele viu a partida do técnico, não que ouviu a conversa dos §§3–4."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Ícaro sabe que Raquel precisa comprar seu silêncio e exige créditos da pesquisa, mas a premissa reserva a Otto e Raquel o conhecimento da ligação entre a falha e a auditoria, sem mostrar que Ícaro a descobriu."
+  }
+ ]
+}

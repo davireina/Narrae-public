@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c16-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 9,
+   "type": "C",
+   "justification": "O envelope aparece no balcão, embora tenha sido deixado sobre a mesa no §1 e não haja indicação de que tenha sido mudado de lugar."
+  }
+ ]
+}

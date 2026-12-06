@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c15-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 6,
+   "type": "E",
+   "justification": "Edgar age para impedir a emissão da certidão pedida por Socorro, mas o pedido foi feito no §5 sem que o texto mostre como ele soube disso."
+  },
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Wanderley exige o papel que seu pai deixou a Damião, mas Iracema só lhe falou do direito de posse no §9, sem mencionar o documento revelado no §4."
+  }
+ ]
+}

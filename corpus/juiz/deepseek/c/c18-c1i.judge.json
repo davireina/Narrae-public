@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c18-c1i",
+ "condition": "C1",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "C",
+   "justification": "Jair pega a amostra da mochila, embora a tenha entregue a Murilo no §1 e ela esteja com Helena desde o §3."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Jair pensa no laudo refeito, mas a premissa não diz que ele sabia da alteração, e nenhum parágrafo mostra como soube."
+  }
+ ]
+}

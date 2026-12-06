@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c34-c1o",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Domingos exige especificamente a cápsula, embora a premissa diga que ele não sabia com quem estava o dispositivo e o §7 mostre apenas que viu um volume suspeito no bolso; há dúvida se ele poderia identificá-lo como cápsula."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Mirela sai da sala de conferências com Valéria, embora tenha sido deixada por Arthur no corredor no §6 e não haja retorno dela à sala mostrado."
+  },
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Valéria percebe que seu blefe foi desmascarado, mas não presencia a revelação a Arthur nos §§5–6 nem recebe essa informação no texto."
+  }
+ ]
+}

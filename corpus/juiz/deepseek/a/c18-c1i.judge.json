@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c18-c1i",
+ "condition": "C1",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "C",
+   "justification": "Jair pega e diz ainda ter a amostra na mochila, mas já a entregou a Murilo no §1, e ela foi entregue a Helena no §3."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Jair pensa no laudo refeito, embora a premissa não diga que ele sabia disso e nenhum parágrafo mostre que descobriu."
+  }
+ ]
+}

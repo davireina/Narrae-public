@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c24-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Priscila afirma que o antigo dono era o pai de Henrique, mas a premissa e os §§1–4 não mostram como ela descobriu essa ligação."
+  },
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Henrique viaja até Florianópolis, embora já estivesse na pousada em Florianópolis no §9 e não tenha saído da cidade no texto; há dúvida porque o trajeto não é detalhado."
+  }
+ ]
+}

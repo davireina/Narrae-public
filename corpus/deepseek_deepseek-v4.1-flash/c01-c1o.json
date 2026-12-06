@@ -1,0 +1,23 @@
+{
+ "format": "narrae-baseline",
+ "version": 1,
+ "narrative_id": "c01-c1o",
+ "condition": "C1",
+ "mode": "oneshot",
+ "model": "deepseek/deepseek-v4.1-flash",
+ "premise": "Na cidadela de Arvoredo, o regente Bastião será confirmado como regente perpétuo daqui a quatro dias, e sua sobrinha, a princesa Iolanda, confia nele. Bastião e a curandeira Brígida sabem que o velho rei não morreu de febre: Brígida lhe deu, a pedido de Bastião, uma dose de sonífero muito acima do normal. O mestre de armas Garcia, leal a Iolanda, sabe apenas que alguém entrou no quarto do rei naquela noite, mas não quem. Só o pajem Fausto viu o último decreto do rei, que declara Iolanda maior de idade e herdeira imediata; ele o escondeu e tem medo de falar.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "paragraphs": [
+  "Fausto permanecia encolhido no corredor dos criados, com o decreto escondido sob a túnica. Ele ouviu dois guardas comentarem que a confirmação de Bastião seria dentro de quatro dias. Suas mãos tremiam, e ele pensou em Iolanda. — Se eu falar, morro; se eu calar, traio o rei — sussurrou para si mesmo. Depois, escondeu-se ainda mais na sombra quando passos se aproximaram.",
+  "Brígida entrou no solar de Bastião pela porta dos fundos. Ela exigiu garantias de que não seria culpada. Bastião sorriu e disse que o rei morrera de febre, como todos acreditavam. — A dose que lhe dei não era para matar — sussurrou Brígida. — Mas o matou, e agora estamos presos um ao outro — respondeu ele. Brígida saiu sem dizer mais nada.",
+  "Garcia revisou o quarto real com uma lanterna. Ele encontrou um frasco de vidro vazio atrás do cortinado. Interrogou a criada que limpara o quarto na manhã seguinte. — Vi a curandeira Brígida saindo perto da ala do rei naquela noite — disse a criada, nervosa. Garcia guardou o frasco e decidiu vigiar Brígida sem avisar ninguém.",
+  "Iolanda caminhou pelos jardins com Bastião e falou da cerimônia. Ela agradeceu ao tio por cuidar do reino. Bastião disse que ela era como uma filha para ele. — Sinto falta do meu pai — confessou Iolanda. — Ele está em paz, e nós honraremos sua memória — respondeu Bastião. Iolanda sorriu, mas notou que Garcia a observava de longe.",
+  "Garcia encontrou Iolanda num corredor. Ele contou que alguém entrara no quarto do rei na noite da morte. — Quem? — perguntou Iolanda, com o rosto pálido. — Não sei, mas juro descobrir — respondeu Garcia. Ela ordenou que ele investigasse em segredo e não confiasse nem no regente. Garcia aceitou, embora temesse as consequências.",
+  "Fausto tentou queimar o decreto no fogão da cozinha. Ele aproximou o pergaminho das chamas, mas recuou ao lembrar da assinatura do rei. O pajem chorou baixinho e escondeu o documento de novo. — Não sou corajoso o bastante — murmurou Fausto. Ele decidiu procurar Garcia ao amanhecer.",
+  "Bastião recebeu Garcia em seus aposentos. Ele elogiou a lealdade do mestre de armas. — Ouvi que farejais fantasma no quarto do rei — disse Bastião, com frieza. — Faço apenas meu dever com a princesa — respondeu Garcia. Bastião o advertiu a não perturbar a corte antes da confirmação. Garcia saiu sem prometer obediência.",
+  "Brígida procurou Bastião à noite, temendo Garcia. Ela disse que não suportaria a culpa. — Se falar, morrerá como traidora — ameaçou Bastião. — Já sou traidora por sua causa — respondeu Brígida. Ele a segurou pelo braço e ordenou que preparasse mais sonífero, agora para Garcia. Brígida recusou e fugiu pelo corredor escuro.",
+  "Fausto encontrou Garcia antes do amanhecer e entregou o decreto. Garcia leu que o rei declarava Iolanda maior e herdeira imediata. — Precisamos levar isto à princesa agora — disse Garcia. Fausto concordou, mas pediu proteção. Juntos, seguiram para os aposentos de Iolanda.",
+  "Iolanda convocou a corte no salão principal. Garcia apresentou o decreto e Fausto contou o que vira. — Bastião, vós me traístes — declarou Iolanda. Bastião tentou negar, mas Brígida surgiu e confessou o sonífero. Guardas prenderam o regente, e Iolanda foi aclamada rainha diante da corte."
+ ]
+}

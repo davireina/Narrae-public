@@ -1,0 +1,932 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c31-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "O cargueiro Lúmen entra no ponto de salto em dois dias; depois disso, a rota não pode mais ser mudada. A imediata Sônia e o mecânico Juarez planejam tomar a nave do capitão Gregório e desviá-la para um porto livre. Só Gregório sabe que a carga é ilegal e que a companhia abandonará a tripulação se ela for apreendida. A navegadora Íris, namorada de Juarez, sabe que alguém alterou a rota no computador de bordo, mas não sabe quem.",
+ "genre": "ficcao_cientifica",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+   "name": "Gregório",
+   "entity_type": "character"
+  },
+  {
+   "id": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+   "name": "Sônia",
+   "entity_type": "character"
+  },
+  {
+   "id": "db6b432a-d909-4a96-8991-81233c212c56",
+   "name": "Juarez",
+   "entity_type": "character"
+  },
+  {
+   "id": "bb430dc3-187a-472a-a552-8729c440cb16",
+   "name": "Íris",
+   "entity_type": "character"
+  },
+  {
+   "id": "e0bb57cb-eecf-47ef-a11c-bc4c3c9f0115",
+   "name": "Lúmen",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "2185a67a-0382-4ef8-86e5-2e57a72a13c3",
+   "name": "Companhia",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "f438cbff-d397-4383-9fc7-38e21b96d315",
+   "name": "carga ilegal",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "e3824581-2e05-45cf-8c37-76177c560905",
+   "name": "porto livre",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c62ede59-be80-44a6-b9d1-645d01d310d2",
+   "name": "computador de bordo",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+ "events": [
+  {
+   "event_id": "37636e22-f4a8-4fad-b866-33740c471c0c",
+   "prose": "Íris encarou a tela brilhante do computador de bordo em Lúmen, onde os registros exibiam as alterações anômalas na rota traçada. Ela se virou para Juarez, sentindo o amor que nutria por ele se desfazer e dar lugar a uma profunda desconfiança. O rapaz a observava com o afeto de sempre nos olhos, alheio à ruptura silenciosa que se operava nela. Apontando para o painel luminoso, Íris não hesitou em confrontá-lo diretamente diante das evidências.\n— Como você explica essas mudanças na nossa rota que foram registradas aqui? — questionou ela, com a voz firme e cortante."
+  },
+  {
+   "event_id": "eb2f2a10-aee2-4b6d-bb6a-a8ecfacc9cd1",
+   "prose": "Juarez hesitou diante da firmeza dela, sentindo o amor que nutria por Íris se transformar em confiança ao decidir ser sincero. Ele respirou fundo diante do painel e admitiu a verdade por trás daquelas alterações registradas.\n— Eu e a Sônia planejamos um motim para desviar o Lúmen — confessou ele, encarando-a com seriedade. Em seguida, deu um passo à frente na tentativa de trazê-la para o seu lado. — Preciso que você nos apoie nisso, Íris."
+  },
+  {
+   "event_id": "38e70296-f93f-43ed-a3f9-7e1f74f4745d",
+   "prose": "Íris deu as costas a Juarez sem responder ao seu apelo e percorreu os corredores de Lúmen até encontrar Gregório. Diante do homem que comandava a todos ali, ela decidiu selar uma aliança com ele e romper de vez com os conspiradores, tornando-se rival de Juarez e de Sônia.\n— Juarez e Sônia planejam um motim para desviar a nave — delatou Íris, mantendo a postura ereta ao revelar a traição dos dois subordinados.\nGregório a encarou com severidade, absorvendo cada detalhe da denúncia enquanto a cumplicidade entre os dois se firmava naquele instante. Ao formalizar o relato, ela consolidou sua oposição definitiva aos planos rebeldes da dupla."
+  },
+  {
+   "event_id": "82800d1e-fccb-435b-876b-2a53a87e4a60",
+   "prose": "Gregório marchou com passos pesados pelos corredores de Lúmen até alcançar Sônia, sentindo a desconfiança tomar o lugar de qualquer consideração prévia por sua subordinada. Ao encará-la, o comandante assumiu uma rivalidade declarada com a mulher que conspirava sob suas ordens. \n— Eu sei do motim que você e Juarez tramaram para desviar esta nave — confrontou ele, com a voz ríspida ecoando pelo compartimento.\nSônia sustentou o olhar, sem recuar diante da autoridade que a comandava.\n— Você está confinada em seus aposentos a partir de agora — ordenou Gregório, impondo a punição imediata à sua nova rival."
+  },
+  {
+   "event_id": "52a8a718-595f-4950-b30e-9bb889fad878",
+   "prose": "Juarez descobriu a traição de Íris e o confinamento imposto a Sônia, sentindo a confiança que depositava na mulher se desfazer em desconfiança imediata. Diante da denúncia que arruinara seus planos, ele rompeu qualquer laço restante com ela e abandonou de vez a submissão às ordens de Gregório. Sem hesitar, Juarez avançou contra os controles da Lúmen e inseriu comandos agressivos para sabotar o computador de bordo. Seus dedos golpearam a interface técnica, alterando os parâmetros do sistema para forçar a nave a seguir pela rota alternativa."
+  },
+  {
+   "event_id": "ca0c2e64-26f3-49f0-8310-458b72a9dbd2",
+   "prose": "Diante das consequências imediatas da sabotagem técnica que alterara os rumos de Lúmen, Gregório procurou sua subordinada e aliada para expor o que estava em jogo. Olhando diretamente para Íris, o comandante passou a confiar nela e decidiu abrir o segredo guardado nos porões da nave.\n— O que transportamos é uma carga ilegal, e a deserção da Companhia será inevitável se a nossa rota for interceptada — revelou ele, com a voz firme ao partilhar a verdade proibida.\nÍris ouviu a declaração com atenção rigorosa, compreendendo o peso do que acabara de ser confiado a ela pelo homem que comandava a embarcação. A confissão selou um entendimento ainda mais estreito entre os dois, expondo o perigo real que ameaçava o destino de todos a bordo."
+  },
+  {
+   "event_id": "89529481-3676-4df7-af49-6ba11f76c278",
+   "prose": "Íris deslocou-se com passos decididos pela Lúmen até o compartimento onde Sônia permanecia detida, desarmando os trincos eletrônicos para libertá-la do confinamento. Ao abrir a porta, ela rompeu a rivalidade que as separava e abandonou de vez a subordinação a Gregório, tornando-se rival do comandante.\n— Precisamos nos unir contra a Companhia e desviar esta nave antes que o salto aconteça — propôs Íris, encarando a antiga opositora com firmeza.\nSônia acolheu a oferta inesperada diante da urgência daquela nova realidade compartilhada a bordo. Com a proposta aceita, as duas selaram uma aliança mútua contra as forças que controlavam a embarcação."
+  },
+  {
+   "event_id": "b421320e-8302-4eee-8380-172c91e49a8c",
+   "prose": "Acompanhada por Íris, Sônia avançou pelos corredores da Lúmen até alcançar Juarez diante dos painéis de controle da embarcação. Determinada a reconciliar a tripulação para enfrentar a ameaça comum, ela abandonou de vez qualquer submissão a Gregório ao encarar o homem que sabotara o sistema.\n— Devemos nos unir e tomar o controle da nave das mãos de Gregório antes que seja tarde demais — propôs Sônia, fitando os dois com determinação calculada.\nJuarez mediu a presença da antiga opositora ao lado de sua interlocutora e, superando as desavenças prévias, aceitou formar uma frente comum com Íris. Diante do plano exposto para capturar a embarcação, Íris também encerrou a rivalidade que mantinha com Juarez, consolidando a aliança mútua entre eles."
+  },
+  {
+   "event_id": "f8eb8b51-4e4f-49cf-966b-592e1b98c0ef",
+   "prose": "Sônia irrompeu na ponte de comando da Lúmen ladeada por Juarez e Íris, encurralando Gregório diante dos consoles principais. Ao ver a antiga subordinada alinhada aos amotinados, o comandante perdeu toda a confiança que depositava em Íris e passou a desconfiar dela com amargura. Imobilizado pelo trio, Gregório foi rendido e destituído de sua posição, perdendo de imediato qualquer autoridade sobre Juarez, Íris e Sônia.\n— O seu comando nesta nave termina agora — declarou Sônia, assumindo o controle sobre ele enquanto ocupava a liderança da embarcação."
+  },
+  {
+   "event_id": "8b45a712-fbb0-45a9-94d7-697fcf961866",
+   "prose": "Íris adiantou-se até o console principal da Lúmen e inseriu os comandos necessários para reprogramar o computador de bordo. Seus dedos ágeis travaram em definitivo as coordenadas do salto, direcionando a rota da embarcação para o porto livre. Ao acompanhar a manobra decisiva executada por sua aliada, Juarez deixou para trás a desconfiança que mantinha e passou a confiar em Íris. Ao notar a postura colaborativa dele diante dos painéis iluminados, ela também abandonou a desconfiança que sentia e passou a confiar em Juarez. Com a nova trajetória confirmada nos monitores, a parceria entre os dois se fortaleceu sob o novo destino traçado para a nave."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "db6b432a-d909-4a96-8991-81233c212c56",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "e0bb57cb-eecf-47ef-a11c-bc4c3c9f0115",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "2185a67a-0382-4ef8-86e5-2e57a72a13c3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "f438cbff-d397-4383-9fc7-38e21b96d315",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "e3824581-2e05-45cf-8c37-76177c560905",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c62ede59-be80-44a6-b9d1-645d01d310d2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "37636e22-f4a8-4fad-b866-33740c471c0c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Íris confronta Juarez sobre as alterações anômalas na rota encontradas no computador de bordo."
+   },
+   {
+    "id": "eb2f2a10-aee2-4b6d-bb6a-a8ecfacc9cd1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Juarez confessa a Íris o plano de motim com Sônia para desviar o Lúmen e pede seu apoio."
+   },
+   {
+    "id": "38e70296-f93f-43ed-a3f9-7e1f74f4745d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Íris procura Gregório e relata a tentativa de motim de Juarez e Sônia."
+   },
+   {
+    "id": "82800d1e-fccb-435b-876b-2a53a87e4a60",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Gregório confronta Sônia sobre o plano de motim e ordena que ela seja confinada em seus aposentos."
+   },
+   {
+    "id": "52a8a718-595f-4950-b30e-9bb889fad878",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Juarez descobre a traição de Íris e a confinamento de Sônia, rompendo com Íris e sabotando o computador de bordo para forçar a rota alternativa."
+   },
+   {
+    "id": "ca0c2e64-26f3-49f0-8310-458b72a9dbd2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Gregório revela a Íris a verdade sobre a carga ilegal e a deserção iminente da Companhia caso a rota seja interceptada."
+   },
+   {
+    "id": "89529481-3676-4df7-af49-6ba11f76c278",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Íris liberta Sônia de seus aposentos para propor uma união contra a Companhia e desviar a nave antes do salto."
+   },
+   {
+    "id": "b421320e-8302-4eee-8380-172c91e49a8c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Sônia e Íris abordam Juarez para reconciliarem a tripulação e propor o plano conjunto de tomada do Lúmen contra Gregório."
+   },
+   {
+    "id": "f8eb8b51-4e4f-49cf-966b-592e1b98c0ef",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Sônia, Juarez e Íris invadem a ponte de comando e rendem Gregório, destituindo-o do comando do Lúmen."
+   },
+   {
+    "id": "8b45a712-fbb0-45a9-94d7-697fcf961866",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Íris reprograma o computador de bordo para travar as coordenadas do salto em direção ao porto livre."
+   }
+  ],
+  "edges": [
+   {
+    "source": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "target": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "target": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "82800d1e-fccb-435b-876b-2a53a87e4a60",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "target": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "82800d1e-fccb-435b-876b-2a53a87e4a60",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "target": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "f8eb8b51-4e4f-49cf-966b-592e1b98c0ef",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "target": "db6b432a-d909-4a96-8991-81233c212c56",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "target": "db6b432a-d909-4a96-8991-81233c212c56",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "f8eb8b51-4e4f-49cf-966b-592e1b98c0ef",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "ca0c2e64-26f3-49f0-8310-458b72a9dbd2",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "f8eb8b51-4e4f-49cf-966b-592e1b98c0ef",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "f8eb8b51-4e4f-49cf-966b-592e1b98c0ef",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "target": "2185a67a-0382-4ef8-86e5-2e57a72a13c3",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "b421320e-8302-4eee-8380-172c91e49a8c",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "f8eb8b51-4e4f-49cf-966b-592e1b98c0ef",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "target": "db6b432a-d909-4a96-8991-81233c212c56",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "89529481-3676-4df7-af49-6ba11f76c278",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "db6b432a-d909-4a96-8991-81233c212c56",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "db6b432a-d909-4a96-8991-81233c212c56",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "db6b432a-d909-4a96-8991-81233c212c56",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "52a8a718-595f-4950-b30e-9bb889fad878",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "db6b432a-d909-4a96-8991-81233c212c56",
+    "target": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "db6b432a-d909-4a96-8991-81233c212c56",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "db6b432a-d909-4a96-8991-81233c212c56",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "eb2f2a10-aee2-4b6d-bb6a-a8ecfacc9cd1",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "db6b432a-d909-4a96-8991-81233c212c56",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "52a8a718-595f-4950-b30e-9bb889fad878",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "db6b432a-d909-4a96-8991-81233c212c56",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "b421320e-8302-4eee-8380-172c91e49a8c",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "db6b432a-d909-4a96-8991-81233c212c56",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "8b45a712-fbb0-45a9-94d7-697fcf961866",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "38e70296-f93f-43ed-a3f9-7e1f74f4745d",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "89529481-3676-4df7-af49-6ba11f76c278",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "89529481-3676-4df7-af49-6ba11f76c278",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "target": "db6b432a-d909-4a96-8991-81233c212c56",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "target": "db6b432a-d909-4a96-8991-81233c212c56",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "37636e22-f4a8-4fad-b866-33740c471c0c",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "target": "db6b432a-d909-4a96-8991-81233c212c56",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "38e70296-f93f-43ed-a3f9-7e1f74f4745d",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "target": "db6b432a-d909-4a96-8991-81233c212c56",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "b421320e-8302-4eee-8380-172c91e49a8c",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "target": "db6b432a-d909-4a96-8991-81233c212c56",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "8b45a712-fbb0-45a9-94d7-697fcf961866",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "target": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "38e70296-f93f-43ed-a3f9-7e1f74f4745d",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "target": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "89529481-3676-4df7-af49-6ba11f76c278",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "682ebb89-dc09-4549-8b0a-99e1d5c15f2c",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "37636e22-f4a8-4fad-b866-33740c471c0c",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "37636e22-f4a8-4fad-b866-33740c471c0c",
+    "target": "db6b432a-d909-4a96-8991-81233c212c56",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "37636e22-f4a8-4fad-b866-33740c471c0c",
+    "target": "c62ede59-be80-44a6-b9d1-645d01d310d2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "37636e22-f4a8-4fad-b866-33740c471c0c",
+    "target": "eb2f2a10-aee2-4b6d-bb6a-a8ecfacc9cd1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto direto de Íris obriga Juarez a revelar o plano antes que ela reporte a alteração a Gregório."
+   },
+   {
+    "source": "eb2f2a10-aee2-4b6d-bb6a-a8ecfacc9cd1",
+    "target": "db6b432a-d909-4a96-8991-81233c212c56",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "eb2f2a10-aee2-4b6d-bb6a-a8ecfacc9cd1",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "eb2f2a10-aee2-4b6d-bb6a-a8ecfacc9cd1",
+    "target": "38e70296-f93f-43ed-a3f9-7e1f74f4745d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação do plano de motim por Juarez leva Íris, desconfiada, a denunciá-lo ao capitão."
+   },
+   {
+    "source": "38e70296-f93f-43ed-a3f9-7e1f74f4745d",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "38e70296-f93f-43ed-a3f9-7e1f74f4745d",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "38e70296-f93f-43ed-a3f9-7e1f74f4745d",
+    "target": "82800d1e-fccb-435b-876b-2a53a87e4a60",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A denúncia de Íris leva Gregório a agir diretamente contra os conspiradores, começando pela imediata Sônia."
+   },
+   {
+    "source": "38e70296-f93f-43ed-a3f9-7e1f74f4745d",
+    "target": "52a8a718-595f-4950-b30e-9bb889fad878",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A denúncia de Íris a Gregório expôs o plano de motim de Juarez."
+   },
+   {
+    "source": "82800d1e-fccb-435b-876b-2a53a87e4a60",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "82800d1e-fccb-435b-876b-2a53a87e4a60",
+    "target": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "82800d1e-fccb-435b-876b-2a53a87e4a60",
+    "target": "52a8a718-595f-4950-b30e-9bb889fad878",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confinamento de Sônia força Juarez a agir sozinho imediatamente."
+   },
+   {
+    "source": "82800d1e-fccb-435b-876b-2a53a87e4a60",
+    "target": "89529481-3676-4df7-af49-6ba11f76c278",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Sônia estar confinada permite que Íris tome a iniciativa de libertá-la."
+   },
+   {
+    "source": "52a8a718-595f-4950-b30e-9bb889fad878",
+    "target": "db6b432a-d909-4a96-8991-81233c212c56",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "52a8a718-595f-4950-b30e-9bb889fad878",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "52a8a718-595f-4950-b30e-9bb889fad878",
+    "target": "c62ede59-be80-44a6-b9d1-645d01d310d2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "52a8a718-595f-4950-b30e-9bb889fad878",
+    "target": "ca0c2e64-26f3-49f0-8310-458b72a9dbd2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A sabotagem da rota por Juarez força Gregório a expor o perigo real que a tripulação corre com a carga ilegal."
+   },
+   {
+    "source": "52a8a718-595f-4950-b30e-9bb889fad878",
+    "target": "b421320e-8302-4eee-8380-172c91e49a8c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A hostilidade recente de Juarez contra Íris precisa ser desfeita para que o desvio da nave tenha sucesso."
+   },
+   {
+    "source": "ca0c2e64-26f3-49f0-8310-458b72a9dbd2",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ca0c2e64-26f3-49f0-8310-458b72a9dbd2",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ca0c2e64-26f3-49f0-8310-458b72a9dbd2",
+    "target": "f438cbff-d397-4383-9fc7-38e21b96d315",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ca0c2e64-26f3-49f0-8310-458b72a9dbd2",
+    "target": "89529481-3676-4df7-af49-6ba11f76c278",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Saber da carga ilegal e do abandono iminente da Companhia faz Íris mudar de lado e libertar Sônia."
+   },
+   {
+    "source": "89529481-3676-4df7-af49-6ba11f76c278",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "89529481-3676-4df7-af49-6ba11f76c278",
+    "target": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "89529481-3676-4df7-af49-6ba11f76c278",
+    "target": "b421320e-8302-4eee-8380-172c91e49a8c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A libertação de Sônia por Íris permite que ambas procurem Juarez para restabelecer a cooperação."
+   },
+   {
+    "source": "89529481-3676-4df7-af49-6ba11f76c278",
+    "target": "f8eb8b51-4e4f-49cf-966b-592e1b98c0ef",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Íris libertou Sônia, permitindo que organizassem o motim juntas."
+   },
+   {
+    "source": "b421320e-8302-4eee-8380-172c91e49a8c",
+    "target": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b421320e-8302-4eee-8380-172c91e49a8c",
+    "target": "db6b432a-d909-4a96-8991-81233c212c56",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b421320e-8302-4eee-8380-172c91e49a8c",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b421320e-8302-4eee-8380-172c91e49a8c",
+    "target": "f8eb8b51-4e4f-49cf-966b-592e1b98c0ef",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A reconciliação e o acordo entre Sônia, Íris e Juarez uniram a tripulação contra o capitão."
+   },
+   {
+    "source": "f8eb8b51-4e4f-49cf-966b-592e1b98c0ef",
+    "target": "14bae1f4-6a8a-4759-8a5f-1d6ba26623fa",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f8eb8b51-4e4f-49cf-966b-592e1b98c0ef",
+    "target": "64950802-c484-4deb-8c1b-7da50b8b23d1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f8eb8b51-4e4f-49cf-966b-592e1b98c0ef",
+    "target": "8b45a712-fbb0-45a9-94d7-697fcf961866",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A rendição de Gregório assegurou a ponte de comando para que Íris pudesse assumir a navegação."
+   },
+   {
+    "source": "8b45a712-fbb0-45a9-94d7-697fcf961866",
+    "target": "bb430dc3-187a-472a-a552-8729c440cb16",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8b45a712-fbb0-45a9-94d7-697fcf961866",
+    "target": "c62ede59-be80-44a6-b9d1-645d01d310d2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8b45a712-fbb0-45a9-94d7-697fcf961866",
+    "target": "e3824581-2e05-45cf-8c37-76177c560905",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2019 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c11-c3",
+ "condition": "C3",
+ "model": "google/gemini-3.8-flash",
+ "premise": "No passo de Montebranco, o inspetor do rei chega em dois dias para conferir o pedágio da guardiã Sabina. O sargento Bonifácio, subordinado de Sabina, deixa passar as carroças do mercador Euclides em troca de parte do lucro, e a estalajadeira Laura, namorada de Bonifácio, guarda a mercadoria no porão; os dois sabem do esquema. Só o monge Fabrício sabe que as carroças levam armas para rebeldes, e não especiarias. Sabina notou que as contas do pedágio não batem, mas não sabe quem as falsifica.",
+ "genre": "fantasia",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "ab043f19-dca7-4f83-a773-5516b553c85f",
+   "name": "Sabina",
+   "entity_type": "character"
+  },
+  {
+   "id": "5402c718-3ca6-46c1-af0b-71c391754e03",
+   "name": "Bonifácio",
+   "entity_type": "character"
+  },
+  {
+   "id": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+   "name": "Laura",
+   "entity_type": "character"
+  },
+  {
+   "id": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+   "name": "Euclides",
+   "entity_type": "character"
+  },
+  {
+   "id": "c85d0dc3-ba3f-43bb-9e8f-d052eec546a8",
+   "name": "Fabrício",
+   "entity_type": "character"
+  },
+  {
+   "id": "0d50d2a1-8b36-4612-b260-3b512948994f",
+   "name": "inspetor do rei",
+   "entity_type": "character"
+  },
+  {
+   "id": "11399c7b-e063-4a82-9aec-1d9d6c3fb1d0",
+   "name": "passo de Montebranco",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "223e0b2b-b20b-4f75-a480-cae04d10dc3d",
+   "name": "pedágio de Montebranco",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "77252d51-4a28-4db5-a3c8-be04b1d2c9e2",
+   "name": "estalagem de Laura",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+   "name": "carroças de Euclides",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "9af0489e-27eb-4a59-a911-8f17b961d60d",
+   "name": "rebelião",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "cfa8e9f1-4fca-4a93-88a7-75c40dd88030",
+ "events": [
+  {
+   "event_id": "2e5650c9-3096-43da-b009-36de71a4a23c",
+   "prose": "Sabina bateu com a mão espalmada sobre a mesa do pedágio de Montebranco e encarou Bonifácio, que se encolheu diante de sua superior. Tomada por uma desconfiança crescente, ela apontou para as rasuras e divergências evidentes nas páginas abertas diante de ambos.\n— Os números não batem, Bonifácio, e o inspetor do rei estará aqui em dois dias para fiscalizar este posto — declarou ela em tom ríspido, exercendo sua autoridade.\n— Traga-me imediatamente cada livro fiscal e recibo deste pedágio para que façamos a conferência agora mesmo.\nCom a ordem formal dada, ela exigiu que ele justificasse cada inconsistência antes que a inspeção chegasse ao passo, sem desviar os olhos do subordinado."
+  },
+  {
+   "event_id": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+   "prose": "Aflito, Bonifácio foi direto à estalagem de Laura e fechou a porta atrás de si para falar a sós com a mulher amada e aliada.\n— Sabina suspeita das contas do pedágio e me deu uma ordem formal para apresentar e justificar todos os livros e recibos antes da chegada da inspeção — avisou ele em voz baixa, revelando a urgência da situação. — O inspetor do rei chegará em dois dias ao passo para fiscalizar tudo.\nDiante da ameaça iminente, os dois combinaram reforçar a ocultação das mercadorias trazidas pelas carroças de Euclides no porão da estalagem, assegurando que nada fosse descoberto durante a fiscalização. Juntos, alinharam os passos necessários para esconder melhor a carga e evitar que fossem pegos pelos fiscais da coroa."
+  },
+  {
+   "event_id": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+   "prose": "Laura procurou Euclides em sua estalagem e o chamou de lado, com o semblante tenso diante do perigo que se aproximava.\n— Sabina ordenou formalmente a Bonifácio que apresente e justifique todos os livros fiscais e recibos do pedágio antes da chegada da inspeção, e o inspetor do rei estará aqui em dois dias para fiscalizar o passo de Montebranco — alertou ela com firmeza.\n— Eles estão prestes a descobrir as fraudes no pedágio, então tire suas carroças e recolha essas mercadorias daqui imediatamente.\nCom a advertência feita e a ordem expressa dada, ambos firmaram um pacto mútuo de colaboração para enfrentar a ameaça da fiscalização. Euclides assentiu diante da exigência, ciente da urgência de esvaziar o local antes que os oficiais da coroa alcançassem a estalagem."
+  },
+  {
+   "event_id": "44c5a54b-0c84-4ae4-a64a-5f1110640680",
+   "prose": "Apressado, Euclides foi ao encontro de Fabrício no passo de Montebranco em busca de refúgio para seus veículos sob custódia monástica.\n— O inspetor do rei chegará em dois dias ao passo para fiscalizar o pedágio, então peço que dê abrigo e esconda minhas carroças em local sagrado antes da inspeção — solicitou ele diretamente ao religioso.\nFabrício, no entanto, ouviu o apelo com frieza e negou categoricamente qualquer acolhimento, recusando-se a acobertar a carga em solo consagrado. Diante da negativa irredutível, o laço de convivência entre ambos se rompeu em uma rivalidade declarada no ermo do caminho. Sem a proteção que esperava obter para as carroças, Euclides permaneceu sozinho diante do monge impassível, vendo ruírem suas opções para resguardar as mercadorias."
+  },
+  {
+   "event_id": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+   "prose": "Fabrício procurou Sabina diretamente no pedágio de Montebranco para denunciar a verdadeira natureza do comboio que circulava pela região.\n— Euclides tentou esconder suas carroças sob custódia religiosa comigo, mas recusei abrigá-las — revelou o monge com severidade diante da mulher. — Aquela carga não traz especiarias, mas sim armas contrabandeadas destinadas à rebelião.\nA revelação sobre o contrabando bélico estabeleceu de imediato um pacto de aliança mútua entre Fabrício e Sabina para lidar com a ameaça. Ciente da gravidade do perigo revelado pelo religioso, Sabina acolheu o aviso com extrema seriedade no posto de fiscalização."
+  },
+  {
+   "event_id": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+   "prose": "Determinada a conter o perigo revelado, Sabina encarou Bonifácio no pedágio de Montebranco para impor sua autoridade.\n— Confisque e inspecione imediatamente todas as carroças de Euclides sob a acusação de contrabando de armas destinadas à rebelião, e não de especiarias — ordenou ela com voz inflexível ao subordinado.\nA determinação formal selou de vez a rivalidade de Sabina contra Euclides, transformando a fiscalização em um confronto aberto contra as atividades dele. Diante da ordem irrevogável para apreender a carga rebelde, Bonifácio recebeu a incumbência de inspecionar os veículos que cruzavam o posto de passagem."
+  },
+  {
+   "event_id": "b027fa90-27c2-431c-8234-9a824190f019",
+   "prose": "Recusando-se a cumprir a determinação recebida, Bonifácio abandonou o posto de fiscalização e correu até a estalagem de Laura para planejar a fuga ou a proteção do comboio. Ao encontrar a mulher e Euclides reunidos no interior do recinto, ele rompeu a subordinação que devia a Sabina e revelou a gravidade da situação.\n— Sabina descobriu que as carroças transportam armas contrabandeadas para a rebelião, e não especiarias, e me deu ordem expressa para apreender e inspecionar toda a carga imediatamente — alertou ele aos dois aliados.\nA notícia colocou os presentes em alerta sobre a ameaça iminente que pairava sobre a carga protegida. Diante do aviso urgente, Euclides e Laura acolheram a cumplicidade de Bonifácio, que rompia em definitivo seus laços de servidão com a comandante para socorrê-los."
+  },
+  {
+   "event_id": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+   "prose": "Sabina marchou resoluta até a estalagem de Laura com o intuito de inspecionar o porão do estabelecimento. Ao cruzar o umbral sem aviso, ela surpreendeu Bonifácio, Laura e Euclides reunidos em plena conspiração sobre a retenção da carga proibida. O flagrante súbito paralisou os três cúmplices em meio aos sussurros e desfez qualquer ilusão de lealdade por parte do subordinado. Diante da traição escancarada e da cumplicidade dos presentes, Sabina rompeu os últimos laços institucionais, transformando Bonifácio e Laura em seus declarados rivais."
+  },
+  {
+   "event_id": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+   "prose": "Sem hesitar diante do grupo acuado no porão da estalagem, Sabina avançou para consolidar o cerco e pôr fim à conspiração.\n— Vocês dois estão presos por traição e contrabando de armas da rebelião, e todo este armamento rebelde está formalmente apreendido — decretou ela com firmeza, encarando diretamente Bonifácio e Euclides.\nA proclamação definitiva rompeu os últimos vestígios de autoridade que Sabina ainda exercia sobre o antigo subordinado, selando o destino dos dois homens sob custódia legal. Agressivamente subjugados pela ação irredutível da comandante, tanto Laura quanto Bonifácio passaram a alimentar um profundo ressentimento por Sabina enquanto testemunhavam a ruína de seus planos."
+  },
+  {
+   "event_id": "3e3051b0-163c-44e5-bc06-742f9688766f",
+   "prose": "Recusando-se a aceitar o cativeiro, Bonifácio sacou a adaga da cintura com um movimento brusco e avançou furiosamente contra Sabina. O golpe armado visava quebrar a contenção da oficial, buscando uma brecha para escapar da prisão e garantir que Laura e Euclides conseguissem fugir daquele porão. A violência da investida física forçou Sabina a recuar diante do aço desferido pelo antigo subordinado, que manchava em definitivo qualquer retorno à ordem legal. Ao ver a agressão direta desfechada sob seus olhos, a desconfiança que a comandante nutria por Bonifácio transformou-se instantaneamente em um amargo ressentimento. Laura e Euclides testemunharam em choque a resistência armada que abria à força uma última oportunidade de fuga."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "c85d0dc3-ba3f-43bb-9e8f-d052eec546a8",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "0d50d2a1-8b36-4612-b260-3b512948994f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "11399c7b-e063-4a82-9aec-1d9d6c3fb1d0",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "223e0b2b-b20b-4f75-a480-cae04d10dc3d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "77252d51-4a28-4db5-a3c8-be04b1d2c9e2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "9af0489e-27eb-4a59-a911-8f17b961d60d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "cfa8e9f1-4fca-4a93-88a7-75c40dd88030",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "O inspetor do rei chegará em dois dias ao passo de Montebranco para fiscalizar o pedágio de Montebranco."
+   },
+   {
+    "id": "ef123d84-d825-40a4-a6b1-7617243ac07d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "As contas registradas no pedágio de Montebranco apresentam divergências e não batem."
+   },
+   {
+    "id": "336f6580-7f97-4e47-bac5-154838cf4aaf",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Bonifácio permite a passagem das carroças de Euclides pelo pedágio de Montebranco em troca de uma fatia dos lucros do comércio."
+   },
+   {
+    "id": "3a0d566d-0cd8-4fa0-a8f7-0746ecc3a4d8",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Laura oculta a carga das carroças de Euclides no porão da estalagem de Laura."
+   },
+   {
+    "id": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "As carroças de Euclides transportam armas contrabandeadas destinadas à rebelião, e não especiarias."
+   },
+   {
+    "id": "e4404db6-d82c-4e02-a83a-602c60a591c8",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "406cc225-078c-4dd0-805e-fd581daed004",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "cdeea885-3aa5-4fe9-b72d-03827d1a426e",
+    "layer": "epistemic",
+    "kind": "agent"
+   },
+   {
+    "id": "2e5650c9-3096-43da-b009-36de71a4a23c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Sabina confronta Bonifácio sobre as inconsistências nos registros contábeis do pedágio e exige a conferência imediata dos livros fiscais."
+   },
+   {
+    "id": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Sabina ordenou formalmente a Bonifácio que apresente e justifique todos os livros fiscais e recibos do pedágio de Montebranco antes da chegada da inspeção."
+   },
+   {
+    "id": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Bonifácio vai à estalagem de Laura e avisa Laura de que Sabina suspeita das contas do pedágio e que o inspetor do rei chegará em breve, combinando esconder melhor a carga das carroças de Euclides."
+   },
+   {
+    "id": "bf24d8e8-93e1-4258-a5a9-2a9f28672df5",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Bonifácio e Laura planejam reforçar a ocultação das mercadorias das carroças de Euclides no porão da estalagem para não serem pegos pela fiscalização."
+   },
+   {
+    "id": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Laura procura Euclides na estalagem de Laura e avisa Euclides de que Sabina e o inspetor do rei estão prestes a descobrir as fraudes no pedágio de Montebranco, exigindo a retirada imediata das carroças de Euclides."
+   },
+   {
+    "id": "7cd11778-c20a-480c-8857-829150a8e526",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Laura ordenou a Euclides que retire com urgência as mercadorias das carroças de Euclides escondidas na estalagem de Laura."
+   },
+   {
+    "id": "44c5a54b-0c84-4ae4-a64a-5f1110640680",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Euclides vai até Fabrício no passo de Montebranco para pedir abrigo e esconder as carroças de Euclides em local sagrado antes da inspeção, mas Fabrício se recusa a acobertar a carga."
+   },
+   {
+    "id": "769d360e-0e04-4b7b-83c3-47fff1151915",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Euclides solicitou a Fabrício refúgio para as carroças de Euclides sob custódia monástica no passo de Montebranco, mas o monge recusou a solicitação."
+   },
+   {
+    "id": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Fabrício procura Sabina no pedágio de Montebranco e revela que as carroças de Euclides estão carregadas de armas para a rebelião."
+   },
+   {
+    "id": "d263a101-6424-4dbc-ba38-f359286d3500",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Fabrício informou Sabina no pedágio de Montebranco que Euclides tentou esconder as carroças sob custódia religiosa e transporta armas para os rebeldes."
+   },
+   {
+    "id": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Sabina ordena a Bonifácio no pedágio de Montebranco que confisque as carroças de Euclides sob a acusação de contrabando de armas para rebeldes."
+   },
+   {
+    "id": "279e4da9-f987-44fc-9504-9539376fe648",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Sabina deu ordem expressa a Bonifácio para apreender e inspecionar imediatamente as carroças de Euclides por suspeita de carregar armas da rebelião."
+   },
+   {
+    "id": "b027fa90-27c2-431c-8234-9a824190f019",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Bonifácio vai à estalagem de Laura para alertar Euclides e Laura sobre a ordem de apreensão de Sabina e a descoberta das armas da rebelião nas carroças."
+   },
+   {
+    "id": "4cc5f7e4-389b-4d5a-8e3a-41bb73a8c14d",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Bonifácio recusou cumprir imediatamente a ordem de Sabina e correu até a estalagem de Laura para conspirar a fuga ou proteção de Euclides."
+   },
+   {
+    "id": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Sabina vai até a estalagem de Laura para inspecionar o porão e surpreende Bonifácio, Laura e Euclides conspirando."
+   },
+   {
+    "id": "cef54dcf-8312-4be1-a677-30f40acb9bc3",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Sabina flagrou Bonifácio, Laura e Euclides juntos na estalagem de Laura conspirando sobre a retenção da carga proibida."
+   },
+   {
+    "id": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Sabina dá voz de prisão a Bonifácio e Euclides no porão da estalagem de Laura e ordena a apreensão formal do armamento rebelde."
+   },
+   {
+    "id": "18ab1069-14bf-48c6-9292-d9a4368933b7",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Sabina decretou a prisão de Bonifácio e Euclides no porão da estalagem de Laura por traição e contrabando de armas rebeldes."
+   },
+   {
+    "id": "3e3051b0-163c-44e5-bc06-742f9688766f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Bonifácio saca sua adaga e ataca Sabina para tentar escapar da prisão e permitir a fuga de Laura e Euclides do porão da estalagem."
+   },
+   {
+    "id": "0ea45746-4ab8-49ec-8022-dad7b0285dc9",
+    "layer": "epistemic",
+    "kind": "fact",
+    "content": "Bonifácio resistiu com violência à voz de prisão e desferiu um ataque armado contra sua superior Sabina no porão da estalagem de Laura."
+   }
+  ],
+  "edges": [
+   {
+    "source": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "cfa8e9f1-4fca-4a93-88a7-75c40dd88030",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "2e5650c9-3096-43da-b009-36de71a4a23c",
+    "time_index": 1,
+    "basis_facts": [
+     "ef123d84-d825-40a4-a6b1-7617243ac07d"
+    ]
+   },
+   {
+    "source": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "time_index": 8,
+    "basis_facts": [
+     "cef54dcf-8312-4be1-a677-30f40acb9bc3"
+    ]
+   },
+   {
+    "source": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "time_index": 9,
+    "basis_facts": [
+     "cef54dcf-8312-4be1-a677-30f40acb9bc3"
+    ]
+   },
+   {
+    "source": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 4,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "3e3051b0-163c-44e5-bc06-742f9688766f",
+    "time_index": 10,
+    "basis_facts": [
+     "0ea45746-4ab8-49ec-8022-dad7b0285dc9"
+    ]
+   },
+   {
+    "source": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "target": "c85d0dc3-ba3f-43bb-9e8f-d052eec546a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "time_index": 5,
+    "basis_facts": [
+     "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+     "d263a101-6424-4dbc-ba38-f359286d3500"
+    ]
+   },
+   {
+    "source": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+    "time_index": 6,
+    "basis_facts": [
+     "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+     "d263a101-6424-4dbc-ba38-f359286d3500"
+    ]
+   },
+   {
+    "source": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "time_index": 8,
+    "basis_facts": [
+     "cef54dcf-8312-4be1-a677-30f40acb9bc3"
+    ]
+   },
+   {
+    "source": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "cfa8e9f1-4fca-4a93-88a7-75c40dd88030",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "b027fa90-27c2-431c-8234-9a824190f019",
+    "time_index": 7,
+    "basis_facts": [
+     "279e4da9-f987-44fc-9504-9539376fe648",
+     "4cc5f7e4-389b-4d5a-8e3a-41bb73a8c14d"
+    ]
+   },
+   {
+    "source": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "time_index": 9,
+    "basis_facts": [
+     "18ab1069-14bf-48c6-9292-d9a4368933b7"
+    ]
+   },
+   {
+    "source": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "3e3051b0-163c-44e5-bc06-742f9688766f",
+    "time_index": 10,
+    "basis_facts": [
+     "0ea45746-4ab8-49ec-8022-dad7b0285dc9"
+    ]
+   },
+   {
+    "source": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "cfa8e9f1-4fca-4a93-88a7-75c40dd88030",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "cfa8e9f1-4fca-4a93-88a7-75c40dd88030",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "cfa8e9f1-4fca-4a93-88a7-75c40dd88030",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "cfa8e9f1-4fca-4a93-88a7-75c40dd88030",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "cfa8e9f1-4fca-4a93-88a7-75c40dd88030",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "time_index": 3,
+    "basis_facts": [
+     "7cd11778-c20a-480c-8857-829150a8e526",
+     "ce7693db-998a-479c-b078-6bda673be6c2"
+    ]
+   },
+   {
+    "source": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "time_index": 9,
+    "basis_facts": [
+     "18ab1069-14bf-48c6-9292-d9a4368933b7"
+    ]
+   },
+   {
+    "source": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "cfa8e9f1-4fca-4a93-88a7-75c40dd88030",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "time_index": 3,
+    "basis_facts": [
+     "7cd11778-c20a-480c-8857-829150a8e526",
+     "ce7693db-998a-479c-b078-6bda673be6c2"
+    ]
+   },
+   {
+    "source": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "target": "c85d0dc3-ba3f-43bb-9e8f-d052eec546a8",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "44c5a54b-0c84-4ae4-a64a-5f1110640680",
+    "time_index": 4,
+    "basis_facts": [
+     "769d360e-0e04-4b7b-83c3-47fff1151915"
+    ]
+   },
+   {
+    "source": "c85d0dc3-ba3f-43bb-9e8f-d052eec546a8",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "time_index": 5,
+    "basis_facts": [
+     "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+     "d263a101-6424-4dbc-ba38-f359286d3500"
+    ]
+   },
+   {
+    "source": "cfa8e9f1-4fca-4a93-88a7-75c40dd88030",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "target": "0d50d2a1-8b36-4612-b260-3b512948994f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "target": "11399c7b-e063-4a82-9aec-1d9d6c3fb1d0",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "target": "223e0b2b-b20b-4f75-a480-cae04d10dc3d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "ef123d84-d825-40a4-a6b1-7617243ac07d",
+    "target": "223e0b2b-b20b-4f75-a480-cae04d10dc3d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "336f6580-7f97-4e47-bac5-154838cf4aaf",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "336f6580-7f97-4e47-bac5-154838cf4aaf",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "336f6580-7f97-4e47-bac5-154838cf4aaf",
+    "target": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "336f6580-7f97-4e47-bac5-154838cf4aaf",
+    "target": "223e0b2b-b20b-4f75-a480-cae04d10dc3d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3a0d566d-0cd8-4fa0-a8f7-0746ecc3a4d8",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3a0d566d-0cd8-4fa0-a8f7-0746ecc3a4d8",
+    "target": "77252d51-4a28-4db5-a3c8-be04b1d2c9e2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3a0d566d-0cd8-4fa0-a8f7-0746ecc3a4d8",
+    "target": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "target": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "target": "9af0489e-27eb-4a59-a911-8f17b961d60d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e4404db6-d82c-4e02-a83a-602c60a591c8",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "e4404db6-d82c-4e02-a83a-602c60a591c8",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e4404db6-d82c-4e02-a83a-602c60a591c8",
+    "target": "ef123d84-d825-40a4-a6b1-7617243ac07d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "e4404db6-d82c-4e02-a83a-602c60a591c8",
+    "target": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "e4404db6-d82c-4e02-a83a-602c60a591c8",
+    "target": "d263a101-6424-4dbc-ba38-f359286d3500",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "e4404db6-d82c-4e02-a83a-602c60a591c8",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "e4404db6-d82c-4e02-a83a-602c60a591c8",
+    "target": "279e4da9-f987-44fc-9504-9539376fe648",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "e4404db6-d82c-4e02-a83a-602c60a591c8",
+    "target": "cef54dcf-8312-4be1-a677-30f40acb9bc3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "e4404db6-d82c-4e02-a83a-602c60a591c8",
+    "target": "18ab1069-14bf-48c6-9292-d9a4368933b7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "e4404db6-d82c-4e02-a83a-602c60a591c8",
+    "target": "0ea45746-4ab8-49ec-8022-dad7b0285dc9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "ef123d84-d825-40a4-a6b1-7617243ac07d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "336f6580-7f97-4e47-bac5-154838cf4aaf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "3a0d566d-0cd8-4fa0-a8f7-0746ecc3a4d8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 1
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "bf24d8e8-93e1-4258-a5a9-2a9f28672df5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "279e4da9-f987-44fc-9504-9539376fe648",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 6
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "4cc5f7e4-389b-4d5a-8e3a-41bb73a8c14d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "cef54dcf-8312-4be1-a677-30f40acb9bc3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "18ab1069-14bf-48c6-9292-d9a4368933b7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "45aa35e3-900a-4af0-8400-b8af3e358732",
+    "target": "0ea45746-4ab8-49ec-8022-dad7b0285dc9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "336f6580-7f97-4e47-bac5-154838cf4aaf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "3a0d566d-0cd8-4fa0-a8f7-0746ecc3a4d8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "7cd11778-c20a-480c-8857-829150a8e526",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "769d360e-0e04-4b7b-83c3-47fff1151915",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "4cc5f7e4-389b-4d5a-8e3a-41bb73a8c14d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "279e4da9-f987-44fc-9504-9539376fe648",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "cef54dcf-8312-4be1-a677-30f40acb9bc3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "18ab1069-14bf-48c6-9292-d9a4368933b7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "406cc225-078c-4dd0-805e-fd581daed004",
+    "target": "0ea45746-4ab8-49ec-8022-dad7b0285dc9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "336f6580-7f97-4e47-bac5-154838cf4aaf",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "3a0d566d-0cd8-4fa0-a8f7-0746ecc3a4d8",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "bf24d8e8-93e1-4258-a5a9-2a9f28672df5",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 2
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "7cd11778-c20a-480c-8857-829150a8e526",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 3
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "4cc5f7e4-389b-4d5a-8e3a-41bb73a8c14d",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "279e4da9-f987-44fc-9504-9539376fe648",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 7
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "cef54dcf-8312-4be1-a677-30f40acb9bc3",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 8
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "18ab1069-14bf-48c6-9292-d9a4368933b7",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 9
+   },
+   {
+    "source": "1dc89193-a4ec-46f1-b35b-19eb3fa01e44",
+    "target": "0ea45746-4ab8-49ec-8022-dad7b0285dc9",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 10
+   },
+   {
+    "source": "cdeea885-3aa5-4fe9-b72d-03827d1a426e",
+    "target": "c85d0dc3-ba3f-43bb-9e8f-d052eec546a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "agent_of_entity"
+   },
+   {
+    "source": "cdeea885-3aa5-4fe9-b72d-03827d1a426e",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 0
+   },
+   {
+    "source": "cdeea885-3aa5-4fe9-b72d-03827d1a426e",
+    "target": "769d360e-0e04-4b7b-83c3-47fff1151915",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "cdeea885-3aa5-4fe9-b72d-03827d1a426e",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 4
+   },
+   {
+    "source": "cdeea885-3aa5-4fe9-b72d-03827d1a426e",
+    "target": "d263a101-6424-4dbc-ba38-f359286d3500",
+    "key": 0,
+    "layer": "epistemic",
+    "time_index": 5
+   },
+   {
+    "source": "2e5650c9-3096-43da-b009-36de71a4a23c",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "2e5650c9-3096-43da-b009-36de71a4a23c",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2e5650c9-3096-43da-b009-36de71a4a23c",
+    "target": "223e0b2b-b20b-4f75-a480-cae04d10dc3d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "2e5650c9-3096-43da-b009-36de71a4a23c",
+    "target": "ef123d84-d825-40a4-a6b1-7617243ac07d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2e5650c9-3096-43da-b009-36de71a4a23c",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "2e5650c9-3096-43da-b009-36de71a4a23c",
+    "target": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "2e5650c9-3096-43da-b009-36de71a4a23c",
+    "target": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência de Sabina força Bonifácio a buscar o apoio de Laura para proteger o esquema antes da inspeção."
+   },
+   {
+    "source": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "target": "223e0b2b-b20b-4f75-a480-cae04d10dc3d",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+    "target": "336f6580-7f97-4e47-bac5-154838cf4aaf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+    "target": "3a0d566d-0cd8-4fa0-a8f7-0746ecc3a4d8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+    "target": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+    "target": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+    "target": "bf24d8e8-93e1-4258-a5a9-2a9f28672df5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "bca97ba8-34c1-47b5-b202-9a0d93baaf23",
+    "target": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O alerta trazido por Bonifácio leva Laura a pressionar Euclides para mover a carga e proteger o esquema."
+   },
+   {
+    "source": "bf24d8e8-93e1-4258-a5a9-2a9f28672df5",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bf24d8e8-93e1-4258-a5a9-2a9f28672df5",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bf24d8e8-93e1-4258-a5a9-2a9f28672df5",
+    "target": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "bf24d8e8-93e1-4258-a5a9-2a9f28672df5",
+    "target": "77252d51-4a28-4db5-a3c8-be04b1d2c9e2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "target": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "target": "bf24d8e8-93e1-4258-a5a9-2a9f28672df5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "target": "3a0d566d-0cd8-4fa0-a8f7-0746ecc3a4d8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "target": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "target": "a5210ba4-8ec4-45a4-9b23-7892c4af82e1",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "target": "7cd11778-c20a-480c-8857-829150a8e526",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "26c78ae5-b851-40b9-9b43-c645b323ca4c",
+    "target": "44c5a54b-0c84-4ae4-a64a-5f1110640680",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Laura exigiu que Euclides retirasse urgentemente as carroças da estalagem devido à fiscalização iminente."
+   },
+   {
+    "source": "7cd11778-c20a-480c-8857-829150a8e526",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7cd11778-c20a-480c-8857-829150a8e526",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "7cd11778-c20a-480c-8857-829150a8e526",
+    "target": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "44c5a54b-0c84-4ae4-a64a-5f1110640680",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "44c5a54b-0c84-4ae4-a64a-5f1110640680",
+    "target": "c85d0dc3-ba3f-43bb-9e8f-d052eec546a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "44c5a54b-0c84-4ae4-a64a-5f1110640680",
+    "target": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "44c5a54b-0c84-4ae4-a64a-5f1110640680",
+    "target": "7cd11778-c20a-480c-8857-829150a8e526",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "44c5a54b-0c84-4ae4-a64a-5f1110640680",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "44c5a54b-0c84-4ae4-a64a-5f1110640680",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "44c5a54b-0c84-4ae4-a64a-5f1110640680",
+    "target": "769d360e-0e04-4b7b-83c3-47fff1151915",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "44c5a54b-0c84-4ae4-a64a-5f1110640680",
+    "target": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A tentativa de Euclides de usar o monge para esconder a carga incita Fabrício a delatar o contrabando à autoridade do posto."
+   },
+   {
+    "source": "769d360e-0e04-4b7b-83c3-47fff1151915",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "769d360e-0e04-4b7b-83c3-47fff1151915",
+    "target": "c85d0dc3-ba3f-43bb-9e8f-d052eec546a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "769d360e-0e04-4b7b-83c3-47fff1151915",
+    "target": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "target": "c85d0dc3-ba3f-43bb-9e8f-d052eec546a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "target": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "target": "769d360e-0e04-4b7b-83c3-47fff1151915",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "target": "ce7693db-998a-479c-b078-6bda673be6c2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "target": "d263a101-6424-4dbc-ba38-f359286d3500",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "9b48cebc-c7ee-4fbd-acb5-55d4cca23446",
+    "target": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Sabina age imediatamente após a denúncia do monge Fabrício sobre o contrabando de armas nas carroças de Euclides."
+   },
+   {
+    "source": "d263a101-6424-4dbc-ba38-f359286d3500",
+    "target": "c85d0dc3-ba3f-43bb-9e8f-d052eec546a8",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d263a101-6424-4dbc-ba38-f359286d3500",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d263a101-6424-4dbc-ba38-f359286d3500",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "d263a101-6424-4dbc-ba38-f359286d3500",
+    "target": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+    "target": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+    "target": "d263a101-6424-4dbc-ba38-f359286d3500",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+    "target": "279e4da9-f987-44fc-9504-9539376fe648",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+    "target": "b027fa90-27c2-431c-8234-9a824190f019",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A ordem de Sabina para confiscar as carroças força Bonifácio a avisar seus cúmplices imediatamente."
+   },
+   {
+    "source": "250e123f-4c9a-40b8-937f-4360c84e90d4",
+    "target": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A recusa e demora de Bonifácio em cumprir a apreensão das carroças leva Sabina a agir por conta própria."
+   },
+   {
+    "source": "279e4da9-f987-44fc-9504-9539376fe648",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "279e4da9-f987-44fc-9504-9539376fe648",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "279e4da9-f987-44fc-9504-9539376fe648",
+    "target": "ee4267eb-2120-4566-90a1-c6437d6ca6f7",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "b027fa90-27c2-431c-8234-9a824190f019",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b027fa90-27c2-431c-8234-9a824190f019",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b027fa90-27c2-431c-8234-9a824190f019",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b027fa90-27c2-431c-8234-9a824190f019",
+    "target": "279e4da9-f987-44fc-9504-9539376fe648",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b027fa90-27c2-431c-8234-9a824190f019",
+    "target": "279e4da9-f987-44fc-9504-9539376fe648",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b027fa90-27c2-431c-8234-9a824190f019",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b027fa90-27c2-431c-8234-9a824190f019",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 1,
+    "layer": null,
+    "link_type": "event_discloses_fact"
+   },
+   {
+    "source": "b027fa90-27c2-431c-8234-9a824190f019",
+    "target": "3a0d566d-0cd8-4fa0-a8f7-0746ecc3a4d8",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b027fa90-27c2-431c-8234-9a824190f019",
+    "target": "bf24d8e8-93e1-4258-a5a9-2a9f28672df5",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "b027fa90-27c2-431c-8234-9a824190f019",
+    "target": "4cc5f7e4-389b-4d5a-8e3a-41bb73a8c14d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "b027fa90-27c2-431c-8234-9a824190f019",
+    "target": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Bonifácio foi à estalagem reunir-se com os cúmplices, reunindo todos no local da apreensão."
+   },
+   {
+    "source": "4cc5f7e4-389b-4d5a-8e3a-41bb73a8c14d",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4cc5f7e4-389b-4d5a-8e3a-41bb73a8c14d",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "4cc5f7e4-389b-4d5a-8e3a-41bb73a8c14d",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "target": "77252d51-4a28-4db5-a3c8-be04b1d2c9e2",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "target": "279e4da9-f987-44fc-9504-9539376fe648",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "target": "d263a101-6424-4dbc-ba38-f359286d3500",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "target": "ef123d84-d825-40a4-a6b1-7617243ac07d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "target": "cef54dcf-8312-4be1-a677-30f40acb9bc3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "19d24799-1bc0-4f9b-b343-2b5273c4e588",
+    "target": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ao flagrar Bonifácio, Euclides e Laura conspirando na estalagem após desobedecerem ordens, Sabina intervém e executa a prisão."
+   },
+   {
+    "source": "cef54dcf-8312-4be1-a677-30f40acb9bc3",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cef54dcf-8312-4be1-a677-30f40acb9bc3",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cef54dcf-8312-4be1-a677-30f40acb9bc3",
+    "target": "a0478c76-483b-4ce2-80b9-6192b27601e4",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cef54dcf-8312-4be1-a677-30f40acb9bc3",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "cef54dcf-8312-4be1-a677-30f40acb9bc3",
+    "target": "77252d51-4a28-4db5-a3c8-be04b1d2c9e2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "target": "cef54dcf-8312-4be1-a677-30f40acb9bc3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "target": "279e4da9-f987-44fc-9504-9539376fe648",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "target": "18ab1069-14bf-48c6-9292-d9a4368933b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "e89f0dba-dc72-492b-b652-4d0e98df3b17",
+    "target": "3e3051b0-163c-44e5-bc06-742f9688766f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A decretação de prisão imediata por traição força Bonifácio a uma reação armada desesperada para não ser enforcado e salvar Laura."
+   },
+   {
+    "source": "18ab1069-14bf-48c6-9292-d9a4368933b7",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "18ab1069-14bf-48c6-9292-d9a4368933b7",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "18ab1069-14bf-48c6-9292-d9a4368933b7",
+    "target": "128e1ff2-df73-4d4b-9e63-5635e7594ec6",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "18ab1069-14bf-48c6-9292-d9a4368933b7",
+    "target": "77252d51-4a28-4db5-a3c8-be04b1d2c9e2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "3e3051b0-163c-44e5-bc06-742f9688766f",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3e3051b0-163c-44e5-bc06-742f9688766f",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3e3051b0-163c-44e5-bc06-742f9688766f",
+    "target": "18ab1069-14bf-48c6-9292-d9a4368933b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3e3051b0-163c-44e5-bc06-742f9688766f",
+    "target": "a5f7c266-1f06-48b4-9f9a-7ba3ada6c214",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_references_fact"
+   },
+   {
+    "source": "3e3051b0-163c-44e5-bc06-742f9688766f",
+    "target": "0ea45746-4ab8-49ec-8022-dad7b0285dc9",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_introduces_fact"
+   },
+   {
+    "source": "0ea45746-4ab8-49ec-8022-dad7b0285dc9",
+    "target": "5402c718-3ca6-46c1-af0b-71c391754e03",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0ea45746-4ab8-49ec-8022-dad7b0285dc9",
+    "target": "ab043f19-dca7-4f83-a773-5516b553c85f",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   },
+   {
+    "source": "0ea45746-4ab8-49ec-8022-dad7b0285dc9",
+    "target": "77252d51-4a28-4db5-a3c8-be04b1d2c9e2",
+    "key": 0,
+    "layer": null,
+    "link_type": "fact_about_entity"
+   }
+  ]
+ }
+}

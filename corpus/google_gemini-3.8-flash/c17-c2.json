@@ -1,0 +1,762 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c17-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Olinda, Bianca casa no domingo e quer que o pai, Norberto, separado da mãe, a leve ao altar. Sua mãe, Graziela, e a tia Odete sabem que o pai biológico de Bianca é Anísio, amigo de juventude de Graziela, que chega de Lisboa na véspera. Norberto sabe que não é o pai: fez um exame anos atrás e nunca contou a ninguém. Bianca achou cartas antigas de amor para a mãe, sem data e assinadas só com a inicial A., mas não sabe quem as escreveu.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+   "name": "Bianca",
+   "entity_type": "character"
+  },
+  {
+   "id": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+   "name": "Norberto",
+   "entity_type": "character"
+  },
+  {
+   "id": "8e16d456-bca4-4542-a4bd-387154c19323",
+   "name": "Graziela",
+   "entity_type": "character"
+  },
+  {
+   "id": "992fa834-a65a-4d66-a9e6-85d2611c5727",
+   "name": "Odete",
+   "entity_type": "character"
+  },
+  {
+   "id": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+   "name": "Anísio",
+   "entity_type": "character"
+  },
+  {
+   "id": "78a8aad6-664d-4a0c-806d-9dad6b12d4bf",
+   "name": "cartas antigas de amor",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "601fe854-08aa-4ae7-8ea3-128f2587079d",
+   "name": "Olinda",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "f1a19ee7-8f39-4836-9586-979b488c1b95",
+   "name": "Lisboa",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+ "events": [
+  {
+   "event_id": "78120af8-4d87-40cb-8919-c8d0a0c9aa5c",
+   "prose": "Em Olinda, Bianca segurou o maço de cartas antigas de amor contra o peito antes de estendê-lo à mãe. Seus olhos examinaram a caligrafia gasta e a assinatura solitária da letra \"A.\" no papel envelhecido, buscando respostas que nunca tivera.\n— Você precisa me explicar quem é esse remetente e o que essas palavras significam — cobrou Bianca, com a voz firme cortando o silêncio entre as duas.\nGraziela fitou os papéis que a filha exibia, enquanto Bianca sentia a incerteza corroer a segurança que antes depositava nela. Diante da hesitação da mãe, a desconfiança fincou raízes definitivas no coração da jovem."
+  },
+  {
+   "event_id": "3b926087-cfe7-4a49-918f-5fc35d843407",
+   "prose": "Abalada pela discussão, Graziela procurou a irmã em Olinda para desabafar sobre o que acabara de viver com Bianca. Ela sentou-se diante de Odete, sentindo o peso daquela cobrança repentina que ameaçava desmoronar o passado.\n— Bianca encontrou as cartas e me colocou contra a parede, Odete; não sei mais como sustentar o segredo sobre a paternidade de Anísio e preciso do seu conselho — confessou Graziela, buscando apoio no olhar da parente.\nOdete ouviu cada palavra com atenção e estendeu a mão para a irmã, acolhendo sua angústia naquele momento difícil. Diante do dilema compartilhado, as duas firmaram uma aliança silenciosa para enfrentar o que estava por vir."
+  },
+  {
+   "event_id": "ef78a56a-92f2-44cf-b5cd-dbfd799c39f4",
+   "prose": "Ainda atordoada pelas incertezas que a cercavam, Bianca procurou Norberto em Olinda para buscar um ponto de firmeza. Ao se aproximar do pai, ela respirou fundo, tentando conter o turbilhão de dúvidas que ameaçava transbordar.\n— Pai, eu preciso que você me confirme que vai me levar ao altar no domingo — pediu Bianca, fitando-o nos olhos com seriedade.\nDiante daquela conversa franca, a jovem sentiu a hesitação dar lugar a uma nova segurança em relação a ele. A partir daquele momento, ela passou a confiar em Norberto para estar ao seu lado no passo solene que se aproximava."
+  },
+  {
+   "event_id": "5cba1b15-78af-4f5d-bab1-9bfd1e4b6d8d",
+   "prose": "Norberto sustentou o olhar da filha e aproximou-se, acolhendo o pedido que acabara de ouvir. Sem deixar transparecer nada sobre a paternidade oculta, ele guardou o segredo apenas para si naquele instante decisivo.\n— Estarei ao seu lado no domingo e levarei você até o altar com todo o orgulho, minha filha — respondeu Norberto, com a voz embargada pela emoção.\nAo pronunciar aquelas palavras, ele reafirmou os laços que os uniam, sentindo o amor paternal por Bianca se consolidar plenamente em seu peito. Diante da promessa, o peso das incertezas pareceu finalmente ceder espaço à certeza daquele compromisso entre pai e filha."
+  },
+  {
+   "event_id": "30dfc31a-e7c0-48e0-a007-2cb73f545524",
+   "prose": "Recém-chegado de Lisboa a Olinda, Anísio apressou o passo pelas ladeiras históricas na véspera do casamento de Bianca. O homem trazia consigo a urgência de quem cruzara o oceano em um momento decisivo e pretendia encontrar a amiga sem demora. Ao alcançar o endereço onde ela estava, Anísio bateu à porta e aguardou até que a mulher viesse recebê-lo. Graziela atendeu ao chamado, surpresa ao fitar o amigo ali, bem diante de seus olhos, na iminência da cerimônia."
+  },
+  {
+   "event_id": "f247b8e9-3897-4241-876f-3dd7d29d999c",
+   "prose": "Ainda tomada pelo susto da visita inesperada, Graziela deu passagem ao amigo e fechou a porta para conter a gravidade do que precisava dizer. Sem rodeios diante da urgência do momento, ela contou a Anísio que Bianca havia encontrado as antigas cartas de amor.\n— Bianca achou a nossa correspondência, mas você não pode contar a ela que é o pai biológico agora, às vésperas do casamento dela — implorou Graziela, fitando-o com aflição.\nCom aquele pedido desesperado para preservar a cerimônia, ela buscou o entendimento mútuo e firmou uma aliança com Anísio para resguardar o segredo."
+  },
+  {
+   "event_id": "d33bb1fc-1d23-404a-99fa-01fc5cea9f47",
+   "prose": "Anísio processou o pedido com seriedade e assentiu, compreendendo a gravidade da situação. Ele aceitou guardar silêncio sobre a paternidade perante Bianca, alinhando-se a Graziela naquele propósito compartilhado.\n— Eu não direi nada a ela agora, mas exijo encontrar Norberto antes da cerimônia — declarou ele com firmeza à amiga.\nCom essa condição estabelecida, Anísio tornou-se aliado de Graziela para manter a verdade resguardada da noiva."
+  },
+  {
+   "event_id": "a7f87120-50b3-4364-a7a7-22805bbce274",
+   "prose": "Decidido a cumprir sua exigência, Anísio percorreu as ruas de Olinda até localizar Norberto antes que a cerimônia começasse. Ao interceptar o homem, ele se colocou diretamente em seu caminho com o semblante endurecido pela tensão acumulada.\n— Preciso acertar as contas com você antes que este casamento aconteça — disparou Anísio, confrontando-o sem rodeios.\nDiante daquela abordagem ríspida, Norberto sustentou o olhar com aspereza e mediu o recém-chegado com visível animosidade. Naquele instante de franca hostilidade mútua, os dois homens selaram uma rivalidade aberta entre si."
+  },
+  {
+   "event_id": "b9398a31-221a-42ab-bc24-7ed952e096f1",
+   "prose": "Norberto não recuou diante da interpelação e deu um passo à frente, deixando transparecer o ressentimento que passava a nutrir pelo rival.\n— Eu sempre soube que você é o pai biológico dela, Anísio, e não vou permitir que estrague este dia — revelou com a voz carregada de rancor.\nA confissão fria pairou entre os dois no calor de Olinda, intensificando a disputa já declarada entre eles.\n— Exijo que você mantenha distância de Bianca no altar — completou Norberto de maneira taxativa, sustentando a postura inflexível diante do homem que agora se tornara objeto de sua mágoa."
+  },
+  {
+   "event_id": "8f4e1af9-d932-45c2-9e57-27ea5520c4f5",
+   "prose": "O peso da exigência fez Anísio baixar a guarda, dissipando a rivalidade que ardia entre os dois homens naquele trecho de Olinda. Ele respirou fundo, ciente do impacto que qualquer comoção causaria à noiva, e finalmente cedeu à imposição que acabara de escutar.\n— Eu prometo a você que não vou interferir na entrada de Bianca no altar nem reivindicar meu papel de pai durante o casamento — declarou Anísio em tom solene, dirigindo o compromisso a Norberto e resguardando a filha de um confronto público.\nCom esse consentimento, a animosidade aberta deu lugar a uma trégua necessária, encerrando a disputa declarada que ameaçava o evento. Norberto acolheu a garantia com a postura ainda rígida, enquanto Anísio assumia o sacrifício de seu lugar legítimo em nome da tranquilidade da cerimônia."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "992fa834-a65a-4d66-a9e6-85d2611c5727",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "78a8aad6-664d-4a0c-806d-9dad6b12d4bf",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "601fe854-08aa-4ae7-8ea3-128f2587079d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "f1a19ee7-8f39-4836-9586-979b488c1b95",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "78120af8-4d87-40cb-8919-c8d0a0c9aa5c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Bianca confronta Graziela em Olinda com as cartas antigas de amor assinadas por A. e pede explicações sobre o remetente."
+   },
+   {
+    "id": "3b926087-cfe7-4a49-918f-5fc35d843407",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Graziela procura Odete para desabafar sobre o confronto com Bianca e pedir conselhos sobre o segredo da paternidade de Anísio."
+   },
+   {
+    "id": "ef78a56a-92f2-44cf-b5cd-dbfd799c39f4",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Bianca procura Norberto em Olinda e pede que ele confirme que a levará ao altar no domingo."
+   },
+   {
+    "id": "5cba1b15-78af-4f5d-bab1-9bfd1e4b6d8d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Norberto aceita levar Bianca ao altar, reafirmando seu amor paternal por ela e ocultando o segredo sobre a paternidade."
+   },
+   {
+    "id": "30dfc31a-e7c0-48e0-a007-2cb73f545524",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Anísio chega de Lisboa a Olinda e procura Graziela na véspera do casamento de Bianca."
+   },
+   {
+    "id": "f247b8e9-3897-4241-876f-3dd7d29d999c",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Graziela revela a Anísio que Bianca encontrou as cartas antigas de amor e implora que ele não revele ser o pai biológico às vésperas do casamento."
+   },
+   {
+    "id": "d33bb1fc-1d23-404a-99fa-01fc5cea9f47",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Anísio concorda em guardar silêncio sobre a paternidade perante Bianca, mas exige encontrar Norberto antes da cerimônia."
+   },
+   {
+    "id": "a7f87120-50b3-4364-a7a7-22805bbce274",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Anísio procura Norberto em Olinda para confrontá-lo antes do casamento de Bianca."
+   },
+   {
+    "id": "b9398a31-221a-42ab-bc24-7ed952e096f1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Norberto revela a Anísio que sempre soube da paternidade biológica dele e exige que ele mantenha distância de Bianca no altar."
+   },
+   {
+    "id": "8f4e1af9-d932-45c2-9e57-27ea5520c4f5",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Anísio cede ao pedido de Norberto e promete não interferir na entrada de Bianca no altar nem reivindicar seu papel de pai durante o casamento."
+   }
+  ],
+  "edges": [
+   {
+    "source": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "target": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "daughter_of",
+    "axis": "kinship",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "target": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "78120af8-4d87-40cb-8919-c8d0a0c9aa5c",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "target": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "daughter_of",
+    "axis": "kinship",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "target": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "ef78a56a-92f2-44cf-b5cd-dbfd799c39f4",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "target": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "biological_daughter_of",
+    "axis": "kinship",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "target": "992fa834-a65a-4d66-a9e6-85d2611c5727",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "niece_of",
+    "axis": "kinship",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "target": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "father_of",
+    "axis": "kinship",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "target": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "loves",
+    "axis": "affection",
+    "reason_event": "5cba1b15-78af-4f5d-bab1-9bfd1e4b6d8d",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "target": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "divorced_from",
+    "axis": "bond",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "target": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a7f87120-50b3-4364-a7a7-22805bbce274",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "target": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "b9398a31-221a-42ab-bc24-7ed952e096f1",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "target": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "8f4e1af9-d932-45c2-9e57-27ea5520c4f5",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "target": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "mother_of",
+    "axis": "kinship",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "target": "992fa834-a65a-4d66-a9e6-85d2611c5727",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sister_of",
+    "axis": "kinship",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "target": "992fa834-a65a-4d66-a9e6-85d2611c5727",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3b926087-cfe7-4a49-918f-5fc35d843407",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "target": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "divorced_from",
+    "axis": "bond",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "target": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "friend_of",
+    "axis": "bond",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "target": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "f247b8e9-3897-4241-876f-3dd7d29d999c",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "992fa834-a65a-4d66-a9e6-85d2611c5727",
+    "target": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sister_of",
+    "axis": "kinship",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "992fa834-a65a-4d66-a9e6-85d2611c5727",
+    "target": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3b926087-cfe7-4a49-918f-5fc35d843407",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "992fa834-a65a-4d66-a9e6-85d2611c5727",
+    "target": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "aunt_of",
+    "axis": "kinship",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "target": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "biological_father_of",
+    "axis": "kinship",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "target": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "friend_of",
+    "axis": "bond",
+    "reason_event": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "target": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "d33bb1fc-1d23-404a-99fa-01fc5cea9f47",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "target": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a7f87120-50b3-4364-a7a7-22805bbce274",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "target": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "alliance",
+    "reason_event": "8f4e1af9-d932-45c2-9e57-27ea5520c4f5",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "6b7d053a-acfc-472e-9ba2-77d128bf9266",
+    "target": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "78120af8-4d87-40cb-8919-c8d0a0c9aa5c",
+    "target": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "78120af8-4d87-40cb-8919-c8d0a0c9aa5c",
+    "target": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "78120af8-4d87-40cb-8919-c8d0a0c9aa5c",
+    "target": "78a8aad6-664d-4a0c-806d-9dad6b12d4bf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "78120af8-4d87-40cb-8919-c8d0a0c9aa5c",
+    "target": "3b926087-cfe7-4a49-918f-5fc35d843407",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Bianca com as cartas compele Graziela a buscar o apoio e cúmplice conselho da irmã Odete."
+   },
+   {
+    "source": "78120af8-4d87-40cb-8919-c8d0a0c9aa5c",
+    "target": "ef78a56a-92f2-44cf-b5cd-dbfd799c39f4",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "Após desconfiar das cartas guardadas pela mãe, Bianca busca reafirmar o apoio do pai para o casamento."
+   },
+   {
+    "source": "78120af8-4d87-40cb-8919-c8d0a0c9aa5c",
+    "target": "f247b8e9-3897-4241-876f-3dd7d29d999c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Bianca encontrou as cartas e confrontou Graziela anteriormente."
+   },
+   {
+    "source": "3b926087-cfe7-4a49-918f-5fc35d843407",
+    "target": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3b926087-cfe7-4a49-918f-5fc35d843407",
+    "target": "992fa834-a65a-4d66-a9e6-85d2611c5727",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3b926087-cfe7-4a49-918f-5fc35d843407",
+    "target": "30dfc31a-e7c0-48e0-a007-2cb73f545524",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "Graziela já havia conversado com Odete sobre a iminente chegada e o segredo de Anísio."
+   },
+   {
+    "source": "ef78a56a-92f2-44cf-b5cd-dbfd799c39f4",
+    "target": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ef78a56a-92f2-44cf-b5cd-dbfd799c39f4",
+    "target": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ef78a56a-92f2-44cf-b5cd-dbfd799c39f4",
+    "target": "5cba1b15-78af-4f5d-bab1-9bfd1e4b6d8d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O pedido afetuoso de Bianca leva Norberto a confirmar sua presença no altar."
+   },
+   {
+    "source": "5cba1b15-78af-4f5d-bab1-9bfd1e4b6d8d",
+    "target": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "5cba1b15-78af-4f5d-bab1-9bfd1e4b6d8d",
+    "target": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "30dfc31a-e7c0-48e0-a007-2cb73f545524",
+    "target": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "30dfc31a-e7c0-48e0-a007-2cb73f545524",
+    "target": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "30dfc31a-e7c0-48e0-a007-2cb73f545524",
+    "target": "f247b8e9-3897-4241-876f-3dd7d29d999c",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Anísio procurou Graziela ao chegar a Olinda na véspera do casamento."
+   },
+   {
+    "source": "f247b8e9-3897-4241-876f-3dd7d29d999c",
+    "target": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "f247b8e9-3897-4241-876f-3dd7d29d999c",
+    "target": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f247b8e9-3897-4241-876f-3dd7d29d999c",
+    "target": "78a8aad6-664d-4a0c-806d-9dad6b12d4bf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "f247b8e9-3897-4241-876f-3dd7d29d999c",
+    "target": "d33bb1fc-1d23-404a-99fa-01fc5cea9f47",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Graziela pediu que Anísio mantivesse em segredo a paternidade de Bianca."
+   },
+   {
+    "source": "d33bb1fc-1d23-404a-99fa-01fc5cea9f47",
+    "target": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d33bb1fc-1d23-404a-99fa-01fc5cea9f47",
+    "target": "8e16d456-bca4-4542-a4bd-387154c19323",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d33bb1fc-1d23-404a-99fa-01fc5cea9f47",
+    "target": "a7f87120-50b3-4364-a7a7-22805bbce274",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Anísio exigiu falar com Norberto antes da cerimônia e agora vai procurá-lo."
+   },
+   {
+    "source": "a7f87120-50b3-4364-a7a7-22805bbce274",
+    "target": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a7f87120-50b3-4364-a7a7-22805bbce274",
+    "target": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a7f87120-50b3-4364-a7a7-22805bbce274",
+    "target": "b9398a31-221a-42ab-bc24-7ed952e096f1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Anísio procurou Norberto para confrontá-lo antes do casamento."
+   },
+   {
+    "source": "b9398a31-221a-42ab-bc24-7ed952e096f1",
+    "target": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "b9398a31-221a-42ab-bc24-7ed952e096f1",
+    "target": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "b9398a31-221a-42ab-bc24-7ed952e096f1",
+    "target": "8f4e1af9-d932-45c2-9e57-27ea5520c4f5",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Norberto e a revelação de que ele sempre soube da paternidade fazem Anísio recuar para proteger o casamento de Bianca."
+   },
+   {
+    "source": "8f4e1af9-d932-45c2-9e57-27ea5520c4f5",
+    "target": "8c17bd5b-659f-45bf-af03-b41f156ef73f",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8f4e1af9-d932-45c2-9e57-27ea5520c4f5",
+    "target": "ebf10d57-99a4-4c7c-b0b3-71408aa0fce7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8f4e1af9-d932-45c2-9e57-27ea5520c4f5",
+    "target": "0e67e16b-03c7-41f7-a4db-b6fd69bd3113",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

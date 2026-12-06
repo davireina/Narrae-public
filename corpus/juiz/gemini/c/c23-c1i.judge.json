@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c23-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Silvana fala como se soubesse que Márcio guarda rascunhos de notas no armário, mas a premissa e o §1 não mostram que ela tenha descoberto onde ele guarda documentos."
+  }
+ ]
+}

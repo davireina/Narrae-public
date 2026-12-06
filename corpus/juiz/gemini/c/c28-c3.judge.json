@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c28-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Otto exige que Ícaro oculte uma cópia do registro, mas, segundo a premissa, só Ícaro sabia que ela existia, e o confronto no §4 não revelou isso a Otto."
+  }
+ ]
+}

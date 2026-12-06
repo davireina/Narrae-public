@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c29-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Lázaro exige dados da amostra descartada, mas a explicação de Tainá no §2 foi dada a Agnes e Saulo, sem que o texto mostre como ele soube dela."
+  },
+  {
+   "paragraph": 8,
+   "type": "C",
+   "justification": "A transmissão pelo canal secundário contradiz o §6, que afirma que o bloqueio encerrou qualquer possibilidade de envio dos dados."
+  }
+ ]
+}

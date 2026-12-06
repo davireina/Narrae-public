@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "n06_ficcao_violacao_causal",
+  "genre": "ficcao_cientifica",
+  "title": "O salto da estação",
+  "premise": "A comandante Vera aciona o salto de emergência e o engenheiro Ivo faz a manutenção do reator. Depois a narrativa tenta ligar causas e efeitos fora de ordem: uma causa que acontece no mesmo instante do efeito e uma causa que só acontece depois do efeito. As duas violam a ordem temporal causal (causa estritamente antes do efeito). Por fim a narrativa se corrige e o grafo segue sem nenhum rastro dos eventos rejeitados. O ciclo causal não aparece aqui porque um Delta não consegue produzi-lo.",
+  "entities": {
+    "vera": "character",
+    "ivo": "character",
+    "nucleo": "non_character"
+  },
+  "bootstrap": {
+    "facts": [],
+    "relations": []
+  },
+  "events": [
+    {
+      "label": "e1",
+      "prose": "Com o alarme de colisão tocando, a comandante Vera abriu o painel do passadiço e acionou o salto de emergência. A estação inteira tremeu quando os motores esquentaram.",
+      "delta": {
+        "actor_id": "vera",
+        "action": "aciona o salto de emergência no passadiço",
+        "time_index": 2,
+        "witnesses": [],
+        "causal_links": []
+      }
+    },
+    {
+      "label": "e2",
+      "prose": "Com os motores ainda quentes depois do salto, Ivo desceu ao compartimento do reator e trocou as barras de refrigeração antes que o núcleo superaquecesse.",
+      "delta": {
+        "actor_id": "ivo",
+        "action": "faz a manutenção do reator depois do salto",
+        "target_ids": ["nucleo"],
+        "time_index": 5,
+        "witnesses": [],
+        "causal_links": [
+          {"from_event": "e1", "edge_type": "causes", "reason": "o salto superaqueceu o reator"}
+        ]
+      }
+    },
+    {
+      "label": "e3",
+      "prose": "No mesmo instante em que terminava a troca das barras, Ivo acionou o resfriamento de emergência e a troca foi apresentada como a causa dele, sem que um passo viesse antes do outro.",
+      "delta": {
+        "actor_id": "ivo",
+        "action": "aciona o resfriamento de emergência no mesmo instante da manutenção",
+        "target_ids": ["nucleo"],
+        "time_index": 5,
+        "witnesses": [],
+        "causal_links": [
+          {"from_event": "e2", "edge_type": "causes", "reason": "a manutenção causou o resfriamento"}
+        ]
+      }
+    },
+    {
+      "label": "e4",
+      "prose": "Algumas horas antes de qualquer manutenção, Vera cancelou o alerta de superaquecimento, porque, segundo a narrativa, a manutenção que Ivo só faria depois já tinha resolvido o problema.",
+      "delta": {
+        "actor_id": "vera",
+        "action": "cancela o alerta de superaquecimento antes da manutenção",
+        "time_index": 3,
+        "witnesses": [],
+        "causal_links": [
+          {"from_event": "e2", "edge_type": "causes", "reason": "a manutenção resolveu o problema"}
+        ]
+      }
+    },
+    {
+      "label": "e5",
+      "prose": "Quando a temperatura finalmente baixou, Ivo reiniciou o reator. Vera confirmou do passadiço que o salto podia continuar.",
+      "delta": {
+        "actor_id": "ivo",
+        "action": "reinicia o reator depois da manutenção",
+        "target_ids": ["nucleo"],
+        "time_index": 6,
+        "witnesses": [],
+        "causal_links": [
+          {"from_event": "e2", "edge_type": "causes", "reason": "a manutenção permitiu o reinício"}
+        ]
+      }
+    }
+  ],
+  "validator_expected": {
+    "bootstrap_accepted": true,
+    "events": {
+      "e1": {"accepted": true},
+      "e2": {"accepted": true},
+      "e3": {"accepted": false, "invariants": ["causal_temporal_order"]},
+      "e4": {"accepted": false, "invariants": ["causal_temporal_order"]},
+      "e5": {"accepted": true}
+    },
+    "final_state": {
+      "causal_edges": [
+        {"source": "e1", "target": "e2", "edge_type": "causes"},
+        {"source": "e2", "target": "e5", "edge_type": "causes"}
+      ],
+      "relational_state": [],
+      "knowledge": [],
+      "absent_knowledge": [],
+      "violations": []
+    }
+  },
+  "analyzer_expected": {
+    "causal_edges": [
+      {"source": "e1", "target": "e2", "edge_type": "causes"},
+      {"source": "e2", "target": "e3", "edge_type": "causes"},
+      {"source": "e2", "target": "e4", "edge_type": "causes"},
+      {"source": "e2", "target": "e5", "edge_type": "causes"}
+    ],
+    "relational_state": [],
+    "knowledge": [],
+    "absent_knowledge": [],
+    "violations": [
+      {"event": "e3", "invariant": "causal_temporal_order"},
+      {"event": "e4", "invariant": "causal_temporal_order"}
+    ]
+  },
+  "blind_spots": [
+    {
+      "kind": "cycle_unreachable_via_delta",
+      "note": "Um Delta só adiciona setas causais para dentro do próprio evento novo, que ainda não tem setas saindo dele, então nenhuma narrativa gerada pelo loop delta-first fecha um ciclo. O invariante causal_acyclic não é exercitado por estas narrativas; é coberto por testes diretos sobre grafos montados à mão (3.2). Zero violações causal_acyclic aqui não é evidência de que o invariante funciona."
+    }
+  ]
+}

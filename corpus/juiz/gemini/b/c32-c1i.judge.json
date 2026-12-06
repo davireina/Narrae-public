@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c32-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Fábio afirma conhecer a manipulação do testamento e pede o arquivo original no terminal, mas a premissa reserva esses segredos a Regina e Cecília e a Renan, respectivamente, e ninguém lhe contou isso nos §§1–2."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Cecília informa que Fábio obteve uma cópia bruta, embora Renan só lhe tenha falado de dados criptografados no §6 e o texto não mostre como ela soube do arquivo original."
+  }
+ ]
+}

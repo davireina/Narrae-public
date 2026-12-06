@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c31-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "R",
+   "justification": "O amor de Íris por Juarez desaparece antes de qualquer acontecimento mostrado que motive essa mudança; pela premissa, ela sabe que a rota foi alterada, mas não sabe por quem."
+  }
+ ]
+}

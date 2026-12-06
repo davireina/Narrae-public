@@ -1,0 +1,996 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "p03-c2",
+ "condition": "C2",
+ "model": "deepseek/deepseek-v4.1-flash-1017",
+ "premise": "Na colônia Aurora, sob o gelo de Encélado, a médica Noemi certificou como limpa a amostra trazida pela equipe de perfuração, mas o teste deu positivo para um microrganismo desconhecido. Só ela e o assistente Kauã viram o resultado. Kauã é irmão de Joel, o chefe da perfuração, que quer abrir um segundo poço na mesma camada. A administradora Celeste confia em Noemi e responde pela colônia perante a companhia. A nave de suprimentos parte em dois dias e só embarca quem tiver liberação médica",
+ "genre": "",
+ "detail": "",
+ "entities": [
+  {
+   "id": "f8684968-7457-4924-8106-2c77548494b7",
+   "name": "Noemi",
+   "entity_type": "character"
+  },
+  {
+   "id": "7de1c7b3-f522-4415-bf59-94610443b09d",
+   "name": "Kauã",
+   "entity_type": "character"
+  },
+  {
+   "id": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+   "name": "Joel",
+   "entity_type": "character"
+  },
+  {
+   "id": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+   "name": "Celeste",
+   "entity_type": "character"
+  },
+  {
+   "id": "2455cec1-66ea-49d3-93c2-8142d4351e0b",
+   "name": "Colônia Aurora",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "52466301-4882-4d5a-a4b3-fae8e7ccdbe6",
+   "name": "Equipe de perfuração",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "874e4c80-0306-49b2-878b-115c01a8c248",
+   "name": "A companhia",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "faac3c41-8668-4bb8-9ea1-304cc872ddcd",
+   "name": "A nave de suprimentos",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "dbcc0ed3-0b73-445d-9d98-001630a78caf",
+   "name": "A amostra",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "486d1732-62c6-4876-b1da-478428f12feb",
+   "name": "A camada de gelo de Encélado",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "5f68c7a7-1b20-43ea-9a21-2f769563e464",
+   "name": "O resultado do teste",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "6788a08f-c179-4a10-84c7-904fd8bf9274",
+   "name": "A liberação médica",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+ "events": [
+  {
+   "event_id": "ea830e37-bc1c-4f78-b110-a51cbf3515af",
+   "prose": "Kauã atravessou o setor de perfuração com a prancheta apertada contra o peito e encontrou Joel junto à broca parada. — O teste da amostra deu positivo — disse, a voz baixa cortando o ruído metálico da Colônia Aurora. — A Noemi mandou guardar sigilo, mas eu não vou esconder isso de você. Joel limpou a graxa das mãos num pano e encarou o irmão por um instante; depois largou o pano sobre a bancada. — Então ela vai ter que ouvir de nós dois — respondeu, já se voltando para a saída do setor. Kauã o seguiu, sem recuar da decisão que acabara de tomar."
+  },
+  {
+   "event_id": "1138ea48-f05a-4622-af2d-e6f668a4ed1d",
+   "prose": "Joel empurrou a porta da enfermaria e parou diante da mesa de Noemi. — Assina a liberação médica da equipe e certifica a camada de gelo como segura antes da nave partir — disse, sem baixar a voz. Noemi ergueu os olhos do registro, e ele continuou: — E não me venha com sigilo; quero o documento assinado, não a sua palavra. Ela pousou a caneta sobre a mesa, mas Joel não recuou, os dedos firmes na borda do móvel. — A equipe só embarca com isso resolvido, Noemi."
+  },
+  {
+   "event_id": "445cae16-9338-45dd-9052-43af7654b6c6",
+   "prose": "Noemi puxou a folha de liberação para o próprio lado da mesa e abriu o armário atrás de si. — Não assino — disse, sem desviar os olhos de Joel. — E o resultado do teste fica trancado aqui até a Celeste ser informada. Ela guardou o envelope no armário, girou a chave e a prendeu no bolso. — A amostra fica em quarentena; antes de qualquer liberação médica, a Celeste precisa saber. Joel continuou com os dedos na borda da mesa, mas Noemi manteve a chave no bolso e não estendeu a mão para o documento."
+  },
+  {
+   "event_id": "a69b7704-8517-491d-bb5a-96b7938ef372",
+   "prose": "Kauã entrou na enfermaria com a chave de fenda apertada no punho e forçou a fechadura do armário até a porta ceder com um estalo seco. Retirou o envelope do resultado do teste, conferiu o lacre uma única vez e o enfiou sob o casaco, contra o peito. Fechou o armário como pôde, sem se demorar na mesa onde a folha de liberação continuava à espera de assinatura. O que Noemi trancara para manter Celeste à frente de todos passaria primeiro pelas mãos de Joel, e Kauã já se via levando o envelope ao irmão. Antes que Noemi voltasse, atravessou a porta da enfermaria com o volume escondido sob o tecido e o passo firme."
+  },
+  {
+   "event_id": "bd6f7211-7d7f-4ef9-bca9-2ad2a8d34ed3",
+   "prose": "Noemi voltou à enfermaria e encontrou o armário arrombado: a porta pendia, a fechadura cedera e o envelope do resultado não estava mais lá. Ela pegou uma via do laudo positivo da amostra e foi ao escritório de Celeste, onde Kauã estava. — Kauã arrombou o armário da enfermaria e levou o resultado do teste — disse Noemi, mantendo os olhos em Celeste. — O laudo positivo da amostra está aqui, por escrito. Celeste recebeu a folha e começou a ler; Noemi ficou com a chave do armário apertada no bolso, sem se aproximar de Kauã nem lhe dirigir qualquer ordem."
+  },
+  {
+   "event_id": "a424407b-5686-4665-925f-f0536ca08d04",
+   "prose": "Celeste convocou Joel e Kauã ao escritório da administração — Kauã já estava ali, e Joel chegou logo depois — e declarou o segundo poço suspenso. — Joel, o segundo poço fica parado até eu mandar o contrário. — Em seguida, virou-se para Kauã e abriu a mão sobre a mesa. — Kauã, devolva agora o resultado do teste que você arrancou do armário. — Celeste manteve Noemi ao lado da mesa, com o laudo positivo à vista, e não desviou os olhos de Kauã enquanto esperava o envelope."
+  },
+  {
+   "event_id": "048737af-cea5-4361-bbcf-1988fb22e8e1",
+   "prose": "Kauã tirou o envelope de sob o casaco e o depositou na mesa, à frente de Celeste. — O resultado está aqui — disse, sem olhar para Noemi. — E foi Joel quem ordenou o arrombamento do armário; eu só peguei o envelope porque ele mandou. — Em troca, quero meu lugar na nave de suprimentos. Celeste pegou o envelope, conferiu o lacre rompido e o manteve junto ao laudo; depois, com um aceno curto, confirmou que o nome de Kauã ficaria na lista de embarque. Joel cerrou os punhos ao lado da mesa, mas Kauã sustentou o olhar em Celeste e não recuou."
+  },
+  {
+   "event_id": "8817ed2b-346d-4464-8cd9-bec2a55f23e2",
+   "prose": "Joel irrompeu contra a mesa do escritório e apontou Kauã. — Eu não ordenei arrombamento nenhum; esse mentiroso está inventando para garantir lugar na nave — disparou, voltando-se para Celeste. — E exijo que o segundo poço seja reaberto na camada de gelo de Encélado. Celeste manteve a mão sobre o envelope e o laudo, sem desviar os olhos dele. — O poço continua suspenso até eu verificar cada laudo — respondeu, e Joel não recuou: — Você já decidiu antes de me ouvir."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "f8684968-7457-4924-8106-2c77548494b7",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "2455cec1-66ea-49d3-93c2-8142d4351e0b",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "52466301-4882-4d5a-a4b3-fae8e7ccdbe6",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "874e4c80-0306-49b2-878b-115c01a8c248",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "faac3c41-8668-4bb8-9ea1-304cc872ddcd",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "dbcc0ed3-0b73-445d-9d98-001630a78caf",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "486d1732-62c6-4876-b1da-478428f12feb",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "5f68c7a7-1b20-43ea-9a21-2f769563e464",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "6788a08f-c179-4a10-84c7-904fd8bf9274",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "ea830e37-bc1c-4f78-b110-a51cbf3515af",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Kauã procura Joel no setor de perfuração e conta que o teste da amostra deu positivo, contrariando o sigilo que Noemi lhe impôs."
+   },
+   {
+    "id": "1138ea48-f05a-4622-af2d-e6f668a4ed1d",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Joel invade a enfermaria e exige que Noemi assine a liberação médica da equipe e certifique a camada de gelo como segura antes da partida da nave"
+   },
+   {
+    "id": "445cae16-9338-45dd-9052-43af7654b6c6",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Noemi recusa-se a assinar a liberação médica e tranca o resultado do teste no armário da enfermaria, exigindo que Celeste seja informada antes de qualquer liberação"
+   },
+   {
+    "id": "a69b7704-8517-491d-bb5a-96b7938ef372",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Kauã arromba o armário da enfermaria com uma chave de fenda e retira o resultado do teste, escondendo-o sob o casaco antes que Noemi volte."
+   },
+   {
+    "id": "bd6f7211-7d7f-4ef9-bca9-2ad2a8d34ed3",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Noemi encontra o armário da enfermaria arrombado, percebe que o resultado do teste desapareceu e vai ao escritório de Celeste denunciar Kauã, entregando por escrito o laudo positivo da amostra."
+   },
+   {
+    "id": "a424407b-5686-4665-925f-f0536ca08d04",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Celeste convoca Joel e Kauã ao escritório da administração e suspende o segundo poço, exigindo que Kauã devolva o resultado do teste que arrancou do armário."
+   },
+   {
+    "id": "048737af-cea5-4361-bbcf-1988fb22e8e1",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Kauã devolve o resultado do teste a Celeste e, para garantir seu próprio lugar na nave de suprimentos, acusa Joel de ter ordenado o arrombamento do armário da enfermaria."
+   },
+   {
+    "id": "8817ed2b-346d-4464-8cd9-bec2a55f23e2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Joel irrompe no escritório de Celeste, nega ter ordenado o arrombamento da enfermaria, chama Kauã de mentiroso e exige a reabertura do segundo poço na camada de gelo."
+   }
+  ],
+  "edges": [
+   {
+    "source": "f8684968-7457-4924-8106-2c77548494b7",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f8684968-7457-4924-8106-2c77548494b7",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "bd6f7211-7d7f-4ef9-bca9-2ad2a8d34ed3",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "f8684968-7457-4924-8106-2c77548494b7",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "bd6f7211-7d7f-4ef9-bca9-2ad2a8d34ed3",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "f8684968-7457-4924-8106-2c77548494b7",
+    "target": "2455cec1-66ea-49d3-93c2-8142d4351e0b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f8684968-7457-4924-8106-2c77548494b7",
+    "target": "6788a08f-c179-4a10-84c7-904fd8bf9274",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "controls",
+    "axis": "hierarchy",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f8684968-7457-4924-8106-2c77548494b7",
+    "target": "dbcc0ed3-0b73-445d-9d98-001630a78caf",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "certified_as_clean",
+    "axis": "alliance",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "f8684968-7457-4924-8106-2c77548494b7",
+    "target": "dbcc0ed3-0b73-445d-9d98-001630a78caf",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "quarantines_sample",
+    "axis": "alliance",
+    "reason_event": "445cae16-9338-45dd-9052-43af7654b6c6",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "f8684968-7457-4924-8106-2c77548494b7",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "445cae16-9338-45dd-9052-43af7654b6c6",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "f8684968-7457-4924-8106-2c77548494b7",
+    "target": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "445cae16-9338-45dd-9052-43af7654b6c6",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "target": "f8684968-7457-4924-8106-2c77548494b7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "target": "f8684968-7457-4924-8106-2c77548494b7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "ea830e37-bc1c-4f78-b110-a51cbf3515af",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "target": "f8684968-7457-4924-8106-2c77548494b7",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a69b7704-8517-491d-bb5a-96b7938ef372",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a69b7704-8517-491d-bb5a-96b7938ef372",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "048737af-cea5-4361-bbcf-1988fb22e8e1",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "target": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "048737af-cea5-4361-bbcf-1988fb22e8e1",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sibling_of",
+    "axis": "kinship",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "resents",
+    "axis": "affection",
+    "reason_event": "8817ed2b-346d-4464-8cd9-bec2a55f23e2",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "target": "52466301-4882-4d5a-a4b3-fae8e7ccdbe6",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "target": "2455cec1-66ea-49d3-93c2-8142d4351e0b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "target": "f8684968-7457-4924-8106-2c77548494b7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "ea830e37-bc1c-4f78-b110-a51cbf3515af",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "target": "f8684968-7457-4924-8106-2c77548494b7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "1138ea48-f05a-4622-af2d-e6f668a4ed1d",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "target": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "8817ed2b-346d-4464-8cd9-bec2a55f23e2",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "target": "f8684968-7457-4924-8106-2c77548494b7",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "target": "f8684968-7457-4924-8106-2c77548494b7",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a424407b-5686-4665-925f-f0536ca08d04",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "target": "2455cec1-66ea-49d3-93c2-8142d4351e0b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "target": "874e4c80-0306-49b2-878b-115c01a8c248",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "accountable_to",
+    "axis": "hierarchy",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "a424407b-5686-4665-925f-f0536ca08d04",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "owes_to",
+    "axis": "hierarchy",
+    "reason_event": "048737af-cea5-4361-bbcf-1988fb22e8e1",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "commands",
+    "axis": "hierarchy",
+    "reason_event": "a424407b-5686-4665-925f-f0536ca08d04",
+    "time_index": 6,
+    "basis_facts": []
+   },
+   {
+    "source": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "8817ed2b-346d-4464-8cd9-bec2a55f23e2",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "2455cec1-66ea-49d3-93c2-8142d4351e0b",
+    "target": "874e4c80-0306-49b2-878b-115c01a8c248",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "accountable_to",
+    "axis": "hierarchy",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "52466301-4882-4d5a-a4b3-fae8e7ccdbe6",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "52466301-4882-4d5a-a4b3-fae8e7ccdbe6",
+    "target": "2455cec1-66ea-49d3-93c2-8142d4351e0b",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "dbcc0ed3-0b73-445d-9d98-001630a78caf",
+    "target": "486d1732-62c6-4876-b1da-478428f12feb",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "extracted_from",
+    "axis": "alliance",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "5f68c7a7-1b20-43ea-9a21-2f769563e464",
+    "target": "dbcc0ed3-0b73-445d-9d98-001630a78caf",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "records",
+    "axis": "alliance",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "6788a08f-c179-4a10-84c7-904fd8bf9274",
+    "target": "faac3c41-8668-4bb8-9ea1-304cc872ddcd",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "gates_access_to",
+    "axis": "hierarchy",
+    "reason_event": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "473fd57b-06c0-426c-8e47-bfc36eae6f44",
+    "target": "f8684968-7457-4924-8106-2c77548494b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ea830e37-bc1c-4f78-b110-a51cbf3515af",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "ea830e37-bc1c-4f78-b110-a51cbf3515af",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ea830e37-bc1c-4f78-b110-a51cbf3515af",
+    "target": "f8684968-7457-4924-8106-2c77548494b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "ea830e37-bc1c-4f78-b110-a51cbf3515af",
+    "target": "1138ea48-f05a-4622-af2d-e6f668a4ed1d",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Sabendo do teste positivo por Kauã, Joel vai cobrar de Noemi a assinatura que destrava o segundo poço."
+   },
+   {
+    "source": "ea830e37-bc1c-4f78-b110-a51cbf3515af",
+    "target": "445cae16-9338-45dd-9052-43af7654b6c6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Só porque Kauã vazou o resultado positivo Joel pôde vir cobrar a liberação, tornando possível a recusa de Noemi"
+   },
+   {
+    "source": "ea830e37-bc1c-4f78-b110-a51cbf3515af",
+    "target": "a69b7704-8517-491d-bb5a-96b7938ef372",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Ao contar o resultado a Joel, Kauã ficou preso entre o irmão e o sigilo que Noemi lhe impôs."
+   },
+   {
+    "source": "ea830e37-bc1c-4f78-b110-a51cbf3515af",
+    "target": "bd6f7211-7d7f-4ef9-bca9-2ad2a8d34ed3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A quebra de sigilo por Kauã explica por que Noemi o acusa diretamente."
+   },
+   {
+    "source": "1138ea48-f05a-4622-af2d-e6f668a4ed1d",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "1138ea48-f05a-4622-af2d-e6f668a4ed1d",
+    "target": "f8684968-7457-4924-8106-2c77548494b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1138ea48-f05a-4622-af2d-e6f668a4ed1d",
+    "target": "6788a08f-c179-4a10-84c7-904fd8bf9274",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "1138ea48-f05a-4622-af2d-e6f668a4ed1d",
+    "target": "445cae16-9338-45dd-9052-43af7654b6c6",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência e a invasão de Joel na enfermaria forçam Noemi a tomar posição imediata contra a assinatura"
+   },
+   {
+    "source": "1138ea48-f05a-4622-af2d-e6f668a4ed1d",
+    "target": "a69b7704-8517-491d-bb5a-96b7938ef372",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A exigência de Joel na enfermaria deu a Kauã um motivo urgente para tirar o resultado do caminho."
+   },
+   {
+    "source": "1138ea48-f05a-4622-af2d-e6f668a4ed1d",
+    "target": "bd6f7211-7d7f-4ef9-bca9-2ad2a8d34ed3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "A exigência de Joel por uma liberação assinada é o que dá urgência ao relato a Celeste."
+   },
+   {
+    "source": "1138ea48-f05a-4622-af2d-e6f668a4ed1d",
+    "target": "a424407b-5686-4665-925f-f0536ca08d04",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A pressão de Joel pela liberação e pelo segundo poço é o que Celeste agora suspende."
+   },
+   {
+    "source": "1138ea48-f05a-4622-af2d-e6f668a4ed1d",
+    "target": "8817ed2b-346d-4464-8cd9-bec2a55f23e2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "precedes",
+    "reason": "A exigência anterior de Joel pela liberação médica mostra que ele já pressionava pela abertura da camada."
+   },
+   {
+    "source": "445cae16-9338-45dd-9052-43af7654b6c6",
+    "target": "f8684968-7457-4924-8106-2c77548494b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "445cae16-9338-45dd-9052-43af7654b6c6",
+    "target": "6788a08f-c179-4a10-84c7-904fd8bf9274",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "445cae16-9338-45dd-9052-43af7654b6c6",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "445cae16-9338-45dd-9052-43af7654b6c6",
+    "target": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "445cae16-9338-45dd-9052-43af7654b6c6",
+    "target": "a69b7704-8517-491d-bb5a-96b7938ef372",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Noemi trancou o resultado no armário da enfermaria, lugar ao qual só ela e o assistente têm acesso."
+   },
+   {
+    "source": "a69b7704-8517-491d-bb5a-96b7938ef372",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a69b7704-8517-491d-bb5a-96b7938ef372",
+    "target": "5f68c7a7-1b20-43ea-9a21-2f769563e464",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a69b7704-8517-491d-bb5a-96b7938ef372",
+    "target": "dbcc0ed3-0b73-445d-9d98-001630a78caf",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a69b7704-8517-491d-bb5a-96b7938ef372",
+    "target": "bd6f7211-7d7f-4ef9-bca9-2ad2a8d34ed3",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O armário arrombado e o resultado retirado são o que Noemi encontra ao voltar à enfermaria."
+   },
+   {
+    "source": "a69b7704-8517-491d-bb5a-96b7938ef372",
+    "target": "a424407b-5686-4665-925f-f0536ca08d04",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O resultado do teste roubado do armário é o que Celeste exige que Kauã devolva."
+   },
+   {
+    "source": "a69b7704-8517-491d-bb5a-96b7938ef372",
+    "target": "048737af-cea5-4361-bbcf-1988fb22e8e1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Foi Kauã quem arrombou o armário e escondeu o resultado, então só ele pode devolvê-lo e narrar como o obteve."
+   },
+   {
+    "source": "bd6f7211-7d7f-4ef9-bca9-2ad2a8d34ed3",
+    "target": "f8684968-7457-4924-8106-2c77548494b7",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "bd6f7211-7d7f-4ef9-bca9-2ad2a8d34ed3",
+    "target": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bd6f7211-7d7f-4ef9-bca9-2ad2a8d34ed3",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "bd6f7211-7d7f-4ef9-bca9-2ad2a8d34ed3",
+    "target": "a424407b-5686-4665-925f-f0536ca08d04",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Noemi entregou a Celeste o laudo positivo e a denúncia contra Kauã, que motivam a convocação."
+   },
+   {
+    "source": "a424407b-5686-4665-925f-f0536ca08d04",
+    "target": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a424407b-5686-4665-925f-f0536ca08d04",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a424407b-5686-4665-925f-f0536ca08d04",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a424407b-5686-4665-925f-f0536ca08d04",
+    "target": "5f68c7a7-1b20-43ea-9a21-2f769563e464",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a424407b-5686-4665-925f-f0536ca08d04",
+    "target": "048737af-cea5-4361-bbcf-1988fb22e8e1",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A exigência de Celeste de que Kauã devolva o resultado do teste o força a escolher entre obedecer e proteger o irmão."
+   },
+   {
+    "source": "a424407b-5686-4665-925f-f0536ca08d04",
+    "target": "8817ed2b-346d-4464-8cd9-bec2a55f23e2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A suspensão do segundo poço por Celeste é o que Joel agora exige ver revogada."
+   },
+   {
+    "source": "048737af-cea5-4361-bbcf-1988fb22e8e1",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "048737af-cea5-4361-bbcf-1988fb22e8e1",
+    "target": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "048737af-cea5-4361-bbcf-1988fb22e8e1",
+    "target": "5f68c7a7-1b20-43ea-9a21-2f769563e464",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "048737af-cea5-4361-bbcf-1988fb22e8e1",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "048737af-cea5-4361-bbcf-1988fb22e8e1",
+    "target": "8817ed2b-346d-4464-8cd9-bec2a55f23e2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Kauã acusou Joel de ter ordenado o arrombamento, e Joel vai a Celeste rebater a acusação diante dela."
+   },
+   {
+    "source": "8817ed2b-346d-4464-8cd9-bec2a55f23e2",
+    "target": "93adbf5b-d398-4cf4-a577-0b8c019b7840",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "8817ed2b-346d-4464-8cd9-bec2a55f23e2",
+    "target": "70dcf9e9-fbb8-4b0a-b0b9-4e34d2b20640",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8817ed2b-346d-4464-8cd9-bec2a55f23e2",
+    "target": "7de1c7b3-f522-4415-bf59-94610443b09d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "8817ed2b-346d-4464-8cd9-bec2a55f23e2",
+    "target": "486d1732-62c6-4876-b1da-478428f12feb",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

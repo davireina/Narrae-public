@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c01-c3",
+ "condition": "C3",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Garcia afirma que o decreto declara Iolanda maior de idade, mas Fausto só lhe revelou que ela era herdeira imediata (§2), e a premissa diz que apenas Fausto havia visto o decreto."
+  }
+ ]
+}

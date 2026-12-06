@@ -1,0 +1,17 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c10-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Leonor teme que Afonso deserde Martim antes da proclamação, mas a premissa diz que ele não contou a ninguém sua decisão, e o §1 mostra que só Rogério a ouviu."
+  }
+ ]
+}

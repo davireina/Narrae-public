@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c29-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Lázaro pede dados da amostra descartada, mas a versão do descarte foi apresentada no §2 sem que ele estivesse presente ou fosse informado dela."
+  },
+  {
+   "paragraph": 8,
+   "type": "C",
+   "justification": "Saulo inicia a transmissão dos dados, embora o §6 afirme que o bloqueio encerrou qualquer possibilidade de enviá-los."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c08-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 8,
+   "type": "E",
+   "justification": "Joana pergunta pelo embrulho entregue antes da alvorada, mas a premissa só mostra Simeão testemunhando Cirilo receber um tapete, sem que ele tenha contado isso a ela."
+  },
+  {
+   "paragraph": 9,
+   "type": "E",
+   "justification": "Joana cobra de Amélia o que ela bordou para Cirilo entregar aos invasores, embora a premissa reserve esse segredo aos dois e Simeão só tenha indicado o nome da tecelã no §8."
+  }
+ ]
+}

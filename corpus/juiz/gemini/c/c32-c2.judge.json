@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c32-c2",
+ "condition": "C2",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 7,
+   "type": "C",
+   "justification": "A revogação das credenciais é apresentada como extinção do vínculo funcional de Renan, mas o §6 ordena apenas a retirada dos acessos, não seu desligamento."
+  },
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Fábio conclui que Regina cometeu a fraude, mas o arquivo original que ele assiste não é mostrado como prova da participação dela, segredo conhecido por Regina e Cecília na premissa."
+  }
+ ]
+}

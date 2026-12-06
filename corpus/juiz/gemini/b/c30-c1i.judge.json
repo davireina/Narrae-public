@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c30-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 10,
+   "type": "C",
+   "justification": "Hilda se dirige à saída da oficina mecânica, embora estivesse com Caetano no hangar desde o §6 e não tenha sido mostrada uma mudança de local."
+  },
+  {
+   "paragraph": 10,
+   "type": "E",
+   "justification": "Hilda fala de uma rachadura estrutural, mas a premissa diz que só Caetano sabia dela e ele não a revelou nos §§6–9."
+  }
+ ]
+}

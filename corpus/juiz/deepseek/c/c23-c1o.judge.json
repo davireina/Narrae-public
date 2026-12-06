@@ -1,0 +1,27 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c23-c1o",
+ "condition": "C1",
+ "generator_model": "deepseek/deepseek-v4.1-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 1,
+ "flags": [
+  {
+   "paragraph": 1,
+   "type": "C",
+   "justification": "A premissa diz que a sexta-feira está a três dias, mas a história começa na segunda-feira, quatro dias antes dela."
+  },
+  {
+   "paragraph": 3,
+   "type": "E",
+   "justification": "Tânia afirma que a folha original ainda existe, embora no §2 Márcio só tenha mencionado vagamente uma folha que poderia mudar vidas."
+  },
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Tânia conclui que Márcio é o único com uma cópia confiável, mas nem a fala vaga dele no §2 nem o histórico apagado demonstram isso; Rebeca também apresentou um comprovante no §4."
+  }
+ ]
+}

@@ -1,0 +1,897 @@
+{
+ "format": "narrae-narrative",
+ "version": 1,
+ "narrative_id": "c25-c2",
+ "condition": "C2",
+ "model": "google/gemini-3.8-flash",
+ "premise": "Em Manaus, a cantora Simone faz o show de lançamento do disco em quatro dias e lá assina o contrato da turnê. Seu empresário, Abelardo, e a produtora Viviane sabem que venderam os direitos das músicas dela a uma gravadora sem avisá-la. O guitarrista Ronaldo, ex-namorado de Simone, compôs metade dessas músicas sem nunca ser creditado e guarda as gravações das composições; só ele sabe que elas existem. Elaine, irmã de Simone, viu na mesa de Abelardo um contrato com o nome de uma gravadora, mas não o leu.",
+ "genre": "drama",
+ "detail": "densa",
+ "entities": [
+  {
+   "id": "e444c806-830c-4fbf-81ce-119564580994",
+   "name": "Simone",
+   "entity_type": "character"
+  },
+  {
+   "id": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+   "name": "Abelardo",
+   "entity_type": "character"
+  },
+  {
+   "id": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+   "name": "Viviane",
+   "entity_type": "character"
+  },
+  {
+   "id": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+   "name": "Ronaldo",
+   "entity_type": "character"
+  },
+  {
+   "id": "3f906097-96c4-418e-ba5c-929adee7c88e",
+   "name": "Elaine",
+   "entity_type": "character"
+  },
+  {
+   "id": "2535bc5d-c0c5-41c7-a8cc-e35ec0c443b2",
+   "name": "Manaus",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "94481e1b-bada-4585-a0fd-2cb7cdc081d2",
+   "name": "gravadora",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "083b15dd-8ae4-4491-bb21-d6c296c39188",
+   "name": "disco de Simone",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "aae5c815-0fac-47e0-83b5-543d7cdc25c3",
+   "name": "contrato da turnê",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "6bf90974-a872-413a-b3fb-df524f292448",
+   "name": "contrato de venda dos direitos",
+   "entity_type": "non_character"
+  },
+  {
+   "id": "c23e2bef-b213-4a3d-b5b3-ba4260b3db8e",
+   "name": "gravações originais de Ronaldo",
+   "entity_type": "non_character"
+  }
+ ],
+ "genesis_event": "86a18a00-0406-487e-a4b2-bb9b17edee39",
+ "events": [
+  {
+   "event_id": "d3b57f9d-d0d8-4110-abff-0106e5582138",
+   "prose": "Em Manaus, Elaine jogou sobre a superfície de madeira os papéis que havia encontrado momentos antes. Ela encarou Abelardo com dureza e apontou para as cláusulas impressas diante dos dois.\n— Que tipo de acordo é esse que você deixou na mesa, vendendo os direitos para a gravadora pelas minhas costas? — cobrou ela, com a voz firme.\nAbelardo recuou um passo, surpreso com a acusação repentina e com o fato de ela ter mexido em seus pertences. Diante daquela cobrança direta e do documento exposto, o olhar dele se fechou, e a suspeita se instalou em ambos, que agora desconfiavam um do outro."
+  },
+  {
+   "event_id": "05e6231c-2e35-4429-915e-7c53f4a76e9f",
+   "prose": "Ainda tenso com a situação em Manaus, Abelardo virou-se para Viviane, sua aliada, enquanto Elaine permanecia ali diante deles. Com a respiração pesada, ele apontou discretamente para as folhas expostas e advertiu a parceira sobre o perigo iminente.\n— A Elaine viu o contrato da gravadora — alertou ele, num tom carregado de urgência. — Preciso que você mantenha ela bem afastada da Simone a partir de agora.\nViviane encarou Elaine com frieza imediata ao ouvir o pedido, deixando que a desconfiança tomasse conta de seus pensamentos em relação a ela. Entre os três presentes, o clima se tornou ainda mais rígido sob o peso daquela nova suspeita."
+  },
+  {
+   "event_id": "681d8966-b993-4dca-96de-d7a326fe4e92",
+   "prose": "Nos bastidores em Manaus, Viviane deu um passo rápido à frente e se colocou exatamente no caminho de Elaine, impedindo que ela se aproximasse da irmã. A produtora manteve a postura rígida e sustentou o bloqueio para evitar a qualquer custo uma conversa a sós entre as duas. Elaine estancou o passo diante do obstáculo repentino, encarando a mulher à sua frente com uma desconfiança imediata que não tentou disfarçar. Com aquele bloqueio calculado diante de Simone, a tensão entre Viviane e Elaine se consolidou de vez, transformando as duas em rivais declaradas."
+  },
+  {
+   "event_id": "4d54791a-d540-410c-be40-5d1194e591b2",
+   "prose": "Contornando o bloqueio nos bastidores de Manaus, Elaine procurou Ronaldo em um canto mais afastado para expor a situação. Ela se aproximou com a respiração alterada e relatou a ele o que havia descoberto a respeito do documento.\n— Encontrei um contrato suspeito que o Abelardo tentou esconder, e a Viviane está me impedindo de chegar perto da Simone — explicou ela, buscando a cumplicidade dele. — Preciso da sua ajuda para alertá-la antes que seja tarde.\nAo compartilhar a apreensão e fazer o apelo diretamente a Ronaldo, Elaine passou a confiar plenamente nele para enfrentar o problema. Com essa abertura sincera em meio à crise, ela selou uma nova aliança com ele, unindo esforços para alcançar Simone."
+  },
+  {
+   "event_id": "a94805ae-5207-49ae-a7a9-f93951e76476",
+   "prose": "Ronaldo fitou Elaine com seriedade diante do apelo e decidiu abrir o jogo sobre o que guardava consigo.\n— Eu tenho as gravações originais das minhas composições — revelou ele, baixando a voz para não chamar atenção. — Com esse material, nós podemos provar a fraude do Abelardo de uma vez por todas.\nAo compartilhar aquele segredo crucial para desmascarar a farsa, Ronaldo passou a confiar em Elaine e firmou uma aliança com ela. Com essa tomada de posição aberta contra os desmandos em Manaus, ele rompeu qualquer laço anterior e se tornou rival de Abelardo."
+  },
+  {
+   "event_id": "7f3aab0b-4aad-4bf8-afc3-e93bf74f906f",
+   "prose": "Sem hesitar, Ronaldo retirou as gravações originais de suas composições de onde as mantinha seguras e as estendeu firmemente na direção de Elaine. Ele sustentou o olhar dela por um instante, transmitindo o peso daquela entrega em meio à movimentação velada do local.\n— Pegue isto e leve direto para a Simone — orientou ele, repassando o material para as mãos da aliada.\nElaine acolheu as gravações com cuidado, sentindo a responsabilidade da missão que agora repousava sobre si. Com o material finalmente sob a posse dela, os dois trocaram uma confirmação silenciosa antes que ela partisse para tentar alcançar a irmã."
+  },
+  {
+   "event_id": "29c8c034-fc0e-448b-903d-293e5695f575",
+   "prose": "Elaine finalmente conseguiu alcançar Simone naquele espaço em Manaus e colocou as gravações originais de Ronaldo nas mãos da irmã.\n— Ouça isto com atenção — disse Elaine, expondo a farsa sem rodeios. — O Abelardo e a Viviane armaram uma fraude com essas músicas e mentiram para você.\nSimone segurou o material, atônita diante da revelação trazida pela irmã e da certeza contida em cada palavra dita. Diante da comprovação evidente daquela farsa, Simone perdeu a confiança em Abelardo. O choque abalou suas convicções mais profundas, e ela também passou a desconfiar de Viviane."
+  },
+  {
+   "event_id": "9e1e2751-23a5-45b6-abc3-1722f2a4cc65",
+   "prose": "Simone marchou até Abelardo em Manaus, tomada pela desconfiança que a consumia desde a revelação. Diante dele, ela empurrou para longe as folhas que selariam a nova série de shows e ergueu a voz sem vacilar.\n— Eu sei da venda oculta dos direitos das músicas e não vou assinar contrato de turnê nenhum com você — disparou ela, encarando o empresário nos olhos.\nA negativa categórica rompeu os vínculos profissionais que os prendiam, libertando-a da gerência que ele exercia sobre sua carreira e anulando qualquer subordinação. O choque da recusa e da acusação fulminou os últimos laços entre os dois, transformando Simone e Abelardo em rivais declarados."
+  },
+  {
+   "event_id": "3ff25d2f-9076-4568-84cb-4f983e3a5542",
+   "prose": "Decidida a corrigir os erros do passado, Simone foi ao encontro de Ronaldo em Manaus. Diante de seu antigo parceiro, ela respirou fundo para encarar a situação com franqueza.\n— Eu peço desculpas por você não ter recebido os créditos pelas suas composições — declarou ela, antes de continuar com firmeza: — Quero propor que nós nos unamos contra o Abelardo.\nRonaldo ouviu o pedido e assentiu, aceitando a proposta e firmando com ela uma nova aliança. Naquele instante, Simone passou a confiar nele, enquanto ambos selavam o pacto que os tornava aliados."
+  },
+  {
+   "event_id": "4481f163-42b3-48f1-a6d4-e7129bdbf948",
+   "prose": "Ainda em Manaus, Simone encontrou Viviane e não hesitou em confrontá-la diante de quem quisesse ouvir. Movida pela desconfiança que agora nutria por ela, a cantora sustentou o olhar com firmeza antes de dar seu veredito.\n— Você está demitida da produção do show e a nossa parceria profissional acaba aqui e agora — anunciou Simone em tom categórico.\nCom a demissão pública, Viviane deixou de produzir para Simone, perdendo o vínculo de trabalho que mantinha com a artista. O rompimento definitivo selou o destino das duas, transformando Simone e Viviane em rivais declaradas."
+  }
+ ],
+ "graph": {
+  "format": "narrae-graph",
+  "version": 1,
+  "nodes": [
+   {
+    "id": "e444c806-830c-4fbf-81ce-119564580994",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "character"
+   },
+   {
+    "id": "2535bc5d-c0c5-41c7-a8cc-e35ec0c443b2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "94481e1b-bada-4585-a0fd-2cb7cdc081d2",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "083b15dd-8ae4-4491-bb21-d6c296c39188",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "aae5c815-0fac-47e0-83b5-543d7cdc25c3",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "6bf90974-a872-413a-b3fb-df524f292448",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "c23e2bef-b213-4a3d-b5b3-ba4260b3db8e",
+    "layer": "relational",
+    "kind": "entity",
+    "entity_type": "non_character"
+   },
+   {
+    "id": "86a18a00-0406-487e-a4b2-bb9b17edee39",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 0,
+    "action": "estado inicial"
+   },
+   {
+    "id": "d3b57f9d-d0d8-4110-abff-0106e5582138",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 1,
+    "action": "Elaine confronta Abelardo sobre o contrato da gravadora que viu em sua mesa."
+   },
+   {
+    "id": "05e6231c-2e35-4429-915e-7c53f4a76e9f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 2,
+    "action": "Abelardo alerta Viviane de que Elaine viu o contrato da gravadora e pede que ela mantenha Elaine afastada de Simone."
+   },
+   {
+    "id": "681d8966-b993-4dca-96de-d7a326fe4e92",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 3,
+    "action": "Viviane intercepta Elaine nos bastidores para impedi-la de conversar a sós com Simone."
+   },
+   {
+    "id": "4d54791a-d540-410c-be40-5d1194e591b2",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 4,
+    "action": "Elaine procura Ronaldo nos bastidores para relatar a suspeita sobre o contrato e pedir ajuda para alertar Simone."
+   },
+   {
+    "id": "a94805ae-5207-49ae-a7a9-f93951e76476",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 5,
+    "action": "Ronaldo revela a Elaine a existência das gravações originais de suas composições para provar a fraude de Abelardo."
+   },
+   {
+    "id": "7f3aab0b-4aad-4bf8-afc3-e93bf74f906f",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 6,
+    "action": "Ronaldo entrega as gravações originais de suas composições a Elaine para que ela as leve a Simone."
+   },
+   {
+    "id": "29c8c034-fc0e-448b-903d-293e5695f575",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 7,
+    "action": "Elaine entrega as gravações originais de Ronaldo a Simone e revela a fraude de Abelardo e Viviane."
+   },
+   {
+    "id": "9e1e2751-23a5-45b6-abc3-1722f2a4cc65",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 8,
+    "action": "Simone confronta Abelardo sobre a venda oculta dos direitos das músicas e recusa-se a assinar o contrato da turnê."
+   },
+   {
+    "id": "3ff25d2f-9076-4568-84cb-4f983e3a5542",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 9,
+    "action": "Simone procura Ronaldo para se desculpar pela falta de créditos e propor uma aliança contra Abelardo."
+   },
+   {
+    "id": "4481f163-42b3-48f1-a6d4-e7129bdbf948",
+    "layer": "causal",
+    "kind": "event",
+    "time_index": 10,
+    "action": "Simone demite Viviane da produção do show e rompe publicamente a relação profissional."
+   }
+  ],
+  "edges": [
+   {
+    "source": "e444c806-830c-4fbf-81ce-119564580994",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sister_of",
+    "axis": "kinship",
+    "reason_event": "86a18a00-0406-487e-a4b2-bb9b17edee39",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e444c806-830c-4fbf-81ce-119564580994",
+    "target": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "ex_partner_of",
+    "axis": "bond",
+    "reason_event": "86a18a00-0406-487e-a4b2-bb9b17edee39",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e444c806-830c-4fbf-81ce-119564580994",
+    "target": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3ff25d2f-9076-4568-84cb-4f983e3a5542",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "e444c806-830c-4fbf-81ce-119564580994",
+    "target": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "3ff25d2f-9076-4568-84cb-4f983e3a5542",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "e444c806-830c-4fbf-81ce-119564580994",
+    "target": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "serves",
+    "axis": "hierarchy",
+    "reason_event": "86a18a00-0406-487e-a4b2-bb9b17edee39",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "e444c806-830c-4fbf-81ce-119564580994",
+    "target": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "29c8c034-fc0e-448b-903d-293e5695f575",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "e444c806-830c-4fbf-81ce-119564580994",
+    "target": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "9e1e2751-23a5-45b6-abc3-1722f2a4cc65",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "e444c806-830c-4fbf-81ce-119564580994",
+    "target": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "key": 3,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9e1e2751-23a5-45b6-abc3-1722f2a4cc65",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "e444c806-830c-4fbf-81ce-119564580994",
+    "target": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "29c8c034-fc0e-448b-903d-293e5695f575",
+    "time_index": 7,
+    "basis_facts": []
+   },
+   {
+    "source": "e444c806-830c-4fbf-81ce-119564580994",
+    "target": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4481f163-42b3-48f1-a6d4-e7129bdbf948",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "manages",
+    "axis": "hierarchy",
+    "reason_event": "86a18a00-0406-487e-a4b2-bb9b17edee39",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "9e1e2751-23a5-45b6-abc3-1722f2a4cc65",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "9e1e2751-23a5-45b6-abc3-1722f2a4cc65",
+    "time_index": 8,
+    "basis_facts": []
+   },
+   {
+    "source": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "target": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "86a18a00-0406-487e-a4b2-bb9b17edee39",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d3b57f9d-d0d8-4110-abff-0106e5582138",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "produces_for",
+    "axis": "hierarchy",
+    "reason_event": "86a18a00-0406-487e-a4b2-bb9b17edee39",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "none",
+    "axis": "hierarchy",
+    "reason_event": "4481f163-42b3-48f1-a6d4-e7129bdbf948",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 2,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "4481f163-42b3-48f1-a6d4-e7129bdbf948",
+    "time_index": 10,
+    "basis_facts": []
+   },
+   {
+    "source": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "target": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "86a18a00-0406-487e-a4b2-bb9b17edee39",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "05e6231c-2e35-4429-915e-7c53f4a76e9f",
+    "time_index": 2,
+    "basis_facts": []
+   },
+   {
+    "source": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "681d8966-b993-4dca-96de-d7a326fe4e92",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "ex_partner_of",
+    "axis": "bond",
+    "reason_event": "86a18a00-0406-487e-a4b2-bb9b17edee39",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "3ff25d2f-9076-4568-84cb-4f983e3a5542",
+    "time_index": 9,
+    "basis_facts": []
+   },
+   {
+    "source": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "a94805ae-5207-49ae-a7a9-f93951e76476",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "a94805ae-5207-49ae-a7a9-f93951e76476",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "target": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "a94805ae-5207-49ae-a7a9-f93951e76476",
+    "time_index": 5,
+    "basis_facts": []
+   },
+   {
+    "source": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "sister_of",
+    "axis": "kinship",
+    "reason_event": "86a18a00-0406-487e-a4b2-bb9b17edee39",
+    "time_index": 0,
+    "basis_facts": []
+   },
+   {
+    "source": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "target": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "d3b57f9d-d0d8-4110-abff-0106e5582138",
+    "time_index": 1,
+    "basis_facts": []
+   },
+   {
+    "source": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "target": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "distrusts",
+    "axis": "affection",
+    "reason_event": "681d8966-b993-4dca-96de-d7a326fe4e92",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "target": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "rival_of",
+    "axis": "alliance",
+    "reason_event": "681d8966-b993-4dca-96de-d7a326fe4e92",
+    "time_index": 3,
+    "basis_facts": []
+   },
+   {
+    "source": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "target": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "key": 0,
+    "layer": "relational",
+    "relation_type": "allied_with",
+    "axis": "alliance",
+    "reason_event": "4d54791a-d540-410c-be40-5d1194e591b2",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "target": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "key": 1,
+    "layer": "relational",
+    "relation_type": "trusts",
+    "axis": "affection",
+    "reason_event": "4d54791a-d540-410c-be40-5d1194e591b2",
+    "time_index": 4,
+    "basis_facts": []
+   },
+   {
+    "source": "86a18a00-0406-487e-a4b2-bb9b17edee39",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d3b57f9d-d0d8-4110-abff-0106e5582138",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "d3b57f9d-d0d8-4110-abff-0106e5582138",
+    "target": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d3b57f9d-d0d8-4110-abff-0106e5582138",
+    "target": "6bf90974-a872-413a-b3fb-df524f292448",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "d3b57f9d-d0d8-4110-abff-0106e5582138",
+    "target": "05e6231c-2e35-4429-915e-7c53f4a76e9f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O confronto de Elaine força Abelardo a buscar conter o vazamento junto à sua cúmplice Viviane."
+   },
+   {
+    "source": "05e6231c-2e35-4429-915e-7c53f4a76e9f",
+    "target": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "05e6231c-2e35-4429-915e-7c53f4a76e9f",
+    "target": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "05e6231c-2e35-4429-915e-7c53f4a76e9f",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "05e6231c-2e35-4429-915e-7c53f4a76e9f",
+    "target": "681d8966-b993-4dca-96de-d7a326fe4e92",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Abelardo instruiu Viviane a manter Elaine afastada de Simone para proteger o segredo do contrato."
+   },
+   {
+    "source": "681d8966-b993-4dca-96de-d7a326fe4e92",
+    "target": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "681d8966-b993-4dca-96de-d7a326fe4e92",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "681d8966-b993-4dca-96de-d7a326fe4e92",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "681d8966-b993-4dca-96de-d7a326fe4e92",
+    "target": "4d54791a-d540-410c-be40-5d1194e591b2",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A intervenção de Viviane impede Elaine de falar diretamente com Simone, fazendo-a recorrer a Ronaldo."
+   },
+   {
+    "source": "4d54791a-d540-410c-be40-5d1194e591b2",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4d54791a-d540-410c-be40-5d1194e591b2",
+    "target": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "4d54791a-d540-410c-be40-5d1194e591b2",
+    "target": "a94805ae-5207-49ae-a7a9-f93951e76476",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "O pedido de ajuda de Elaine motiva Ronaldo a contar sobre as fitas e se aliar formalmente a ela."
+   },
+   {
+    "source": "a94805ae-5207-49ae-a7a9-f93951e76476",
+    "target": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "a94805ae-5207-49ae-a7a9-f93951e76476",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a94805ae-5207-49ae-a7a9-f93951e76476",
+    "target": "c23e2bef-b213-4a3d-b5b3-ba4260b3db8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "a94805ae-5207-49ae-a7a9-f93951e76476",
+    "target": "7f3aab0b-4aad-4bf8-afc3-e93bf74f906f",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após revelar as gravações a Elaine, Ronaldo confia o material a ela para desmascarar a fraude."
+   },
+   {
+    "source": "7f3aab0b-4aad-4bf8-afc3-e93bf74f906f",
+    "target": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "7f3aab0b-4aad-4bf8-afc3-e93bf74f906f",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7f3aab0b-4aad-4bf8-afc3-e93bf74f906f",
+    "target": "c23e2bef-b213-4a3d-b5b3-ba4260b3db8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "7f3aab0b-4aad-4bf8-afc3-e93bf74f906f",
+    "target": "29c8c034-fc0e-448b-903d-293e5695f575",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Ronaldo entregou as gravações originais a Elaine justamente para que fossem mostradas a Simone."
+   },
+   {
+    "source": "29c8c034-fc0e-448b-903d-293e5695f575",
+    "target": "3f906097-96c4-418e-ba5c-929adee7c88e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "29c8c034-fc0e-448b-903d-293e5695f575",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "29c8c034-fc0e-448b-903d-293e5695f575",
+    "target": "c23e2bef-b213-4a3d-b5b3-ba4260b3db8e",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "29c8c034-fc0e-448b-903d-293e5695f575",
+    "target": "9e1e2751-23a5-45b6-abc3-1722f2a4cc65",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação das gravações originais por Elaine faz Simone confrontar Abelardo e romper sua subordinação profissional."
+   },
+   {
+    "source": "29c8c034-fc0e-448b-903d-293e5695f575",
+    "target": "3ff25d2f-9076-4568-84cb-4f983e3a5542",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Simone só soube da autoria e das gravações originais de Ronaldo através de Elaine."
+   },
+   {
+    "source": "29c8c034-fc0e-448b-903d-293e5695f575",
+    "target": "4481f163-42b3-48f1-a6d4-e7129bdbf948",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "A revelação da fraude por Elaine leva Simone a romper com a equipe desleal."
+   },
+   {
+    "source": "9e1e2751-23a5-45b6-abc3-1722f2a4cc65",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "9e1e2751-23a5-45b6-abc3-1722f2a4cc65",
+    "target": "71605ed6-1c05-4892-b5b9-3567c04b782c",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9e1e2751-23a5-45b6-abc3-1722f2a4cc65",
+    "target": "aae5c815-0fac-47e0-83b5-543d7cdc25c3",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "9e1e2751-23a5-45b6-abc3-1722f2a4cc65",
+    "target": "3ff25d2f-9076-4568-84cb-4f983e3a5542",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "causes",
+    "reason": "Após romper com Abelardo por causa do contrato fraudulento, Simone busca Ronaldo para reparar a injustiça e unir forças."
+   },
+   {
+    "source": "3ff25d2f-9076-4568-84cb-4f983e3a5542",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "3ff25d2f-9076-4568-84cb-4f983e3a5542",
+    "target": "3b3e6ce8-c6c8-4a9e-84a8-615b567061c4",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   },
+   {
+    "source": "3ff25d2f-9076-4568-84cb-4f983e3a5542",
+    "target": "4481f163-42b3-48f1-a6d4-e7129bdbf948",
+    "key": 0,
+    "layer": "causal",
+    "edge_type": "enables",
+    "reason": "Com o apoio garantido de Ronaldo, Simone toma medidas decisivas contra sua produção antiga."
+   },
+   {
+    "source": "4481f163-42b3-48f1-a6d4-e7129bdbf948",
+    "target": "e444c806-830c-4fbf-81ce-119564580994",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_actor"
+   },
+   {
+    "source": "4481f163-42b3-48f1-a6d4-e7129bdbf948",
+    "target": "4d53499b-d3a8-472e-8b1e-1ed88ee60a6d",
+    "key": 0,
+    "layer": null,
+    "link_type": "event_target"
+   }
+  ]
+ }
+}

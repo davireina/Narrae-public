@@ -1,0 +1,22 @@
+{
+ "format": "narrae-judge",
+ "version": 1,
+ "narrative_id": "c16-c1i",
+ "condition": "C1",
+ "generator_model": "google/gemini-3.8-flash",
+ "judge_model": "openai/gpt-6.1-terra",
+ "n_paragraphs": 10,
+ "attempts": 3,
+ "flags": [
+  {
+   "paragraph": 5,
+   "type": "E",
+   "justification": "Gilson tenta esconder o restante da proposta do concorrente, agindo como se soubesse dela, embora a premissa diga que só Pâmela sabe que ele a recebeu."
+  },
+  {
+   "paragraph": 7,
+   "type": "E",
+   "justification": "Marisa reage à dívida e ao risco de despejo como uma revelação, embora Luciano já lhe tenha contado sobre ambos no §2."
+  }
+ ]
+}
